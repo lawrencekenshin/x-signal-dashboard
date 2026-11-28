@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trader Lens · X Signal Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><div class="topin">
+  <div class="brand">
+    <div class="logo">TL</div>
+    <div>
+      <h1>Trader Lens</h1>
+      <div class="sub">Calls vs price · Consensus · Mentions · Stance</div>
+    </div>
+  </div>
+  <a class="xlink desk" href="../">← Signal Desk</a>
+  <div class="kpis" id="kpis"></div>
+  <span class="live" id="upd"><span class="dot"></span>loading…</span>
+</div></header>
+
+<div class="notice hist" id="hist-banner" hidden></div>
+<div class="notice px" id="px-note" hidden></div>
+
+<div class="bar">
+  <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" placeholder="Filter traders, markets, $tickers…" autocomplete="off"><kbd>/</kbd></label>
+  <div class="seg" id="groups"></div>
+  <div class="seg" id="leans">
+    <button data-lean="all" class="on">ALL</button>
+    <button data-lean="bull">BULL</button>
+    <button data-lean="bear">BEAR</button>
+    <button data-lean="split">SPLIT</button>
+    <button data-lean="quiet">QUIET</button>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="panel lead" id="calls">
+    <div class="phd">
+      <div class="phd-row">
+        <div>
+          <div class="eyebrow">Highest signal</div>
+          <h2>Calls vs price</h2>
+          <p>Directional calls only. Price at the post’s session close vs the latest close. Early and informal — not a track record. Failed lookups show n/a.</p>
+        </div>
+        <div class="lead-stats" id="call-stats"></div>
+      </div>
+    </div>
+    <div class="seg tight" id="call-filt">
+      <button data-cf="all" class="on">ALL</button>
+      <button data-cf="with">WENT THEIR WAY</button>
+      <button data-cf="against">WENT AGAINST</button>
+      <button data-cf="flat">FLAT / N/A</button>
+    </div>
+    <div id="call-body"></div>
+  </section>
+
+  <section class="panel pin" id="twkr">
+    <div class="phd">
+      <h2>Taiwan &amp; Korea</h2>
+      <p>Pinned even when the 22 traders barely mention them. Prices are last valid Yahoo daily closes.</p>
+    </div>
+    <div class="mkgrid" id="twkr-grid"></div>
+  </section>
+
+  <section class="panel" id="consensus">
+    <div class="phd">
+      <h2>Consensus vs disagreement</h2>
+      <p>One lean per trader per market, rolled up from this week’s posts. Crowded = at least 3 directional traders and |score| ≥ 0.5. Split = both sides have at least 2, or a weak score with 3+ directionals.</p>
+    </div>
+    <div id="cons-body"></div>
+  </section>
+
+  <div class="split2">
+    <section class="panel" id="mentions">
+      <div class="phd">
+        <h2>Most mentioned</h2>
+        <p>How often a market or ticker showed up, and how many of the 22 traders named it.</p>
+      </div>
+      <div id="ment-body"></div>
+    </section>
+    <section class="panel" id="heatmap">
+      <div class="phd">
+        <h2>Trader × market</h2>
+        <p>Cell count is mentions. Color is that trader’s lean. Taiwan and Korea stay in the first columns.</p>
+      </div>
+      <div class="heatwrap" id="heat-body"></div>
+    </section>
+  </div>
+
+  <section class="panel" id="stances">
+    <div class="phd">
+      <h2>Stance by trader</h2>
+      <p>Each card is that trader’s current lean by market, with the posts behind it. Six names may have no market posts this week.</p>
+    </div>
+    <div class="trgrid" id="tr-body"></div>
+  </section>
+
+  <section class="panel" id="timeline">
+    <div class="phd">
+      <h2>Views over time</h2>
+      <p>Aggregate consensus score by market, one snapshot a day. This grows as the shift catcher refreshes.</p>
+    </div>
+    <div id="time-body"></div>
+  </section>
+
+</main>
+
+<footer id="foot"></footer>
+<script src="app.js"></script>
+</body></html>

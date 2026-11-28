@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Signal Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top"><div class="topin">
+  <div class="brand"><div class="logo">XΣ</div><div><h1>X Signal Desk</h1><div class="sub">Curated high-signal feed · Macro · Geo · Crypto · AI · Elon · Traders</div></div></div>
+  <div class="kpis" id="kpis"></div>
+  <a class="xlink" href="traders-analysis/">Trader Lens →</a>
+  <span class="live" id="upd"><span class="dot"></span>loading…</span>
+</div></header>
+<div class="bar">
+  <div class="tabs" id="tabs"></div>
+  <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" placeholder="Filter posts, authors, $tickers…" autocomplete="off"><kbd>/</kbd></label>
+  <div class="seg" id="sent"><button data-s="all" class="on">ALL</button><button data-s="pos">POS</button><button data-s="neu">NEU</button><button data-s="neg">NEG</button></div>
+  <div class="seg" id="sort"><button data-k="eng" class="on">▲ ENGAGEMENT</button><button data-k="new">🕒 RECENT</button></div>
+  <div class="seg" id="styles" hidden><button data-style="all" class="on">ALL STYLES</button><button data-style="momentum">MOMENTUM</button><button data-style="technical">TECHNICAL</button><button data-style="macro">MACRO</button><button data-style="breadth">BREADTH</button><button data-style="sentiment">SENTIMENT</button><button data-style="fx">FX</button><button data-style="vol">VOL</button><button data-style="news">NEWS</button><button data-style="twkr">TW/KR</button></div>
+  <div class="seg" id="topics" hidden><button data-topic="all" class="on">ALL TOPICS</button><button data-topic="ai">AI</button><button data-topic="markets">MARKETS</button><button data-topic="geopolitics">GEO</button></div>
+</div>
+<main class="grid" id="grid"></main>
+<footer id="foot"></footer>
+<script src="app.js"></script>
+</body></html>

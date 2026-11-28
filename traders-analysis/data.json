@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T11:12:46Z",
+ "generated_at": "2026-11-28T13:19:53Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. History starts today and grows with each refresh.",
  "history_days": 1,
  "history_start": "2026-11-28",
@@ -314,13 +314,32 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 8,
+   "posts": 10,
    "mentions": {
-    "NDX": 1,
-    "SPX": 2,
-    "SEMIS": 1
+    "NDX": 2,
+    "SPX": 2
    },
-   "markets": []
+   "markets": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-11-28T12:41:07Z",
+      "id": "2126657641405366703",
+      "url": "https://x.com/Chartfest1/status/2126657641405366703"
+     },
+     "reasons": [
+      "mentioned new lows"
+     ],
+     "lean": "bear"
+    }
+   ]
   },
   {
    "handle": "MacroCharts",
@@ -487,12 +506,10 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 8,
+   "posts": 7,
    "mentions": {
     "SEMIS": 2,
-    "NDX": 3,
-    "SPX": 1,
-    "VIX": 1
+    "NDX": 2
    },
    "markets": [
     {
@@ -511,25 +528,6 @@
      },
      "reasons": [
       "cited a historical upside follow-through"
-     ],
-     "lean": "bull"
-    },
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-11-21T12:00:02Z",
-      "id": "2124110587516871160",
-      "url": "https://x.com/sentimentrader/status/2124110587516871160"
-     },
-     "reasons": [
-      "cited a buy signal"
      ],
      "lean": "bull"
     },
@@ -597,7 +595,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 8,
+   "posts": 10,
    "mentions": {
     "SPX": 3,
     "HOUSING": 1,
@@ -1581,9 +1579,9 @@
    "usic": false,
    "why": "English news from Taiwan's Central News Agency (CNA).",
    "url": "https://x.com/Focus_Taiwan",
-   "posts": 11,
+   "posts": 21,
    "mentions": {
-    "TAIEX": 6
+    "TAIEX": 7
    },
    "markets": []
   },
@@ -1648,10 +1646,10 @@
    "usic": false,
    "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
    "url": "https://x.com/NikkeiAsia",
-   "posts": 16,
+   "posts": 18,
    "mentions": {
     "SEMIS": 1,
-    "TAIEX": 2,
+    "TAIEX": 3,
     "SAMSUNG": 1,
     "SKHYNIX": 2
    },
@@ -5541,31 +5539,6 @@
    ]
   },
   {
-   "id": "2124110642579927445",
-   "url": "https://x.com/Chartfest1/status/2124110642579927445",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-21T12:00:15Z",
-   "text": "Saturday Poll.\n\nThe next 100 points for the S&amp;P?",
-   "engagement": 201,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2123438683940380837",
    "url": "https://x.com/MarkRitchie_II/status/2123438683940380837",
    "author": "MarkRitchie_II",
@@ -5666,31 +5639,6 @@
    "text": "More tariffs announced this morning. Here's how they actually work.\n\nThe importer pays the tariff. I've paid them myself. That cost gets built into the price, and someone down the line eats it.\n\nThe stated goal is to bring production home and create jobs here. Good or bad is your",
    "engagement": 192,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2124130470829170903",
-   "url": "https://x.com/Chartfest1/status/2124130470829170903",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-21T13:19:03Z",
-   "text": "SOX https://t.co/0CEFhIheV7",
-   "engagement": 191,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "SOX"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -6610,68 +6558,6 @@
    "cues": []
   },
   {
-   "id": "2124110587516871160",
-   "url": "https://x.com/sentimentrader/status/2124110587516871160",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-21T12:00:02Z",
-   "text": "The fear gauge just triggered a buy signal for stocks. The VIX reversed from the top of its 84 day range.\n\nAt the same time, more than half of Nasdaq 100 stocks are in bear markets. And a nine session window in late November and early December has favored the S&amp;P 500 in 77% of https://t.co/LkKYxkQFPH",
-   "engagement": 88,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq 100"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "cited a buy signal"
-     ],
-     "how": [
-      "S&P 500"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "cited a buy signal",
-     "match": "buy signal"
-    }
-   ]
-  },
-  {
    "id": "2124918583625204001",
    "url": "https://x.com/basso_tom/status/2124918583625204001",
    "author": "basso_tom",
@@ -7364,6 +7250,23 @@
    "cues": []
   },
   {
+   "id": "2126648657378464151",
+   "url": "https://x.com/JC_ParetsX/status/2126648657378464151",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:05:25Z",
+   "text": "I'm old enough to remember when stocks going up used to make people happy. https://t.co/Abg8A95pLi",
+   "engagement": 40,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2125564769486942681",
    "url": "https://x.com/sssjeffpu/status/2125564769486942681",
    "author": "sssjeffpu",
@@ -7495,6 +7398,71 @@
    "cues": []
   },
   {
+   "id": "2126658887717965953",
+   "url": "https://x.com/Chartfest1/status/2126658887717965953",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:46:04Z",
+   "text": "Friday had the lowest put/call ratio (.83) since early November. \n\nIt turned the 10 dma of the put/call ratio down. https://t.co/nP5XNQI2V0",
+   "engagement": 36,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126657641405366703",
+   "url": "https://x.com/Chartfest1/status/2126657641405366703",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:41:07Z",
+   "text": "Naz had the fewest stocks making new lows since late August.",
+   "engagement": 34,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Naz"
+    }
+   ],
+   "stances": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned new lows"
+     ],
+     "how": [
+      "Naz"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned new lows",
+     "match": "new lows"
+    }
+   ]
+  },
+  {
    "id": "2125708016712552718",
    "url": "https://x.com/basso_tom/status/2125708016712552718",
    "author": "basso_tom",
@@ -7538,6 +7506,48 @@
      "group": "taiwan",
      "yahoo": "TSM",
      "how": "TSMC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126660379434512525",
+   "url": "https://x.com/JC_ParetsX/status/2126660379434512525",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:52:00Z",
+   "text": "The most important price in all of financial markets https://t.co/2t10DXGJFZ",
+   "engagement": 32,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126647369655800259",
+   "url": "https://x.com/Chartfest1/status/2126647369655800259",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:00:18Z",
+   "text": "Saturday Poll.\n\nThe next 100 points for the S&amp;P?",
+   "engagement": 32,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
     }
    ],
    "stances": [],
@@ -7923,6 +7933,23 @@
      "match": "risk-off"
     }
    ]
+  },
+  {
+   "id": "2126653842875924532",
+   "url": "https://x.com/Chartfest1/status/2126653842875924532",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:26:02Z",
+   "text": "Transports are green for the month.",
+   "engagement": 23,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2126273579990041026",
@@ -8847,6 +8874,40 @@
    ]
   },
   {
+   "id": "2126658306710339757",
+   "url": "https://x.com/Focus_Taiwan/status/2126658306710339757",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:43:46Z",
+   "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party is set to become Tainan's first female mayor after defeating her main rival, Kuomintang candidate Hsieh Lung-chieh, in Saturday's mayoral election.\nhttps://t.co/WhWL1IYpTY",
+   "engagement": 11,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126653670897152202",
+   "url": "https://x.com/Focus_Taiwan/status/2126653670897152202",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:25:21Z",
+   "text": "Lai Jui-lung of the Democratic Progressive Party declared victory over Kuomintang candidate Ko Chih-en in Saturday's Kaohsiung mayoral election, putting the DPP on course to retain control of the southern port city.\nhttps://t.co/OpU46ymWZ9",
+   "engagement": 11,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2125987561961337026",
    "url": "https://x.com/trendforce/status/2125987561961337026",
    "author": "trendforce",
@@ -9139,6 +9200,23 @@
    "cues": []
   },
   {
+   "id": "2126641021488337072",
+   "url": "https://x.com/NikkeiAsia/status/2126641021488337072",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T11:35:05Z",
+   "text": "Analysis: US grants Mao Zedong's 'chairman' title to Xi Jinping\n\nWill Donald Trump's flattery help Xi achieve his political ambitions in 2027?\nhttps://t.co/ihWQfZjiOj",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126573069086953595",
    "url": "https://x.com/NikkeiAsia/status/2126573069086953595",
    "author": "NikkeiAsia",
@@ -9425,6 +9503,48 @@
    "cues": []
   },
   {
+   "id": "2126663826842218917",
+   "url": "https://x.com/Focus_Taiwan/status/2126663826842218917",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T13:05:42Z",
+   "text": "Democratic Progressive Party legislator Ho Hsin-chun declared victory over the Kuomintang's Johnny Chiang in Saturday's Taichung mayoral election, putting the DPP on course to regain control of Taiwan's second-most populous city after eight years.\nhttps://t.co/my3xddRXu8",
+   "engagement": 4,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126658170747830408",
+   "url": "https://x.com/Focus_Taiwan/status/2126658170747830408",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:43:13Z",
+   "text": "Taipei Mayor Chiang Wan-an of the Kuomintang declared victory in Saturday's mayoral election over his Democratic Progressive Party challenger, Legislator Puma Shen.\nhttps://t.co/fK5Qmvqbth",
+   "engagement": 4,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126542853761331406",
    "url": "https://x.com/Focus_Taiwan/status/2126542853761331406",
    "author": "Focus_Taiwan",
@@ -9586,6 +9706,74 @@
      "how": "Taiwan"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126660532795244705",
+   "url": "https://x.com/Focus_Taiwan/status/2126660532795244705",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:52:37Z",
+   "text": "Pingtung County Magistrate Chou Chun-mi of the ruling Democratic Progressive Party declared victory Saturday after defeating opposition Kuomintang lawmaker Su Ching-chuan to win a second term.\nhttps://t.co/Lav6WmuN3i",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126655049174814977",
+   "url": "https://x.com/Focus_Taiwan/status/2126655049174814977",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:30:49Z",
+   "text": "Incumbent Taoyuan Mayor Chang San-cheng of the Kuomintang declared victory in Saturday's mayoral election, saying he had defeated Huang Shih-chieh of the Democratic Progressive Party to secure a second four-year term.\nhttps://t.co/8j3hbRkWmD",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126647606302671331",
+   "url": "https://x.com/Focus_Taiwan/status/2126647606302671331",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:01:15Z",
+   "text": "Miaoli County Magistrate Chung Tung-chin of the Kuomintang declared victory in his bid for a second term at around 6 p.m. Saturday over Democratic Progressive Party challenger Chen Pin-an.\nhttps://t.co/lxFnOXkCmu",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126642969495376173",
+   "url": "https://x.com/Focus_Taiwan/status/2126642969495376173",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T11:42:49Z",
+   "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party claimed victory in Saturday's Tainan mayoral election over her main rival, Kuomintang candidate Hsieh Lung-chieh, and is set to become the city's first female mayor.\nhttps://t.co/Dq63Ga1CmC",
+   "engagement": 3,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -9784,6 +9972,23 @@
    "usic": false,
    "created_at": "2026-07-21T16:35:19Z",
    "text": "I present tomororw at the MoneyShow Master's symposium on Nevada Domestic Asset Protection Trusts, and how traders and investors can use this structure for their trading accounts. https://t.co/3AQiviAivg",
+   "engagement": 2,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126641497542140147",
+   "url": "https://x.com/Focus_Taiwan/status/2126641497542140147",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T11:36:58Z",
+   "text": "Keelung Mayor Hsieh Kuo-liang of the Kuomintang declared victory in his bid for reelection Saturday, saying he had defeated his main challenger, Democratic Progressive Party candidate Tung Tzu-wei, in a closely contested race.\nhttps://t.co/y7Ir06TeXn",
    "engagement": 2,
    "mentions": [],
    "stances": [],
@@ -10016,6 +10221,23 @@
    "cues": []
   },
   {
+   "id": "2126650196058947988",
+   "url": "https://x.com/Focus_Taiwan/status/2126650196058947988",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:11:32Z",
+   "text": "Huxi Township chief Chen Chen-chung claimed victory in the Penghu magistrate race Saturday, a result that could return the county to Kuomintang rule after four years under the Democratic Progressive Party.\nhttps://t.co/RMlLKMOBXa",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126511485602152851",
    "url": "https://x.com/Focus_Taiwan/status/2126511485602152851",
    "author": "Focus_Taiwan",
@@ -10209,6 +10431,31 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2126664065476861997",
+   "url": "https://x.com/NikkeiAsia/status/2126664065476861997",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T13:06:39Z",
+   "text": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city https://t.co/pDgFrfBusd",
+   "engagement": 0,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
   }
  ],
  "consensus": [
@@ -10219,9 +10466,9 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 49,
-   "traders_mentioning": 25,
-   "bull": 5,
+   "mentions": 48,
+   "traders_mentioning": 24,
+   "bull": 4,
    "bear": 4,
    "neutral": 0,
    "bulls": [
@@ -10235,12 +10482,6 @@
      "handle": "AndrewThrasher",
      "name": "Andrew Thrasher, CMT",
      "avatar": "https://pbs.twimg.com/profile_images/2040457076233871360/oiOkyo5f_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "sentimentrader",
-     "name": "SentimenTrader",
-     "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
      "lean": "bull"
     },
     {
@@ -10283,7 +10524,7 @@
     }
    ],
    "neutrals": [],
-   "score": 0.111,
+   "score": 0.0,
    "flag": "split",
    "price": {
     "date": "2026-11-27",
@@ -10300,7 +10541,7 @@
    "mentions": 19,
    "traders_mentioning": 12,
    "bull": 1,
-   "bear": 1,
+   "bear": 2,
    "neutral": 2,
    "bulls": [
     {
@@ -10315,6 +10556,12 @@
      "handle": "markminervini",
      "name": "Mark Minervini",
      "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
+     "lean": "bear"
+    },
+    {
+     "handle": "Chartfest1",
+     "name": "Helene Meisler",
+     "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
      "lean": "bear"
     }
    ],
@@ -10332,8 +10579,8 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.0,
-   "flag": null,
+   "score": -0.2,
+   "flag": "split",
    "price": {
     "date": "2026-11-27",
     "close": 26726.3887
@@ -10390,8 +10637,8 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 13,
-   "traders_mentioning": 9,
+   "mentions": 12,
+   "traders_mentioning": 8,
    "bull": 2,
    "bear": 1,
    "neutral": 0,
@@ -10432,8 +10679,8 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 20,
-   "traders_mentioning": 15,
+   "mentions": 19,
+   "traders_mentioning": 14,
    "bull": 0,
    "bear": 2,
    "neutral": 2,
@@ -10785,7 +11032,7 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 9,
+   "mentions": 11,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -11840,15 +12087,8 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 49,
-   "traders": 25
-  },
-  {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 20,
-   "traders": 15
+   "n": 48,
+   "traders": 24
   },
   {
    "key": "NDX",
@@ -11856,6 +12096,13 @@
    "group": "us_index",
    "n": 19,
    "traders": 12
+  },
+  {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 19,
+   "traders": 14
   },
   {
    "key": "NVDA",
@@ -11868,8 +12115,8 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 13,
-   "traders": 9
+   "n": 12,
+   "traders": 8
   },
   {
    "key": "KOSPI",
@@ -11877,6 +12124,13 @@
    "group": "korea",
    "n": 11,
    "traders": 5
+  },
+  {
+   "key": "TAIEX",
+   "label": "TAIEX",
+   "group": "taiwan",
+   "n": 11,
+   "traders": 3
   },
   {
    "key": "BTC",
@@ -11891,13 +12145,6 @@
    "group": "bonds",
    "n": 9,
    "traders": 8
-  },
-  {
-   "key": "TAIEX",
-   "label": "TAIEX",
-   "group": "taiwan",
-   "n": 9,
-   "traders": 3
   },
   {
    "key": "GOLD",
@@ -13214,13 +13461,13 @@
      },
      {
       "key": "SEMIS",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
       "key": "NDX",
-      "n": 1,
-      "lean": null
+      "n": 2,
+      "lean": "bear"
      },
      {
       "key": "NVDA",
@@ -14017,8 +14264,8 @@
      },
      {
       "key": "SPX",
-      "n": 1,
-      "lean": "bull"
+      "n": 0,
+      "lean": null
      },
      {
       "key": "SEMIS",
@@ -14027,7 +14274,7 @@
      },
      {
       "key": "NDX",
-      "n": 3,
+      "n": 2,
       "lean": "bull"
      },
      {
@@ -14037,7 +14284,7 @@
      },
      {
       "key": "VIX",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -17426,7 +17673,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 6,
+      "n": 7,
       "lean": null
      },
      {
@@ -17830,7 +18077,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -18769,33 +19016,33 @@
    "excerpt": "DSI % Bullish got to single digits for the S&amp;P 500 last week. 10% and under is often when we see counter-trend swings as sentiment washes out.\n(data source: https://t.co/R3gNhSFSyd)\n$SPX https://t.co/vmKTsoMGJc"
   },
   {
-   "post_id": "2124110587516871160",
-   "url": "https://x.com/sentimentrader/status/2124110587516871160",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "created_at": "2026-11-21T12:00:02Z",
-   "key": "SPX",
-   "label": "S&P 500",
+   "post_id": "2126657641405366703",
+   "url": "https://x.com/Chartfest1/status/2126657641405366703",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "created_at": "2026-11-28T12:41:07Z",
+   "key": "NDX",
+   "label": "Nasdaq 100",
    "group": "us_index",
-   "stance": "bull",
+   "stance": "bear",
    "confidence": "high",
    "reasons": [
-    "cited a buy signal"
+    "mentioned new lows"
    ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
+   "yahoo": "^NDX",
+   "proxy_note": "priced via ^NDX",
    "price_then": {
-    "date": "2026-11-20",
-    "close": 6910.3901
+    "date": "2026-11-27",
+    "close": 26726.3887
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 7297.4902
+    "close": 26726.3887
    },
-   "pct": 5.6,
-   "aligned": true,
-   "excerpt": "The fear gauge just triggered a buy signal for stocks. The VIX reversed from the top of its 84 day range.\n\nAt the same time, more than half of Nasdaq 100 stocks are in bear markets. And a nine session window in late November and early Decem"
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Naz had the fewest stocks making new lows since late August."
   },
   {
    "post_id": "2126277588960289156",
@@ -19065,15 +19312,14 @@
    "date": "2026-11-28",
    "markets": {
     "SPX": {
-     "bull": 5,
+     "bull": 4,
      "bear": 4,
      "neutral": 0,
-     "score": 0.111,
-     "mentions": 49,
+     "score": 0.0,
+     "mentions": 48,
      "traders": {
       "markminervini": "bull",
       "AndrewThrasher": "bull",
-      "sentimentrader": "bull",
       "martinlukkt": "bull",
       "dubidubabap": "bull",
       "MarkRitchie_II": "bear",
@@ -19084,13 +19330,14 @@
     },
     "NDX": {
      "bull": 1,
-     "bear": 1,
+     "bear": 2,
      "neutral": 2,
-     "score": 0.0,
+     "score": -0.2,
      "mentions": 19,
      "traders": {
       "sentimentrader": "bull",
       "markminervini": "bear",
+      "Chartfest1": "bear",
       "JLawStock": "neutral",
       "dubidubabap": "neutral"
      }
@@ -19116,7 +19363,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 13,
+     "mentions": 12,
      "traders": {
       "MarkRitchie_II": "bull",
       "dubidubabap": "bull",
@@ -19128,7 +19375,7 @@
      "bear": 2,
      "neutral": 2,
      "score": -0.5,
-     "mentions": 20,
+     "mentions": 19,
      "traders": {
       "JLawStock": "bear",
       "Clement_Ang17": "bear",
@@ -19245,7 +19492,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 9,
+     "mentions": 11,
      "traders": {}
     },
     "TSMC": {
@@ -19992,5 +20239,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-11-28T11:12:00Z"
+ "desk_updated": "2026-11-28T13:18:00Z"
 }

@@ -60,6 +60,21 @@ def passes_topic_filter(text, filt):
             return False
     return bool(classify_topics(text, filt))
 
+
+def is_promo(text, account):
+    """Drop promo only for accounts with exclude_promo set. Phrase match, word-bounded."""
+    if not account or not account.get("exclude_promo"):
+        return False
+    filt = account.get("promo_filter") or {}
+    blob = _norm(text)
+    for ex in filt.get("exclude_any") or []:
+        e = (ex or "").lower().strip()
+        if not e:
+            continue
+        if re.search(r"(?<!\w)" + re.escape(e) + r"(?!\w)", blob):
+            return True
+    return False
+
 def _run_trader_analysis():
     import importlib.util
     path = os.path.join(HERE, "traders-analysis", "analyze.py")
@@ -102,6 +117,8 @@ def build(pulled_at=None, source_note=None):
                 lang = lang or tr.get("lang")
             filt = pa.get("topic_filter")
             if filt and not passes_topic_filter(text, filt):
+                continue
+            if is_promo(text, pa):
                 continue
             topics = classify_topics(text, filt) if filt else (extra.get("topics") if extra else None)
             if not topics and len(row) > 10 and not isinstance(row[10], dict):

@@ -2,7 +2,7 @@
 """OPTIONAL live refresh using the official X API v2. Requires env var X_BEARER_TOKEN.
 Pulls recent original posts (no replies/reposts, last 7 days) for every account in accounts.json,
 writes raw/<section>.json, then rebuilds data.json. Without the token it exits and leaves data as-is.
-Applies each account's optional topic_filter (see accounts.json) after the pull. Off-topic posts from unfiltered accounts are not dropped."""
+Applies each account's optional topic_filter and exclude_promo filter (see accounts.json) after the pull. Off-topic or promo posts from unfiltered accounts are not dropped."""
 import json, os, sys, time, datetime, urllib.request, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOKEN = os.environ.get("X_BEARER_TOKEN")
@@ -35,18 +35,20 @@ def main():
             try:
                 if not a.get("id"):
                     a["id"] = get(f"/users/by/username/{a['handle']}", {})["data"]["id"]
-                nmax = int(a.get("max_posts") or (25 if a.get("topic_filter") else per))
-                d = get(f"/users/{a['id']}/tweets", {"max_results": max(5, min(100, nmax)), "exclude": "replies,retweets",
+                nmax = int(a.get("max_posts") or (25 if (a.get("topic_filter") or a.get("exclude_promo")) else per))
+                pull = min(100, max(nmax * 2, 25) if a.get("exclude_promo") else nmax)
+                d = get(f"/users/{a['id']}/tweets", {"max_results": max(5, min(100, pull)), "exclude": "replies,retweets",
                         "start_time": start, "tweet.fields": "created_at,public_metrics"})
                 kept = 0
                 for t in d.get("data", []):
                     m = t.get("public_metrics", {})
                     text = t["text"]
+                    import build as _b
                     filt = a.get("topic_filter")
-                    if filt:
-                        import build as _b
-                        if not _b.passes_topic_filter(text, filt):
-                            continue
+                    if filt and not _b.passes_topic_filter(text, filt):
+                        continue
+                    if _b.is_promo(text, a):
+                        continue
                     rows.append([a["handle"], t["id"], t["created_at"].replace(".000Z", "Z"), m.get("like_count", 0),
                                  m.get("retweet_count", 0), m.get("reply_count", 0), m.get("quote_count", 0),
                                  m.get("bookmark_count", 0), m.get("impression_count", 0), text])

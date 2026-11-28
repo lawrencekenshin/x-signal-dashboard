@@ -1,5 +1,5 @@
 {
-  "_note": "Curated source list. Edit freely: add/remove handles per section. 'id' is the numeric X user id (needed by fetch_live.py; it will look it up if missing). Reasons are based on each account's public bio/role as read from X on 2026-11-28. @elonmusk is in his own 'elon' section with a topic_filter (AI/tech, markets/economy, geopolitics) applied on every build and live refresh. The traders section lists 54 accounts tagged with a style (momentum, technical, macro, breadth, sentiment, fx, vol, news) and a region (TW/KR/ASIA) used by the in-page filter. Non-English posts are translated to English; the original is kept as a tooltip and the card still links to the X post.",
+  "_note": "Curated source list. Edit freely: add/remove handles per section. 'id' is the numeric X user id (needed by fetch_live.py; it will look it up if missing). Reasons are based on each account's public bio/role as read from X on 2026-11-28. @elonmusk is in his own 'elon' section with a topic_filter (AI/tech, markets/economy, geopolitics) applied on every build and live refresh. The traders section lists 55 accounts tagged with a style (momentum, technical, macro, breadth, sentiment, fx, vol, news) and a region (TW/KR/ASIA) used by the in-page filter. Non-English posts are translated to English; the original is kept as a tooltip and the card still links to the X post.",
   "macro": [
     {
       "handle": "NickTimiraos",
@@ -997,6 +997,49 @@
       "style": "technical",
       "why": "Official DeMARK Analytics account for Tom DeMark's TD Sequential and related market-timing indicators. Posts infrequently.",
       "max_posts": 8
+    },
+    {
+      "handle": "afzal_57",
+      "id": "160408024",
+      "name": "Afzal Lokhandwala",
+      "avatar": "https://pbs.twimg.com/profile_images/1560188733840064512/vk_yaU_1_bigger.jpg",
+      "verified": true,
+      "style": "momentum",
+      "usic": true,
+      "exclude_promo": true,
+      "promo_filter": {
+        "description": "Drop posts promoting Afzal's Champions Club, trading system, courses, subscriptions, or affiliate deals. Keep trade calls, tickers, levels, and market views.",
+        "exclude_any": [
+          "champions club",
+          "inside the club",
+          "members entered",
+          "new member",
+          "joined the club",
+          "join the club",
+          "join now",
+          "subscribe here",
+          "subscribe to",
+          "dm me",
+          "dm for",
+          "trading system",
+          "black friday deal",
+          "black friday",
+          "biggest discount",
+          "discount code",
+          "promo code",
+          "affiliate",
+          "use my link",
+          "giveaway",
+          "free trial",
+          "webinar",
+          "my course",
+          "mentorship",
+          "testimonial",
+          "after joining"
+        ]
+      },
+      "why": "2022 U.S. Investing Championship stock-division winner at +447%, and 2nd in 2023. Often posts short calls. Club, course, and affiliate promo is filtered out.",
+      "max_posts": 10
     },
     {
       "handle": "tculpan",

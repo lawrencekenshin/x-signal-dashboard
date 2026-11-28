@@ -411,5 +411,5 @@ document.addEventListener('keydown', e => {
   if (e.key==='/' && document.activeElement!==i){ e.preventDefault(); i.focus(); }
   else if (e.key==='Escape' && document.activeElement===i){ i.value=''; state.q=''; renderAll(); i.blur(); }
 });
-fetch('data.json?'+Date.now()).then(r => r.json()).then(d => { D=d; renderAll(); setInterval(renderHeader, 60000); })
+fetch('data.json?'+Date.now()).then(r => { if(!r.ok) throw new Error(r.status+' '+r.statusText); return r.json(); }).then(d => { D=d; renderAll(); setInterval(renderHeader, 60000); })
   .catch(e => { document.querySelector('.wrap').innerHTML = '<div class="empty">Could not load data.json — '+esc(e)+'</div>'; });

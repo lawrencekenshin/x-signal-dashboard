@@ -18,6 +18,8 @@ const I={
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,'')+'M':n>=1e3?(n/1e3).toFixed(1).replace(/\.0$/,'')+'K':String(n);
 const ago=iso=>{const s=(Date.now()-new Date(iso))/1e3;if(s<60)return 'just now';const m=s/60;if(m<60)return Math.floor(m)+'m ago';const h=m/60;if(h<24)return Math.floor(h)+'h ago';return Math.floor(h/24)+'d ago'};
+const TZ='Asia/Taipei';
+const taipei=iso=>{const d=new Date(iso);return Number.isNaN(d.getTime())?String(iso||''):d.toLocaleString('en-US',{timeZone:TZ,month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})};
 const cls=v=>v==null?'na':v>=.05?'pos':v<=-.05?'neg':'neu';
 const scol=v=>v==null?'var(--dim)':v>=.05?'var(--pos)':v<=-.05?'var(--neg)':'var(--neu)';
 const sgn=v=>(v>0?'+':'')+v.toFixed(2);
@@ -102,8 +104,8 @@ function header(){
   document.getElementById('kpis').innerHTML=
    `<div class="kpi"><div class="k">Overall mood</div><div class="v" style="color:${scol(ov)}">${sgn(ov)} <span class="pill ${cls(ov)}" style="font-size:10px">${lab}</span></div></div>`+
    secs.map(s=>`<div class="kpi" style="border-top:2px solid ${COLORS[s.key]}"><div class="k">${SHORT[s.key]}</div><div class="v" style="color:${scol(s.sentiment.score)}">${sgn(s.sentiment.score)} <span style="color:var(--dim);font-size:11px;font-weight:400">${s.posts.length} posts</span></div></div>`).join('');
-  const t=new Date(D.generated_at),u=document.getElementById('upd');
-  u.innerHTML=`<span class="dot"></span>UPDATED ${ago(D.generated_at).toUpperCase()} · ${esc(t.toLocaleString([],{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}))}`;
+  const u=document.getElementById('upd');
+  u.innerHTML=`<span class="dot"></span>UPDATED ${ago(D.generated_at).toUpperCase()} · ${esc(taipei(D.generated_at))} TAIPEI`;
   u.title=D.source_note;
   document.getElementById('tabs').innerHTML=[['all','All',null,n],...secs.map(s=>[s.key,TABN[s.key]||s.title,COLORS[s.key],s.posts.length])]
     .map(([k,l,c,cnt])=>`<button class="tab${state.tab===k?' on':''}" data-t="${k}">${c?`<i style="background:${c}"></i>`:''}${esc(l)} <span class="n">${cnt}</span></button>`).join('');
@@ -116,5 +118,5 @@ seg('sent','sent','s');seg('sort','sort','k');
 document.getElementById('topics').onclick=e=>{const b=e.target.closest('button');if(!b)return;setTopic(b.dataset.topic)};
 let tmr;document.getElementById('q').oninput=e=>{clearTimeout(tmr);tmr=setTimeout(()=>{state.q=e.target.value;render()},120)};
 document.addEventListener('keydown',e=>{const i=document.getElementById('q');if(e.key==='/'&&document.activeElement!==i){e.preventDefault();i.focus()}else if(e.key==='Escape'&&document.activeElement===i){i.value='';state.q='';render();i.blur()}});
-fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;header();render();setInterval(header,60000)})
+fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status+' '+r.statusText);return r.json()}).then(d=>{D=d;header();render();setInterval(header,60000)})
  .catch(e=>{document.getElementById('grid').innerHTML='<div class="empty">Could not load data.json — '+esc(e)+'</div>'});

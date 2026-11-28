@@ -1,4 +1,12 @@
-# X Signal Dashboard (local)
+# X Signal Dashboard
+
+Live site (no install): [lawrencekenshin.github.io/x-signal-dashboard](https://lawrencekenshin.github.io/x-signal-dashboard/)
+
+Trader Lens: […/traders-analysis/](https://lawrencekenshin.github.io/x-signal-dashboard/traders-analysis/)
+
+Those pages read the committed `data.json` files. After a refresh on this Mac, run `./publish.sh` to push the new data and keep the public site current.
+
+## Local copy
 
 A local dashboard with six sections: **US Stocks & Macro**, **Geopolitics & Conflicts**, **Crypto**, **AI & Tech**, **Elon Musk**, and **Traders**. Each one shows recent posts from a curated list of high-trust X accounts, ranked by engagement, with a link to every post on x.com and a **rough** sentiment gauge.
 

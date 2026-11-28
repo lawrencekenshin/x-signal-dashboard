@@ -9,6 +9,6 @@ if git diff --cached --quiet; then
   exit 0
 fi
 TS=$(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')
-git commit -m "data refresh ${TS} Taipei"
+git -c user.name=lawrencekenshin -c user.email=332507008+lawrencekenshin@users.noreply.github.com   commit -m "data refresh ${TS} Taipei"
 git push
 echo "Published. Live at https://lawrencekenshin.github.io/x-signal-dashboard/"

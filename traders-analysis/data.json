@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T15:11:55Z",
+ "generated_at": "2026-11-28T23:13:04Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. History starts today and grows with each refresh.",
- "history_days": 1,
+ "history_days": 2,
  "history_start": "2026-11-28",
  "history_short": true,
  "traders": [
@@ -15,10 +15,9 @@
    "usic": true,
    "why": "Two-time U.S. Investing Championship winner; author of Trade Like a Stock Market Wizard; Stock Market Wizards interviewee.",
    "url": "https://x.com/markminervini",
-   "posts": 8,
+   "posts": 7,
    "mentions": {
     "SPX": 2,
-    "NVDA": 1,
     "SEMIS": 1,
     "NDX": 1
    },
@@ -42,25 +41,6 @@
       "called the market oversold (applied to the broader market in this post)"
      ],
      "lean": "bull"
-    },
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-11-21T21:10:19Z",
-      "id": "2124249071557005691",
-      "url": "https://x.com/markminervini/status/2124249071557005691"
-     },
-     "reasons": [
-      "flagged a 50/80-day breakdown risk"
-     ],
-     "lean": "bear"
     },
     {
      "key": "NDX",
@@ -152,11 +132,11 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 5,
+   "posts": 4,
    "mentions": {
     "NDX": 2,
     "BTC": 2,
-    "SPX": 2,
+    "SPX": 1,
     "RUT": 1,
     "SEMIS": 1,
     "BIOTECH": 1,
@@ -504,10 +484,11 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 7,
+   "posts": 8,
    "mentions": {
     "SEMIS": 2,
-    "NDX": 2
+    "NDX": 2,
+    "SPX": 1
    },
    "markets": [
     {
@@ -523,6 +504,25 @@
       "created_at": "2026-11-25T16:00:03Z",
       "id": "2125620539452465178",
       "url": "https://x.com/sentimentrader/status/2125620539452465178"
+     },
+     "reasons": [
+      "cited a historical upside follow-through"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-11-28T18:30:01Z",
+      "id": "2126745442713215480",
+      "url": "https://x.com/sentimentrader/status/2126745442713215480"
      },
      "reasons": [
       "cited a historical upside follow-through"
@@ -593,14 +593,34 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 10,
+   "posts": 11,
    "mentions": {
-    "SPX": 3,
+    "SPX": 4,
     "HOUSING": 1,
     "VIX": 1,
     "BONDS": 1
    },
-   "markets": []
+   "markets": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-11-28T16:54:36Z",
+      "id": "2126721431908073857",
+      "url": "https://x.com/JC_ParetsX/status/2126721431908073857"
+     },
+     "reasons": [
+      "mentioned new lows"
+     ],
+     "lean": "bear"
+    }
+   ]
   },
   {
    "handle": "clenow",
@@ -654,12 +674,32 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 11,
+   "posts": 28,
    "mentions": {
-    "SPX": 4,
-    "VIX": 2
+    "SPX": 12,
+    "VIX": 6
    },
-   "markets": []
+   "markets": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-11-28T21:18:22Z",
+      "id": "2126787812087550457",
+      "url": "https://x.com/VolSignals/status/2126787812087550457"
+     },
+     "reasons": [
+      "said bought"
+     ],
+     "lean": "bull"
+    }
+   ]
   },
   {
    "handle": "pdicarlotrader",
@@ -1308,9 +1348,9 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 8,
+   "posts": 9,
    "mentions": {
-    "NVDA": 2,
+    "NVDA": 3,
     "SAMSUNG": 1,
     "SEMIS": 1
    },
@@ -1362,10 +1402,10 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 15,
+   "posts": 17,
    "mentions": {
     "SPX": 4,
-    "NDX": 4,
+    "NDX": 5,
     "VIX": 3,
     "SEMIS": 5,
     "PANW": 1,
@@ -1387,7 +1427,7 @@
     "IONQ": 1,
     "RGTI": 1,
     "QBTS": 1,
-    "KOSPI": 2,
+    "KOSPI": 3,
     "BIOTECH": 1,
     "SILVER": 1,
     "BONDS": 2,
@@ -1578,9 +1618,9 @@
    "usic": false,
    "why": "English news from Taiwan's Central News Agency (CNA).",
    "url": "https://x.com/Focus_Taiwan",
-   "posts": 31,
+   "posts": 42,
    "mentions": {
-    "TAIEX": 8
+    "TAIEX": 14
    },
    "markets": []
   },
@@ -1645,12 +1685,14 @@
    "usic": false,
    "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
    "url": "https://x.com/NikkeiAsia",
-   "posts": 19,
+   "posts": 27,
    "mentions": {
-    "SEMIS": 1,
-    "TAIEX": 4,
-    "SAMSUNG": 1,
-    "SKHYNIX": 2
+    "OIL": 1,
+    "NVDA": 1,
+    "SEMIS": 2,
+    "TAIEX": 5,
+    "SKHYNIX": 3,
+    "SAMSUNG": 1
    },
    "markets": []
   }
@@ -1726,54 +1768,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2124249071557005691",
-   "url": "https://x.com/markminervini/status/2124249071557005691",
-   "author": "markminervini",
-   "name": "Mark Minervini",
-   "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": true,
-   "usic": true,
-   "created_at": "2026-11-21T21:10:19Z",
-   "text": "$NVDA is knocking on the 50/80 door, joining the list of MANY past leaders, particularly in the tech space. You can read about this phenomenon in my both my books Trade Like a Stock Market Wizard and Think &amp; Trade Like a Champion. https://t.co/qcTyr4XH5i",
-   "engagement": 6358,
-   "mentions": [
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "$NVDA"
-    }
-   ],
-   "stances": [
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "flagged a 50/80-day breakdown risk"
-     ],
-     "how": [
-      "$NVDA"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "flagged a 50/80-day breakdown risk",
-     "match": "knocking on the 50/80"
-    }
-   ]
   },
   {
    "id": "2125608787423756313",
@@ -2746,6 +2740,23 @@
    "created_at": "2026-11-21T18:13:23Z",
    "text": "In the discussion near the end, I mentioned that James Gross model of emotional regulation is what I use daily in my trading. I have it on my desk and use it daily pre-market to decide which strategy to use.\nI highly recommend his work for those dealing with emotional issues in https://t.co/3zdzMWfVfC",
    "engagement": 926,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126712333397373278",
+   "url": "https://x.com/VolSignals/status/2126712333397373278",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:18:27Z",
+   "text": "Important. Please listen, especially if you're new.\n\nHow I'm thinking about the Dec quarterly 7,250 puts.\n\n@dampedspring https://t.co/Q77BFsf33D",
+   "engagement": 897,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -4757,23 +4768,6 @@
    ]
   },
   {
-   "id": "2124216115035578755",
-   "url": "https://x.com/Chartfest1/status/2124216115035578755",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-21T18:59:22Z",
-   "text": "Cranberry nut bread is done https://t.co/RQ7Kboyb1t",
-   "engagement": 305,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2126342699074924959",
    "url": "https://x.com/dubidubabap/status/2126342699074924959",
    "author": "dubidubabap",
@@ -4908,23 +4902,6 @@
      "how": "$SNDK"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2124172191537209831",
-   "url": "https://x.com/jackschwager/status/2124172191537209831",
-   "author": "jackschwager",
-   "name": "Jack Schwager",
-   "avatar": "https://pbs.twimg.com/profile_images/2028543630/JS_Photo_Barcelona_bigger.jpg",
-   "style": "",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-21T16:04:50Z",
-   "text": "Cutting losses rigorously is probably the primary trait that separates Market Wizards from most traders. - George Coyle @gfc4 166/n https://t.co/b9PLYapuJD",
-   "engagement": 289,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -5864,6 +5841,54 @@
    "cues": []
   },
   {
+   "id": "2126721431908073857",
+   "url": "https://x.com/JC_ParetsX/status/2126721431908073857",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:54:36Z",
+   "text": "It's wild how many S&amp;P500 stocks closed at new 52-week lows this week  👀",
+   "engagement": 156,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P500"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned new lows"
+     ],
+     "how": [
+      "S&P500"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned new lows",
+     "match": "new 52-week lows"
+    }
+   ]
+  },
+  {
    "id": "2124858003291779101",
    "url": "https://x.com/sentimentrader/status/2124858003291779101",
    "author": "sentimentrader",
@@ -6239,6 +6264,23 @@
    "cues": []
   },
   {
+   "id": "2126763824757760420",
+   "url": "https://x.com/VolSignals/status/2126763824757760420",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:43:03Z",
+   "text": "How can market makers be short gamma and still have futures to BUY next week?\n\na few of you asked this last night.. it's exactly the right question to be asking\n\n(thread)",
+   "engagement": 114,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2124909031353467345",
    "url": "https://x.com/AndrewThrasher/status/2124909031353467345",
    "author": "AndrewThrasher",
@@ -6310,6 +6352,31 @@
    "cues": []
   },
   {
+   "id": "2126764446248784095",
+   "url": "https://x.com/VolSignals/status/2126764446248784095",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:45:32Z",
+   "text": "BofA's latest gamma note names one expiration and one strike as the biggest negative piece in the S&amp;P..\n\nDec 31, around 7,250\n\nthat's the same line we've been tracking since October\n\n(short thread)",
+   "engagement": 106,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2124581116720070697",
    "url": "https://x.com/Crowded_Mkt_Rpt/status/2124581116720070697",
    "author": "Crowded_Mkt_Rpt",
@@ -6342,6 +6409,29 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2126756358624010294",
+   "url": "https://x.com/Chartfest1/status/2126756358624010294",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:13:23Z",
+   "text": "The results are in and you guys lean bullish. Sorta interesting that in the last 6 weeks you have only voted 'down' once.\nThanks so much for participating! https://t.co/9pv8s1Nm9b",
+   "engagement": 103,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
   },
   {
    "id": "2126485031237325177",
@@ -6515,6 +6605,31 @@
    "cues": []
   },
   {
+   "id": "2126775648358199356",
+   "url": "https://x.com/VolSignals/status/2126775648358199356",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T20:30:02Z",
+   "text": "the S&amp;P is up almost 400 points in a week\n\nand market makers are still short gamma for 500 points under us\n\nso what does that actually mean for next week?\n\n(thread) https://t.co/ecVvoXf1lt",
+   "engagement": 90,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2124918583625204001",
    "url": "https://x.com/basso_tom/status/2124918583625204001",
    "author": "basso_tom",
@@ -6608,31 +6723,6 @@
    "cues": []
   },
   {
-   "id": "2124242302029996424",
-   "url": "https://x.com/alphatrends/status/2124242302029996424",
-   "author": "alphatrends",
-   "name": "Brian Shannon, CMT",
-   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-21T20:43:25Z",
-   "text": "Weather, the stock market and where to plan your ski trip this winter!\n\nMultiple timeframes etc https://t.co/vGzElUPife",
-   "engagement": 78,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2124995505361174922",
    "url": "https://x.com/tculpan/status/2124995505361174922",
    "author": "tculpan",
@@ -6679,6 +6769,23 @@
    "created_at": "2026-11-27T09:17:39Z",
    "text": "Scene in Taipei:\nThe crowd at Da-an Park trebled within about 30min as people rushed to see @pumashen speak on the eve of Taipei Mayoral election. https://t.co/4Bx7lhVuXJ",
    "engagement": 67,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126687552631669245",
+   "url": "https://x.com/VolSignals/status/2126687552631669245",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:39:59Z",
+   "text": "Regarding the Dec-31 7250 puts we're watching- \n\nAndy brought something important to my attention\n\nstay tuned I will explain https://t.co/YfKLNLoZcC",
+   "engagement": 64,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -6842,18 +6949,18 @@
    "cues": []
   },
   {
-   "id": "2126687552631669245",
-   "url": "https://x.com/VolSignals/status/2126687552631669245",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
+   "id": "2126708982727299270",
+   "url": "https://x.com/jackschwager/status/2126708982727299270",
+   "author": "jackschwager",
+   "name": "Jack Schwager",
+   "avatar": "https://pbs.twimg.com/profile_images/2028543630/JS_Photo_Barcelona_bigger.jpg",
+   "style": "",
    "region": "",
-   "wizard": false,
+   "wizard": true,
    "usic": false,
-   "created_at": "2026-11-28T14:39:59Z",
-   "text": "Regarding the Dec-31 7250 puts we're watching- \n\nAndy brought something important to my attention\n\nstay tuned I will explain https://t.co/YfKLNLoZcC",
-   "engagement": 64,
+   "created_at": "2026-11-28T16:05:08Z",
+   "text": "If you are an aspiring trader, you need to examine what you want out of the markets, which is an individual matter. - Jack Schwager @jackschwager 173/n https://t.co/b9PLYapuJD",
+   "engagement": 63,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -7009,6 +7116,38 @@
    "cues": []
   },
   {
+   "id": "2126786418337051103",
+   "url": "https://x.com/VolSignals/status/2126786418337051103",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:12:50Z",
+   "text": "Every point the VIX falls, market makers have about 4,000 S&amp;P futures to buy\n\nthey're short ~$260M of vega in SPX, so the fade itself brings the buying\n\nnext week's expirations lost a point and a half to two on Friday alone https://t.co/U98bxg1Qxy",
+   "engagement": 53,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2125922810111357392",
    "url": "https://x.com/trendforce/status/2125922810111357392",
    "author": "trendforce",
@@ -7053,6 +7192,31 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126791172421026148",
+   "url": "https://x.com/VolSignals/status/2126791172421026148",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:31:44Z",
+   "text": "Customers paid about $2.35 on 6,000 S&amp;P calls struck at 9,500 on Friday..\n\nthat's 30% above the index, expiring June 2027\n\nand it wasn't the only upside trade of the session\n\n(thread)",
+   "engagement": 47,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
     }
    ],
    "stances": [],
@@ -7199,6 +7363,23 @@
    "cues": []
   },
   {
+   "id": "2126648657378464151",
+   "url": "https://x.com/JC_ParetsX/status/2126648657378464151",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:05:25Z",
+   "text": "I'm old enough to remember when stocks going up used to make people happy. https://t.co/Abg8A95pLi",
+   "engagement": 40,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2103592654789644293",
    "url": "https://x.com/DeMarkAnalytics/status/2103592654789644293",
    "author": "DeMarkAnalytics",
@@ -7220,23 +7401,6 @@
      "how": "$VIX"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126648657378464151",
-   "url": "https://x.com/JC_ParetsX/status/2126648657378464151",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:05:25Z",
-   "text": "I'm old enough to remember when stocks going up used to make people happy. https://t.co/Abg8A95pLi",
-   "engagement": 40,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7340,6 +7504,23 @@
    "cues": []
   },
   {
+   "id": "2126658887717965953",
+   "url": "https://x.com/Chartfest1/status/2126658887717965953",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:46:04Z",
+   "text": "Friday had the lowest put/call ratio (.83) since early November. \n\nIt turned the 10 dma of the put/call ratio down. https://t.co/nP5XNQI2V0",
+   "engagement": 36,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2108610541472321956",
    "url": "https://x.com/DeMarkAnalytics/status/2108610541472321956",
    "author": "DeMarkAnalytics",
@@ -7368,23 +7549,6 @@
      "how": "the market (implied)"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126658887717965953",
-   "url": "https://x.com/Chartfest1/status/2126658887717965953",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:46:04Z",
-   "text": "Friday had the lowest put/call ratio (.83) since early November. \n\nIt turned the 10 dma of the put/call ratio down. https://t.co/nP5XNQI2V0",
-   "engagement": 36,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7437,23 +7601,6 @@
    ]
   },
   {
-   "id": "2125708016712552718",
-   "url": "https://x.com/basso_tom/status/2125708016712552718",
-   "author": "basso_tom",
-   "name": "Tom Basso",
-   "avatar": "https://pbs.twimg.com/profile_images/2077097184278061056/PwAYR6KF_bigger.jpg",
-   "style": "macro",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-25T21:47:39Z",
-   "text": "This is the way... https://t.co/axzDLbNWYT",
-   "engagement": 33,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2126677194244342143",
    "url": "https://x.com/dubidubabap/status/2126677194244342143",
    "author": "dubidubabap",
@@ -7471,34 +7618,19 @@
    "cues": []
   },
   {
-   "id": "2053390060733829551",
-   "url": "https://x.com/debbywuintaipei/status/2053390060733829551",
-   "author": "debbywuintaipei",
-   "name": "Debby Wu",
-   "avatar": "https://pbs.twimg.com/profile_images/1566393468099837952/hq8d8YLn_bigger.jpg",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
+   "id": "2125708016712552718",
+   "url": "https://x.com/basso_tom/status/2125708016712552718",
+   "author": "basso_tom",
+   "name": "Tom Basso",
+   "avatar": "https://pbs.twimg.com/profile_images/2077097184278061056/PwAYR6KF_bigger.jpg",
+   "style": "macro",
+   "region": "",
+   "wizard": true,
    "usic": false,
-   "created_at": "2026-05-10T08:21:55Z",
-   "text": "The majority of TSMC’s Asian/Taiwan suppliers still don’t have a manufacturing footprint in AZ/the US. Some have set up support offices there but I am not sure whether you can call that a real presence, for now. \nBut I am open-minded about whether eventually these smaller Asian https://t.co/grTvKvDWha",
-   "engagement": 32,
-   "mentions": [
-    {
-     "key": "TAIEX",
-     "label": "TAIEX",
-     "group": "taiwan",
-     "yahoo": "^TWII",
-     "how": "Taiwan"
-    },
-    {
-     "key": "TSMC",
-     "label": "TSMC",
-     "group": "taiwan",
-     "yahoo": "TSM",
-     "how": "TSMC"
-    }
-   ],
+   "created_at": "2026-11-25T21:47:39Z",
+   "text": "This is the way... https://t.co/axzDLbNWYT",
+   "engagement": 33,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7539,6 +7671,38 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2053390060733829551",
+   "url": "https://x.com/debbywuintaipei/status/2053390060733829551",
+   "author": "debbywuintaipei",
+   "name": "Debby Wu",
+   "avatar": "https://pbs.twimg.com/profile_images/1566393468099837952/hq8d8YLn_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-05-10T08:21:55Z",
+   "text": "The majority of TSMC’s Asian/Taiwan suppliers still don’t have a manufacturing footprint in AZ/the US. Some have set up support offices there but I am not sure whether you can call that a real presence, for now. \nBut I am open-minded about whether eventually these smaller Asian https://t.co/grTvKvDWha",
+   "engagement": 32,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    },
+    {
+     "key": "TSMC",
+     "label": "TSMC",
+     "group": "taiwan",
+     "yahoo": "TSM",
+     "how": "TSMC"
     }
    ],
    "stances": [],
@@ -7637,6 +7801,23 @@
    "cues": []
   },
   {
+   "id": "2126758710504513789",
+   "url": "https://x.com/VolSignals/status/2126758710504513789",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:22:44Z",
+   "text": "dealers and the systematic funds are short gamma by formula, so you can size what they have to do\n\nhouseholds are the part nobody can size\n\nwe buy more the higher it goes, we sell more the lower it goes, and nobody publishes our position https://t.co/gG12mJuRrk",
+   "engagement": 27,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126291810679230592",
    "url": "https://x.com/dubidubabap/status/2126291810679230592",
    "author": "dubidubabap",
@@ -7704,6 +7885,73 @@
    "cues": []
   },
   {
+   "id": "2126783735857099261",
+   "url": "https://x.com/VolSignals/status/2126783735857099261",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:02:11Z",
+   "text": "A question I get a lot.. which position do the levels come from?\n\nit's a proprietary methodology.. built on the subset of market maker positions that independent research affirms is most correlated to how the market behaves\n\na test is the largest short in a range. balance is https://t.co/inASBBfiaa",
+   "engagement": 25,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126720500940341467",
+   "url": "https://x.com/VolSignals/status/2126720500940341467",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:50:54Z",
+   "text": "Friday's session against the levels I posted to VS Pro the night before.\n\nOvernight into the open, then the day session through 1:00 PM ET.\n\n(thread) https://t.co/pQOwrHjexH",
+   "engagement": 25,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126785576166711756",
+   "url": "https://x.com/VolSignals/status/2126785576166711756",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:09:29Z",
+   "text": "$9.7 billion of put premium tells you nothing until you know who SOLD it\n\nFriday's biggest SPX put print (~$110M) was one trade across three expirations, close to flat on vega\n\nand the steady buyer all week was upside- about 32,000 Feb 8400/8600 call spreads https://t.co/MyuqULA7eE",
+   "engagement": 24,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2122264307996225595",
    "url": "https://x.com/afzal_57/status/2122264307996225595",
    "author": "afzal_57",
@@ -7716,6 +7964,55 @@
    "created_at": "2026-11-16T09:43:35Z",
    "text": "Exited #CPPLUS at 3940. https://t.co/CzzkB5SkEQ",
    "engagement": 24,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126799184330199164",
+   "url": "https://x.com/VolSignals/status/2126799184330199164",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T22:03:34Z",
+   "text": "Nice VIX map.. one date to put next to those levels is Dec 16, the next monthly VIX expiration\n\nthe S&amp;P has a habit around those\n\n(thread) https://t.co/ygxMXGpFMN https://t.co/d2cxPffBR3",
+   "engagement": 23,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126653842875924532",
+   "url": "https://x.com/Chartfest1/status/2126653842875924532",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:26:02Z",
+   "text": "Transports are green for the month.",
+   "engagement": 23,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -7926,18 +8223,18 @@
    ]
   },
   {
-   "id": "2126653842875924532",
-   "url": "https://x.com/Chartfest1/status/2126653842875924532",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
+   "id": "2126584907640000690",
+   "url": "https://x.com/NikkeiAsia/status/2126584907640000690",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T12:26:02Z",
-   "text": "Transports are green for the month.",
-   "engagement": 23,
+   "created_at": "2026-11-28T07:52:06Z",
+   "text": "India is aiming to build its own tunnel boring machines for the first time.\n\nhttps://t.co/eBQvZakjBw",
+   "engagement": 22,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -7979,23 +8276,6 @@
    "usic": false,
    "created_at": "2026-11-23T17:27:11Z",
    "text": "Because someone will surely ask:\nMay 26, 1962\nOct. 21, 1987\nOct. 13, 2008\nOct. 17, 2008\nMarch 2, 2020\nMarch 24, 2020",
-   "engagement": 22,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126584907640000690",
-   "url": "https://x.com/NikkeiAsia/status/2126584907640000690",
-   "author": "NikkeiAsia",
-   "name": "Nikkei Asia",
-   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-   "style": "news",
-   "region": "ASIA",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T07:52:06Z",
-   "text": "India is aiming to build its own tunnel boring machines for the first time.\n\nhttps://t.co/eBQvZakjBw",
    "engagement": 22,
    "mentions": [],
    "stances": [],
@@ -8061,6 +8341,23 @@
    "cues": []
   },
   {
+   "id": "2126804552867254700",
+   "url": "https://x.com/VolSignals/status/2126804552867254700",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T22:24:54Z",
+   "text": "Good levels from Thomas.. here's one thing I check whenever the index comes up into a zone like that\n\nI call it the red flag\n\n(thread) https://t.co/NVvhUgsEmU https://t.co/nWrmuYN4pO",
+   "engagement": 20,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126285059485241527",
    "url": "https://x.com/trendforce/status/2126285059485241527",
    "author": "trendforce",
@@ -8097,6 +8394,48 @@
      "group": "stock",
      "yahoo": "AMGN",
      "how": "$AMGN"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126792508873273522",
+   "url": "https://x.com/VolSignals/status/2126792508873273522",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:37:02Z",
+   "text": "Kurt's right that the swings keep coming.. and there's a way to tell which mornings are more likely to have one\n\n468 sessions of our own data on it\n\n(thread) https://t.co/et0T99uZjd https://t.co/uvBgTzi5Of",
+   "engagement": 19,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126751932241084819",
+   "url": "https://x.com/Focus_Taiwan/status/2126751932241084819",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T18:55:48Z",
+   "text": "Following Taiwan's 2026 local elections, its six special municipalities, home to nearly 70% of its population, are evenly split between the KMT and DPP.\n\nThese graphics break down the mayoral election results, voter turnout, district-level voting patterns and trends since 2014. https://t.co/QGMIpIeM0m",
+   "engagement": 19,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
     }
    ],
    "stances": [],
@@ -8204,6 +8543,96 @@
    "cues": []
   },
   {
+   "id": "2126805506438361147",
+   "url": "https://x.com/VolSignals/status/2126805506438361147",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T22:28:41Z",
+   "text": "Imran fading the VIX last week lines up with something Nomura wrote on Wednesday..\n\nand our position data puts a number on it\n\n(thread) https://t.co/AYJCF2hxyi",
+   "engagement": 17,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126762217987268913",
+   "url": "https://x.com/dubidubabap/status/2126762217987268913",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:36:40Z",
+   "text": "I think the essence of trading is securing a statistical edge in an uncertain market, and how long and how consistently you can execute it.\n\nNo one knows the future precisely. Institutional investors and traders with decades of experience alike ultimately make decisions in the realm of probability.\n\nThe problem is human instinct.\n\nConsecutive…",
+   "engagement": 17,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126745442713215480",
+   "url": "https://x.com/sentimentrader/status/2126745442713215480",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T18:30:01Z",
+   "text": "What happens when the S&amp;P 500 is near its highs but market breadth starts to deteriorate?\n\nWhen the McClellan Summation Index crossed below zero while the S&amp;P 500 was within 2% of its 252-day high, the index was higher six months later in just 45% of historical cases.\n\nBy https://t.co/R8r5Ej6L1i",
+   "engagement": 17,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "cited a historical upside follow-through"
+     ],
+     "how": [
+      "S&P 500"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "cited a historical upside follow-through",
+     "match": "higher six months later"
+    }
+   ]
+  },
+  {
    "id": "2126376752343904575",
    "url": "https://x.com/dubidubabap/status/2126376752343904575",
    "author": "dubidubabap",
@@ -8293,6 +8722,54 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2126787812087550457",
+   "url": "https://x.com/VolSignals/status/2126787812087550457",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:18:22Z",
+   "text": "The front came in hardest.. next week's SPX expirations lost 1.5 to 2 vol points on Friday, Dec 31 a little over one, June about half\n\nand customers were sellers further out- about $5M of vega sold on the day, market makers bought most of it https://t.co/lMKxNqMIxh",
+   "engagement": 14,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "SPX"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
   },
   {
    "id": "2126334470198583449",
@@ -8431,6 +8908,57 @@
      "how": "$FLY"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126764348664131898",
+   "url": "https://x.com/NikkeiAsia/status/2126764348664131898",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:45:08Z",
+   "text": "World Bank's India poverty estimates questioned over scale of gains\n\nExtreme poverty falls from 27.1% to 2.6% in 12 years, puzzling economists and pleasing officials\nhttps://t.co/7oCg1BrRvK https://t.co/gJ0IwXJf4b",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126710448514818251",
+   "url": "https://x.com/NikkeiAsia/status/2126710448514818251",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:10:57Z",
+   "text": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal https://t.co/1xEO9kybzN",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126707809890832668",
+   "url": "https://x.com/VolSignals/status/2126707809890832668",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:00:28Z",
+   "text": "From the VS Pro chat on Friday the 20th, 52 minutes after the close https://t.co/7y9GRDaoQH",
+   "engagement": 13,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -8594,6 +9122,31 @@
    "text": "Corrected chart. \nh/t @aynirealtor https://t.co/5I93oCGDlY",
    "engagement": 13,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126749133461704987",
+   "url": "https://x.com/Focus_Taiwan/status/2126749133461704987",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T18:44:41Z",
+   "text": "Taiwan's 2026 local elections saw the DPP double its mayoral and magistrate seats from 5 to 10, while the KMT fell from 14 to 11.\n\nHere's a look at the results, changing political landscape, voter turnout and vote shares.\n\nP.S. Recounts are possible in Hualien and Yunlin. https://t.co/Vv5h9cdnCn",
+   "engagement": 12,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -8765,6 +9318,65 @@
    "cues": []
   },
   {
+   "id": "2126672195808371014",
+   "url": "https://x.com/dubidubabap/status/2126672195808371014",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T13:38:57Z",
+   "text": "The Trump family's crypto project $WLFI crashed more than 50% in an instant, and even its stablecoin USD1 briefly lost its dollar peg.\n\nThe reason I'm skeptical of the crypto market lies in the industry's fundamental economic incentives.\n\n1. Anyone can create and launch a coin.\n\nIssue a token, write a plausible white paper, https://t.co/PDYa9MGwEW",
+   "engagement": 11,
+   "mentions": [
+    {
+     "key": "WLFI",
+     "label": "WLFI",
+     "group": "stock",
+     "yahoo": "WLFI",
+     "how": "$WLFI"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126658306710339757",
+   "url": "https://x.com/Focus_Taiwan/status/2126658306710339757",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:43:46Z",
+   "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party is set to become Tainan's first female mayor after defeating her main rival, Kuomintang candidate Hsieh Lung-chieh, in Saturday's mayoral election.\nhttps://t.co/WhWL1IYpTY",
+   "engagement": 11,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126653670897152202",
+   "url": "https://x.com/Focus_Taiwan/status/2126653670897152202",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:25:21Z",
+   "text": "Lai Jui-lung of the Democratic Progressive Party declared victory over Kuomintang candidate Ko Chih-en in Saturday's Kaohsiung mayoral election, putting the DPP on course to retain control of the southern port city.\nhttps://t.co/OpU46ymWZ9",
+   "engagement": 11,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126485054951915990",
    "url": "https://x.com/VolSignals/status/2126485054951915990",
    "author": "VolSignals",
@@ -8865,61 +9477,78 @@
    ]
   },
   {
-   "id": "2126658306710339757",
-   "url": "https://x.com/Focus_Taiwan/status/2126658306710339757",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
+   "id": "2126815460104524012",
+   "url": "https://x.com/VolSignals/status/2126815460104524012",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T12:43:46Z",
-   "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party is set to become Tainan's first female mayor after defeating her main rival, Kuomintang candidate Hsieh Lung-chieh, in Saturday's mayoral election.\nhttps://t.co/WhWL1IYpTY",
-   "engagement": 11,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126653670897152202",
-   "url": "https://x.com/Focus_Taiwan/status/2126653670897152202",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:25:21Z",
-   "text": "Lai Jui-lung of the Democratic Progressive Party declared victory over Kuomintang candidate Ko Chih-en in Saturday's Kaohsiung mayoral election, putting the DPP on course to retain control of the southern port city.\nhttps://t.co/OpU46ymWZ9",
-   "engagement": 11,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126672195808371014",
-   "url": "https://x.com/dubidubabap/status/2126672195808371014",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T13:38:57Z",
-   "text": "The Trump family's crypto project $WLFI crashed more than 50% in an instant, and even its stablecoin USD1 briefly lost its dollar peg.\n\nThe reason I'm skeptical of the crypto market lies in the industry's fundamental economic incentives.\n\n1. Anyone can create and launch a coin.\n\nIssue a token, write a plausible white paper, https://t.co/PDYa9MGwEW",
-   "engagement": 11,
+   "created_at": "2026-11-28T23:08:14Z",
+   "text": "The history backs this up.. we ran a version of it for last week's spike\n\nthe first VIX close over 35 in a year\n\nit had happened 10 times since 1990\n\n(thread) https://t.co/G2H1J0cJYV https://t.co/7LPjrJiYbJ",
+   "engagement": 10,
    "mentions": [
     {
-     "key": "WLFI",
-     "label": "WLFI",
-     "group": "stock",
-     "yahoo": "WLFI",
-     "how": "$WLFI"
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126706420058124723",
+   "url": "https://x.com/Focus_Taiwan/status/2126706420058124723",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T15:54:57Z",
+   "text": "Democratic Progressive Party Legislator Tsai Yi-yu declared victory in Saturday's Chiayi County magistrate election against independent candidate Wu Pin-jui.\nhttps://t.co/1w4OqIETuK",
+   "engagement": 10,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126670614165684484",
+   "url": "https://x.com/Focus_Taiwan/status/2126670614165684484",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T13:32:40Z",
+   "text": "Democratic Progressive Party candidate Lai Jui-lung declared victory over Kuomintang candidate Ko Chih-en in Saturday's Kaohsiung mayoral election.\nhttps://t.co/GKOqdvmk8r",
+   "engagement": 10,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126630730444775703",
+   "url": "https://x.com/NikkeiAsia/status/2126630730444775703",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T10:54:11Z",
+   "text": "Conservatives wipe out Labor in Australian state election https://t.co/GpK3NpNbyx",
+   "engagement": 10,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -8958,8 +9587,8 @@
    "cues": []
   },
   {
-   "id": "2126630730444775703",
-   "url": "https://x.com/NikkeiAsia/status/2126630730444775703",
+   "id": "2126769910965572049",
+   "url": "https://x.com/NikkeiAsia/status/2126769910965572049",
    "author": "NikkeiAsia",
    "name": "Nikkei Asia",
    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
@@ -8967,16 +9596,24 @@
    "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T10:54:11Z",
-   "text": "Conservatives wipe out Labor in Australian state election https://t.co/GpK3NpNbyx",
-   "engagement": 10,
-   "mentions": [],
+   "created_at": "2026-11-28T20:07:14Z",
+   "text": "Who benefits most from Singapore's Saudi oil deal? https://t.co/4fbHg6KuCC",
+   "engagement": 9,
+   "mentions": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "how": "oil"
+    }
+   ],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126670614165684484",
-   "url": "https://x.com/Focus_Taiwan/status/2126670614165684484",
+   "id": "2126724918926835731",
+   "url": "https://x.com/Focus_Taiwan/status/2126724918926835731",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -8984,9 +9621,34 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T13:32:40Z",
-   "text": "Democratic Progressive Party candidate Lai Jui-lung declared victory over Kuomintang candidate Ko Chih-en in Saturday's Kaohsiung mayoral election.\nhttps://t.co/GKOqdvmk8r",
-   "engagement": 10,
+   "created_at": "2026-11-28T17:08:27Z",
+   "text": "The Democratic Progressive Party (DPP) flipped six leadership seats in Taiwan's local government elections Saturday, including Taichung, but failed to wrest Taipei from the Kuomintang (KMT).\nhttps://t.co/xJDFyHixkW",
+   "engagement": 9,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126681686968787092",
+   "url": "https://x.com/dubidubabap/status/2126681686968787092",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:16:40Z",
+   "text": "I analyzed the 167-page Q3 2026 investor letter from Leopold Aschenbrenner's Situational Awareness LP.\n\nAccelerating AI progress in 2027, a $1 trillion revenue outlook, supply bottlenecks in memory, optical networking and power, spot compute, robots, and how company valuations change in the age of superintelligence.\n\nReal investment cases and the thesis for each company, from a 67% loss https://t.co/DxVsoPXJwr",
+   "engagement": 9,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -9082,19 +9744,27 @@
    "cues": []
   },
   {
-   "id": "2126681686968787092",
-   "url": "https://x.com/dubidubabap/status/2126681686968787092",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
+   "id": "2126758283184652769",
+   "url": "https://x.com/NikkeiAsia/status/2126758283184652769",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T14:16:40Z",
-   "text": "I analyzed the 167-page Q3 2026 investor letter from Leopold Aschenbrenner's Situational Awareness LP.\n\nAccelerating AI progress in 2027, a $1 trillion revenue outlook, supply bottlenecks in memory, optical networking and power, spot compute, robots, and how company valuations change in the age of superintelligence.\n\nReal investment cases and the thesis for each company, from a 67% loss https://t.co/DxVsoPXJwr",
-   "engagement": 9,
-   "mentions": [],
+   "created_at": "2026-11-28T19:21:02Z",
+   "text": "At least two Nvidia server suppliers have halted shipments to Southeast Asia due to new U.S. export controls, threatening to disrupt one of the world’s fastest-growing AI data center hubs.\n\nhttps://t.co/O5TV1zckTV",
+   "engagement": 8,
+   "mentions": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "Nvidia"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -9120,6 +9790,80 @@
      "how": "Taiwan"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126786977957589059",
+   "url": "https://x.com/NikkeiAsia/status/2126786977957589059",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T21:15:03Z",
+   "text": "China's Huawei says it has homegrown answer to US chip design tool curbs\n\nTech giant teams with local software provider to create next-generation products\nhttps://t.co/yqRTB1M1s1",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "chip"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126756029178511672",
+   "url": "https://x.com/dubidubabap/status/2126756029178511672",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T19:12:05Z",
+   "text": "Starting Monday, December 7, the US stock market is set to switch to 23-hours-a-day, 5-days-a-week trading.\n\nAs Nasdaq and NYSE Arca extend their trading hours, it will become possible to trade on regular US exchanges during Korean daytime hours.\n\nThe schedule in Korea time is as follows:\n\n• Open: Monday 11 a.m.\n• Close: Saturday …",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126713448990183453",
+   "url": "https://x.com/Focus_Taiwan/status/2126713448990183453",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:22:53Z",
+   "text": "DPP candidate Liu Chien-kuo claimed victory in Saturday's Yunlin County magistrate election after edging out KMT rival Chang Chia-chun in a four-way race that also included independent candidates Wu Ping-hui and Lin Chia-yu.\nhttps://t.co/yL7PV57bpn",
+   "engagement": 7,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -9208,6 +9952,48 @@
    "cues": []
   },
   {
+   "id": "2126706125517259039",
+   "url": "https://x.com/Focus_Taiwan/status/2126706125517259039",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T15:53:47Z",
+   "text": "Democratic Progressive Party legislator Ho Hsin-chun scored an upset victory over the Kuomintang's Johnny Chiang in Saturday's Taichung mayoral election, putting the DPP on course to regain control of Taiwan's second-most populous city after eight years.\nhttps://t.co/VAg0a7tdo5",
+   "engagement": 6,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126641021488337072",
+   "url": "https://x.com/NikkeiAsia/status/2126641021488337072",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T11:35:05Z",
+   "text": "Analysis: US grants Mao Zedong's 'chairman' title to Xi Jinping\n\nWill Donald Trump's flattery help Xi achieve his political ambitions in 2027?\nhttps://t.co/ihWQfZjiOj",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2125880336471265462",
    "url": "https://x.com/MacroMicroMe/status/2125880336471265462",
    "author": "MacroMicroMe",
@@ -9275,8 +10061,8 @@
    "cues": []
   },
   {
-   "id": "2126641021488337072",
-   "url": "https://x.com/NikkeiAsia/status/2126641021488337072",
+   "id": "2126783501773009077",
+   "url": "https://x.com/NikkeiAsia/status/2126783501773009077",
    "author": "NikkeiAsia",
    "name": "Nikkei Asia",
    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
@@ -9284,10 +10070,35 @@
    "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T11:35:05Z",
-   "text": "Analysis: US grants Mao Zedong's 'chairman' title to Xi Jinping\n\nWill Donald Trump's flattery help Xi achieve his political ambitions in 2027?\nhttps://t.co/ihWQfZjiOj",
-   "engagement": 6,
+   "created_at": "2026-11-28T21:01:15Z",
+   "text": "Hong Kong exchange to delist China Evergrande EV unit over missing earnings https://t.co/I9zQkHSJkt",
+   "engagement": 5,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126599070651130289",
+   "url": "https://x.com/NikkeiAsia/status/2126599070651130289",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T08:48:23Z",
+   "text": "Taiwan counts votes with all eyes on Taipei mayor races https://t.co/aFGQwEwbl0",
+   "engagement": 5,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -9496,8 +10307,8 @@
    "cues": []
   },
   {
-   "id": "2126599070651130289",
-   "url": "https://x.com/NikkeiAsia/status/2126599070651130289",
+   "id": "2126768092067868731",
+   "url": "https://x.com/NikkeiAsia/status/2126768092067868731",
    "author": "NikkeiAsia",
    "name": "Nikkei Asia",
    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
@@ -9505,9 +10316,34 @@
    "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T08:48:23Z",
-   "text": "Taiwan counts votes with all eyes on Taipei mayor races https://t.co/aFGQwEwbl0",
-   "engagement": 5,
+   "created_at": "2026-11-28T20:00:01Z",
+   "text": "How a Bain-led deal made SK Hynix Kioxia's top shareholder\n\nDefensive investment leaves South Korean chipmaker with stake in Japanese rival\nhttps://t.co/xCPPz3xgnA",
+   "engagement": 4,
+   "mentions": [
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "SK Hynix"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126730432230379898",
+   "url": "https://x.com/Focus_Taiwan/status/2126730432230379898",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T17:30:22Z",
+   "text": "President Lai Ching-te, who chairs the ruling DPP, hailed Taiwan's democratic process following Saturday's local elections, while opposition KMT Chairwoman Cheng Li-wun promised a thorough review of her party's performance.\nhttps://t.co/o5DsAwbvJX",
+   "engagement": 4,
    "mentions": [
     {
      "key": "TAIEX",
@@ -9517,6 +10353,82 @@
      "how": "Taiwan"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126680803870662954",
+   "url": "https://x.com/Focus_Taiwan/status/2126680803870662954",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:13:10Z",
+   "text": "The KMT's Chiang Wan-an has declared victory in the Taipei mayoral race to secure a second term after surviving an energetic challenge from his main rival, Puma Shen of the ruling Democratic Progressive Party.\nhttps://t.co/qicbeUhQWJ",
+   "engagement": 4,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126671243072180637",
+   "url": "https://x.com/Focus_Taiwan/status/2126671243072180637",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T13:35:10Z",
+   "text": "Incumbent Hsinchu Mayor Kao Hung-an declared victory Saturday night in a three-way race, claiming a second term in her first election as an independent.\nhttps://t.co/BPvO5Mc3NR",
+   "engagement": 4,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126663826842218917",
+   "url": "https://x.com/Focus_Taiwan/status/2126663826842218917",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T13:05:42Z",
+   "text": "Democratic Progressive Party legislator Ho Hsin-chun declared victory over the Kuomintang's Johnny Chiang in Saturday's Taichung mayoral election, putting the DPP on course to regain control of Taiwan's second-most populous city after eight years.\nhttps://t.co/my3xddRXu8",
+   "engagement": 4,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126658170747830408",
+   "url": "https://x.com/Focus_Taiwan/status/2126658170747830408",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:43:13Z",
+   "text": "Taipei Mayor Chiang Wan-an of the Kuomintang declared victory in Saturday's mayoral election over his Democratic Progressive Party challenger, Legislator Puma Shen.\nhttps://t.co/fK5Qmvqbth",
+   "engagement": 4,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -9578,8 +10490,8 @@
    "cues": []
   },
   {
-   "id": "2126663826842218917",
-   "url": "https://x.com/Focus_Taiwan/status/2126663826842218917",
+   "id": "2126705686172303786",
+   "url": "https://x.com/Focus_Taiwan/status/2126705686172303786",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9587,9 +10499,9 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T13:05:42Z",
-   "text": "Democratic Progressive Party legislator Ho Hsin-chun declared victory over the Kuomintang's Johnny Chiang in Saturday's Taichung mayoral election, putting the DPP on course to regain control of Taiwan's second-most populous city after eight years.\nhttps://t.co/my3xddRXu8",
-   "engagement": 4,
+   "created_at": "2026-11-28T15:52:02Z",
+   "text": "A referendum seeking public support for the use of nuclear power to boost Taiwan's economy and for the abolition of the government's \"nuclear-free homeland\" energy policy passed on Saturday.\nhttps://t.co/Ron9MOqDx2",
+   "engagement": 3,
    "mentions": [
     {
      "key": "TAIEX",
@@ -9603,8 +10515,8 @@
    "cues": []
   },
   {
-   "id": "2126658170747830408",
-   "url": "https://x.com/Focus_Taiwan/status/2126658170747830408",
+   "id": "2126660532795244705",
+   "url": "https://x.com/Focus_Taiwan/status/2126660532795244705",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9612,16 +10524,16 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T12:43:13Z",
-   "text": "Taipei Mayor Chiang Wan-an of the Kuomintang declared victory in Saturday's mayoral election over his Democratic Progressive Party challenger, Legislator Puma Shen.\nhttps://t.co/fK5Qmvqbth",
-   "engagement": 4,
+   "created_at": "2026-11-28T12:52:37Z",
+   "text": "Pingtung County Magistrate Chou Chun-mi of the ruling Democratic Progressive Party declared victory Saturday after defeating opposition Kuomintang lawmaker Su Ching-chuan to win a second term.\nhttps://t.co/Lav6WmuN3i",
+   "engagement": 3,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126680803870662954",
-   "url": "https://x.com/Focus_Taiwan/status/2126680803870662954",
+   "id": "2126655049174814977",
+   "url": "https://x.com/Focus_Taiwan/status/2126655049174814977",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9629,16 +10541,16 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T14:13:10Z",
-   "text": "The KMT's Chiang Wan-an has declared victory in the Taipei mayoral race to secure a second term after surviving an energetic challenge from his main rival, Puma Shen of the ruling Democratic Progressive Party.\nhttps://t.co/qicbeUhQWJ",
-   "engagement": 4,
+   "created_at": "2026-11-28T12:30:49Z",
+   "text": "Incumbent Taoyuan Mayor Chang San-cheng of the Kuomintang declared victory in Saturday's mayoral election, saying he had defeated Huang Shih-chieh of the Democratic Progressive Party to secure a second four-year term.\nhttps://t.co/8j3hbRkWmD",
+   "engagement": 3,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126671243072180637",
-   "url": "https://x.com/Focus_Taiwan/status/2126671243072180637",
+   "id": "2126647606302671331",
+   "url": "https://x.com/Focus_Taiwan/status/2126647606302671331",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9646,10 +10558,69 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T13:35:10Z",
-   "text": "Incumbent Hsinchu Mayor Kao Hung-an declared victory Saturday night in a three-way race, claiming a second term in her first election as an independent.\nhttps://t.co/BPvO5Mc3NR",
-   "engagement": 4,
+   "created_at": "2026-11-28T12:01:15Z",
+   "text": "Miaoli County Magistrate Chung Tung-chin of the Kuomintang declared victory in his bid for a second term at around 6 p.m. Saturday over Democratic Progressive Party challenger Chen Pin-an.\nhttps://t.co/lxFnOXkCmu",
+   "engagement": 3,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126642969495376173",
+   "url": "https://x.com/Focus_Taiwan/status/2126642969495376173",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T11:42:49Z",
+   "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party claimed victory in Saturday's Tainan mayoral election over her main rival, Kuomintang candidate Hsieh Lung-chieh, and is set to become the city's first female mayor.\nhttps://t.co/Dq63Ga1CmC",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126590717279588388",
+   "url": "https://x.com/NikkeiAsia/status/2126590717279588388",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T08:15:11Z",
+   "text": "India’s BEML targets developing tunnel machines within ‘couple of years’\n\nFirm to start with smaller versions of the machines, which are vital to rail projects\nhttps://t.co/ZTmZTjkRnD",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126588874608513485",
+   "url": "https://x.com/NikkeiAsia/status/2126588874608513485",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T08:07:52Z",
+   "text": "Taiwan polls close with all eyes on Taipei mayor races https://t.co/J3Y2hrHNYF",
+   "engagement": 3,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -9777,8 +10748,8 @@
    "cues": []
   },
   {
-   "id": "2126590717279588388",
-   "url": "https://x.com/NikkeiAsia/status/2126590717279588388",
+   "id": "2126769354624712893",
+   "url": "https://x.com/NikkeiAsia/status/2126769354624712893",
    "author": "NikkeiAsia",
    "name": "Nikkei Asia",
    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
@@ -9786,26 +10757,9 @@
    "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T08:15:11Z",
-   "text": "India’s BEML targets developing tunnel machines within ‘couple of years’\n\nFirm to start with smaller versions of the machines, which are vital to rail projects\nhttps://t.co/ZTmZTjkRnD",
-   "engagement": 3,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126588874608513485",
-   "url": "https://x.com/NikkeiAsia/status/2126588874608513485",
-   "author": "NikkeiAsia",
-   "name": "Nikkei Asia",
-   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-   "style": "news",
-   "region": "ASIA",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T08:07:52Z",
-   "text": "Taiwan polls close with all eyes on Taipei mayor races https://t.co/J3Y2hrHNYF",
-   "engagement": 3,
+   "created_at": "2026-11-28T20:05:02Z",
+   "text": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first https://t.co/uqF3YNnB3E",
+   "engagement": 2,
    "mentions": [
     {
      "key": "TAIEX",
@@ -9819,8 +10773,33 @@
    "cues": []
   },
   {
-   "id": "2126660532795244705",
-   "url": "https://x.com/Focus_Taiwan/status/2126660532795244705",
+   "id": "2126708606095515761",
+   "url": "https://x.com/trendforce/status/2126708606095515761",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T16:03:38Z",
+   "text": "Huang returns as Nvidia CEO after Trump intervention in abrupt board reversal\n\n📰 Source: https://t.co/nZHRYGmhPL https://t.co/TLuxUWgCfn",
+   "engagement": 2,
+   "mentions": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "Nvidia"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126706575100535245",
+   "url": "https://x.com/Focus_Taiwan/status/2126706575100535245",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9828,16 +10807,41 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T12:52:37Z",
-   "text": "Pingtung County Magistrate Chou Chun-mi of the ruling Democratic Progressive Party declared victory Saturday after defeating opposition Kuomintang lawmaker Su Ching-chuan to win a second term.\nhttps://t.co/Lav6WmuN3i",
-   "engagement": 3,
+   "created_at": "2026-11-28T15:55:34Z",
+   "text": "The Hualien County magistrate race ended in a narrow victory for Kuomintang candidate Yu Shu-chen, who defeated independent candidate Chang Chun by just a few hundred votes. Chang has called for a recount.\nhttps://t.co/KT8kKXWR1a",
+   "engagement": 2,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126655049174814977",
-   "url": "https://x.com/Focus_Taiwan/status/2126655049174814977",
+   "id": "2126687869959905502",
+   "url": "https://x.com/NikkeiAsia/status/2126687869959905502",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:41:14Z",
+   "text": "Through the Lens: Taiwan's democratic spectacle https://t.co/FSTrD6d018",
+   "engagement": 2,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126685824704233523",
+   "url": "https://x.com/Focus_Taiwan/status/2126685824704233523",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9845,16 +10849,16 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T12:30:49Z",
-   "text": "Incumbent Taoyuan Mayor Chang San-cheng of the Kuomintang declared victory in Saturday's mayoral election, saying he had defeated Huang Shih-chieh of the Democratic Progressive Party to secure a second four-year term.\nhttps://t.co/8j3hbRkWmD",
-   "engagement": 3,
+   "created_at": "2026-11-28T14:33:07Z",
+   "text": "Democratic Progressive Party nominee Lin Kuo-chang declared victory in the race for Yilan County magistrate Saturday, returning the northeastern county's top position to the DPP.\nhttps://t.co/GrGZgGfUIS",
+   "engagement": 2,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126647606302671331",
-   "url": "https://x.com/Focus_Taiwan/status/2126647606302671331",
+   "id": "2126670792658423903",
+   "url": "https://x.com/Focus_Taiwan/status/2126670792658423903",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9862,16 +10866,16 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T12:01:15Z",
-   "text": "Miaoli County Magistrate Chung Tung-chin of the Kuomintang declared victory in his bid for a second term at around 6 p.m. Saturday over Democratic Progressive Party challenger Chen Pin-an.\nhttps://t.co/lxFnOXkCmu",
-   "engagement": 3,
+   "created_at": "2026-11-28T13:33:23Z",
+   "text": "Taitung County Council Speaker Wu Hsiu-hua of the opposition Kuomintang claimed victory in Saturday's county magistrate election, putting her on track to succeed fellow KMT member Yao Ching-ling.\nhttps://t.co/TR4D5jH7u2",
+   "engagement": 2,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126642969495376173",
-   "url": "https://x.com/Focus_Taiwan/status/2126642969495376173",
+   "id": "2126641497542140147",
+   "url": "https://x.com/Focus_Taiwan/status/2126641497542140147",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -9879,9 +10883,9 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T11:42:49Z",
-   "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party claimed victory in Saturday's Tainan mayoral election over her main rival, Kuomintang candidate Hsieh Lung-chieh, and is set to become the city's first female mayor.\nhttps://t.co/Dq63Ga1CmC",
-   "engagement": 3,
+   "created_at": "2026-11-28T11:36:58Z",
+   "text": "Keelung Mayor Hsieh Kuo-liang of the Kuomintang declared victory in his bid for reelection Saturday, saying he had defeated his main challenger, Democratic Progressive Party candidate Tung Tzu-wei, in a closely contested race.\nhttps://t.co/y7Ir06TeXn",
+   "engagement": 2,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -10087,8 +11091,8 @@
    "cues": []
   },
   {
-   "id": "2126641497542140147",
-   "url": "https://x.com/Focus_Taiwan/status/2126641497542140147",
+   "id": "2126735094732005487",
+   "url": "https://x.com/Focus_Taiwan/status/2126735094732005487",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -10096,16 +11100,84 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T11:36:58Z",
-   "text": "Keelung Mayor Hsieh Kuo-liang of the Kuomintang declared victory in his bid for reelection Saturday, saying he had defeated his main challenger, Democratic Progressive Party candidate Tung Tzu-wei, in a closely contested race.\nhttps://t.co/y7Ir06TeXn",
-   "engagement": 2,
+   "created_at": "2026-11-28T17:48:54Z",
+   "text": "DPP flips six seats in local elections; KMT retains Taipei\n\nhttps://t.co/b1UrYRkMSL",
+   "engagement": 1,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126687869959905502",
-   "url": "https://x.com/NikkeiAsia/status/2126687869959905502",
+   "id": "2126706304765059153",
+   "url": "https://x.com/Focus_Taiwan/status/2126706304765059153",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T15:54:30Z",
+   "text": "Hsu Shu-hua (許淑華) of the Kuomintang (KMT) on Saturday declared victory in the Nantou County magistrate race against Democratic Progressive Party (DPP) candidate Wen Shih-cheng (温世政), securing a second four-year term.\nhttps://t.co/whjra7kZps",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126685989561381037",
+   "url": "https://x.com/Focus_Taiwan/status/2126685989561381037",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:33:46Z",
+   "text": "Democratic Progressive Party candidate Cheng Chao-fang  declared victory over Kuomintang Legislator Hsu Hsin-ying in Saturday's Hsinchu County magistrate election, claiming the traditional pan-blue stronghold for the DPP in nearly 30 years.\nhttps://t.co/cmOactc5R8",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126680907339984986",
+   "url": "https://x.com/Focus_Taiwan/status/2126680907339984986",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:13:34Z",
+   "text": "Incumbent Taoyuan Mayor Chang San-cheng of the Kuomintang  declared victory in Saturday's mayoral election, saying he had defeated Huang Shih-chieh of the Democratic Progressive Party to secure a second four-year term.\nhttps://t.co/UuzLvRn2Qy",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126650196058947988",
+   "url": "https://x.com/Focus_Taiwan/status/2126650196058947988",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T12:11:32Z",
+   "text": "Huxi Township chief Chen Chen-chung claimed victory in the Penghu magistrate race Saturday, a result that could return the county to Kuomintang rule after four years under the Democratic Progressive Party.\nhttps://t.co/RMlLKMOBXa",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126623421182153147",
+   "url": "https://x.com/NikkeiAsia/status/2126623421182153147",
    "author": "NikkeiAsia",
    "name": "Nikkei Asia",
    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
@@ -10113,24 +11185,24 @@
    "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T14:41:14Z",
-   "text": "Through the Lens: Taiwan's democratic spectacle https://t.co/FSTrD6d018",
-   "engagement": 2,
+   "created_at": "2026-11-28T10:25:09Z",
+   "text": "How a Bain-led deal made SK Hynix Kioxia's top shareholder\n\nDefensive investment leaves South Korean chipmaker with stake in Japanese rival\nhttps://t.co/5gkMIAainq",
+   "engagement": 1,
    "mentions": [
     {
-     "key": "TAIEX",
-     "label": "TAIEX",
-     "group": "taiwan",
-     "yahoo": "^TWII",
-     "how": "Taiwan"
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "SK Hynix"
     }
    ],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126685824704233523",
-   "url": "https://x.com/Focus_Taiwan/status/2126685824704233523",
+   "id": "2126611087533756561",
+   "url": "https://x.com/Focus_Taiwan/status/2126611087533756561",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -10138,16 +11210,16 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T14:33:07Z",
-   "text": "Democratic Progressive Party nominee Lin Kuo-chang declared victory in the race for Yilan County magistrate Saturday, returning the northeastern county's top position to the DPP.\nhttps://t.co/GrGZgGfUIS",
-   "engagement": 2,
+   "created_at": "2026-11-28T09:36:08Z",
+   "text": "Lienchiang County Magistrate Wang Chung-ming of the Kuomintang (KMT) declared victory in his reelection bid at around 5 p.m. Saturday, saying he had defeated independent candidate Tsao Erh-yuan in a rematch of their 2022 race.\nhttps://t.co/27g9jn6AIl",
+   "engagement": 1,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126670792658423903",
-   "url": "https://x.com/Focus_Taiwan/status/2126670792658423903",
+   "id": "2126607276924608780",
+   "url": "https://x.com/Focus_Taiwan/status/2126607276924608780",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -10155,9 +11227,26 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T13:33:23Z",
-   "text": "Taitung County Council Speaker Wu Hsiu-hua of the opposition Kuomintang claimed victory in Saturday's county magistrate election, putting her on track to succeed fellow KMT member Yao Ching-ling.\nhttps://t.co/TR4D5jH7u2",
-   "engagement": 2,
+   "created_at": "2026-11-28T09:20:59Z",
+   "text": "Kuomintang Legislator Chen Yu-jen declared victory in a seven-way race for Kinmen County magistrate at around 5 p.m. Saturday, putting her on track to become the county's first female magistrate.\nhttps://t.co/gsx4lCltoX",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126602563382616281",
+   "url": "https://x.com/Focus_Taiwan/status/2126602563382616281",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T09:02:16Z",
+   "text": "The National Police Agency reported a total of 65 cases of voting violations around the country in the first half of Saturday's voting period as voters around the country lined up at polling stations to cast their ballots.\nhttps://t.co/tdb9Y3j74M",
+   "engagement": 1,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -10313,8 +11402,8 @@
    "cues": []
   },
   {
-   "id": "2126602563382616281",
-   "url": "https://x.com/Focus_Taiwan/status/2126602563382616281",
+   "id": "2126686171095085240",
+   "url": "https://x.com/Focus_Taiwan/status/2126686171095085240",
    "author": "Focus_Taiwan",
    "name": "Focus Taiwan (CNA English News)",
    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
@@ -10322,16 +11411,33 @@
    "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T09:02:16Z",
-   "text": "The National Police Agency reported a total of 65 cases of voting violations around the country in the first half of Saturday's voting period as voters around the country lined up at polling stations to cast their ballots.\nhttps://t.co/tdb9Y3j74M",
-   "engagement": 1,
+   "created_at": "2026-11-28T14:34:29Z",
+   "text": "Wang Mei-hui, an incumbent legislator from the Democratic Progressive Party, declared victory in the Chiayi City mayoral election Saturday.\nhttps://t.co/Te5kcO0Flw",
+   "engagement": 0,
    "mentions": [],
    "stances": [],
    "cues": []
   },
   {
-   "id": "2126623421182153147",
-   "url": "https://x.com/NikkeiAsia/status/2126623421182153147",
+   "id": "2126685732635070771",
+   "url": "https://x.com/Focus_Taiwan/status/2126685732635070771",
+   "author": "Focus_Taiwan",
+   "name": "Focus Taiwan (CNA English News)",
+   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+   "style": "news",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-28T14:32:45Z",
+   "text": "Chen Su-yueh of the Democratic Progressive Partyclaimed victory in Saturday's Changhua County magistrate election, potentially returning the post to her party after eight years of Kuomintang control.\nhttps://t.co/utnbA8KPxL",
+   "engagement": 0,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2126664065476861997",
+   "url": "https://x.com/NikkeiAsia/status/2126664065476861997",
    "author": "NikkeiAsia",
    "name": "Nikkei Asia",
    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
@@ -10339,103 +11445,18 @@
    "region": "ASIA",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-28T10:25:09Z",
-   "text": "How a Bain-led deal made SK Hynix Kioxia's top shareholder\n\nDefensive investment leaves South Korean chipmaker with stake in Japanese rival\nhttps://t.co/5gkMIAainq",
-   "engagement": 1,
+   "created_at": "2026-11-28T13:06:39Z",
+   "text": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city https://t.co/pDgFrfBusd",
+   "engagement": 0,
    "mentions": [
     {
-     "key": "SKHYNIX",
-     "label": "SK Hynix",
-     "group": "korea",
-     "yahoo": "000660.KS",
-     "how": "SK Hynix"
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126611087533756561",
-   "url": "https://x.com/Focus_Taiwan/status/2126611087533756561",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T09:36:08Z",
-   "text": "Lienchiang County Magistrate Wang Chung-ming of the Kuomintang (KMT) declared victory in his reelection bid at around 5 p.m. Saturday, saying he had defeated independent candidate Tsao Erh-yuan in a rematch of their 2022 race.\nhttps://t.co/27g9jn6AIl",
-   "engagement": 1,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126607276924608780",
-   "url": "https://x.com/Focus_Taiwan/status/2126607276924608780",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T09:20:59Z",
-   "text": "Kuomintang Legislator Chen Yu-jen declared victory in a seven-way race for Kinmen County magistrate at around 5 p.m. Saturday, putting her on track to become the county's first female magistrate.\nhttps://t.co/gsx4lCltoX",
-   "engagement": 1,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126650196058947988",
-   "url": "https://x.com/Focus_Taiwan/status/2126650196058947988",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:11:32Z",
-   "text": "Huxi Township chief Chen Chen-chung claimed victory in the Penghu magistrate race Saturday, a result that could return the county to Kuomintang rule after four years under the Democratic Progressive Party.\nhttps://t.co/RMlLKMOBXa",
-   "engagement": 1,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126685989561381037",
-   "url": "https://x.com/Focus_Taiwan/status/2126685989561381037",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T14:33:46Z",
-   "text": "Democratic Progressive Party candidate Cheng Chao-fang  declared victory over Kuomintang Legislator Hsu Hsin-ying in Saturday's Hsinchu County magistrate election, claiming the traditional pan-blue stronghold for the DPP in nearly 30 years.\nhttps://t.co/cmOactc5R8",
-   "engagement": 1,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126680907339984986",
-   "url": "https://x.com/Focus_Taiwan/status/2126680907339984986",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T14:13:34Z",
-   "text": "Incumbent Taoyuan Mayor Chang San-cheng of the Kuomintang  declared victory in Saturday's mayoral election, saying he had defeated Huang Shih-chieh of the Democratic Progressive Party to secure a second four-year term.\nhttps://t.co/UuzLvRn2Qy",
-   "engagement": 1,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -10633,65 +11654,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2126664065476861997",
-   "url": "https://x.com/NikkeiAsia/status/2126664065476861997",
-   "author": "NikkeiAsia",
-   "name": "Nikkei Asia",
-   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-   "style": "news",
-   "region": "ASIA",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T13:06:39Z",
-   "text": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city https://t.co/pDgFrfBusd",
-   "engagement": 0,
-   "mentions": [
-    {
-     "key": "TAIEX",
-     "label": "TAIEX",
-     "group": "taiwan",
-     "yahoo": "^TWII",
-     "how": "Taiwan"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126686171095085240",
-   "url": "https://x.com/Focus_Taiwan/status/2126686171095085240",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T14:34:29Z",
-   "text": "Wang Mei-hui, an incumbent legislator from the Democratic Progressive Party, declared victory in the Chiayi City mayoral election Saturday.\nhttps://t.co/Te5kcO0Flw",
-   "engagement": 0,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126685732635070771",
-   "url": "https://x.com/Focus_Taiwan/status/2126685732635070771",
-   "author": "Focus_Taiwan",
-   "name": "Focus Taiwan (CNA English News)",
-   "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-   "style": "news",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T14:32:45Z",
-   "text": "Chen Su-yueh of the Democratic Progressive Partyclaimed victory in Saturday's Changhua County magistrate election, potentially returning the post to her party after eight years of Kuomintang control.\nhttps://t.co/utnbA8KPxL",
-   "engagement": 0,
-   "mentions": [],
-   "stances": [],
-   "cues": []
   }
  ],
  "consensus": [
@@ -10702,10 +11664,10 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 48,
-   "traders_mentioning": 24,
-   "bull": 4,
-   "bear": 4,
+   "mentions": 57,
+   "traders_mentioning": 25,
+   "bull": 6,
+   "bear": 5,
    "neutral": 0,
    "bulls": [
     {
@@ -10718,6 +11680,18 @@
      "handle": "AndrewThrasher",
      "name": "Andrew Thrasher, CMT",
      "avatar": "https://pbs.twimg.com/profile_images/2040457076233871360/oiOkyo5f_bigger.jpg",
+     "lean": "bull"
+    },
+    {
+     "handle": "sentimentrader",
+     "name": "SentimenTrader",
+     "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+     "lean": "bull"
+    },
+    {
+     "handle": "VolSignals",
+     "name": "VolSignals",
+     "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
      "lean": "bull"
     },
     {
@@ -10734,6 +11708,12 @@
     }
    ],
    "bears": [
+    {
+     "handle": "JC_ParetsX",
+     "name": "J.C. Parets",
+     "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+     "lean": "bear"
+    },
     {
      "handle": "MarkRitchie_II",
      "name": "Mark Ritchie II",
@@ -10760,7 +11740,7 @@
     }
    ],
    "neutrals": [],
-   "score": 0.0,
+   "score": 0.091,
    "flag": "split",
    "price": {
     "date": "2026-11-27",
@@ -10774,7 +11754,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 19,
+   "mentions": 20,
    "traders_mentioning": 12,
    "bull": 1,
    "bear": 2,
@@ -10819,7 +11799,7 @@
    "flag": "split",
    "price": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    }
   },
   {
@@ -10862,8 +11842,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 268.87
+    "date": "2026-11-27",
+    "close": 273.79
    }
   },
   {
@@ -10873,7 +11853,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 12,
+   "mentions": 16,
    "traders_mentioning": 8,
    "bull": 2,
    "bear": 1,
@@ -10915,7 +11895,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 19,
+   "mentions": 20,
    "traders_mentioning": 14,
    "bull": 0,
    "bear": 2,
@@ -10952,8 +11932,8 @@
    "score": -0.5,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 422.46
+    "date": "2026-11-27",
+    "close": 440.06
    }
   },
   {
@@ -10974,8 +11954,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 156.6
+    "date": "2026-11-27",
+    "close": 158.5
    }
   },
   {
@@ -10996,8 +11976,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 103.67
+    "date": "2026-11-27",
+    "close": 104.52
    }
   },
   {
@@ -11007,10 +11987,10 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 13,
+   "mentions": 14,
    "traders_mentioning": 11,
    "bull": 1,
-   "bear": 1,
+   "bear": 0,
    "neutral": 0,
    "bulls": [
     {
@@ -11020,20 +12000,13 @@
      "lean": "bull"
     }
    ],
-   "bears": [
-    {
-     "handle": "markminervini",
-     "name": "Mark Minervini",
-     "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
-     "lean": "bear"
-    }
-   ],
+   "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 149.3
+    "date": "2026-11-27",
+    "close": 150.49
    }
   },
   {
@@ -11061,8 +12034,8 @@
    "score": 1.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 356.14
+    "date": "2026-11-27",
+    "close": 366.76
    }
   },
   {
@@ -11098,7 +12071,7 @@
    "flag": null,
    "price": {
     "date": "2026-11-28",
-    "close": 60136.25
+    "close": 59319.1406
    }
   },
   {
@@ -11127,7 +12100,7 @@
    "flag": null,
    "price": {
     "date": "2026-11-28",
-    "close": 1668.03
+    "close": 1646.09
    }
   },
   {
@@ -11156,7 +12129,7 @@
    "flag": null,
    "price": {
     "date": "2026-11-27",
-    "close": 3668.5
+    "close": 3639.6001
    }
   },
   {
@@ -11185,7 +12158,7 @@
    "flag": null,
    "price": {
     "date": "2026-11-27",
-    "close": 43.702
+    "close": 43.167
    }
   },
   {
@@ -11195,8 +12168,8 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 1,
-   "traders_mentioning": 1,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -11235,8 +12208,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 82.24
+    "date": "2026-11-27",
+    "close": 81.27
    }
   },
   {
@@ -11258,7 +12231,7 @@
    "flag": null,
    "price": {
     "date": "2026-11-27",
-    "close": 104.014
+    "close": 104.01
    }
   },
   {
@@ -11268,7 +12241,7 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 13,
+   "mentions": 20,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -11279,8 +12252,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-26",
-    "close": 39151.8086
+    "date": "2026-11-27",
+    "close": 39308.0781
    }
   },
   {
@@ -11301,8 +12274,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 342.34
+    "date": "2026-11-27",
+    "close": 353.34
    }
   },
   {
@@ -11334,7 +12307,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 11,
+   "mentions": 12,
    "traders_mentioning": 5,
    "bull": 1,
    "bear": 0,
@@ -11352,8 +12325,8 @@
    "score": 1.0,
    "flag": null,
    "price": {
-    "date": "2026-11-26",
-    "close": 4711.21
+    "date": "2026-11-27",
+    "close": 4915.6802
    }
   },
   {
@@ -11385,7 +12358,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -11418,8 +12391,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-27",
-    "close": 1343.53
+    "date": "2026-11-28",
+    "close": 1333.9
    }
   },
   {
@@ -11440,8 +12413,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 42.57
+    "date": "2026-11-27",
+    "close": 44.15
    }
   },
   {
@@ -11616,8 +12589,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 1392.22
+    "date": "2026-11-27",
+    "close": 1392.38
    }
   },
   {
@@ -11803,8 +12776,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 273.1
+    "date": "2026-11-27",
+    "close": 274.96
    }
   },
   {
@@ -11825,8 +12798,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 244.43
+    "date": "2026-11-27",
+    "close": 254.12
    }
   },
   {
@@ -12020,8 +12993,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 103.72
+    "date": "2026-11-27",
+    "close": 107.04
    }
   },
   {
@@ -12042,8 +13015,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-11-25",
-    "close": 23.54
+    "date": "2026-11-27",
+    "close": 24.97
    }
   },
   {
@@ -12296,6 +13269,25 @@
    }
   },
   {
+   "key": "WLFI",
+   "label": "WLFI",
+   "group": "stock",
+   "always": false,
+   "yahoo": "WLFI",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
+  },
+  {
    "key": "OXY",
    "label": "OXY",
    "group": "stock",
@@ -12316,25 +13308,6 @@
     "date": "2026-11-27",
     "close": 54.17
    }
-  },
-  {
-   "key": "WLFI",
-   "label": "WLFI",
-   "group": "stock",
-   "always": false,
-   "yahoo": "WLFI",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": null
   }
  ],
  "mentions": [
@@ -12342,49 +13315,49 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 48,
-   "traders": 24
+   "n": 57,
+   "traders": 25
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 19,
+   "n": 20,
    "traders": 12
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 19,
+   "n": 20,
    "traders": 14
-  },
-  {
-   "key": "NVDA",
-   "label": "NVIDIA",
-   "group": "stock",
-   "n": 13,
-   "traders": 11
   },
   {
    "key": "TAIEX",
    "label": "TAIEX",
    "group": "taiwan",
-   "n": 13,
+   "n": 20,
    "traders": 3
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 12,
+   "n": 16,
    "traders": 8
+  },
+  {
+   "key": "NVDA",
+   "label": "NVIDIA",
+   "group": "stock",
+   "n": 14,
+   "traders": 11
   },
   {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 11,
+   "n": 12,
    "traders": 5
   },
   {
@@ -12433,7 +13406,7 @@
    "key": "SKHYNIX",
    "label": "SK Hynix",
    "group": "korea",
-   "n": 4,
+   "n": 5,
    "traders": 3
   },
   {
@@ -12482,6 +13455,13 @@
    "key": "IBB",
    "label": "IBB",
    "group": "stock",
+   "n": 2,
+   "traders": 2
+  },
+  {
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
    "n": 2,
    "traders": 2
   },
@@ -12696,13 +13676,6 @@
    "traders": 1
   },
   {
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "OKTA",
    "label": "OKTA",
    "group": "stock",
@@ -12823,14 +13796,14 @@
     "group": "us_index"
    },
    {
-    "key": "NVDA",
-    "label": "NVIDIA",
-    "group": "stock"
-   },
-   {
     "key": "VIX",
     "label": "VIX / vol",
     "group": "us_index"
+   },
+   {
+    "key": "NVDA",
+    "label": "NVIDIA",
+    "group": "stock"
    },
    {
     "key": "BTC",
@@ -12924,12 +13897,12 @@
       "lean": "bear"
      },
      {
-      "key": "NVDA",
-      "n": 1,
-      "lean": "bear"
+      "key": "VIX",
+      "n": 0,
+      "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13025,12 +13998,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13112,7 +14085,7 @@
      },
      {
       "key": "SPX",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -13126,13 +14099,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -13227,12 +14200,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13328,12 +14301,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13429,12 +14402,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13530,12 +14503,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13631,12 +14604,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13732,12 +14705,12 @@
       "lean": "bear"
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13833,12 +14806,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -13934,12 +14907,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -14035,12 +15008,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -14136,12 +15109,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -14237,13 +15210,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -14338,14 +15311,14 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "VIX",
       "n": 1,
       "lean": "bear"
+     },
+     {
+      "key": "NVDA",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "BTC",
@@ -14439,12 +15412,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -14526,8 +15499,8 @@
      },
      {
       "key": "SPX",
-      "n": 0,
-      "lean": null
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "SEMIS",
@@ -14540,12 +15513,12 @@
       "lean": "bull"
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -14641,13 +15614,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -14742,12 +15715,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -14829,8 +15802,8 @@
      },
      {
       "key": "SPX",
-      "n": 3,
-      "lean": null
+      "n": 4,
+      "lean": "bear"
      },
      {
       "key": "SEMIS",
@@ -14843,13 +15816,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -14944,12 +15917,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15045,12 +16018,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15146,12 +16119,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15233,8 +16206,8 @@
      },
      {
       "key": "SPX",
-      "n": 4,
-      "lean": null
+      "n": 12,
+      "lean": "bull"
      },
      {
       "key": "SEMIS",
@@ -15247,13 +16220,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "VIX",
+      "n": 6,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 2,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -15348,13 +16321,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -15449,12 +16422,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15550,12 +16523,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15651,12 +16624,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15752,12 +16725,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -15853,13 +16826,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 2,
       "lean": "bull"
      },
      {
-      "key": "VIX",
-      "n": 2,
+      "key": "NVDA",
+      "n": 1,
       "lean": "bull"
      },
      {
@@ -15954,12 +16927,12 @@
       "lean": "neutral"
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16055,12 +17028,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16156,12 +17129,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16257,12 +17230,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16358,13 +17331,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -16459,12 +17432,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16560,13 +17533,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -16661,12 +17634,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16762,12 +17735,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -16863,13 +17836,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -16964,13 +17937,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -17065,13 +18038,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 2,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 2,
       "lean": null
      },
      {
@@ -17166,13 +18139,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -17267,12 +18240,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -17368,13 +18341,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 2,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 3,
       "lean": null
      },
      {
@@ -17469,12 +18442,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -17536,7 +18509,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 2,
+      "n": 3,
       "lean": "bull"
      },
      {
@@ -17566,18 +18539,18 @@
      },
      {
       "key": "NDX",
-      "n": 4,
+      "n": 5,
       "lean": "neutral"
-     },
-     {
-      "key": "NVDA",
-      "n": 1,
-      "lean": null
      },
      {
       "key": "VIX",
       "n": 3,
       "lean": "bull"
+     },
+     {
+      "key": "NVDA",
+      "n": 1,
+      "lean": null
      },
      {
       "key": "BTC",
@@ -17671,12 +18644,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -17772,12 +18745,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -17873,12 +18846,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -17935,7 +18908,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 8,
+      "n": 14,
       "lean": null
      },
      {
@@ -17974,12 +18947,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -18075,12 +19048,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -18176,12 +19149,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -18277,12 +19250,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -18339,7 +19312,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 4,
+      "n": 5,
       "lean": null
      },
      {
@@ -18359,7 +19332,7 @@
      },
      {
       "key": "SKHYNIX",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -18369,7 +19342,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 1,
+      "n": 2,
       "lean": null
      },
      {
@@ -18378,13 +19351,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -18463,35 +19436,6 @@
    "excerpt": "This morning’s rally may look impressive, but this is exactly why I covered the shorts. The market had gotten oversold enough to produce a rip-your-face-off rally. After capturing nearly 7R on the downside, there was no reason to overstay t"
   },
   {
-   "post_id": "2124249071557005691",
-   "url": "https://x.com/markminervini/status/2124249071557005691",
-   "author": "markminervini",
-   "name": "Mark Minervini",
-   "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
-   "created_at": "2026-11-21T21:10:19Z",
-   "key": "NVDA",
-   "label": "NVIDIA",
-   "group": "stock",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "flagged a 50/80-day breakdown risk"
-   ],
-   "yahoo": "NVDA",
-   "proxy_note": "priced via NVDA",
-   "price_then": {
-    "date": "2026-11-20",
-    "close": 125.53
-   },
-   "price_now": {
-    "date": "2026-11-25",
-    "close": 149.3
-   },
-   "pct": 18.94,
-   "aligned": false,
-   "excerpt": "$NVDA is knocking on the 50/80 door, joining the list of MANY past leaders, particularly in the tech space. You can read about this phenomenon in my both my books Trade Like a Stock Market Wizard and Think &amp; Trade Like a Champion. https"
-  },
-  {
    "post_id": "2125236108904575008",
    "url": "https://x.com/markminervini/status/2125236108904575008",
    "author": "markminervini",
@@ -18514,7 +19458,7 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": 1.95,
    "aligned": false,
@@ -18543,9 +19487,9 @@
    },
    "price_now": {
     "date": "2026-11-28",
-    "close": 1668.03
+    "close": 1646.09
    },
-   "pct": -0.58,
+   "pct": -1.88,
    "aligned": true,
    "excerpt": "If $ETH cannot remain above 1383 I see no reason why price cannot go back to sub-$500 https://t.co/OT9hQ3lBFU"
   },
@@ -18573,9 +19517,9 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 43.702
+    "close": 43.167
    },
-   "pct": 7.22,
+   "pct": 5.91,
    "aligned": true,
    "excerpt": "SILVER\nThere is major support in the $33 to $38 zone if it gets down that far. Probably for a bounce back to $55, then a very long period building a zone https://t.co/ATsuqJSkWZ"
   },
@@ -18603,9 +19547,9 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 43.702
+    "close": 43.167
    },
-   "pct": 9.11,
+   "pct": 7.78,
    "aligned": true,
    "excerpt": "I have been a buyer of Silver and Silver assets today https://t.co/XKAjS0FVf7"
   },
@@ -18632,9 +19576,9 @@
    },
    "price_now": {
     "date": "2026-11-28",
-    "close": 60136.25
+    "close": 59319.1406
    },
-   "pct": -1.76,
+   "pct": -3.09,
    "aligned": false,
    "excerpt": "Bitcoin held exactly where it had to hold -- for now anyway, but perhaps for more than now https://t.co/q6NESfPcAy"
   },
@@ -18716,7 +19660,7 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": -0.98,
    "aligned": true,
@@ -18745,10 +19689,10 @@
     "close": 400.06
    },
    "price_now": {
-    "date": "2026-11-25",
-    "close": 422.46
+    "date": "2026-11-27",
+    "close": 440.06
    },
-   "pct": 5.6,
+   "pct": 10.0,
    "aligned": false,
    "excerpt": "We may already have one foot in a bear market.\n\nAlthough we successfully caught a short-term rebound from November 6 to November 11, I made it clear in my real-time market note to JLA members before the market opened on November 13 that the"
   },
@@ -18863,11 +19807,11 @@
    "proxy_note": "priced via ^NDX",
    "price_then": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": 0.0,
    "aligned": null,
@@ -18922,12 +19866,12 @@
    "yahoo": "PANW",
    "proxy_note": "priced via PANW",
    "price_then": {
-    "date": "2026-11-25",
-    "close": 356.14
+    "date": "2026-11-27",
+    "close": 366.76
    },
    "price_now": {
-    "date": "2026-11-25",
-    "close": 356.14
+    "date": "2026-11-27",
+    "close": 366.76
    },
    "pct": 0.0,
    "aligned": null,
@@ -19014,7 +19958,7 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": -4.23,
    "aligned": false,
@@ -19101,10 +20045,10 @@
     "close": 162.85
    },
    "price_now": {
-    "date": "2026-11-25",
-    "close": 149.3
+    "date": "2026-11-27",
+    "close": 150.49
    },
-   "pct": -8.32,
+   "pct": -7.59,
    "aligned": false,
    "excerpt": "I'm merely pointing out this is the fastest decline in the major key leader of this bull market.  As @markminervini likes to ask 'where are we on this mountain?'  \n\n$NVDA made a 10-fold advance and is owned by just about every fund out ther"
   },
@@ -19159,11 +20103,11 @@
     "close": 422.46
    },
    "price_now": {
-    "date": "2026-11-25",
-    "close": 422.46
+    "date": "2026-11-27",
+    "close": 440.06
    },
-   "pct": 0.0,
-   "aligned": null,
+   "pct": 4.17,
+   "aligned": false,
    "excerpt": "Update:\n\nThe $SOXX is now living below the 200-day SMA as that MA is beginning to flatten out. Peek the persistent RS new lows (red dots below the RS line) and distribution (selling volume) picking up on the down days.\n\nStage 4 downtrend! 📉"
   },
   {
@@ -19190,6 +20134,35 @@
    "excerpt": "Update 2:\n\nSince staged a 'Late Stage Failed Base' breakdown in early October. The $NQ steadily found sellers step in on rejections of the declining 20-EMA. \n\nLately, the rejections have been found at the declining 10-EMA = Sellers are gett"
   },
   {
+   "post_id": "2126721431908073857",
+   "url": "https://x.com/JC_ParetsX/status/2126721431908073857",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "created_at": "2026-11-28T16:54:36Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "mentioned new lows"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-11-27",
+    "close": 7297.4902
+   },
+   "price_now": {
+    "date": "2026-11-27",
+    "close": 7297.4902
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "It's wild how many S&amp;P500 stocks closed at new 52-week lows this week  👀"
+  },
+  {
    "post_id": "2125258144645603507",
    "url": "https://x.com/sentimentrader/status/2125258144645603507",
    "author": "sentimentrader",
@@ -19212,7 +20185,7 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": 1.95,
    "aligned": true,
@@ -19241,7 +20214,7 @@
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": 2.61,
    "aligned": true,
@@ -19296,11 +20269,11 @@
    "proxy_note": "priced via ^NDX",
    "price_then": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": 0.0,
    "aligned": null,
@@ -19324,12 +20297,12 @@
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
    "price_then": {
-    "date": "2026-11-26",
-    "close": 4711.21
+    "date": "2026-11-27",
+    "close": 4915.6802
    },
    "price_now": {
-    "date": "2026-11-26",
-    "close": 4711.21
+    "date": "2026-11-27",
+    "close": 4915.6802
    },
    "pct": 0.0,
    "aligned": null,
@@ -19354,11 +20327,11 @@
    "proxy_note": "priced via GC=F",
    "price_then": {
     "date": "2026-11-27",
-    "close": 3668.5
+    "close": 3639.6001
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 3668.5
+    "close": 3639.6001
    },
    "pct": 0.0,
    "aligned": null,
@@ -19416,11 +20389,11 @@
    "proxy_note": "priced via ^NDX",
    "price_then": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "price_now": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "pct": 0.0,
    "aligned": null,
@@ -19453,6 +20426,64 @@
    "excerpt": "$DXCM completed a 13 Sequential Sell Countdown and a D-Wave 5 on August 14, with the D-Wave sequence originating from the November 2025 low. Focus now shifts to the D-Wave A requirements following a bearish price flip. \n\nConfirmation would "
   },
   {
+   "post_id": "2126745442713215480",
+   "url": "https://x.com/sentimentrader/status/2126745442713215480",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "created_at": "2026-11-28T18:30:01Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "cited a historical upside follow-through"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-11-27",
+    "close": 7297.4902
+   },
+   "price_now": {
+    "date": "2026-11-27",
+    "close": 7297.4902
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "What happens when the S&amp;P 500 is near its highs but market breadth starts to deteriorate?\n\nWhen the McClellan Summation Index crossed below zero while the S&amp;P 500 was within 2% of its 252-day high, the index was higher six months la"
+  },
+  {
+   "post_id": "2126787812087550457",
+   "url": "https://x.com/VolSignals/status/2126787812087550457",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "created_at": "2026-11-28T21:18:22Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-11-27",
+    "close": 7297.4902
+   },
+   "price_now": {
+    "date": "2026-11-27",
+    "close": 7297.4902
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "The front came in hardest.. next week's SPX expirations lost 1.5 to 2 vol points on Friday, Dec 31 a little over one, June about half\n\nand customers were sellers further out- about $5M of vega sold on the day, market makers bought most of i"
+  },
+  {
    "post_id": "2126334470198583449",
    "url": "https://x.com/dubidubabap/status/2126334470198583449",
    "author": "dubidubabap",
@@ -19470,14 +20501,14 @@
    "yahoo": "BTC-USD",
    "proxy_note": "priced via BTC-USD",
    "price_then": {
-    "date": "2026-11-26",
-    "close": 60494.7109
+    "date": "2026-11-27",
+    "close": 59866.3711
    },
    "price_now": {
     "date": "2026-11-28",
-    "close": 60136.25
+    "close": 59319.1406
    },
-   "pct": -0.59,
+   "pct": -0.91,
    "aligned": true,
    "excerpt": "Bitcoin plunged more than 4% in about 30 minutes after the U.S. stock-market open, from $61,400 to $58,800.\n\nNvidia ($NVDA) also flipped quickly from up 1.7% at the open to down 1.9%, and the Nasdaq and Philadelphia Semiconductor Index gave"
   },
@@ -20142,6 +21173,581 @@
      "traders": {}
     }
    }
+  },
+  {
+   "date": "2026-11-29",
+   "markets": {
+    "SPX": {
+     "bull": 6,
+     "bear": 5,
+     "neutral": 0,
+     "score": 0.091,
+     "mentions": 57,
+     "traders": {
+      "markminervini": "bull",
+      "AndrewThrasher": "bull",
+      "sentimentrader": "bull",
+      "VolSignals": "bull",
+      "martinlukkt": "bull",
+      "dubidubabap": "bull",
+      "JC_ParetsX": "bear",
+      "MarkRitchie_II": "bear",
+      "JLawStock": "bear",
+      "CFlanders7": "bear",
+      "MacroMicroMe": "bear"
+     }
+    },
+    "NDX": {
+     "bull": 1,
+     "bear": 2,
+     "neutral": 2,
+     "score": -0.2,
+     "mentions": 20,
+     "traders": {
+      "sentimentrader": "bull",
+      "markminervini": "bear",
+      "Chartfest1": "bear",
+      "JLawStock": "neutral",
+      "dubidubabap": "neutral"
+     }
+    },
+    "DJI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "RUT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "VIX": {
+     "bull": 2,
+     "bear": 1,
+     "neutral": 0,
+     "score": 0.333,
+     "mentions": 16,
+     "traders": {
+      "MarkRitchie_II": "bull",
+      "dubidubabap": "bull",
+      "ZeeContrarian1": "bear"
+     }
+    },
+    "SEMIS": {
+     "bull": 0,
+     "bear": 2,
+     "neutral": 2,
+     "score": -0.5,
+     "mentions": 20,
+     "traders": {
+      "JLawStock": "bear",
+      "Clement_Ang17": "bear",
+      "markminervini": "neutral",
+      "sentimentrader": "neutral"
+     }
+    },
+    "BIOTECH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 5,
+     "traders": {}
+    },
+    "HOUSING": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "NVDA": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 14,
+     "traders": {
+      "MarkRitchie_II": "bull"
+     }
+    },
+    "PANW": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "OliverKell_": "bull"
+     }
+    },
+    "BTC": {
+     "bull": 1,
+     "bear": 1,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 10,
+     "traders": {
+      "PeterLBrandt": "bull",
+      "dubidubabap": "bear"
+     }
+    },
+    "ETH": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 5,
+     "traders": {
+      "PeterLBrandt": "bear"
+     }
+    },
+    "GOLD": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 6,
+     "traders": {
+      "dubidubabap": "bear"
+     }
+    },
+    "SILVER": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 3,
+     "traders": {
+      "PeterLBrandt": "bull"
+     }
+    },
+    "OIL": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "afzal_57": "bull"
+     }
+    },
+    "BONDS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 9,
+     "traders": {}
+    },
+    "USD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "TAIEX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 20,
+     "traders": {}
+    },
+    "TSMC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "TWD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 0,
+     "traders": {}
+    },
+    "KOSPI": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 12,
+     "traders": {
+      "dubidubabap": "bull"
+     }
+    },
+    "SAMSUNG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "SKHYNIX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 5,
+     "traders": {}
+    },
+    "KRW": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 0,
+     "traders": {}
+    },
+    "CRWV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "NBIS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IREN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AMD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MU": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 5,
+     "traders": {}
+    },
+    "INTC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SNDK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SOFI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "LLY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IBB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "XLV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ANT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "SPCX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CRDO": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "NQ": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "Clement_Ang17": "bear"
+     }
+    },
+    "MSFT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "GOOGL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AMZN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CRWD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ZS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OKTA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IBM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ACN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "HO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FFIV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MSTR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "COIN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IONQ": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "RGTI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "QBTS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AMGN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "DXCM": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "DeMarkAnalytics": "bear"
+     }
+    },
+    "AVGO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "DAR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FTI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "GH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "HUM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ELV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FLY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "WLFI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OXY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    }
+   }
   }
  ],
  "price": {
@@ -20154,83 +21760,83 @@
    },
    "^NDX": {
     "date": "2026-11-27",
-    "close": 26726.3887
+    "close": 26726.3906
    },
    "^DJI": {
     "date": "2026-11-27",
     "close": 50774.9414
    },
    "IWM": {
-    "date": "2026-11-25",
-    "close": 268.87
+    "date": "2026-11-27",
+    "close": 273.79
    },
    "^VIX": {
     "date": "2026-11-27",
     "close": 23.81
    },
    "SMH": {
-    "date": "2026-11-25",
-    "close": 422.46
+    "date": "2026-11-27",
+    "close": 440.06
    },
    "XBI": {
-    "date": "2026-11-25",
-    "close": 156.6
+    "date": "2026-11-27",
+    "close": 158.5
    },
    "XHB": {
-    "date": "2026-11-25",
-    "close": 103.67
+    "date": "2026-11-27",
+    "close": 104.52
    },
    "NVDA": {
-    "date": "2026-11-25",
-    "close": 149.3
+    "date": "2026-11-27",
+    "close": 150.49
    },
    "PANW": {
-    "date": "2026-11-25",
-    "close": 356.14
+    "date": "2026-11-27",
+    "close": 366.76
    },
    "BTC-USD": {
     "date": "2026-11-28",
-    "close": 60136.25
+    "close": 59319.1406
    },
    "ETH-USD": {
     "date": "2026-11-28",
-    "close": 1668.03
+    "close": 1646.09
    },
    "GC=F": {
     "date": "2026-11-27",
-    "close": 3668.5
+    "close": 3639.6001
    },
    "SI=F": {
     "date": "2026-11-27",
-    "close": 43.702
+    "close": 43.167
    },
    "CL=F": {
     "date": "2026-11-27",
     "close": 83.08
    },
    "TLT": {
-    "date": "2026-11-25",
-    "close": 82.24
+    "date": "2026-11-27",
+    "close": 81.27
    },
    "DX-Y.NYB": {
     "date": "2026-11-27",
-    "close": 104.014
+    "close": 104.01
    },
    "^TWII": {
-    "date": "2026-11-26",
-    "close": 39151.8086
+    "date": "2026-11-27",
+    "close": 39308.0781
    },
    "TSM": {
-    "date": "2026-11-25",
-    "close": 342.34
+    "date": "2026-11-27",
+    "close": 353.34
    },
    "TWD=X": {
     "date": "2026-11-27",
     "close": 32.9179
    },
    "^KS11": {
-    "date": "2026-11-26",
-    "close": 4711.21
+    "date": "2026-11-27",
+    "close": 4915.6802
    },
    "005930.KS": {
     "date": "2026-11-27",
@@ -20241,12 +21847,12 @@
     "close": 1110000.0
    },
    "KRW=X": {
-    "date": "2026-11-27",
-    "close": 1343.53
+    "date": "2026-11-28",
+    "close": 1333.9
    },
    "CRWV": {
-    "date": "2026-11-25",
-    "close": 42.57
+    "date": "2026-11-27",
+    "close": 44.15
    },
    "NBIS": {
     "date": "2026-11-27",
@@ -20277,8 +21883,8 @@
     "close": 13.37
    },
    "LLY": {
-    "date": "2026-11-25",
-    "close": 1392.22
+    "date": "2026-11-27",
+    "close": 1392.38
    },
    "IBB": {
     "date": "2026-11-27",
@@ -20305,12 +21911,12 @@
     "close": 492.85
    },
    "GOOGL": {
-    "date": "2026-11-25",
-    "close": 273.1
+    "date": "2026-11-27",
+    "close": 274.96
    },
    "AMZN": {
-    "date": "2026-11-25",
-    "close": 244.43
+    "date": "2026-11-27",
+    "close": 254.12
    },
    "CRWD": {
     "date": "2026-11-27",
@@ -20341,12 +21947,12 @@
     "close": 81.62
    },
    "COIN": {
-    "date": "2026-11-25",
-    "close": 103.72
+    "date": "2026-11-27",
+    "close": 107.04
    },
    "IONQ": {
-    "date": "2026-11-25",
-    "close": 23.54
+    "date": "2026-11-27",
+    "close": 24.97
    },
    "RGTI": {
     "date": "2026-11-27",
@@ -20510,5 +22116,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-11-28T15:11:00Z"
+ "desk_updated": "2026-11-28T23:15:00Z"
 }

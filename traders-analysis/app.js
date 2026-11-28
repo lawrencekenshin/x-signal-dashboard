@@ -70,7 +70,37 @@ function rich(t){
   return esc(t).replace(/(^|[\s(])(\$[A-Za-z]{1,6})\b/g,'$1<span class="ct">$2</span>');
 }
 
-let D, state = {q:'', group:'all', lean:'all', cf:'all'};
+let D, state = {q:'', group:'all', lean:'all', cf:'all', sort:'new'};
+
+function ts(iso){
+  const t = iso ? Date.parse(iso) : 0;
+  return Number.isFinite(t) ? t : 0;
+}
+function postOf(id){ return (D.posts||[]).find(p => p.id === id || p.id === String(id)); }
+function latestForAuthor(handle){
+  let t = 0;
+  for (const p of (D.posts||[])) if (p.author === handle) t = Math.max(t, ts(p.created_at));
+  return t;
+}
+function latestForMarket(key){
+  let t = 0;
+  for (const p of (D.posts||[])) {
+    const hit = (p.mentions||[]).some(m => m.key === key) || (p.stances||[]).some(m => m.key === key);
+    if (hit) t = Math.max(t, ts(p.created_at));
+  }
+  return t;
+}
+function traderWhen(t){
+  let t0 = latestForAuthor(t.handle);
+  for (const m of (t.markets||[])) t0 = Math.max(t0, ts(m.latest && m.latest.created_at));
+  return t0;
+}
+function callEng(c){
+  const p = postOf(c.post_id);
+  return (p && p.engagement) || 0;
+}
+function isoOf(t){ return t ? new Date(t).toISOString() : ''; }
+
 
 function matchQ(blob){
   const q = state.q.trim().toLowerCase();
@@ -100,7 +130,8 @@ function marketBlob(c){
 function renderPin(){
   const items = (D.consensus||[]).filter(c => PIN.has(c.key));
   const order = ['TAIEX','TSMC','TWD','KOSPI','SAMSUNG','SKHYNIX','KRW'];
-  items.sort((a,b)=>order.indexOf(a.key)-order.indexOf(b.key));
+  if (state.sort === 'eng') items.sort((a,b)=>order.indexOf(a.key)-order.indexOf(b.key));
+  else items.sort((a,b)=>latestForMarket(b.key)-latestForMarket(a.key) || order.indexOf(a.key)-order.indexOf(b.key));
   document.getElementById('twkr-grid').innerHTML = items.map(c => {
     const quiet = (c.mentions||0)===0 && (c.bull+c.bear+c.neutral)===0;
     const region = PIN_TW.has(c.key) ? 'tw' : 'kr';
@@ -124,6 +155,8 @@ function renderConsensus(){
     let rows = (D.consensus||[]).filter(c => c.group === g.id && !PIN.has(c.key) && passesGroup(c) && passesLean(c) && matchQ(marketBlob(c)));
     // keep always-on or anything with activity
     rows = rows.filter(c => c.always || c.mentions || c.bull || c.bear);
+    if (state.sort === 'eng') rows.sort((a,b)=>(b.mentions||0)-(a.mentions||0) || a.label.localeCompare(b.label));
+    else rows.sort((a,b)=>latestForMarket(b.key)-latestForMarket(a.key) || (b.mentions||0)-(a.mentions||0));
     if (!rows.length) return '';
     return `<div class="gblock"><h3>${esc(g.label)}</h3><div class="crow">${rows.map(c => {
       const quiet = (c.mentions||0)===0 && (c.bull+c.bear+c.neutral)===0;
@@ -155,8 +188,12 @@ function renderMentions(){
     return passesGroup(c) && matchQ((m.label||'')+' '+(m.key||''));
   });
   // keep pinned even if filter lean is quiet/all; if lean is bull/bear/split, still show pinned at bottom with 0
-  const top = rows.filter(m => m.n > 0).sort((a,b)=>b.n-a.n || a.key.localeCompare(b.key));
-  const pinRows = rows.filter(m => pinned.includes(m.key)).sort((a,b)=>pinned.indexOf(a.key)-pinned.indexOf(b.key));
+  const top = rows.filter(m => m.n > 0);
+  if (state.sort === 'eng') top.sort((a,b)=>b.n-a.n || a.key.localeCompare(b.key));
+  else top.sort((a,b)=>latestForMarket(b.key)-latestForMarket(a.key) || b.n-a.n);
+  const pinRows = rows.filter(m => pinned.includes(m.key));
+  if (state.sort === 'eng') pinRows.sort((a,b)=>pinned.indexOf(a.key)-pinned.indexOf(b.key));
+  else pinRows.sort((a,b)=>latestForMarket(b.key)-latestForMarket(a.key) || pinned.indexOf(a.key)-pinned.indexOf(b.key));
   // if a pinned name is already in top, don't duplicate — render pin strip first then the rest
   const pinSet = new Set(pinRows.map(m => m.key));
   const rest = top.filter(m => !pinSet.has(m.key));
@@ -175,6 +212,9 @@ function renderHeat(){
   const H = D.heatmap || {columns:[],rows:[]};
   const cols = H.columns || [];
   const rows = (H.rows || []).filter(r => !state.q || matchQ(r.handle+' '+r.name+' '+(r.style||'')));
+  const traderMap = Object.fromEntries((D.traders||[]).map(t => [t.handle, t]));
+  if (state.sort === 'eng') rows.sort((a,b)=>((traderMap[b.handle]||{}).posts||0)-((traderMap[a.handle]||{}).posts||0));
+  else rows.sort((a,b)=>traderWhen(traderMap[b.handle]||{handle:b.handle})-traderWhen(traderMap[a.handle]||{handle:a.handle}));
   if (!cols.length){ document.getElementById('heat-body').innerHTML = '<div class="empty">No heatmap.</div>'; return; }
   const th = cols.map(c => {
     const pin = PIN.has(c.key);
@@ -195,15 +235,21 @@ function postById(id){ return (D.posts||[]).find(p => p.id === id); }
 
 function renderTraders(){
   const q = state.q.trim().toLowerCase();
-  const cards = (D.traders||[]).filter(t => {
+  const list = (D.traders||[]).filter(t => {
     if (q && !matchQ(t.handle+' '+t.name+' '+(t.style||'')+' '+Object.keys(t.mentions||{}).join(' ')+(t.markets||[]).map(m=>m.label+' '+m.key).join(' '))) return false;
     if (state.lean === 'quiet') return t.posts === 0;
     if (state.lean === 'bull') return (t.markets||[]).some(m => m.lean==='bull');
     if (state.lean === 'bear') return (t.markets||[]).some(m => m.lean==='bear');
     if (state.lean === 'split') return (t.markets||[]).some(m => m.bull && m.bear);
     return true;
-  }).map(t => {
-    const mk = (t.markets||[]).filter(m => state.group==='all' || state.group==='asia' ? (state.group!=='asia' || m.group==='taiwan' || m.group==='korea') : m.group===state.group);
+  });
+  if (state.sort === 'eng') list.sort((a,b)=>(b.posts||0)-(a.posts||0) || traderWhen(b)-traderWhen(a));
+  else list.sort((a,b)=>traderWhen(b)-traderWhen(a) || (b.posts||0)-(a.posts||0));
+  const cards = list.map(t => {
+    const mk = (t.markets||[]).filter(m => state.group==='all' || state.group==='asia' ? (state.group!=='asia' || m.group==='taiwan' || m.group==='korea') : m.group===state.group)
+      .sort((a,b)=>ts(b.latest&&b.latest.created_at)-ts(a.latest&&a.latest.created_at));
+    const last = traderWhen(t);
+    const lastLabel = last ? ' · ' + ago(new Date(last).toISOString()) : '';
     const leans = mk.length ? mk.map(m => {
       const latest = m.latest || {};
       return `<div class="lean"><span class="pill ${esc(m.lean)} ${m.latest && m.latest.confidence==='low'?'low':''}">${esc(m.lean)}</span>
@@ -214,7 +260,7 @@ function renderTraders(){
     return `<article class="tr${t.posts? '':' off'}">
       <div class="hd"><a href="${esc(t.url)}" target="_blank" rel="noopener">${avatar(t)}</a>
         <div><a class="nm" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.name)}</a>
-          <div class="meta">@${esc(t.handle)} · ${t.posts} post${t.posts===1?'':'s'}${t.style?' · <span class="chip">'+esc(t.style)+'</span>':''}${t.region?' · <span class="chip">'+esc(t.region)+'</span>':''}</div></div>
+          <div class="meta">@${esc(t.handle)} · ${t.posts} post${t.posts===1?'':'s'}${lastLabel}${t.style?' · <span class="chip">'+esc(t.style)+'</span>':''}${t.region?' · <span class="chip">'+esc(t.region)+'</span>':''}</div></div>
       </div>
       <div class="leans">${leans}</div>
     </article>`;
@@ -242,6 +288,8 @@ function renderTimeline(){
     });
     return ever || PIN.has(k) || (meta && meta.always);
   });
+  if (state.sort === 'eng') { /* keep preferred order */ }
+  else shown.sort((a,b)=>latestForMarket(b)-latestForMarket(a) || prefer.indexOf(a)-prefer.indexOf(b));
   if (days.length < 2){
     el.innerHTML = `<div class="oneday">Only one snapshot so far (${esc(days[0].date)}). A line will appear after the next day’s refresh.</div>` +
       shown.map(k => {
@@ -286,6 +334,8 @@ function renderCalls(){
   else if (state.cf === 'flat') calls = calls.filter(c => c.aligned == null);
   if (state.group !== 'all') calls = calls.filter(c => passesGroup(c));
   if (state.q) calls = calls.filter(c => matchQ([c.author,c.name,c.label,c.key,c.excerpt,(c.reasons||[]).join(' ')].join(' ')));
+  if (state.sort === 'eng') calls.sort((a,b)=>callEng(b)-callEng(a) || ts(b.created_at)-ts(a.created_at));
+  else calls.sort((a,b)=>ts(b.created_at)-ts(a.created_at));
   const html = calls.map(c => {
     const cls = c.pct == null ? 'flat' : c.pct > 0 ? 'up' : c.pct < 0 ? 'dn' : 'flat';
     const then = c.price_then ? `${fmtPx(c.price_then.close,c.key)} on ${esc(c.price_then.date)}` : 'n/a';
@@ -405,6 +455,13 @@ document.getElementById('call-filt').onclick = e => {
   renderCalls();
 };
 let tmr;
+document.getElementById('sort').onclick = e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  state.sort = b.dataset.sort;
+  [...e.currentTarget.children].forEach(x => x.classList.toggle('on', x === b));
+  renderAll();
+};
 document.getElementById('q').oninput = e => { clearTimeout(tmr); tmr=setTimeout(()=>{state.q=e.target.value;renderAll()},120); };
 document.addEventListener('keydown', e => {
   const i = document.getElementById('q');

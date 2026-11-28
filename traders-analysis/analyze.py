@@ -470,7 +470,7 @@ def analyze(root=None):
         rec = {
             "id": p["id"], "url": p.get("url") or f"https://x.com/{p['author']}/status/{p['id']}",
             "author": p["author"], "name": p.get("name") or p["author"],
-            "avatar": p.get("avatar") or "", "style": p.get("style") or "", "region": p.get("region") or "",
+            "avatar": p.get("avatar") or "", "style": p.get("style") or "", "region": p.get("region") or "", "wizard": bool(p.get("wizard")),
             "created_at": p["created_at"], "text": p.get("text") or "",
             "engagement": p.get("engagement") or 0,
             "mentions": c["mentions"], "stances": c["stances"], "cues": c["cues"],
@@ -538,6 +538,7 @@ def analyze(root=None):
     by_trader = {a["handle"]: {
         "handle": a["handle"], "name": a.get("name") or a["handle"],
         "avatar": a.get("avatar") or "", "style": a.get("style") or "", "region": a.get("region") or "",
+        "wizard": bool(a.get("wizard")),
         "why": a.get("why") or "", "url": f"https://x.com/{a['handle']}",
         "posts": 0, "mentions": {}, "markets": {}, "post_ids": [],
     } for a in traders}
@@ -545,7 +546,7 @@ def analyze(root=None):
     for rec in classified:
         t = by_trader.setdefault(rec["author"], {
             "handle": rec["author"], "name": rec["name"], "avatar": rec["avatar"],
-            "style": rec.get("style") or "", "region": rec.get("region") or "", "why": "", "url": f"https://x.com/{rec['author']}",
+            "style": rec.get("style") or "", "region": rec.get("region") or "", "wizard": bool(rec.get("wizard")), "why": "", "url": f"https://x.com/{rec['author']}",
             "posts": 0, "mentions": {}, "markets": {}, "post_ids": [],
         })
         t["posts"] += 1
@@ -579,7 +580,7 @@ def analyze(root=None):
             markets.append({**slot, "lean": lean})
         markets.sort(key=lambda x: -(x["bull"] + x["bear"]))
         trader_out.append({
-            "handle": t["handle"], "name": t["name"], "avatar": t["avatar"], "style": t["style"], "region": t.get("region") or "",
+            "handle": t["handle"], "name": t["name"], "avatar": t["avatar"], "style": t["style"], "region": t.get("region") or "", "wizard": bool(t.get("wizard")),
             "why": t["why"], "url": t["url"], "posts": t["posts"],
             "mentions": t["mentions"], "markets": markets,
         })
@@ -655,7 +656,7 @@ def analyze(root=None):
 
     heatmap = []
     for t in trader_out:
-        row = {"handle": t["handle"], "name": t["name"], "avatar": t["avatar"], "style": t["style"], "region": t.get("region") or "", "cells": []}
+        row = {"handle": t["handle"], "name": t["name"], "avatar": t["avatar"], "style": t["style"], "region": t.get("region") or "", "wizard": bool(t.get("wizard")), "cells": []}
         for col in heat_cols:
             n = (t["mentions"] or {}).get(col["key"], 0)
             slot = next((m for m in t["markets"] if m["key"] == col["key"]), None)

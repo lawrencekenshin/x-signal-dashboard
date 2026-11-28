@@ -114,6 +114,7 @@ def build(pulled_at=None, source_note=None):
             if topics: rec["topics"] = topics
             if pa.get("style"): rec["style"] = pa["style"]
             if pa.get("region"): rec["region"] = pa["region"]
+            if pa.get("wizard"): rec["wizard"] = True
             if translated:
                 rec["translated"] = True
                 if lang: rec["lang"] = lang

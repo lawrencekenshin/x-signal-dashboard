@@ -3,7 +3,7 @@ const COLORS={macro:'var(--macro)',geopolitics:'var(--geo)',crypto:'var(--crypto
 const SHORT={macro:'MACRO',geopolitics:'GEO',crypto:'CRYPTO',aitech:'AI',elon:'ELON',traders:'TRADERS'};
 const TABN={macro:'Macro',geopolitics:'Geopolitics',crypto:'Crypto',aitech:'AI & Tech',elon:'Elon',traders:'Traders'};
 const TOPIC_LABELS=[['all','ALL'],['ai','AI'],['markets','MARKETS'],['geopolitics','GEO']];
-const STYLE_LABELS=[['all','ALL'],['momentum','MOMENTUM'],['technical','TECHNICAL'],['macro','MACRO'],['breadth','BREADTH'],['sentiment','SENTIMENT'],['fx','FX'],['vol','VOL'],['news','NEWS'],['twkr','TW/KR']];
+const STYLE_LABELS=[['all','ALL'],['momentum','MOMENTUM'],['technical','TECHNICAL'],['macro','MACRO'],['breadth','BREADTH'],['sentiment','SENTIMENT'],['fx','FX'],['vol','VOL'],['news','NEWS'],['wizards','MARKET WIZARDS'],['twkr','TW/KR']];
 const sv=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${p}</svg>`;
 const I={
  like:sv('<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>'),
@@ -57,7 +57,7 @@ function card(p,q,top){
      <div class="who"><a class="nm" href="https://x.com/${esc(p.author)}" target="_blank" rel="noopener">${esc(p.name)}${p.verified?I.ver:''}</a>
        <div class="hd">@${esc(p.author)} · <span title="${esc(new Date(p.created_at).toLocaleString())}">${ago(p.created_at)}</span>${hot?'<span class="hot">HOT</span>':''}</div></div>
      <span class="pill ${cls(p.sentiment)}" title="VADER compound score (rough)">${p.sentiment==null?'N/A':sgn(p.sentiment)}</span></div>
-   ${(p.topics&&p.topics.length)||p.style||p.region||p.translated?`<div class="topics">${(p.topics||[]).map(t=>`<span class="chip-topic ${t}" data-topic="${esc(t)}">${t}</span>`).join('')}${p.style?`<span class="chip-topic ${p.style}" data-style="${esc(p.style)}">${p.style}</span>`:''}${p.region?`<span class="chip-topic region ${esc(String(p.region).toLowerCase())}" data-style="twkr">${esc(p.region)}</span>`:''}${p.translated?`<span class="chip-topic translated" title="${esc(p.original_text||'')}">translated${p.lang?` · ${esc(p.lang)}`:''}</span>`:''}</div>`:''}
+   ${(p.topics&&p.topics.length)||p.style||p.region||p.wizard||p.translated?`<div class="topics">${(p.topics||[]).map(t=>`<span class="chip-topic ${t}" data-topic="${esc(t)}">${t}</span>`).join('')}${p.style?`<span class="chip-topic ${p.style}" data-style="${esc(p.style)}">${p.style}</span>`:''}${p.wizard?`<span class="chip-topic wizard" data-style="wizards">wizard</span>`:''}${p.region?`<span class="chip-topic region ${esc(String(p.region).toLowerCase())}" data-style="twkr">${esc(p.region)}</span>`:''}${p.translated?`<span class="chip-topic translated" title="${esc(p.original_text||'')}">translated${p.lang?` · ${esc(p.lang)}`:''}</span>`:''}</div>`:''}
    <div class="tx${long&&!open?' clamp':''}"${p.translated&&p.original_text?` title="Original:\n${esc(p.original_text)}"`:''}>${richText(p.text,q)}</div>
    ${long?`<button class="more" data-id="${p.id}">${open?'show less':'show more'}</button>`:''}
    <div class="st"><span class="lk" title="Likes">${I.like}${fmt(p.likes)}</span><span class="rt" title="Reposts">${I.rt}${fmt(p.reposts)}</span><span title="Replies">${I.rep}${fmt(p.replies)}</span><span title="Bookmarks">${I.bm}${fmt(p.bookmarks)}</span><span title="Views">${I.eye}${fmt(p.impressions)}</span>
@@ -67,7 +67,7 @@ function section(s,q){
   let posts=s.posts.filter(p=>(state.sent==='all'||cls(p.sentiment)===state.sent||(state.sent==='neu'&&p.sentiment==null))
     &&(!q||(p.text+' '+p.author+' '+p.name+(p.style||'')+' '+(p.region||'')+' '+(p.original_text||'')).toLowerCase().includes(q))
     &&(s.key!=='elon'||state.topic==='all'||(p.topics||[]).includes(state.topic))
-    &&(s.key!=='traders'||state.style==='all'||(state.style==='twkr'?['TW','KR','ASIA'].includes(p.region):p.style===state.style)));
+    &&(s.key!=='traders'||state.style==='all'||(state.style==='twkr'?['TW','KR','ASIA'].includes(p.region):state.style==='wizards'?p.wizard:p.style===state.style)));
   posts=[...posts].sort(state.sort==='eng'?(a,b)=>b.engagement-a.engagement:(a,b)=>new Date(b.created_at)-new Date(a.created_at));
   const S=s.sentiment,tot=(S.positive+S.negative+S.neutral)||1,top=Math.max(0,...s.posts.map(p=>p.engagement));
   const tfilt=s.key==='elon'?`<div class="topic-filt">${TOPIC_LABELS.map(([k,l])=>`<button data-topic="${k}" class="${state.topic===k?'on':''}">${l}</button>`).join('')}</div>`:

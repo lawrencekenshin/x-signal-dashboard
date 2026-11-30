@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:14:31Z",
+ "generated_at": "2026-11-30T03:17:07Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. History starts today and grows with each refresh.",
  "history_days": 3,
  "history_start": "2026-11-28",
@@ -359,7 +359,7 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 10,
+   "posts": 9,
    "mentions": {
     "SPX": 1,
     "NDX": 1
@@ -638,7 +638,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 20,
+   "posts": 21,
    "mentions": {
     "SPX": 5,
     "HOUSING": 1,
@@ -1317,7 +1317,7 @@
    "usic": false,
    "why": "Options-flow research shop behind the DIX dark-pool indicator and related positioning measures.",
    "url": "https://x.com/SqueezeMetrics",
-   "posts": 3,
+   "posts": 4,
    "mentions": {},
    "markets": []
   },
@@ -1456,9 +1456,33 @@
    "usic": false,
    "why": "Tech equity analyst with 20 years in research and industry, posting from Hong Kong.",
    "url": "https://x.com/sssjeffpu",
-   "posts": 3,
-   "mentions": {},
-   "markets": []
+   "posts": 4,
+   "mentions": {
+    "VIX": 1,
+    "SEMIS": 1,
+    "SKHYNIX": 1
+   },
+   "markets": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-11-30T01:23:36Z",
+      "id": "2127211912819802576",
+      "url": "https://x.com/sssjeffpu/status/2127211912819802576"
+     },
+     "reasons": [
+      "called the market oversold"
+     ],
+     "lean": "bull"
+    }
+   ]
   },
   {
    "handle": "trendforce",
@@ -1773,13 +1797,13 @@
    "usic": false,
    "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
    "url": "https://x.com/JoongAngDaily",
-   "posts": 14,
+   "posts": 16,
    "mentions": {
     "SEMIS": 2,
     "NVDA": 1,
     "SAMSUNG": 1,
     "SKHYNIX": 1,
-    "KOSPI": 4,
+    "KOSPI": 5,
     "BONDS": 1
    },
    "markets": []
@@ -1794,9 +1818,9 @@
    "usic": false,
    "why": "South Korea's national wire service, headquartered in Seoul.",
    "url": "https://x.com/YonhapNews",
-   "posts": 6,
+   "posts": 8,
    "mentions": {
-    "KOSPI": 3
+    "KOSPI": 5
    },
    "markets": []
   },
@@ -1810,15 +1834,16 @@
    "usic": false,
    "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
    "url": "https://x.com/NikkeiAsia",
-   "posts": 58,
+   "posts": 66,
    "mentions": {
     "OIL": 1,
-    "NVDA": 3,
-    "TAIEX": 7,
+    "NVDA": 4,
+    "TAIEX": 8,
     "SAMSUNG": 3,
     "SKHYNIX": 5,
     "SEMIS": 4,
-    "BONDS": 1
+    "BONDS": 1,
+    "KOSPI": 1
    },
    "markets": []
   }
@@ -3387,29 +3412,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2124683211611709521",
-   "url": "https://x.com/McClellanOsc/status/2124683211611709521",
-   "author": "McClellanOsc",
-   "name": "Tom McClellan",
-   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
-   "style": "breadth",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-23T01:55:27Z",
-   "text": "Because of the decent correlation between the SP500 and the euro/yen cross rate, years ago I built an indicator measuring the spread between the commercial traders' net positions in euro and yen currency futures. That spread is now huge, indicating a bottoming condition for https://t.co/vzcasSpB93 https://t.co/aMFBkDH5Sv",
-   "engagement": 695,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "called a bottoming indication",
-     "match": "bottoming"
-    }
-   ]
   },
   {
    "id": "2126430362356023682",
@@ -6079,6 +6081,68 @@
    ]
   },
   {
+   "id": "2127211912819802576",
+   "url": "https://x.com/sssjeffpu/status/2127211912819802576",
+   "author": "sssjeffpu",
+   "name": "Jeff Pu",
+   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:23:36Z",
+   "text": "Tech Sector: Likely An Oversold Rebound\n \n•AI stocks sold off hard since SOX double-topped on Oct 6\n•Selloff looks overdone despite longer-term concerns. Positioning now light given recent high volatility\n•Favor selective names  → Attractive risk/reward in overly punished valuation names (also meeting the criteria of 1-yr P/E <20x) within coverage → Broadcom, Hon Hai, Unimicron, EMC, BizLink\n→ Crowded shorts on memories (ex-DDR4): SK Hynix (SKHY Buy) on 3x 2027 P/E or 5x if price falls to LTA\n\n•Catalysts → Anthropic Nov–Jan ARR expected positive (~+10% MoM in Nov from end-Oct $81bn), suggesting quarterly revenue on track for Bloomberg cons. $21.8bn in 4Q26. Jan ARR favorable as trials convert to enterprise revenue\n•Longer term, Remain selective into 2027 → Concerns: SE Asia inventories, DC delays, neocloud scrutiny, capex deceleration, elevated semi capex → Now in late-cycle phase (2025–26 capex step-up similar to 2021–22) \n#AI #semi #avgo #emc #skhy #nvda #honhai #bizlink",
+   "engagement": 174,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "volatility"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "SOX"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "SK Hynix"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "called the market oversold"
+     ],
+     "how": [
+      "SOX"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "called the market oversold",
+     "match": "Oversold"
+    }
+   ]
+  },
+  {
    "id": "2127119670251606398",
    "url": "https://x.com/pdicarlotrader/status/2127119670251606398",
    "author": "pdicarlotrader",
@@ -8300,6 +8364,23 @@
    "cues": []
   },
   {
+   "id": "2127235350800035882",
+   "url": "https://x.com/SqueezeMetrics/status/2127235350800035882",
+   "author": "SqueezeMetrics",
+   "name": "SqueezeMetrics",
+   "avatar": "https://pbs.twimg.com/profile_images/692915545709154305/KMjJWFk6_bigger.png",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:56:44Z",
+   "text": "By the way, the last time they tried expanding trading hours this much was in 1999. Didn’t end up working out. https://t.co/gxK8yfm3wB https://t.co/bqN3RZTfk2",
+   "engagement": 44,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127060693614505999",
    "url": "https://x.com/VolSignals/status/2127060693614505999",
    "author": "VolSignals",
@@ -8822,6 +8903,23 @@
      "match": "new lows"
     }
    ]
+  },
+  {
+   "id": "2127216344756363699",
+   "url": "https://x.com/JC_ParetsX/status/2127216344756363699",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:41:13Z",
+   "text": "Which Chinese stocks are you buying this week? https://t.co/TanUioESbG",
+   "engagement": 33,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2126677194244342143",
@@ -11224,6 +11322,23 @@
    ]
   },
   {
+   "id": "2127212849881591880",
+   "url": "https://x.com/NikkeiAsia/status/2127212849881591880",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:27:19Z",
+   "text": "Philippines tests Trump's 'historic' security pledges https://t.co/yJW49ePTiC",
+   "engagement": 10,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127207483181797535",
    "url": "https://x.com/pdicarlotrader/status/2127207483181797535",
    "author": "pdicarlotrader",
@@ -11583,6 +11698,31 @@
    "cues": []
   },
   {
+   "id": "2127213915453129109",
+   "url": "https://x.com/YonhapNews/status/2127213915453129109",
+   "author": "YonhapNews",
+   "name": "Yonhap News Agency",
+   "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+   "style": "news",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:31:33Z",
+   "text": "(LEAD) N. Korea's Kim to make state visit to China 'soon' https://t.co/7T90SSXZR2",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127132439893918188",
    "url": "https://x.com/NikkeiAsia/status/2127132439893918188",
    "author": "NikkeiAsia",
@@ -11866,6 +12006,48 @@
    "cues": []
   },
   {
+   "id": "2127228688454357165",
+   "url": "https://x.com/NikkeiAsia/status/2127228688454357165",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:30:15Z",
+   "text": "China's factory sector stays in reverse, contracts for 4th time in 5 months https://t.co/q2KMZz1FEp",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127212664824680453",
+   "url": "https://x.com/NikkeiAsia/status/2127212664824680453",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:26:35Z",
+   "text": "Your Week in Asia\n- Nvidia’s Jensen Huang testifies on China\n- Former Philippine President Rodrigo Duterte’s trial\n- Bangkok International Motor Expo\nhttps://t.co/XnzPTvITQc",
+   "engagement": 6,
+   "mentions": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "Nvidia"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127192735161495764",
    "url": "https://x.com/TheKoreaHerald/status/2127192735161495764",
    "author": "TheKoreaHerald",
@@ -12021,6 +12203,23 @@
      "how": "$MU"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127217911890608386",
+   "url": "https://x.com/NikkeiAsia/status/2127217911890608386",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:47:26Z",
+   "text": "Japanese companies aim to spur tourist spending under new tax-free system https://t.co/oixHXKLX5k",
+   "engagement": 5,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -12601,6 +12800,48 @@
    "text": "(LEAD) N.K. leader inspects nuclear material sites, calls for broader use of tactical nukes https://t.co/IrceHQXM4R",
    "engagement": 4,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127233928775774267",
+   "url": "https://x.com/NikkeiAsia/status/2127233928775774267",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:51:05Z",
+   "text": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido\nhttps://t.co/NMIGOAHCL5",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127231900226117967",
+   "url": "https://x.com/YonhapNews/status/2127231900226117967",
+   "author": "YonhapNews",
+   "name": "Yonhap News Agency",
+   "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+   "style": "news",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:43:01Z",
+   "text": "(2nd LD) N. Korea's Kim to visit China 'soon' at Xi's invitation https://t.co/VV40GPwdiP",
+   "engagement": 3,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -13498,6 +13739,90 @@
    "cues": []
   },
   {
+   "id": "2127237755503542599",
+   "url": "https://x.com/NikkeiAsia/status/2127237755503542599",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T03:06:17Z",
+   "text": "Nuclear power plants in Japan face risk of data breaches https://t.co/QNlLwN5baE",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127226422129275234",
+   "url": "https://x.com/NikkeiAsia/status/2127226422129275234",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:21:15Z",
+   "text": "North Korea's Kim Jong Un to visit China 'soon' https://t.co/h4JH8X9Yrr",
+   "engagement": 1,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127223296101957793",
+   "url": "https://x.com/NikkeiAsia/status/2127223296101957793",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:08:50Z",
+   "text": "Japanese workwear retailer Workman is embarking on its first overseas expansion, starting next year with Taiwan, where it aims to operate 30 stores by 2030.\nhttps://t.co/qA71rdhwk4",
+   "engagement": 1,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127219230688850340",
+   "url": "https://x.com/JoongAngDaily/status/2127219230688850340",
+   "author": "JoongAngDaily",
+   "name": "The Korea JoongAng Daily",
+   "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+   "style": "news",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T01:52:41Z",
+   "text": "Railway barriers and hotel booking restrictions in Dandong, China, have fueled speculations that a state visit by Kim could be imminent. \n\nhttps://t.co/ZFEkVsSq3a",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127192191625798036",
    "url": "https://x.com/TheKoreaHerald/status/2127192191625798036",
    "author": "TheKoreaHerald",
@@ -13954,6 +14279,31 @@
    "text": "I think we have to raise the power rating on the U.S. Men’s national team in the wake of Paraguay’s stunning win over Germany.",
    "engagement": 1,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127225073383653548",
+   "url": "https://x.com/JoongAngDaily/status/2127225073383653548",
+   "author": "JoongAngDaily",
+   "name": "The Korea JoongAng Daily",
+   "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+   "style": "news",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-11-30T02:15:54Z",
+   "text": "The Democratic Party’s impeachment push over Supreme Court rulings and judicial appointments could test Korea’s separation of powers.  \n\nhttps://t.co/x5MGsHixk2",
+   "engagement": 0,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -14817,8 +15167,8 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 16,
-   "traders_mentioning": 8,
+   "mentions": 17,
+   "traders_mentioning": 9,
    "bull": 2,
    "bear": 1,
    "neutral": 0,
@@ -14859,12 +15209,19 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 26,
-   "traders_mentioning": 15,
-   "bull": 0,
+   "mentions": 27,
+   "traders_mentioning": 16,
+   "bull": 1,
    "bear": 2,
    "neutral": 2,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "sssjeffpu",
+     "name": "Jeff Pu",
+     "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [
     {
      "handle": "JLawStock",
@@ -14893,8 +15250,8 @@
      "lean": "neutral"
     }
    ],
-   "score": -0.5,
-   "flag": null,
+   "score": -0.2,
+   "flag": "split",
    "price": {
     "date": "2026-11-27",
     "close": 440.06
@@ -14951,7 +15308,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 16,
+   "mentions": 17,
    "traders_mentioning": 11,
    "bull": 1,
    "bear": 0,
@@ -15205,7 +15562,7 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 28,
+   "mentions": 29,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -15271,8 +15628,8 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 21,
-   "traders_mentioning": 5,
+   "mentions": 25,
+   "traders_mentioning": 6,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -15322,8 +15679,8 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 7,
-   "traders_mentioning": 3,
+   "mentions": 8,
+   "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -17639,15 +17996,22 @@
    "key": "TAIEX",
    "label": "TAIEX",
    "group": "taiwan",
-   "n": 28,
+   "n": 29,
    "traders": 3
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 26,
-   "traders": 15
+   "n": 27,
+   "traders": 16
+  },
+  {
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "n": 25,
+   "traders": 6
   },
   {
    "key": "NDX",
@@ -17657,25 +18021,18 @@
    "traders": 12
   },
   {
-   "key": "KOSPI",
-   "label": "KOSPI",
-   "group": "korea",
-   "n": 21,
-   "traders": 5
-  },
-  {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 16,
+   "n": 17,
    "traders": 11
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 16,
-   "traders": 8
+   "n": 17,
+   "traders": 9
   },
   {
    "key": "BTC",
@@ -17699,18 +18056,18 @@
    "traders": 8
   },
   {
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
+   "n": 8,
+   "traders": 4
+  },
+  {
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
    "n": 7,
    "traders": 6
-  },
-  {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
-   "n": 7,
-   "traders": 3
   },
   {
    "key": "MU",
@@ -22965,7 +23322,7 @@
      },
      {
       "key": "SKHYNIX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -22975,8 +23332,8 @@
      },
      {
       "key": "SEMIS",
-      "n": 0,
-      "lean": null
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "NDX",
@@ -22990,7 +23347,7 @@
      },
      {
       "key": "VIX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -23859,7 +24216,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 4,
+      "n": 5,
       "lean": null
      },
      {
@@ -23960,7 +24317,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 3,
+      "n": 5,
       "lean": null
      },
      {
@@ -24056,12 +24413,12 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 7,
+      "n": 8,
       "lean": null
      },
      {
       "key": "KOSPI",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -24096,7 +24453,7 @@
      },
      {
       "key": "NVDA",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
@@ -24847,6 +25204,35 @@
    "pct": null,
    "aligned": null,
    "excerpt": "Update 2:\n\nSince staged a 'Late Stage Failed Base' breakdown in early October. The $NQ steadily found sellers step in on rejections of the declining 20-EMA. \n\nLately, the rejections have been found at the declining 10-EMA = Sellers are gett"
+  },
+  {
+   "post_id": "2127211912819802576",
+   "url": "https://x.com/sssjeffpu/status/2127211912819802576",
+   "author": "sssjeffpu",
+   "name": "Jeff Pu",
+   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+   "created_at": "2026-11-30T01:23:36Z",
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "called the market oversold"
+   ],
+   "yahoo": "SMH",
+   "proxy_note": "priced via SMH",
+   "price_then": {
+    "date": "2026-11-27",
+    "close": 440.06
+   },
+   "price_now": {
+    "date": "2026-11-27",
+    "close": 440.06
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Tech Sector: Likely An Oversold Rebound\n \n•AI stocks sold off hard since SOX double-topped on Oct 6\n•Selloff looks overdone despite longer-term concerns. Positioning now light given recent high volatility\n•Favor selective names  → Attractiv"
   },
   {
    "post_id": "2127195800468164929",
@@ -26633,7 +27019,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 16,
+     "mentions": 17,
      "traders": {
       "MarkRitchie_II": "bull",
       "dubidubabap": "bull",
@@ -26641,12 +27027,13 @@
      }
     },
     "SEMIS": {
-     "bull": 0,
+     "bull": 1,
      "bear": 2,
      "neutral": 2,
-     "score": -0.5,
-     "mentions": 26,
+     "score": -0.2,
+     "mentions": 27,
      "traders": {
+      "sssjeffpu": "bull",
       "JLawStock": "bear",
       "Clement_Ang17": "bear",
       "markminervini": "neutral",
@@ -26674,7 +27061,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 16,
+     "mentions": 17,
      "traders": {
       "MarkRitchie_II": "bull"
      }
@@ -26761,7 +27148,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 28,
+     "mentions": 29,
      "traders": {}
     },
     "TSMC": {
@@ -26785,7 +27172,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 21,
+     "mentions": 25,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -26803,7 +27190,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "KRW": {
@@ -28107,6 +28494,10 @@
     "date": "2026-11-27",
     "close": 156.04
    },
+   "BAC": {
+    "date": "2026-11-27",
+    "close": 49.07
+   },
    "FCX": {
     "date": "2026-11-27",
     "close": 50.77
@@ -28127,17 +28518,13 @@
     "date": "2026-11-27",
     "close": 54.17
    },
-   "2330.TW": {
-    "date": "2026-11-27",
-    "close": 2180.0
-   },
-   "BAC": {
-    "date": "2026-11-27",
-    "close": 49.07
-   },
    "GFS": {
     "date": "2026-11-27",
     "close": 37.71
+   },
+   "2330.TW": {
+    "date": "2026-11-27",
+    "close": 2180.0
    }
   },
   "failures": [
@@ -28310,5 +28697,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-11-30T01:14:17Z"
+ "desk_updated": "2026-11-30T03:16:00Z"
 }

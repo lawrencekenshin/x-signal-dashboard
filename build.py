@@ -4,6 +4,19 @@ Scores a ROUGH sentiment with VADER (falls back to a tiny keyword lexicon if VAD
 import json, os, re, sys, datetime, math
 HERE = os.path.dirname(os.path.abspath(__file__))
 SECTIONS = {"macro": "US Stocks & Macro", "geopolitics": "Geopolitics & Conflicts", "crypto": "Crypto", "aitech": "AI & Tech", "elon": "Elon Musk", "traders": "Traders"}
+
+MEDIA_CATEGORIES = {"media", "news"}
+
+
+def is_media_account(account):
+    if not account:
+        return False
+    cat = (account.get("category") or "").strip().lower()
+    if cat in MEDIA_CATEGORIES:
+        return True
+    return (account.get("style") or "").strip().lower() == "news"
+
+
 try:
     from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
     _sia = SentimentIntensityAnalyzer(); METHOD = "VADER (vaderSentiment)"
@@ -133,21 +146,26 @@ def build(pulled_at=None, source_note=None):
             if pa.get("region"): rec["region"] = pa["region"]
             if pa.get("wizard"): rec["wizard"] = True
             if pa.get("usic"): rec["usic"] = True
+            if is_media_account(pa) or pa.get("category"):
+                rec["category"] = pa.get("category") or "media"
             if translated:
                 rec["translated"] = True
                 if lang: rec["lang"] = lang
                 if original: rec["original_text"] = original
             posts.append(rec)
         posts.sort(key=lambda p: p["engagement"], reverse=True)
-        scored = [p for p in posts if p["sentiment"] is not None]
+        score_pool = posts
+        if key == "traders":
+            score_pool = [p for p in posts if (p.get("category") or "").lower() not in MEDIA_CATEGORIES and (p.get("style") or "").lower() != "news"]
+        scored = [p for p in score_pool if p["sentiment"] is not None]
         # log-engagement-weighted average (so one viral post can't dominate)
         wts = [math.log1p(p["engagement"]) for p in scored]
         avg = round(sum(p["sentiment"] * w for p, w in zip(scored, wts)) / (sum(wts) or 1), 3) if scored else 0.0
         pos = sum(p["sentiment"] >= 0.05 for p in scored); neg = sum(p["sentiment"] <= -0.05 for p in scored)
-        handles_with_posts = sorted({p["author"] for p in posts})
+        handles_with_posts = sorted({p["author"] for p in score_pool})
         out["sections"].append({"key": key, "title": title, "posts": posts,
             "sentiment": {"score": avg, "label": label(avg), "positive": pos, "negative": neg,
-                          "neutral": len(scored) - pos - neg, "unscored_non_english": len(posts) - len(scored)},
+                          "neutral": len(scored) - pos - neg, "unscored_non_english": len(score_pool) - len(scored)},
             "sources": [dict(a, url=f"https://x.com/{a['handle']}", posts_in_feed=sum(p["author"] == a["handle"] for p in posts))
                         for a in accounts.get(key, [])],
             "authors_with_posts": handles_with_posts})

@@ -94,6 +94,15 @@ details.src[open] .chev{transform:rotate(180deg)}
 .srci .av{width:28px;height:28px}
 .srci .w{font-size:12px;color:var(--mut);line-height:1.35}.srci .w b{color:var(--txt);font-weight:600;font-size:12.5px}
 .srci .c{font:11px var(--mono);color:var(--dim)}
+
+details.news-media{margin:12px 14px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}
+details.news-media summary{list-style:none;cursor:pointer;padding:12px 14px;font:600 12px var(--mono);color:var(--mut);display:flex;align-items:center;justify-content:space-between;gap:10px;user-select:none;letter-spacing:.3px;text-transform:uppercase}
+details.news-media summary::-webkit-details-marker{display:none}
+details.news-media summary:hover{color:var(--txt)}
+details.news-media[open] summary{border-bottom:1px solid var(--line);color:var(--txt)}
+details.news-media .news-note{margin:0;padding:8px 14px 0;color:var(--dim);font:12px/1.45 var(--sans);text-transform:none;letter-spacing:0}
+details.news-media .feed{padding:10px 10px 6px}
+details.news-media .media-src{padding:4px 10px 12px}
 footer{max-width:1760px;margin:0 auto;padding:0 24px 30px;color:var(--dim);font:11.5px/1.6 var(--mono)}
 footer code{color:var(--mut)}
 ::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:var(--line2);border-radius:8px}::-webkit-scrollbar-track{background:transparent}

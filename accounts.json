@@ -1,5 +1,5 @@
 {
-  "_note": "Curated source list. Edit freely: add/remove handles per section. 'id' is the numeric X user id (needed by fetch_live.py; it will look it up if missing). Reasons are based on each account's public bio/role as read from X on 2026-11-28. @elonmusk is in his own 'elon' section with a topic_filter (AI/tech, markets/economy, geopolitics) applied on every build and live refresh. The traders section lists 55 accounts tagged with a style (momentum, technical, macro, breadth, sentiment, fx, vol, news) and a region (TW/KR/ASIA) used by the in-page filter. Non-English posts are translated to English; the original is kept as a tooltip and the card still links to the X post.",
+  "_note": "Curated source list. Edit freely: add/remove handles per section. 'id' is the numeric X user id (needed by fetch_live.py; it will look it up if missing). Reasons are based on each account's public bio/role as read from X on 2026-11-28. @elonmusk is in his own 'elon' section with a topic_filter (AI/tech, markets/economy, geopolitics) applied on every build and live refresh. The traders section lists 55 accounts tagged with a style (momentum, technical, macro, breadth, sentiment, fx, vol, news) and a region (TW/KR/ASIA) used by the in-page filter. Non-English posts are translated to English; the original is kept as a tooltip and the card still links to the X post. News and media outlets in the traders list are tagged category=media (and style=news). They still get pulled with the Traders desk, but Trader Lens and the Traders tab keep them in a News & Media section below the traders and exclude them from trader call scoring, stance, consensus, and mention tallies. High-signal accounts may set priority=true, include_replies=true, and a higher max_posts so fetch_live.py keeps their substantive posts (including replies) across the 7-day window and 2-hour refresh.",
   "macro": [
     {
       "handle": "NickTimiraos",
@@ -734,7 +734,9 @@
       "verified": true,
       "style": "sentiment",
       "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
-      "max_posts": 10
+      "max_posts": 80,
+      "include_replies": true,
+      "priority": true
     },
     {
       "handle": "Crowded_Mkt_Rpt",
@@ -1140,7 +1142,8 @@
       "style": "news",
       "region": "TW",
       "why": "English news from Taiwan's Central News Agency (CNA).",
-      "max_posts": 6
+      "max_posts": 6,
+      "category": "media"
     },
     {
       "handle": "TheKoreaHerald",
@@ -1151,7 +1154,8 @@
       "style": "news",
       "region": "KR",
       "why": "English-language news from The Korea Herald in Seoul.",
-      "max_posts": 6
+      "max_posts": 6,
+      "category": "media"
     },
     {
       "handle": "JoongAngDaily",
@@ -1162,7 +1166,8 @@
       "style": "news",
       "region": "KR",
       "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
-      "max_posts": 6
+      "max_posts": 6,
+      "category": "media"
     },
     {
       "handle": "YonhapNews",
@@ -1173,7 +1178,8 @@
       "style": "news",
       "region": "KR",
       "why": "South Korea's national wire service, headquartered in Seoul.",
-      "max_posts": 6
+      "max_posts": 6,
+      "category": "media"
     },
     {
       "handle": "NikkeiAsia",
@@ -1184,7 +1190,8 @@
       "style": "news",
       "region": "ASIA",
       "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
-      "max_posts": 6
+      "max_posts": 6,
+      "category": "media"
     }
   ]
 }

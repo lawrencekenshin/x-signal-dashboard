@@ -1,6 +1,8 @@
 # Trader Lens
 
-A second local dashboard that reads the existing Traders tab — no extra X pull — and shows where the 22 traders agree, what they mention, how each one is leaning, how those leans change over time, and how directional calls line up with later prices.
+A second local dashboard that reads the existing Traders tab — no extra X pull — and shows where the traders agree, what they mention, how each one is leaning, how those leans change over time, and how directional calls line up with later prices.
+
+News and media outlets in `accounts.json` are tagged `category: media` and appear in a News & Media section at the bottom. They are excluded from stance, consensus, mentions, heatmap, and call scoring.
 
 Open it at [http://localhost:8788/traders-analysis/](http://localhost:8788/traders-analysis/) while the Signal Desk server is running (`python3 server.py` in `~/x-signal-dashboard`). A “Trader Lens” link in the main header goes here; “Signal Desk” on this page goes back.
 

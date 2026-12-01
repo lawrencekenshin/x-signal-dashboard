@@ -381,14 +381,72 @@ function renderCalls(){
   }
 }
 
+
+function mediaPosts(){
+  return ((D.media||{}).posts)||[];
+}
+function mediaAccounts(){
+  return ((D.media||{}).accounts)||[];
+}
+function renderNews(){
+  const body = document.getElementById('news-body');
+  const stats = document.getElementById('news-stats');
+  const sum = document.getElementById('news-sum');
+  const wrap = document.getElementById('news-wrap');
+  if (!body) return;
+  const accounts = mediaAccounts();
+  let posts = mediaPosts().slice();
+  if (state.q){
+    posts = posts.filter(p => matchQ([p.author,p.name,p.text,p.region,p.style].join(' ')));
+  }
+  if (state.group === 'asia') posts = posts.filter(p => ['TW','KR','ASIA'].includes(p.region));
+  if (state.sort === 'eng') posts.sort((a,b)=>(b.engagement||0)-(a.engagement||0) || ts(b.created_at)-ts(a.created_at));
+  else posts.sort((a,b)=>ts(b.created_at)-ts(a.created_at));
+  const total = mediaPosts().length;
+  if (stats){
+    stats.innerHTML =
+      `<div class="kpi"><div class="k">Accounts</div><div class="v">${accounts.length}</div></div>`+
+      `<div class="kpi"><div class="k">Posts</div><div class="v">${posts.length}${posts.length!==total?`<span style="color:var(--dim);font-size:11px;font-weight:400">/${total}</span>`:''}</div></div>`;
+  }
+  if (sum){
+    sum.textContent = posts.length
+      ? `Show ${posts.length} post${posts.length===1?'':'s'} from ${accounts.length} outlet${accounts.length===1?'':'s'}`
+      : (total ? 'No news posts match these filters' : 'No news or media accounts tagged yet');
+  }
+  if (wrap && state.q && posts.length) wrap.open = true;
+  const src = accounts.map(a => {
+    const n = a.posts || 0;
+    return `<a class="nsrc" href="${esc(a.url)}" target="_blank" rel="noopener">${avatar(a,'av')}
+      <span class="nm">${esc(a.name)}</span>
+      <span class="mono">@${esc(a.handle)}</span>
+      <span class="n">${n} post${n===1?'':'s'}</span></a>`;
+  }).join('');
+  body.innerHTML =
+    (accounts.length?`<div class="nsrcs">${src}</div>`:'') +
+    (posts.length
+      ? `<div class="nlist">${posts.map(p => `<article class="nrow">
+          <div class="row">${avatar(p)}
+            <div class="who"><a href="https://x.com/${esc(p.author)}" target="_blank" rel="noopener"><b>${esc(p.name)}</b></a>
+              <div class="meta">@${esc(p.author)} · ${esc(ago(p.created_at))} · ${taipei(p.created_at)}${p.region?' · '+esc(p.region):''}</div>
+            </div>
+            <span class="eng mono">${(p.engagement||0).toLocaleString('en-US')}</span>
+          </div>
+          <div class="ex">${rich(p.text)}${p.translated&&p.original_text?`<div class="why" title="${esc(p.original_text)}">translated${p.lang?' · '+esc(p.lang):''}</div>`:''}</div>
+          <div class="foot"><a class="go" href="${esc(p.url)}" target="_blank" rel="noopener">open on X</a></div>
+        </article>`).join('')}</div>`
+      : '<div class="empty">No news posts to show.</div>');
+}
+
 function renderHeader(){
   const posts = (D.posts||[]).length;
   const tradersLive = (D.traders||[]).filter(t => t.posts>0).length;
   const calls = (D.calls||[]).length;
   const hist = D.history_days || 0;
+  const newsN = mediaPosts().length;
   document.getElementById('kpis').innerHTML =
     `<div class="kpi"><div class="k">Posts</div><div class="v">${posts}</div></div>`+
     `<div class="kpi"><div class="k">Traders live</div><div class="v">${tradersLive}<span style="color:var(--dim);font-size:11px;font-weight:400">/ ${(D.traders||[]).length}</span></div></div>`+
+    (newsN?`<div class="kpi"><div class="k">News posts</div><div class="v">${newsN}</div></div>`:'')+
     `<div class="kpi"><div class="k">Calls</div><div class="v">${calls}</div></div>`+
     (function(){
       const scored=(D.calls||[]).filter(c=>c.aligned===true||c.aligned===false);
@@ -415,7 +473,7 @@ function renderHeader(){
   }
   document.getElementById('foot').innerHTML =
     `${esc(D.source_note||'')} Prices: ${esc((D.price&&D.price.disclaimer)||'informal, not a track record.')} ` +
-    `Times are shown in Asia/Taipei. Edit the 22 names in <code>../accounts.json</code>; this page rebuilds with the desk via <code>./refresh.sh</code> or <code>python3 traders-analysis/analyze.py</code>.`;
+    `Times are shown in Asia/Taipei. Edit trader and media names in <code>../accounts.json</code> (tag outlets <code>category: media</code>); this page rebuilds with the desk via <code>./refresh.sh</code> or <code>python3 traders-analysis/analyze.py</code>.`;
 }
 
 function renderGroups(){
@@ -433,6 +491,7 @@ function renderAll(){
   renderTraders();
   renderTimeline();
   renderCalls();
+  renderNews();
 }
 
 renderGroups();

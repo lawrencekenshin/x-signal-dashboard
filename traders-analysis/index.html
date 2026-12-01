@@ -66,7 +66,7 @@
   <section class="panel" id="stances">
     <div class="phd">
       <h2>Stance by trader</h2>
-      <p>Each card is that trader’s current lean by market, with the posts behind it. Six names may have no market posts this week.</p>
+      <p>Each card is that trader’s current lean by market, with the posts behind it. Quiet names may have no market posts this week.</p>
     </div>
     <div class="trgrid" id="tr-body"></div>
   </section>
@@ -74,7 +74,7 @@
   <section class="panel pin" id="twkr">
     <div class="phd">
       <h2>Taiwan &amp; Korea</h2>
-      <p>Pinned even when the 22 traders barely mention them. Prices are last valid Yahoo daily closes.</p>
+      <p>Pinned even when traders barely mention them. Prices are last valid Yahoo daily closes. News-outlet mentions are not counted here.</p>
     </div>
     <div class="mkgrid" id="twkr-grid"></div>
   </section>
@@ -91,7 +91,7 @@
     <section class="panel" id="mentions">
       <div class="phd">
         <h2>Most mentioned</h2>
-        <p>How often a market or ticker showed up, and how many of the 22 traders named it.</p>
+        <p>How often a market or ticker showed up, and how many traders named it. News outlets are excluded.</p>
       </div>
       <div id="ment-body"></div>
     </section>
@@ -111,6 +111,23 @@
       <p>Aggregate consensus score by market, one snapshot a day. This grows as the shift catcher refreshes.</p>
     </div>
     <div id="time-body"></div>
+  </section>
+
+  <section class="panel news" id="news-media">
+    <div class="phd">
+      <div class="phd-row">
+        <div>
+          <div class="eyebrow">Kept separate</div>
+          <h2>News &amp; Media</h2>
+          <p>Outlets and wire services from the Traders desk. Visible here only — they do not count toward trader stance, consensus, mentions, or call scoring.</p>
+        </div>
+        <div class="lead-stats" id="news-stats"></div>
+      </div>
+    </div>
+    <details class="news-wrap" id="news-wrap">
+      <summary id="news-sum">Show posts</summary>
+      <div id="news-body"></div>
+    </details>
   </section>
 
 </main>

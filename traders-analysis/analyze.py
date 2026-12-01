@@ -9,6 +9,25 @@ warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 
+
+MEDIA_CATEGORIES = {"media", "news"}
+
+
+def is_media_account(account):
+    """News/media outlets tagged in accounts.json. style=news is a fallback."""
+    if not account:
+        return False
+    cat = (account.get("category") or "").strip().lower()
+    if cat in MEDIA_CATEGORIES:
+        return True
+    return (account.get("style") or "").strip().lower() == "news"
+
+
+def is_media_handle(handle, media_handles):
+    return handle in media_handles
+
+
+
 # ---------------------------------------------------------------------------
 # Market universe. always=True markets stay visible even with zero mentions.
 # group is used to pin Taiwan/Korea and organize the consensus panel.
@@ -459,10 +478,15 @@ def analyze(root=None):
     os.makedirs(os.path.join(out_dir, "history"), exist_ok=True)
 
     accounts = json.load(open(os.path.join(root, "accounts.json")))
-    traders = accounts.get("traders") or []
+    all_accounts = accounts.get("traders") or []
+    traders = [a for a in all_accounts if not is_media_account(a)]
+    media_accounts = [a for a in all_accounts if is_media_account(a)]
+    media_handles = {a["handle"] for a in media_accounts}
     desk = json.load(open(os.path.join(root, "data.json")))
     section = next((s for s in desk["sections"] if s["key"] == "traders"), None)
-    posts_in = (section or {}).get("posts") or []
+    posts_all = (section or {}).get("posts") or []
+    posts_in = [p for p in posts_all if p.get("author") not in media_handles]
+    media_posts_in = [p for p in posts_all if p.get("author") in media_handles]
 
     classified = []
     for p in posts_in:
@@ -719,6 +743,7 @@ def analyze(root=None):
             "Built from the existing Traders desk posts (no new X pull). "
             "Stance is a transparent keyword/rules classifier — not a human reading of every chart. "
             "Low-confidence and mention-only items are labelled. "
+            "News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. "
             "History starts today and grows with each refresh."
         ),
         "history_days": len(series),
@@ -726,6 +751,41 @@ def analyze(root=None):
         "history_short": len(series) < 5,
         "traders": trader_out,
         "posts": classified,
+        "media": {
+            "accounts": [
+                {
+                    "handle": a["handle"],
+                    "name": a.get("name") or a["handle"],
+                    "avatar": a.get("avatar") or "",
+                    "style": a.get("style") or "news",
+                    "region": a.get("region") or "",
+                    "why": a.get("why") or "",
+                    "url": f"https://x.com/{a['handle']}",
+                    "posts": sum(1 for p in media_posts_in if p.get("author") == a["handle"]),
+                    "category": a.get("category") or "media",
+                }
+                for a in media_accounts
+            ],
+            "posts": [
+                {
+                    "id": p["id"],
+                    "url": p.get("url") or f"https://x.com/{p['author']}/status/{p['id']}",
+                    "author": p["author"],
+                    "name": p.get("name") or p["author"],
+                    "avatar": p.get("avatar") or "",
+                    "style": p.get("style") or "news",
+                    "region": p.get("region") or "",
+                    "created_at": p["created_at"],
+                    "text": p.get("text") or "",
+                    "engagement": p.get("engagement") or 0,
+                    "category": "media",
+                    "translated": bool(p.get("translated")),
+                    "lang": p.get("lang") or "",
+                    "original_text": p.get("original_text") or "",
+                }
+                for p in sorted(media_posts_in, key=lambda x: x.get("created_at") or "", reverse=True)
+            ],
+        },
         "consensus": consensus,
         "mentions": mentions_rank,
         "heatmap": {"columns": heat_cols, "rows": heatmap},
@@ -747,7 +807,9 @@ def analyze(root=None):
     }
     dest = os.path.join(out_dir, "data.json")
     json.dump(out, open(dest, "w"), ensure_ascii=False, indent=1)
-    print(f"traders-analysis: {len(classified)} posts, {len(calls)} directional calls, "
+    print(f"traders-analysis: {len(traders)} trader accounts / {len(classified)} posts, "
+          f"{len(media_accounts)} media accounts / {len(media_posts_in)} posts, "
+          f"{len(calls)} directional calls, "
           f"{len(price_status['ok'])} prices ok, {len(price_status['failures'])} failed, "
           f"history {len(series)}d -> {dest}")
     return out

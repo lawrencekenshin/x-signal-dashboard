@@ -24,6 +24,7 @@ const cls=v=>v==null?'na':v>=.05?'pos':v<=-.05?'neg':'neu';
 const scol=v=>v==null?'var(--dim)':v>=.05?'var(--pos)':v<=-.05?'var(--neg)':'var(--neu)';
 const sgn=v=>(v>0?'+':'')+v.toFixed(2);
 const initials=n=>esc((n||'?').replace(/[^\p{L}\p{N} ]/gu,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'?');
+const isMedia=p=>{const c=(p&&p.category||'').toLowerCase();return c==='media'||c==='news'||(p&&p.style||'').toLowerCase()==='news'};
 function avatar(p){return p.avatar?`<img class="av" src="${esc(p.avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-i="${initials(p.name)}">`:`<div class="av avf">${initials(p.name)}</div>`}
 document.addEventListener('error',e=>{const t=e.target;if(t.tagName==='IMG'&&t.classList.contains('av')){const d=document.createElement('div');d.className='av avf';d.textContent=t.dataset.i||'?';t.replaceWith(d)}else if(t.tagName==='IMG')t.remove()},true);
 function richText(t,q){
@@ -68,22 +69,41 @@ function section(s,q){
     &&(!q||(p.text+' '+p.author+' '+p.name+(p.style||'')+' '+(p.region||'')+' '+(p.original_text||'')).toLowerCase().includes(q))
     &&(s.key!=='elon'||state.topic==='all'||(p.topics||[]).includes(state.topic))
     &&(s.key!=='traders'||state.style==='all'||(state.style==='twkr'?['TW','KR','ASIA'].includes(p.region):state.style==='wizards'?p.wizard:state.style==='usic'?p.usic:p.style===state.style)));
-  posts=[...posts].sort(state.sort==='eng'?(a,b)=>b.engagement-a.engagement:(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  const splitMedia=s.key==='traders';
+  const traderPosts=splitMedia?posts.filter(p=>!isMedia(p)):posts;
+  const mediaPosts=splitMedia?posts.filter(p=>isMedia(p)):[];
+  const mainPosts=state.style==='news'?mediaPosts:traderPosts;
+  const sortedMain=[...mainPosts].sort(state.sort==='eng'?(a,b)=>b.engagement-a.engagement:(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  const sortedMedia=[...mediaPosts].sort(state.sort==='eng'?(a,b)=>b.engagement-a.engagement:(a,b)=>new Date(b.created_at)-new Date(a.created_at));
+  const traderTotal=splitMedia?s.posts.filter(p=>!isMedia(p)).length:s.posts.length;
+  const mediaTotal=splitMedia?s.posts.filter(p=>isMedia(p)).length:0;
+  const shownTotal=state.style==='news'?mediaTotal:traderTotal;
   const S=s.sentiment,tot=(S.positive+S.negative+S.neutral)||1,top=Math.max(0,...s.posts.map(p=>p.engagement));
   const tfilt=s.key==='elon'?`<div class="topic-filt">${TOPIC_LABELS.map(([k,l])=>`<button data-topic="${k}" class="${state.topic===k?'on':''}">${l}</button>`).join('')}</div>`:
     s.key==='traders'?`<div class="topic-filt style-filt">${STYLE_LABELS.map(([k,l])=>`<button data-style="${k}" class="${state.style===k?'on':''}">${l}</button>`).join('')}</div>`:'';
+  const traderSources=(s.sources||[]).filter(a=>!isMedia(a));
+  const mediaSources=(s.sources||[]).filter(a=>isMedia(a));
+  const mainSources=state.style==='news'?mediaSources:traderSources;
+  const showNewsBelow=splitMedia && state.style!=='news' && (state.style==='all'||state.style==='twkr') && sortedMedia.length;
+  const newsBlock=showNewsBelow?`<details class="news-media"${q?' open':''}><summary><span>News &amp; Media · ${sortedMedia.length} post${sortedMedia.length===1?'':'s'} · ${mediaSources.length} account${mediaSources.length===1?'':'s'}</span>${I.chev}</summary>
+    <p class="news-note">Outlets and wire services, kept below the trader signals. They are not included in this tab's mood score.</p>
+    <div class="feed">${sortedMedia.map(p=>card(p,q,top)).join('')}</div>
+    <div class="srcl media-src">${mediaSources.map(a=>`<a class="srci" href="${esc(a.url)}" target="_blank" rel="noopener">${avatar(a)}<div class="w"><b>${esc(a.name||a.handle)}</b> <span class="mono" style="color:var(--dim)">@${esc(a.handle)}</span><br>${esc(a.why)}</div><span class="c">${a.posts_in_feed} in feed</span></a>`).join('')}</div>
+   </details>`:'';
+  const title=state.style==='news'?'News & Media':s.title;
   return `<section class="col" style="--c:${COLORS[s.key]}">
    <div class="colhead">
-     <div><h2>${esc(s.title)} <span class="tag">${SHORT[s.key]}</span></h2>
-       <div class="meta">${posts.length}/${s.posts.length} posts · <span class="pill ${cls(S.score)}">${esc(S.label)}</span></div></div>
+     <div><h2>${esc(title)} <span class="tag">${state.style==='news'?'NEWS':SHORT[s.key]}</span></h2>
+       <div class="meta">${sortedMain.length}/${shownTotal} posts${splitMedia&&state.style!=='news'&&mediaTotal?` · ${mediaTotal} news below`:''} · <span class="pill ${cls(S.score)}">${esc(S.label)}</span></div></div>
      ${gauge(S.score)}
      <div class="mix" title="Share of positive / neutral / negative posts"><span style="width:${S.positive/tot*100}%;background:var(--pos)"></span><span style="width:${S.neutral/tot*100}%;background:var(--neu)"></span><span style="width:${S.negative/tot*100}%;background:var(--neg)"></span></div>
      <div class="legend"><span><b style="color:var(--pos)">▲ ${S.positive}</b> pos</span><span><b style="color:var(--neu)">● ${S.neutral}</b> neu</span><span><b style="color:var(--neg)">▼ ${S.negative}</b> neg</span>${S.unscored_non_english?`<span>${S.unscored_non_english} unscored</span>`:''}</div>
      ${tfilt}
    </div>
-   <div class="feed">${posts.length?posts.map(p=>card(p,q,top)).join(''):'<div class="empty">No posts match these filters.</div>'}</div>
-   <details class="src"${openSrc.has(s.key)?' open':''} data-k="${s.key}"><summary><span>SOURCES · ${s.sources.length}</span><span class="avs">${s.sources.slice(0,7).map(a=>a.avatar?`<img src="${esc(a.avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'').join('')}</span>${I.chev}</summary>
-     <div class="srcl">${s.sources.map(a=>`<a class="srci" href="${esc(a.url)}" target="_blank" rel="noopener">${avatar(a)}<div class="w"><b>${esc(a.name||a.handle)}</b> <span class="mono" style="color:var(--dim)">@${esc(a.handle)}</span><br>${esc(a.why)}</div><span class="c">${a.posts_in_feed} in feed</span></a>`).join('')}</div>
+   <div class="feed">${sortedMain.length?sortedMain.map(p=>card(p,q,top)).join(''):'<div class="empty">No posts match these filters.</div>'}</div>
+   ${newsBlock}
+   <details class="src"${openSrc.has(s.key)?' open':''} data-k="${s.key}"><summary><span>SOURCES · ${mainSources.length}</span><span class="avs">${mainSources.slice(0,7).map(a=>a.avatar?`<img src="${esc(a.avatar)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'').join('')}</span>${I.chev}</summary>
+     <div class="srcl">${mainSources.map(a=>`<a class="srci" href="${esc(a.url)}" target="_blank" rel="noopener">${avatar(a)}<div class="w"><b>${esc(a.name||a.handle)}</b> <span class="mono" style="color:var(--dim)">@${esc(a.handle)}</span><br>${esc(a.why)}</div><span class="c">${a.posts_in_feed} in feed</span></a>`).join('')}</div>
    </details></section>`;
 }
 const openSrc=new Set();
@@ -97,17 +117,18 @@ function render(){
   grid.querySelectorAll('.topic-filt button[data-style],[data-style].chip-topic').forEach(b=>b.onclick=()=>setStyle(b.dataset.style));
   syncTopicBar();
 }
+function scoredCount(s){return s.key==='traders'?s.posts.filter(p=>!isMedia(p)).length:s.posts.length}
 function header(){
-  const secs=D.sections,n=secs.reduce((a,s)=>a+s.posts.length,0);
-  const ov=secs.reduce((a,s)=>a+s.sentiment.score*s.posts.length,0)/(n||1);
+  const secs=D.sections,n=secs.reduce((a,s)=>a+scoredCount(s),0);
+  const ov=secs.reduce((a,s)=>a+s.sentiment.score*scoredCount(s),0)/(n||1);
   const lab=ov>=.15?'Positive tone':ov<=-.15?'Negative tone':'Mixed / neutral';
   document.getElementById('kpis').innerHTML=
    `<div class="kpi"><div class="k">Overall mood</div><div class="v" style="color:${scol(ov)}">${sgn(ov)} <span class="pill ${cls(ov)}" style="font-size:10px">${lab}</span></div></div>`+
-   secs.map(s=>`<div class="kpi" style="border-top:2px solid ${COLORS[s.key]}"><div class="k">${SHORT[s.key]}</div><div class="v" style="color:${scol(s.sentiment.score)}">${sgn(s.sentiment.score)} <span style="color:var(--dim);font-size:11px;font-weight:400">${s.posts.length} posts</span></div></div>`).join('');
+   secs.map(s=>`<div class="kpi" style="border-top:2px solid ${COLORS[s.key]}"><div class="k">${SHORT[s.key]}</div><div class="v" style="color:${scol(s.sentiment.score)}">${sgn(s.sentiment.score)} <span style="color:var(--dim);font-size:11px;font-weight:400">${scoredCount(s)} posts</span></div></div>`).join('');
   const u=document.getElementById('upd');
   u.innerHTML=`<span class="dot"></span>UPDATED ${ago(D.generated_at).toUpperCase()} · ${esc(taipei(D.generated_at))} TAIPEI`;
   u.title=D.source_note;
-  document.getElementById('tabs').innerHTML=[['all','All',null,n],...secs.map(s=>[s.key,TABN[s.key]||s.title,COLORS[s.key],s.posts.length])]
+  document.getElementById('tabs').innerHTML=[['all','All',null,n],...secs.map(s=>[s.key,TABN[s.key]||s.title,COLORS[s.key],scoredCount(s)])]
     .map(([k,l,c,cnt])=>`<button class="tab${state.tab===k?' on':''}" data-t="${k}">${c?`<i style="background:${c}"></i>`:''}${esc(l)} <span class="n">${cnt}</span></button>`).join('');
   document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{state.tab=b.dataset.t;header();render()});
   syncTopicBar();

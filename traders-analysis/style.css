@@ -162,3 +162,29 @@ footer{max-width:1760px;margin:0 auto;padding:0 24px 36px;color:var(--dim);font:
 footer code{color:var(--mut)}
 ::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:var(--line2);border-radius:8px}::-webkit-scrollbar-track{background:transparent}
 @media (max-width:640px){.topin,.bar,.wrap,footer{padding-left:12px;padding-right:12px}.search kbd{display:none}.call{grid-template-columns:1fr}.mrow{grid-template-columns:1fr 1fr;}.mrow .n,.mrow .t{grid-column:2}}
+
+.panel.news::before{background:linear-gradient(90deg,#64748b,#38bdf8)}
+details.news-wrap{border:1px solid var(--line);border-radius:12px;background:var(--panel2)}
+details.news-wrap summary{list-style:none;cursor:pointer;padding:12px 14px;font:600 12px var(--mono);color:var(--mut);user-select:none}
+details.news-wrap summary::-webkit-details-marker{display:none}
+details.news-wrap summary:hover{color:var(--txt)}
+details.news-wrap[open] summary{border-bottom:1px solid var(--line);color:var(--txt)}
+.nsrcs{display:flex;flex-wrap:wrap;gap:8px;padding:12px 12px 4px}
+.nsrc{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 10px 4px 4px;font-size:12px}
+.nsrc .av,.nsrc img{width:22px;height:22px;border-radius:50%;border:1px solid var(--line2)}
+.nsrc .nm{font-weight:600}
+.nsrc .mono{color:var(--dim);font-size:11px}
+.nsrc .n{margin-left:4px;font:11px var(--mono);color:var(--mut)}
+.nsrc:hover{border-color:var(--acc)}
+.nlist{display:flex;flex-direction:column;gap:8px;padding:10px 12px 12px}
+.nrow{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.nrow .row{display:flex;align-items:center;gap:8px}
+.nrow .av,.nrow img.av{width:24px;height:24px;border-radius:50%;border:1px solid var(--line2)}
+.nrow .who{min-width:0;flex:1}
+.nrow .who b{font-size:13px}
+.nrow .who b:hover{text-decoration:underline}
+.nrow .meta{font:11px var(--mono);color:var(--dim)}
+.nrow .eng{color:var(--dim);font-size:11px}
+.nrow .ex{font-size:13px;color:#d5dde6;white-space:pre-wrap;word-wrap:break-word;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.nrow .ex .ct{color:var(--acc);font-family:var(--mono);font-size:12.5px}
+.nrow .foot{display:flex;justify-content:flex-end}

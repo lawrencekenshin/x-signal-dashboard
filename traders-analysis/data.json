@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:20:31Z",
+ "generated_at": "2026-12-01T11:15:21Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. History starts today and grows with each refresh.",
  "history_days": 4,
  "history_start": "2026-11-28",
@@ -436,7 +436,7 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 10,
+   "posts": 12,
    "mentions": {
     "SEMIS": 1,
     "BIOTECH": 1,
@@ -485,11 +485,11 @@
     "JETS": 1,
     "BOAT": 1,
     "DTCR": 1,
-    "SPX": 1,
-    "NDX": 2,
+    "SPX": 2,
+    "NDX": 3,
     "ANT": 1,
     "WGS": 1,
-    "VIX": 1
+    "VIX": 2
    },
    "markets": [
     {
@@ -508,6 +508,28 @@
      },
      "reasons": [
       "mentioned a drawdown"
+     ],
+     "lean": "bear"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-01T10:39:34Z",
+      "id": "2127714214563168623",
+      "url": "https://x.com/ZeeContrarian1/status/2127714214563168623"
+     },
+     "reasons": [
+      "said bought",
+      "called a bear market",
+      "said bearish (applied to the broader market in this post)",
+      "called a bear market (applied to the broader market in this post)"
      ],
      "lean": "bear"
     }
@@ -1671,8 +1693,9 @@
    "usic": false,
    "why": "Taiwan financial-data platform for macro, industry, and equity charts and indicators.",
    "url": "https://x.com/MacroMicroMe",
-   "posts": 13,
+   "posts": 14,
    "mentions": {
+    "BONDS": 1,
     "OIL": 1,
     "SPX": 2,
     "NVDA": 1,
@@ -1712,7 +1735,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 32,
+   "posts": 33,
    "mentions": {
     "SPX": 7,
     "NDX": 6,
@@ -1738,7 +1761,7 @@
     "RGTI": 1,
     "QBTS": 1,
     "SIVE": 2,
-    "KOSPI": 5,
+    "KOSPI": 6,
     "BIOTECH": 1,
     "SILVER": 1,
     "BONDS": 2,
@@ -1798,6 +1821,25 @@
      "lean": "neutral"
     },
     {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "bull": 2,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-01T10:14:14Z",
+      "id": "2127707837447155759",
+      "url": "https://x.com/dubidubabap/status/2127707837447155759"
+     },
+     "reasons": [
+      "said bought"
+     ],
+     "lean": "bull"
+    },
+    {
      "key": "VIX",
      "label": "VIX / vol",
      "group": "us_index",
@@ -1814,25 +1856,6 @@
      "reasons": [
       "said bought",
       "mentioned a drawdown"
-     ],
-     "lean": "bull"
-    },
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-11-27T11:30:56Z",
-      "id": "2126277588960289156",
-      "url": "https://x.com/dubidubabap/status/2126277588960289156"
-     },
-     "reasons": [
-      "said bought"
      ],
      "lean": "bull"
     },
@@ -1967,7 +1990,7 @@
    "usic": false,
    "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
    "url": "https://x.com/JoongAngDaily",
-   "posts": 31,
+   "posts": 32,
    "mentions": {
     "SEMIS": 4,
     "NVDA": 2,
@@ -2005,15 +2028,15 @@
    "usic": false,
    "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
    "url": "https://x.com/NikkeiAsia",
-   "posts": 131,
+   "posts": 134,
    "mentions": {
+    "TAIEX": 14,
     "KOSPI": 5,
     "OIL": 3,
-    "TAIEX": 13,
     "NVDA": 7,
     "SAMSUNG": 3,
     "SKHYNIX": 5,
-    "SEMIS": 7,
+    "SEMIS": 8,
     "BONDS": 1
    },
    "markets": []
@@ -6913,6 +6936,84 @@
    "cues": []
   },
   {
+   "id": "2127714214563168623",
+   "url": "https://x.com/ZeeContrarian1/status/2127714214563168623",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T10:39:34Z",
+   "text": "When the Nasdaq was down 20%, I called it a tradable bottom. People argued that we were in a bear market, a rolling bear market, etc. Even if you believe we’re in a bear market, bear markets often have multiple 10% rallies. You could have bought the Nasdaq when the $VIX hit 40 and the index was down 20%, sold it today for an 9% gain, and substantially improved your YTD returns without changing your bearish view whatsoever. You don’t need to change your market outlook to capitalize on market extremes.",
+   "engagement": 129,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "$VIX"
+    }
+   ],
+   "stances": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "bear",
+     "confidence": "low",
+     "reasons": [
+      "said bought",
+      "called a bear market",
+      "said bearish (applied to the broader market in this post)",
+      "called a bear market (applied to the broader market in this post)"
+     ],
+     "how": [
+      "Nasdaq"
+     ],
+     "bull_score": 3,
+     "bear_score": 8
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    },
+    {
+     "dir": "bear",
+     "reason": "said bearish",
+     "match": "bearish"
+    },
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    },
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    },
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
+  },
+  {
    "id": "2127032601449730519",
    "url": "https://x.com/LeifSoreide/status/2127032601449730519",
    "author": "LeifSoreide",
@@ -7912,6 +8013,31 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127707162617016498",
+   "url": "https://x.com/ZeeContrarian1/status/2127707162617016498",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T10:11:33Z",
+   "text": "In a sense, almost everything you read on X is worthless from an investment perspective because you’re looking in the rearview mirror of what the market has already priced in. You read an article and think, “Wow, the end is coming,” without realizing that the fear of the end coming may already be fully reflected in asset prices. The edge is not in understanding what everyone already knows, but in understanding what the market has yet to price in.",
+   "engagement": 86,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
     }
    ],
    "stances": [],
@@ -10450,6 +10576,31 @@
    "cues": []
   },
   {
+   "id": "2127703977995510269",
+   "url": "https://x.com/MacroMicroMe/status/2127703977995510269",
+   "author": "MacroMicroMe",
+   "name": "MacroMicro",
+   "avatar": "https://pbs.twimg.com/profile_images/1735511978914033664/PmzKpJam_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T09:58:53Z",
+   "text": "🚨The SOFR–IORB spread widened to 8 bps, its highest this year. Amid month-end window dressing and Treasury settlement drains, banks tapped the Fed for liquidity, pushing daily ON RP volume above $40 billion—the highest since late 2025—and signaling tighter short-term funding. https://t.co/DMVjqYkkzK",
+   "engagement": 28,
+   "mentions": [
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "Treasury"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127390942781182011",
    "url": "https://x.com/sentimentrader/status/2127390942781182011",
    "author": "sentimentrader",
@@ -12081,6 +12232,31 @@
    "cues": []
   },
   {
+   "id": "2127706649120866697",
+   "url": "https://x.com/NikkeiAsia/status/2127706649120866697",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T10:09:30Z",
+   "text": "Taiwan-India direct flights resume after more than 6-year hiatus https://t.co/JRQ6mip3VN",
+   "engagement": 15,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126937985471898034",
    "url": "https://x.com/NikkeiAsia/status/2126937985471898034",
    "author": "NikkeiAsia",
@@ -13568,6 +13744,54 @@
    "cues": []
   },
   {
+   "id": "2127707837447155759",
+   "url": "https://x.com/dubidubabap/status/2127707837447155759",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T10:14:14Z",
+   "text": "The KOSPI closed at 5,284.58 today, up for a 4th straight session.\n\nForeigners net bought nearly 1 trillion won, while the day before, the top two net buys of Kiwoom Securities' top-1% best-performing investors were inverse and 2x-inverse ETFs.\n\nThis flow is worth thinking about: why retail investors take big losses at trend-reversal points.\n\nRises and…",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "KOSPI"
+    }
+   ],
+   "stances": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "KOSPI"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
+  },
+  {
    "id": "2127552336444772489",
    "url": "https://x.com/NikkeiAsia/status/2127552336444772489",
    "author": "NikkeiAsia",
@@ -14906,6 +15130,31 @@
    "cues": []
   },
   {
+   "id": "2127708350695551338",
+   "url": "https://x.com/NikkeiAsia/status/2127708350695551338",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T10:16:16Z",
+   "text": "Malaysia backs US chip controls but rejects investment restrictions https://t.co/kJvoqHPdGk",
+   "engagement": 4,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "chip"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127658959087559110",
    "url": "https://x.com/Focus_Taiwan/status/2127658959087559110",
    "author": "Focus_Taiwan",
@@ -16145,6 +16394,40 @@
    "created_at": "2026-06-18T16:22:40Z",
    "text": "I encourage everyone to follow https://t.co/yZWDKYbxjp",
    "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127719414384492639",
+   "url": "https://x.com/NikkeiAsia/status/2127719414384492639",
+   "author": "NikkeiAsia",
+   "name": "Nikkei Asia",
+   "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+   "style": "news",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T11:00:14Z",
+   "text": "KKR co-CEO: Restructuring can help Japan close profitability gap with US\n\nJoe Bae sees AI and corporate reforms as drivers of productivity gains\nhttps://t.co/ISNneG47gl https://t.co/vvYILe0T2i",
+   "engagement": 2,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127716848493789400",
+   "url": "https://x.com/JoongAngDaily/status/2127716848493789400",
+   "author": "JoongAngDaily",
+   "name": "The Korea JoongAng Daily",
+   "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+   "style": "news",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-01T10:50:02Z",
+   "text": "North Korean leader Kim Jong-un held a summit with Chinese President Xi Jinping in Beijing on Tuesday, as part of his first state visit to China.  #northkorea #china\n\nhttps://t.co/Za1FItyzlk",
+   "engagement": 2,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -19237,7 +19520,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 87,
+   "mentions": 88,
    "traders_mentioning": 28,
    "bull": 5,
    "bear": 5,
@@ -19328,10 +19611,10 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 26,
+   "mentions": 27,
    "traders_mentioning": 13,
    "bull": 2,
-   "bear": 2,
+   "bear": 3,
    "neutral": 2,
    "bulls": [
     {
@@ -19359,6 +19642,12 @@
      "name": "Helene Meisler",
      "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
      "lean": "bear"
+    },
+    {
+     "handle": "ZeeContrarian1",
+     "name": "Z",
+     "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+     "lean": "bear"
     }
    ],
    "neutrals": [
@@ -19375,7 +19664,7 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.0,
+   "score": -0.143,
    "flag": "split",
    "price": {
     "date": "2026-11-30",
@@ -19433,7 +19722,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 22,
+   "mentions": 23,
    "traders_mentioning": 11,
    "bull": 2,
    "bear": 1,
@@ -19482,7 +19771,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 39,
+   "mentions": 40,
    "traders_mentioning": 17,
    "bull": 1,
    "bear": 2,
@@ -19797,8 +20086,8 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 10,
-   "traders_mentioning": 8,
+   "mentions": 11,
+   "traders_mentioning": 9,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -19841,7 +20130,7 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 44,
+   "mentions": 45,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -19907,7 +20196,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 48,
+   "mentions": 49,
    "traders_mentioning": 6,
    "bull": 1,
    "bear": 0,
@@ -22542,35 +22831,35 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 87,
+   "n": 88,
    "traders": 28
   },
   {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 48,
+   "n": 49,
    "traders": 6
   },
   {
    "key": "TAIEX",
    "label": "TAIEX",
    "group": "taiwan",
-   "n": 44,
+   "n": 45,
    "traders": 3
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 39,
+   "n": 40,
    "traders": 17
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 26,
+   "n": 27,
    "traders": 13
   },
   {
@@ -22584,8 +22873,15 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 22,
+   "n": 23,
    "traders": 11
+  },
+  {
+   "key": "BONDS",
+   "label": "US bonds (TLT)",
+   "group": "bonds",
+   "n": 11,
+   "traders": 9
   },
   {
    "key": "BTC",
@@ -22599,13 +22895,6 @@
    "label": "Gold",
    "group": "commodity",
    "n": 11,
-   "traders": 8
-  },
-  {
-   "key": "BONDS",
-   "label": "US bonds (TLT)",
-   "group": "bonds",
-   "n": 10,
    "traders": 8
   },
   {
@@ -23527,14 +23816,19 @@
     "group": "us_index"
    },
    {
+    "key": "VIX",
+    "label": "VIX / vol",
+    "group": "us_index"
+   },
+   {
     "key": "NVDA",
     "label": "NVIDIA",
     "group": "stock"
    },
    {
-    "key": "VIX",
-    "label": "VIX / vol",
-    "group": "us_index"
+    "key": "BONDS",
+    "label": "US bonds (TLT)",
+    "group": "bonds"
    },
    {
     "key": "GOLD",
@@ -23545,11 +23839,6 @@
     "key": "BTC",
     "label": "Bitcoin",
     "group": "crypto"
-   },
-   {
-    "key": "BONDS",
-    "label": "US bonds (TLT)",
-    "group": "bonds"
    },
    {
     "key": "OIL",
@@ -23628,14 +23917,19 @@
       "lean": "bear"
      },
      {
+      "key": "VIX",
+      "n": 2,
+      "lean": "neutral"
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 2,
-      "lean": "neutral"
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "GOLD",
@@ -23644,11 +23938,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -23729,12 +24018,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -23745,11 +24039,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -23830,12 +24119,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -23847,11 +24141,6 @@
      {
       "key": "BTC",
       "n": 3,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 0,
       "lean": null
      },
      {
@@ -23931,12 +24220,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -23947,11 +24241,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24032,12 +24321,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24048,11 +24342,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24133,12 +24422,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24149,11 +24443,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24234,12 +24523,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24250,11 +24544,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24335,12 +24624,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24351,11 +24645,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24436,12 +24725,17 @@
       "lean": "bear"
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24452,11 +24746,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24537,12 +24826,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24553,11 +24847,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24638,12 +24927,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24654,11 +24948,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24739,12 +25028,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24755,11 +25049,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24840,12 +25129,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24856,11 +25150,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -24941,13 +25230,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -24957,11 +25251,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25028,7 +25317,7 @@
      },
      {
       "key": "SPX",
-      "n": 1,
+      "n": 2,
       "lean": null
      },
      {
@@ -25038,8 +25327,13 @@
      },
      {
       "key": "NDX",
+      "n": 3,
+      "lean": "bear"
+     },
+     {
+      "key": "VIX",
       "n": 2,
-      "lean": null
+      "lean": "bear"
      },
      {
       "key": "NVDA",
@@ -25047,9 +25341,9 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
-      "lean": "bear"
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "GOLD",
@@ -25058,11 +25352,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25143,12 +25432,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25159,11 +25453,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25244,12 +25533,17 @@
       "lean": "bull"
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25260,11 +25554,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25345,12 +25634,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
@@ -25362,11 +25656,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 1,
       "lean": null
      },
      {
@@ -25446,12 +25735,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25462,11 +25756,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25547,13 +25836,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "BONDS",
+      "n": 2,
       "lean": null
      },
      {
@@ -25564,11 +25858,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 2,
       "lean": null
      },
      {
@@ -25648,12 +25937,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25664,11 +25958,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25749,12 +26038,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25765,11 +26059,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25850,12 +26139,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25866,11 +26160,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -25951,13 +26240,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 8,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 8,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -25967,11 +26261,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26052,12 +26341,17 @@
       "lean": "bull"
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26068,11 +26362,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26153,12 +26442,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26169,11 +26463,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26254,12 +26543,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26270,11 +26564,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26355,12 +26644,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26371,11 +26665,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26456,12 +26745,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26472,11 +26766,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26557,14 +26846,19 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 2,
+      "lean": "bull"
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": "bull"
      },
      {
-      "key": "VIX",
-      "n": 2,
-      "lean": "bull"
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "GOLD",
@@ -26573,11 +26867,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26658,12 +26947,17 @@
       "lean": "neutral"
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26674,11 +26968,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26759,12 +27048,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26775,11 +27069,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26860,12 +27149,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26876,11 +27170,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -26961,13 +27250,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -26978,11 +27272,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 1,
       "lean": null
      },
      {
@@ -27062,12 +27351,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27078,11 +27372,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27163,12 +27452,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27180,11 +27474,6 @@
      {
       "key": "BTC",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 0,
       "lean": null
      },
      {
@@ -27264,12 +27553,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27280,11 +27574,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27365,12 +27654,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27381,11 +27675,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27466,12 +27755,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27482,11 +27776,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27567,12 +27856,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
@@ -27584,11 +27878,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 1,
       "lean": null
      },
      {
@@ -27668,12 +27957,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27684,11 +27978,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27769,12 +28058,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27785,11 +28079,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27870,13 +28159,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -27887,11 +28181,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 1,
       "lean": null
      },
      {
@@ -27971,13 +28260,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -27987,11 +28281,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28072,12 +28361,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 5,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28088,11 +28382,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28173,12 +28462,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
@@ -28189,11 +28483,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28240,7 +28529,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 5,
+      "n": 6,
       "lean": "bull"
      },
      {
@@ -28274,14 +28563,19 @@
       "lean": "neutral"
      },
      {
+      "key": "VIX",
+      "n": 3,
+      "lean": "bull"
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 3,
-      "lean": "bull"
+      "key": "BONDS",
+      "n": 2,
+      "lean": null
      },
      {
       "key": "GOLD",
@@ -28292,11 +28586,6 @@
       "key": "BTC",
       "n": 7,
       "lean": "bear"
-     },
-     {
-      "key": "BONDS",
-      "n": 2,
-      "lean": null
      },
      {
       "key": "OIL",
@@ -28375,12 +28664,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28391,11 +28685,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28476,12 +28765,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28492,11 +28786,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28577,12 +28866,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28593,11 +28887,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28678,12 +28967,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28694,11 +28988,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28779,12 +29068,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28795,11 +29089,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28880,13 +29169,18 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 2,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -28897,11 +29191,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 1,
       "lean": null
      },
      {
@@ -28981,12 +29270,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -28997,11 +29291,6 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -29043,7 +29332,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 13,
+      "n": 14,
       "lean": null
      },
      {
@@ -29073,11 +29362,16 @@
      },
      {
       "key": "SEMIS",
-      "n": 7,
+      "n": 8,
       "lean": null
      },
      {
       "key": "NDX",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -29087,8 +29381,8 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -29099,11 +29393,6 @@
      {
       "key": "BTC",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 1,
       "lean": null
      },
      {
@@ -30038,6 +30327,38 @@
    "excerpt": "Breadth did flip. The Up Volume Ratio went from 17% to 83%. After similar volume reversals with the index below its 200-day average, the Nasdaq Composite was higher six months later in 18 of 24 cases, averaging 13.2%.\nhttps://t.co/YpqbENNVV"
   },
   {
+   "post_id": "2127714214563168623",
+   "url": "https://x.com/ZeeContrarian1/status/2127714214563168623",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "created_at": "2026-12-01T10:39:34Z",
+   "key": "NDX",
+   "label": "Nasdaq 100",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "low",
+   "reasons": [
+    "said bought",
+    "called a bear market",
+    "said bearish (applied to the broader market in this post)",
+    "called a bear market (applied to the broader market in this post)"
+   ],
+   "yahoo": "^NDX",
+   "proxy_note": "priced via ^NDX",
+   "price_then": {
+    "date": "2026-11-30",
+    "close": 27065.4316
+   },
+   "price_now": {
+    "date": "2026-11-30",
+    "close": 27065.4316
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "When the Nasdaq was down 20%, I called it a tradable bottom. People argued that we were in a bear market, a rolling bear market, etc. Even if you believe we’re in a bear market, bear markets often have multiple 10% rallies. You could have b"
+  },
+  {
    "post_id": "2127032601449730519",
    "url": "https://x.com/LeifSoreide/status/2127032601449730519",
    "author": "LeifSoreide",
@@ -30700,6 +31021,35 @@
    "pct": -4.17,
    "aligned": false,
    "excerpt": "I just went short $OXY at 57.2.\n\nI looked at Brent crude first.\n\nA few weeks ago, Brent broke out of its range and traded above $118. That breakout has FAILED. Price is back below the breakout level and below its averages.\n\nWhen the commodi"
+  },
+  {
+   "post_id": "2127707837447155759",
+   "url": "https://x.com/dubidubabap/status/2127707837447155759",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-01T10:14:14Z",
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "^KS11",
+   "proxy_note": "priced via ^KS11",
+   "price_then": {
+    "date": "2026-11-27",
+    "close": 4915.6802
+   },
+   "price_now": {
+    "date": "2026-11-27",
+    "close": 4915.6802
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "The KOSPI closed at 5,284.58 today, up for a 4th straight session.\n\nForeigners net bought nearly 1 trillion won, while the day before, the top two net buys of Kiwoom Securities' top-1% best-performing investors were inverse and 2x-inverse E"
   }
  ],
  "timeline": [
@@ -32967,7 +33317,7 @@
      "bear": 5,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 87,
+     "mentions": 88,
      "traders": {
       "AndrewThrasher": "bull",
       "sentimentrader": "bull",
@@ -32984,15 +33334,16 @@
     },
     "NDX": {
      "bull": 2,
-     "bear": 2,
+     "bear": 3,
      "neutral": 2,
-     "score": 0.0,
-     "mentions": 26,
+     "score": -0.143,
+     "mentions": 27,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
       "markminervini": "bear",
       "Chartfest1": "bear",
+      "ZeeContrarian1": "bear",
       "JLawStock": "neutral",
       "dubidubabap": "neutral"
      }
@@ -33018,7 +33369,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.25,
-     "mentions": 22,
+     "mentions": 23,
      "traders": {
       "MarkRitchie_II": "bull",
       "dubidubabap": "bull",
@@ -33031,7 +33382,7 @@
      "bear": 2,
      "neutral": 2,
      "score": -0.2,
-     "mentions": 39,
+     "mentions": 40,
      "traders": {
       "sssjeffpu": "bull",
       "JLawStock": "bear",
@@ -33133,7 +33484,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 10,
+     "mentions": 11,
      "traders": {}
     },
     "USD": {
@@ -33149,7 +33500,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 44,
+     "mentions": 45,
      "traders": {}
     },
     "TSMC": {
@@ -33173,7 +33524,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 48,
+     "mentions": 49,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -34847,5 +35198,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-01T09:18:00Z"
+ "desk_updated": "2026-12-01T11:14:00Z"
 }

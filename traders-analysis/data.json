@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:13:22Z",
+ "generated_at": "2026-12-02T23:17:07Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 6,
  "history_start": "2026-11-28",
@@ -212,7 +212,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 9,
+   "posts": 8,
    "mentions": {},
    "markets": []
   },
@@ -381,16 +381,17 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 72,
+   "posts": 69,
    "mentions": {
-    "VIX": 13,
+    "VIX": 14,
     "SPX": 14,
-    "NDX": 13,
+    "NDX": 12,
     "BTC": 2,
     "ANT": 1,
     "WGS": 7,
+    "VXX": 1,
     "SNAP": 3,
-    "NVDA": 2,
+    "NVDA": 1,
     "ZIM": 3,
     "VXN": 1,
     "VVIX": 1,
@@ -410,14 +411,14 @@
      "label": "VIX / vol",
      "group": "us_index",
      "bull": 0,
-     "bear": 6,
+     "bear": 7,
      "neutral": 0,
      "latest": {
       "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-02T01:37:05.000Z",
-      "id": "2127940082510541157",
-      "url": "https://x.com/ZeeContrarian1/status/2127940082510541157"
+      "created_at": "2026-12-02T21:19:05Z",
+      "id": "2128237540683764049",
+      "url": "https://x.com/ZeeContrarian1/status/2128237540683764049"
      },
      "reasons": [
       "talked about shorting",
@@ -777,7 +778,7 @@
    "usic": false,
    "why": "Speculator and investor since 2013; engineer and VC. Posts market-structure notes and leading-stock setups.",
    "url": "https://x.com/Speculator_io",
-   "posts": 4,
+   "posts": 3,
    "mentions": {
     "SPX": 1
    },
@@ -793,7 +794,7 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 67,
+   "posts": 68,
    "mentions": {
     "SPX": 36,
     "VIX": 9,
@@ -2202,9 +2203,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 61,
+   "posts": 60,
    "mentions": {
-    "BTC": 37,
+    "BTC": 36,
     "SPX": 3
    },
    "markets": [
@@ -2212,7 +2213,7 @@
      "key": "BTC",
      "label": "Bitcoin",
      "group": "crypto",
-     "bull": 4,
+     "bull": 3,
      "bear": 4,
      "neutral": 1,
      "latest": {
@@ -2227,10 +2228,9 @@
       "mentioned a plunge",
       "called a bear market",
       "said bought",
-      "described a bounce",
       "said bearish"
      ],
-     "lean": "neutral"
+     "lean": "bear"
     }
    ]
   }
@@ -3052,23 +3052,6 @@
    "cues": []
   },
   {
-   "id": "2125723134359982136",
-   "url": "https://x.com/PeterLBrandt/status/2125723134359982136",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-25T22:47:43Z",
-   "text": "95% of trading is removing our egos and pride from the equation",
-   "engagement": 1186,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2126064588798013494",
    "url": "https://x.com/KillaXBT/status/2126064588798013494",
    "author": "KillaXBT",
@@ -3705,54 +3688,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2125706218706522593",
-   "url": "https://x.com/KillaXBT/status/2125706218706522593",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T21:40:30Z",
-   "text": "$BTC \n\n2% bounce from zone. ✅💨 https://t.co/Ln8DII1mgi https://t.co/x5BedZXnjv",
-   "engagement": 811,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "described a bounce"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "bounce"
-    }
-   ]
   },
   {
    "id": "2127033098550362155",
@@ -4841,23 +4776,6 @@
    ]
   },
   {
-   "id": "2125724444140150924",
-   "url": "https://x.com/Speculator_io/status/2125724444140150924",
-   "author": "Speculator_io",
-   "name": "Lin",
-   "avatar": "https://pbs.twimg.com/profile_images/1743608926375968768/k9Rdt1Hj_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T22:52:56Z",
-   "text": "A rally into a decelerating 200-day moving average is a reason to sell, not to buy.",
-   "engagement": 474,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128118189402009829",
    "url": "https://x.com/KillaXBT/status/2128118189402009829",
    "author": "KillaXBT",
@@ -4904,48 +4822,6 @@
      "match": "bullish"
     }
    ]
-  },
-  {
-   "id": "2125702966229565925",
-   "url": "https://x.com/ZeeContrarian1/status/2125702966229565925",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T21:27:35Z",
-   "text": "I was very cautious coming into 2026, and my year-end 2025 market review and outlook for 2026 have proven quite accurate so far.\n\n2026 is the AI buildout phase. I continue to believe, as I did at the beginning of the year, that 2027 is when the big boys will start monetizing https://t.co/olJhHYZAio",
-   "engagement": 468,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2125700440494846324",
-   "url": "https://x.com/ZeeContrarian1/status/2125700440494846324",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T21:17:33Z",
-   "text": "@theallinpod @chamath Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on SPACs that Chamath sells…\nWith the Nasdaq down 20%, the statement “the market is uninvestable” clearly suggests we are at peak pessimism.",
-   "engagement": 467,
-   "mentions": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2121734358604075209",
@@ -5774,6 +5650,61 @@
      "dir": "bull",
      "reason": "mentioned a breakout",
      "match": "breakouts"
+    }
+   ]
+  },
+  {
+   "id": "2128237540683764049",
+   "url": "https://x.com/ZeeContrarian1/status/2128237540683764049",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T21:19:05Z",
+   "text": "I said a few days ago that if $UVXY wasn’t down 40% within two years, I would quit X. It took just 10 days to get there.\n\nThat level of confidence comes from 15 years of shorting these instruments, $UVXY and, before that, $VXX.\n\n$UVXY is down 42% as of today, and I closed my https://t.co/HXzZmSnsTF https://t.co/kJJfmFINVC",
+   "engagement": 318,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "$UVXY"
+    },
+    {
+     "key": "VXX",
+     "label": "VXX",
+     "group": "stock",
+     "yahoo": "VXX",
+     "how": "$VXX"
+    }
+   ],
+   "stances": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "talked about shorting"
+     ],
+     "how": [
+      "$UVXY"
+     ],
+     "bull_score": 0,
+     "bear_score": 3
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "talked about shorting",
+     "match": "shorting"
     }
    ]
   },
@@ -9057,6 +8988,23 @@
    ]
   },
   {
+   "id": "2128247511563567273",
+   "url": "https://x.com/VolSignals/status/2128247511563567273",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T21:58:42Z",
+   "text": "This is important to understand even as the index / vol reaction looks to be resetting at lower level targets \n\nI spent years ignoring this lagged knock-in at my own peril\n\nNow it’s always a consideration for my longer term swing trades https://t.co/bML1BCQuGC",
+   "engagement": 101,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127129330668961806",
    "url": "https://x.com/VolSignals/status/2127129330668961806",
    "author": "VolSignals",
@@ -9893,6 +9841,23 @@
      "how": "S&P"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128234270087155927",
+   "url": "https://x.com/Chartfest1/status/2128234270087155927",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T21:06:05Z",
+   "text": "8 straight green for RUT",
+   "engagement": 69,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -16604,23 +16569,6 @@
    "cues": []
   },
   {
-   "id": "2128234270087155927",
-   "url": "https://x.com/Chartfest1/status/2128234270087155927",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T21:06:05Z",
-   "text": "8 straight green for RUT",
-   "engagement": 13,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128096857025069538",
    "url": "https://x.com/trendforce/status/2128096857025069538",
    "author": "trendforce",
@@ -17239,31 +17187,6 @@
    "cues": []
   },
   {
-   "id": "2125707137867538799",
-   "url": "https://x.com/ZeeContrarian1/status/2125707137867538799",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T21:44:10Z",
-   "text": "@GodOfVega1 I don’t understand it, but I did forget to mention $NVDA",
-   "engagement": 12,
-   "mentions": [
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "$NVDA"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2123442491689156808",
    "url": "https://x.com/afzal_57/status/2123442491689156808",
    "author": "afzal_57",
@@ -17849,23 +17772,6 @@
      "how": "ETH"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2125704570823459138",
-   "url": "https://x.com/ZeeContrarian1/status/2125704570823459138",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T21:33:58Z",
-   "text": "@Georgehang5 Knowing about something and having the ability to do something about it are two very different things. We shall see.",
-   "engagement": 9,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -19752,7 +19658,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 13,
+    "posts": 12,
     "category": "media"
    },
    {
@@ -19763,11 +19669,91 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 208,
+    "posts": 213,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128265898658013620",
+    "url": "https://x.com/NikkeiAsia/status/2128265898658013620",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T23:11:46Z",
+    "text": "Japan's Yanmar buys Norwegian equipment maker in bid to grow fish farming https://t.co/n3nCpz5NIF",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128261343664824562",
+    "url": "https://x.com/NikkeiAsia/status/2128261343664824562",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T22:53:40Z",
+    "text": "Nissan Chemical to make materials in China for local chip production https://t.co/wvxF8HPH1g",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128260779438739468",
+    "url": "https://x.com/NikkeiAsia/status/2128260779438739468",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T22:51:25Z",
+    "text": "Japan's Rapidus to postpone mass production of high-end AI chips https://t.co/Sj9Rq0z08y",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128240402637488361",
+    "url": "https://x.com/NikkeiAsia/status/2128240402637488361",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T21:30:27Z",
+    "text": "Japan blue chips lost in translation as 10% make English reporting errors https://t.co/LCYSUeP8p2",
+    "engagement": 6,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128236998255050970",
+    "url": "https://x.com/NikkeiAsia/status/2128236998255050970",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T21:16:55Z",
+    "text": "Japan's retail government bond sales soar as market set to widen https://t.co/XTPHgZOhkd",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128226800350183583",
     "url": "https://x.com/NikkeiAsia/status/2128226800350183583",
@@ -25831,22 +25817,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2125720810895872112",
-    "url": "https://x.com/YonhapNews/status/2125720810895872112",
-    "author": "YonhapNews",
-    "name": "Yonhap News Agency",
-    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-25T22:38:29Z",
-    "text": "(LEAD) N.K. leader inspects nuclear material sites, calls for broader use of tactical nukes https://t.co/IrceHQXM4R",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -25955,7 +25925,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 40,
+   "mentions": 39,
    "traders_mentioning": 13,
    "bull": 3,
    "bear": 3,
@@ -26079,7 +26049,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 36,
+   "mentions": 37,
    "traders_mentioning": 11,
    "bull": 2,
    "bear": 1,
@@ -26233,7 +26203,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 21,
+   "mentions": 20,
    "traders_mentioning": 9,
    "bull": 0,
    "bear": 0,
@@ -26297,11 +26267,11 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 52,
+   "mentions": 51,
    "traders_mentioning": 6,
    "bull": 0,
-   "bear": 1,
-   "neutral": 1,
+   "bear": 2,
+   "neutral": 0,
    "bulls": [],
    "bears": [
     {
@@ -26309,17 +26279,16 @@
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bear"
-    }
-   ],
-   "neutrals": [
+    },
     {
      "handle": "KillaXBT",
      "name": "Killa",
      "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-     "lean": "neutral"
+     "lean": "bear"
     }
    ],
-   "score": -0.5,
+   "neutrals": [],
+   "score": -1.0,
    "flag": null,
    "price": {
     "date": "2026-12-02",
@@ -26937,6 +26906,28 @@
    "price": {
     "date": "2026-12-02",
     "close": 59.91
+   }
+  },
+  {
+   "key": "VXX",
+   "label": "VXX",
+   "group": "stock",
+   "always": false,
+   "yahoo": "VXX",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 19.08
    }
   },
   {
@@ -29584,15 +29575,8 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 52,
+   "n": 51,
    "traders": 6
-  },
-  {
-   "key": "NDX",
-   "label": "Nasdaq 100",
-   "group": "us_index",
-   "n": 40,
-   "traders": 13
   },
   {
    "key": "SEMIS",
@@ -29602,17 +29586,24 @@
    "traders": 14
   },
   {
+   "key": "NDX",
+   "label": "Nasdaq 100",
+   "group": "us_index",
+   "n": 39,
+   "traders": 13
+  },
+  {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 36,
+   "n": 37,
    "traders": 11
   },
   {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 21,
+   "n": 20,
    "traders": 9
   },
   {
@@ -30582,6 +30573,13 @@
    "traders": 1
   },
   {
+   "key": "VXX",
+   "label": "VXX",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "WCN",
    "label": "WCN",
    "group": "stock",
@@ -30669,14 +30667,14 @@
     "group": "crypto"
    },
    {
-    "key": "NDX",
-    "label": "Nasdaq 100",
-    "group": "us_index"
-   },
-   {
     "key": "SEMIS",
     "label": "Semiconductors",
     "group": "sector"
+   },
+   {
+    "key": "NDX",
+    "label": "Nasdaq 100",
+    "group": "us_index"
    },
    {
     "key": "VIX",
@@ -30770,13 +30768,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -30871,12 +30869,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -30972,13 +30970,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 4,
+      "key": "SEMIS",
+      "n": 3,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 3,
+      "key": "NDX",
+      "n": 4,
       "lean": null
      },
      {
@@ -31073,12 +31071,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31174,12 +31172,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31275,12 +31273,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31376,12 +31374,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31477,12 +31475,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31578,14 +31576,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 2,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 2,
+      "lean": "bear"
      },
      {
       "key": "VIX",
@@ -31679,12 +31677,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 1,
       "lean": null
      },
@@ -31780,12 +31778,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31881,12 +31879,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -31982,12 +31980,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32083,13 +32081,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -32184,23 +32182,23 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 13,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
+      "key": "NDX",
+      "n": 12,
+      "lean": "bear"
+     },
+     {
       "key": "VIX",
-      "n": 13,
+      "n": 14,
       "lean": "bear"
      },
      {
       "key": "NVDA",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -32285,12 +32283,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32386,14 +32384,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "SEMIS",
       "n": 2,
       "lean": "neutral"
+     },
+     {
+      "key": "NDX",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -32487,12 +32485,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32588,12 +32586,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32689,12 +32687,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32790,12 +32788,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32891,12 +32889,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -32992,12 +32990,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -33093,12 +33091,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -33194,14 +33192,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 4,
-      "lean": "bull"
-     },
-     {
       "key": "SEMIS",
       "n": 3,
       "lean": "neutral"
+     },
+     {
+      "key": "NDX",
+      "n": 4,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -33295,12 +33293,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -33396,12 +33394,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -33497,13 +33495,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -33598,12 +33596,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -33699,14 +33697,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": "neutral"
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "NDX",
+      "n": 1,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -33800,14 +33798,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 2,
-      "lean": "neutral"
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bear"
+     },
+     {
+      "key": "NDX",
+      "n": 2,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -33901,12 +33899,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -34002,12 +34000,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -34103,13 +34101,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -34204,14 +34202,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -34305,13 +34303,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -34406,12 +34404,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -34507,12 +34505,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -34608,12 +34606,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -34709,12 +34707,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -34810,13 +34808,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -34911,12 +34909,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35012,13 +35010,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -35113,14 +35111,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "NDX",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -35214,13 +35212,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 3,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 3,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -35315,12 +35313,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35416,13 +35414,13 @@
       "lean": "bear"
      },
      {
-      "key": "NDX",
-      "n": 8,
+      "key": "SEMIS",
+      "n": 20,
       "lean": "bear"
      },
      {
-      "key": "SEMIS",
-      "n": 20,
+      "key": "NDX",
+      "n": 8,
       "lean": "bear"
      },
      {
@@ -35517,12 +35515,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35618,12 +35616,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35719,12 +35717,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35816,16 +35814,16 @@
      },
      {
       "key": "BTC",
-      "n": 37,
-      "lean": "neutral"
+      "n": 36,
+      "lean": "bear"
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -36050,35 +36048,6 @@
    "pct": null,
    "aligned": null,
    "excerpt": "On bounce days after a distribution day, I was often tempted to go long and found myself mostly on the wrong side of the trade and getting stopped out. Those losing trades guided me to learn and develop the pullback short setup.\n\nThose days"
-  },
-  {
-   "post_id": "2125706218706522593",
-   "url": "https://x.com/KillaXBT/status/2125706218706522593",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-11-25T21:40:30Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "described a bounce"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-11-25",
-    "close": 60378.1992
-   },
-   "price_now": {
-    "date": "2026-12-02",
-    "close": 59633.0312
-   },
-   "pct": -1.23,
-   "aligned": false,
-   "excerpt": "$BTC \n\n2% bounce from zone. ✅💨 https://t.co/Ln8DII1mgi https://t.co/x5BedZXnjv"
   },
   {
    "post_id": "2127077117691077110",
@@ -36492,6 +36461,35 @@
    "pct": 0.4,
    "aligned": false,
    "excerpt": "First sign of fear after yesterday's sell off. Usually it takes weeks of worsening readings before a bottom...if its even a bottom. The bear market in 2022 started with extreme readings and the market just kept selling off anyways. Let's se"
+  },
+  {
+   "post_id": "2128237540683764049",
+   "url": "https://x.com/ZeeContrarian1/status/2128237540683764049",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "created_at": "2026-12-02T21:19:05Z",
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "talked about shorting"
+   ],
+   "yahoo": "^VIX",
+   "proxy_note": "priced via ^VIX",
+   "price_then": {
+    "date": "2026-12-02",
+    "close": 18.73
+   },
+   "price_now": {
+    "date": "2026-12-02",
+    "close": 18.73
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "I said a few days ago that if $UVXY wasn’t down 40% within two years, I would quit X. It took just 10 days to get there.\n\nThat level of confidence comes from 15 years of shorting these instruments, $UVXY and, before that, $VXX.\n\n$UVXY is do"
   },
   {
    "post_id": "2119854467692855660",
@@ -43211,7 +43209,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 40,
+     "mentions": 39,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -43246,7 +43244,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.25,
-     "mentions": 36,
+     "mentions": 37,
      "traders": {
       "sentimentrader": "bull",
       "dubidubabap": "bull",
@@ -43290,7 +43288,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 21,
+     "mentions": 20,
      "traders": {}
     },
     "PANW": {
@@ -43307,13 +43305,13 @@
     },
     "BTC": {
      "bull": 0,
-     "bear": 1,
-     "neutral": 1,
-     "score": -0.5,
-     "mentions": 52,
+     "bear": 2,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 51,
      "traders": {
       "dubidubabap": "bear",
-      "KillaXBT": "neutral"
+      "KillaXBT": "bear"
      }
     },
     "ETH": {
@@ -43531,6 +43529,14 @@
      "traders": {
       "ZeeContrarian1": "bull"
      }
+    },
+    "VXX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     },
     "SNDK": {
      "bull": 0,
@@ -44639,6 +44645,10 @@
     "date": "2026-12-02",
     "close": 59.91
    },
+   "VXX": {
+    "date": "2026-12-02",
+    "close": 19.08
+   },
    "SNDK": {
     "date": "2026-12-02",
     "close": 88.09
@@ -44791,6 +44801,10 @@
     "date": "2026-12-02",
     "close": 1414.98
    },
+   "IBIT": {
+    "date": "2026-12-02",
+    "close": 33.72
+   },
    "GLW": {
     "date": "2026-12-02",
     "close": 116.45
@@ -44806,6 +44820,10 @@
    "LMND": {
     "date": "2026-12-02",
     "close": 41.63
+   },
+   "GDDY": {
+    "date": "2026-12-02",
+    "close": 103.26
    },
    "WMT": {
     "date": "2026-12-02",
@@ -44894,6 +44912,10 @@
    "WDAY": {
     "date": "2026-12-02",
     "close": 175.81
+   },
+   "EBAY": {
+    "date": "2026-12-02",
+    "close": 109.05
    },
    "MRVL": {
     "date": "2026-12-02",
@@ -45070,18 +45092,6 @@
    "2330.TW": {
     "date": "2026-12-01",
     "close": 2280.0
-   },
-   "IBIT": {
-    "date": "2026-12-02",
-    "close": 33.72
-   },
-   "GDDY": {
-    "date": "2026-12-02",
-    "close": 103.26
-   },
-   "EBAY": {
-    "date": "2026-12-02",
-    "close": 109.05
    }
   },
   "failures": [
@@ -45129,6 +45139,7 @@
    "GOOGL",
    "ANT",
    "WGS",
+   "VXX",
    "SNDK",
    "SOFI",
    "CELH",
@@ -45280,5 +45291,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-02T21:13:02Z"
+ "desk_updated": "2026-12-02T23:16:23Z"
 }

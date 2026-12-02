@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:12:41Z",
+ "generated_at": "2026-12-02T03:17:10Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 5,
  "history_start": "2026-11-28",
@@ -417,11 +417,11 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 81,
+   "posts": 84,
    "mentions": {
-    "VIX": 11,
+    "VIX": 13,
     "SPX": 15,
-    "NDX": 12,
+    "NDX": 13,
     "BTC": 2,
     "ANT": 1,
     "WGS": 5,
@@ -444,19 +444,21 @@
      "label": "VIX / vol",
      "group": "us_index",
      "bull": 0,
-     "bear": 4,
+     "bear": 6,
      "neutral": 0,
      "latest": {
       "stance": "bear",
-      "confidence": "low",
-      "created_at": "2026-11-30T00:19:34Z",
-      "id": "2127195800468164929",
-      "url": "https://x.com/ZeeContrarian1/status/2127195800468164929"
+      "confidence": "high",
+      "created_at": "2026-12-02T01:37:05.000Z",
+      "id": "2127940082510541157",
+      "url": "https://x.com/ZeeContrarian1/status/2127940082510541157"
      },
      "reasons": [
       "talked about shorting",
       "said crashing",
-      "mentioned a drawdown"
+      "mentioned a drawdown",
+      "called a bear market",
+      "said bearish"
      ],
      "lean": "bear"
     },
@@ -466,18 +468,20 @@
      "group": "us_index",
      "bull": 0,
      "bear": 3,
-     "neutral": 0,
+     "neutral": 1,
      "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-01T21:11:09Z",
-      "id": "2127873156530782685",
-      "url": "https://x.com/ZeeContrarian1/status/2127873156530782685"
+      "stance": "neutral",
+      "confidence": "low",
+      "created_at": "2026-12-02T01:32:17.000Z",
+      "id": "2127938874177663407",
+      "url": "https://x.com/ZeeContrarian1/status/2127938874177663407"
      },
      "reasons": [
       "said bought",
       "called a bear market",
       "called a bear market (applied to the broader market in this post)",
+      "said bearish",
+      "said bullish (applied to the broader market in this post)",
       "said crashing"
      ],
      "lean": "bear"
@@ -1367,9 +1371,10 @@
    "usic": false,
    "why": "Veteran options/vol PM and former SPX market maker; founder of Kai Wealth / Kai Volatility (formerly Aegea). Dealer-flow, vanna/charm, and market-structure commentary.",
    "url": "https://x.com/jam_croissant",
-   "posts": 7,
+   "posts": 8,
    "mentions": {
     "SPX": 1,
+    "BONDS": 1,
     "OIL": 1
    },
    "markets": []
@@ -1402,7 +1407,7 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 9,
+   "posts": 10,
    "mentions": {
     "CELH": 1,
     "ASTS": 1,
@@ -1541,52 +1546,11 @@
    "usic": true,
    "why": "Hong Kong-based portfolio manager at SilverCape; 3rd in the 2025 USIC $1M+ stock division at +140.4%.",
    "url": "https://x.com/Clement_Ang17",
-   "posts": 8,
+   "posts": 6,
    "mentions": {
-    "SPX": 1,
-    "SEMIS": 1,
-    "NQ": 1
+    "SPX": 1
    },
-   "markets": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-11-25T02:45:17Z",
-      "id": "2125420528622342549",
-      "url": "https://x.com/Clement_Ang17/status/2125420528622342549"
-     },
-     "reasons": [
-      "mentioned new lows"
-     ],
-     "lean": "bear"
-    },
-    {
-     "key": "NQ",
-     "label": "NQ",
-     "group": "stock",
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-11-25T02:52:50Z",
-      "id": "2125422428486873210",
-      "url": "https://x.com/Clement_Ang17/status/2125422428486873210"
-     },
-     "reasons": [
-      "mentioned a breakdown"
-     ],
-     "lean": "bear"
-    }
-   ]
+   "markets": []
   },
   {
    "handle": "SqueezeMetrics",
@@ -1838,7 +1802,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 45,
+   "posts": 46,
    "mentions": {
     "SPX": 11,
     "NDX": 8,
@@ -6255,102 +6219,6 @@
    "cues": []
   },
   {
-   "id": "2125420528622342549",
-   "url": "https://x.com/Clement_Ang17/status/2125420528622342549",
-   "author": "Clement_Ang17",
-   "name": "Clement Ang",
-   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
-   "style": "momentum",
-   "region": "ASIA",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-11-25T02:45:17Z",
-   "text": "Update:\n\nThe $SOXX is now living below the 200-day SMA as that MA is beginning to flatten out. Peek the persistent RS new lows (red dots below the RS line) and distribution (selling volume) picking up on the down days.\n\nStage 4 downtrend! 📉 https://t.co/Gmbvoohhut https://t.co/7mw3xSmogR",
-   "engagement": 181,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "$SOXX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "mentioned new lows"
-     ],
-     "how": [
-      "$SOXX"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned new lows",
-     "match": "new lows"
-    }
-   ]
-  },
-  {
-   "id": "2125422428486873210",
-   "url": "https://x.com/Clement_Ang17/status/2125422428486873210",
-   "author": "Clement_Ang17",
-   "name": "Clement Ang",
-   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
-   "style": "momentum",
-   "region": "ASIA",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-11-25T02:52:50Z",
-   "text": "Update 2:\n\nSince staged a 'Late Stage Failed Base' breakdown in early October. The $NQ steadily found sellers step in on rejections of the declining 20-EMA. \n\nLately, the rejections have been found at the declining 10-EMA = Sellers are getting increasingly aggressive, and if https://t.co/ZqFDW0YlSt https://t.co/nZPjALB0MR",
-   "engagement": 178,
-   "mentions": [
-    {
-     "key": "NQ",
-     "label": "NQ",
-     "group": "stock",
-     "yahoo": "NQ",
-     "how": "$NQ"
-    }
-   ],
-   "stances": [
-    {
-     "key": "NQ",
-     "label": "NQ",
-     "group": "stock",
-     "yahoo": "NQ",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "mentioned a breakdown"
-     ],
-     "how": [
-      "$NQ"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned a breakdown",
-     "match": "breakdown"
-    }
-   ]
-  },
-  {
    "id": "2127391591820300511",
    "url": "https://x.com/VolSignals/status/2127391591820300511",
    "author": "VolSignals",
@@ -6922,6 +6790,23 @@
    "cues": []
   },
   {
+   "id": "2127952987452772458",
+   "url": "https://x.com/ZeeContrarian1/status/2127952987452772458",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T02:28:22.000Z",
+   "text": "Just as with the passing of the Buddha, the loss of a great teacher is in some sense symbolic. The wisdom Warren Buffett bestowed upon us throughout his lifetime will remain with us and will continue to be studied by generations yet unborn.\n\nHe was no less coherent in his nineties than he was in his twenties. If anything, his understanding only deepened with age. That is the hallmark of true wisdom.\n\nA man’s life is finite, but the wisdom he leaves behind need not be. Few people in the history of investing have given humanity as much as Warren Buffett.\n\nRest in peace, Warren. Thank you for a lifetime of teaching.",
+   "engagement": 139,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127053829896364500",
    "url": "https://x.com/alphatrends/status/2127053829896364500",
    "author": "alphatrends",
@@ -7368,6 +7253,59 @@
    "cues": []
   },
   {
+   "id": "2127940082510541157",
+   "url": "https://x.com/ZeeContrarian1/status/2127940082510541157",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T01:37:05.000Z",
+   "text": "If you believe this is just a bear market rally, I would absolutely look at the $VIX. I usually don’t recommend using the VIX for hedging, but you can buy a $20 strike call expiring in 13 days for $1.40, with spot $VIX at 19.26. I don’t subscribe to the bear market camp, but I’m also aware that I don’t know the future. If you do subscribe to that camp, this hedge seems like good value to me.",
+   "engagement": 125,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "$VIX"
+    }
+   ],
+   "stances": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "called a bear market"
+     ],
+     "how": [
+      "$VIX"
+     ],
+     "bull_score": 0,
+     "bear_score": 4
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    },
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
+  },
+  {
    "id": "2127777470929588431",
    "url": "https://x.com/pdicarlotrader/status/2127777470929588431",
    "author": "pdicarlotrader",
@@ -7525,6 +7463,88 @@
      "dir": "bull",
      "reason": "mentioned a breakout",
      "match": "breakouts"
+    }
+   ]
+  },
+  {
+   "id": "2127938874177663407",
+   "url": "https://x.com/ZeeContrarian1/status/2127938874177663407",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T01:32:17.000Z",
+   "text": "I don’t look at the macro picture. That’s noise. I look at market positioning. We went from extremely bearish positioning ($VIX at 40, Nasdaq down 20%) to fairly neutral positioning ($VIX below 20, Nasdaq down 8%). I like to trade the extremes. Right now, positioning is neither overly bearish nor overly bullish, so there’s no need to take an aggressive stance in either direction. It’s all about positioning.",
+   "engagement": 120,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "$VIX"
+    }
+   ],
+   "stances": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "said bearish"
+     ],
+     "how": [
+      "$VIX"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "neutral",
+     "confidence": "low",
+     "reasons": [
+      "said bearish",
+      "said bullish (applied to the broader market in this post)"
+     ],
+     "how": [
+      "Nasdaq"
+     ],
+     "bull_score": 2,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bear",
+     "reason": "said bearish",
+     "match": "bearish"
+    },
+    {
+     "dir": "bear",
+     "reason": "said bearish",
+     "match": "bearish"
     }
    ]
   },
@@ -8670,6 +8690,29 @@
    "cues": []
   },
   {
+   "id": "2127936838560264556",
+   "url": "https://x.com/LeifSoreide/status/2127936838560264556",
+   "author": "LeifSoreide",
+   "name": "Leif Soreide",
+   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-02T01:24:12.000Z",
+   "text": "Before he was the Oracle of Omaha, Warren Buffett was a kid buying his first stock at 11, hustling Coke door to door and slotting pinball machines in barbershops. He was an owner first, and he thought like one his whole life.\n\nHe bought a dying textile maker called Berkshire Hathaway, then spent sixty years redeploying its capital into one great company after another. Insurance, See's, Coca-Cola, Apple. That is what thinking like an owner looks like.\n\n\"Father Time always wins,\" he wrote in his final letter. \"He has, however, been generous with me.\"\n\nGreat things come from people who take ownership and build patiently.",
+   "engagement": 79,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
+  },
+  {
    "id": "2127732781413208463",
    "url": "https://x.com/ZeeContrarian1/status/2127732781413208463",
    "author": "ZeeContrarian1",
@@ -8897,6 +8940,31 @@
    "text": "Scene in Taipei:\nThe crowd at Da-an Park trebled within about 30min as people rushed to see @pumashen speak on the eve of Taipei Mayoral election. https://t.co/4Bx7lhVuXJ",
    "engagement": 67,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2127937795368902872",
+   "url": "https://x.com/jam_croissant/status/2127937795368902872",
+   "author": "jam_croissant",
+   "name": "Cem Karsan",
+   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T01:28:00.000Z",
+   "text": "Why are bond yields rising? Inflation, debt, or the Fed?\n@Nouriel Roubini walks through all three and says it's not a Fed story, and in the US it's less about fiscal than in France.\n\nWatch the full U Got Options episode with Nouriel and David Brown here  👇\nhttps://t.co/iEUlmCnmBh",
+   "engagement": 65,
+   "mentions": [
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "bond"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -15433,6 +15501,23 @@
    "cues": []
   },
   {
+   "id": "2127952549433278822",
+   "url": "https://x.com/dubidubabap/status/2127952549433278822",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T02:26:37.000Z",
+   "text": "Generative AI's biggest weakness is that the output can differ even when the input stays the same.\n\nAI agents in particular use the result of one step as the input to the next.\n\nTiny differences early on can get amplified over dozens or hundreds of steps and produce a completely different result. It's a kind of butterfly effect.\n\nEven assuming a 99% success rate per step, the odds of getting all 100 independent steps right are just 36.6%, and for 300 steps only 4.9%.\n\nIn practice, when you use AI on large projects like software development or writing a full-length novel, initial production is very fast, but as the workload grows you spend a lot of time fixing errors and checking consistency.\n\nAI developers already recognize this and are developing several techniques:\n\n1. Deterministic inference: minimizing output variance for the same input\n2. Context engineering: managing the information and task context the AI references\n3. Harness engineering: splitting tasks, controlling execution order, automated verification and error recovery\n4. Multi-agent: dividing generation and verification between different agents\n5. External databases: keeping confirmed facts and project state consistent\n\nBut since errors can also occur when AI verifies AI, conventional software with clear rules and automated tests remains important.\n\nGoing forward, the key metric for corporate AI productivity will be the total cost per successfully completed task.\n\nNo matter how fast generation is, if lots of resources go into verification and rework, the economics suffer.\n\nFrom an investment angle, it's worth watching databases, agent orchestration, automated verification and monitoring technologies.\n\nThe extra compute needed for verification and repeated inference is also a factor expanding demand for AI infrastructure.\n\nAs the performance gap between AI models narrows, how reliably and efficiently a company runs the same model will determine its competitive edge.",
+   "engagement": 7,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127830458616709528",
    "url": "https://x.com/dubidubabap/status/2127830458616709528",
    "author": "dubidubabap",
@@ -17064,7 +17149,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 35,
+    "posts": 38,
     "category": "media"
    },
    {
@@ -17075,7 +17160,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 12,
+    "posts": 13,
     "category": "media"
    },
    {
@@ -17086,11 +17171,171 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 163,
+    "posts": 169,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2127964588733837746",
+    "url": "https://x.com/NikkeiAsia/status/2127964588733837746",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T03:14:28.000Z",
+    "text": "AI is sending the global chip market into overdrive.\nhttps://t.co/iQap0ZrtRd https://t.co/vyoQOvpv65",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127956914336092231",
+    "url": "https://x.com/NikkeiAsia/status/2127956914336092231",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T02:43:58.000Z",
+    "text": "Fuel prices are fueling protests across Indonesia, as the government spends billions to keep gasoline cheap.\nhttps://t.co/1CSZOGUwbx https://t.co/qfEzeCUDlE",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127955877131100205",
+    "url": "https://x.com/YonhapNews/status/2127955877131100205",
+    "author": "YonhapNews",
+    "name": "Yonhap News Agency",
+    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-02T02:39:51.000Z",
+    "text": "(4th LD) N. Korea's Kim, Xi agree on jointly defending sovereignty, security in Beijing talks: KCNA https://t.co/0uYp6ITd5M",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127950642987549017",
+    "url": "https://x.com/JoongAngDaily/status/2127950642987549017",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-02T02:19:03.000Z",
+    "text": "North Korean leader Kim Jong-un and Chinese President Xi Jinping reaffirmed the two countries' favorable strategic ties, with the term \"denuclearization\" again absent from the summit as it was in September last year and June this year.\n\nhttps://t.co/LJFpplFjLw",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127948876967547080",
+    "url": "https://x.com/NikkeiAsia/status/2127948876967547080",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T02:12:02.000Z",
+    "text": "Warren Buffett, investing legend, dies at 96 https://t.co/u4IobP3SQf",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127948228389679476",
+    "url": "https://x.com/NikkeiAsia/status/2127948228389679476",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T02:09:27.000Z",
+    "text": "Artificial intelligence is booming. Cash flow in the AI supply chain isn’t. Why?\nhttps://t.co/I2MGl5Mv2i https://t.co/qmdOijMycV",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127947148553605239",
+    "url": "https://x.com/NikkeiAsia/status/2127947148553605239",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T02:05:10.000Z",
+    "text": "Vietnam asserts greater role in internet cables with new projects https://t.co/itlhvsqONj",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127944196229091647",
+    "url": "https://x.com/NikkeiAsia/status/2127944196229091647",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T01:53:26.000Z",
+    "text": "Nvidia's Jensen Huang denies knowing of Alice Huang's alleged China links\n\nCEO defends US AI chipmaker's export-control compliance ahead of House questioning\nhttps://t.co/kDhkZM43JX",
+    "engagement": 11,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127937128269054375",
+    "url": "https://x.com/JoongAngDaily/status/2127937128269054375",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-02T01:25:21.000Z",
+    "text": "Last year, the number of Koreans under 30 who own a home fell by more than 7 percent. Over the same period, the number owning top-priced homes rose nearly 40 percent, showing a growing housing wealth gap within the generation.\n\nhttps://t.co/MN7tokjLBg",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2127935340648300911",
+    "url": "https://x.com/JoongAngDaily/status/2127935340648300911",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-02T01:18:14.000Z",
+    "text": "North Korean leader Kim Jong-un told Chinese President Xi Jinping at a summit in Beijing on Tuesday that he would develop ties with China into the “most special, sincere and durable strategic” relationship.\n\nhttps://t.co/gcIbJK5vmn",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2127932434738008475",
     "url": "https://x.com/NikkeiAsia/status/2127932434738008475",
@@ -22222,7 +22467,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 41,
+   "mentions": 42,
    "traders_mentioning": 13,
    "bull": 3,
    "bear": 3,
@@ -22339,7 +22584,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 33,
+   "mentions": 35,
    "traders_mentioning": 11,
    "bull": 2,
    "bear": 1,
@@ -22388,10 +22633,10 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 37,
-   "traders_mentioning": 15,
+   "mentions": 36,
+   "traders_mentioning": 14,
    "bull": 2,
-   "bear": 3,
+   "bear": 2,
    "neutral": 3,
    "bulls": [
     {
@@ -22412,12 +22657,6 @@
      "handle": "JLawStock",
      "name": "J Law",
      "avatar": "https://pbs.twimg.com/profile_images/1236571065670750209/4LMUBOW9_bigger.jpg",
-     "lean": "bear"
-    },
-    {
-     "handle": "Clement_Ang17",
-     "name": "Clement Ang",
-     "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
      "lean": "bear"
     },
     {
@@ -22447,7 +22686,7 @@
      "lean": "neutral"
     }
    ],
-   "score": -0.125,
+   "score": 0.0,
    "flag": "split",
    "price": {
     "date": "2026-12-01",
@@ -22720,8 +22959,8 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 12,
-   "traders_mentioning": 7,
+   "mentions": 13,
+   "traders_mentioning": 8,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -23370,32 +23609,6 @@
     "date": "2026-12-01",
     "close": 117.02
    }
-  },
-  {
-   "key": "NQ",
-   "label": "NQ",
-   "group": "stock",
-   "always": false,
-   "yahoo": "NQ",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 1,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [
-    {
-     "handle": "Clement_Ang17",
-     "name": "Clement Ang",
-     "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
-     "lean": "bear"
-    }
-   ],
-   "neutrals": [],
-   "score": -1.0,
-   "flag": null,
-   "price": null
   },
   {
    "key": "ONDS",
@@ -25501,21 +25714,21 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 41,
+   "n": 42,
    "traders": 13
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 37,
-   "traders": 15
+   "n": 36,
+   "traders": 14
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 33,
+   "n": 35,
    "traders": 11
   },
   {
@@ -25526,18 +25739,18 @@
    "traders": 9
   },
   {
+   "key": "BONDS",
+   "label": "US bonds (TLT)",
+   "group": "bonds",
+   "n": 13,
+   "traders": 8
+  },
+  {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
    "n": 13,
    "traders": 4
-  },
-  {
-   "key": "BONDS",
-   "label": "US bonds (TLT)",
-   "group": "bonds",
-   "n": 12,
-   "traders": 7
   },
   {
    "key": "GOLD",
@@ -26261,13 +26474,6 @@
    "traders": 1
   },
   {
-   "key": "NQ",
-   "label": "NQ",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "OKTA",
    "label": "OKTA",
    "group": "stock",
@@ -26489,14 +26695,14 @@
     "group": "stock"
    },
    {
-    "key": "BTC",
-    "label": "Bitcoin",
-    "group": "crypto"
-   },
-   {
     "key": "BONDS",
     "label": "US bonds (TLT)",
     "group": "bonds"
+   },
+   {
+    "key": "BTC",
+    "label": "Bitcoin",
+    "group": "crypto"
    },
    {
     "key": "GOLD",
@@ -26590,12 +26796,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26691,12 +26897,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26792,13 +26998,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 3,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "BTC",
+      "n": 3,
       "lean": null
      },
      {
@@ -26893,12 +27099,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26994,12 +27200,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27095,12 +27301,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27196,12 +27402,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27297,12 +27503,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27398,12 +27604,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27499,12 +27705,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27600,12 +27806,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27701,12 +27907,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27802,12 +28008,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27903,12 +28109,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27985,7 +28191,7 @@
      },
      {
       "key": "NDX",
-      "n": 12,
+      "n": 13,
       "lean": "bear"
      },
      {
@@ -27995,7 +28201,7 @@
      },
      {
       "key": "VIX",
-      "n": 11,
+      "n": 13,
       "lean": "bear"
      },
      {
@@ -28004,13 +28210,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "BTC",
+      "n": 2,
       "lean": null
      },
      {
@@ -28105,12 +28311,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28206,12 +28412,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28307,13 +28513,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -28408,12 +28614,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28509,13 +28715,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 2,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -28610,12 +28816,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28711,12 +28917,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28812,12 +29018,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28913,12 +29119,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29014,12 +29220,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29115,12 +29321,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29216,12 +29422,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29317,12 +29523,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29418,12 +29624,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29519,12 +29725,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29620,12 +29826,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29721,12 +29927,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29822,12 +30028,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29923,13 +30129,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -30024,12 +30230,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30125,13 +30331,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "BTC",
+      "n": 1,
       "lean": null
      },
      {
@@ -30226,12 +30432,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30313,8 +30519,8 @@
      },
      {
       "key": "SEMIS",
-      "n": 1,
-      "lean": "bear"
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -30327,12 +30533,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30428,12 +30634,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30529,13 +30735,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -30630,12 +30836,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30731,12 +30937,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30832,13 +31038,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -30933,12 +31139,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -31034,12 +31240,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -31135,13 +31341,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -31236,14 +31442,14 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 7,
-      "lean": "bear"
-     },
-     {
       "key": "BONDS",
       "n": 5,
       "lean": null
+     },
+     {
+      "key": "BTC",
+      "n": 7,
+      "lean": "bear"
      },
      {
       "key": "GOLD",
@@ -31337,12 +31543,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -31438,12 +31644,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -31539,12 +31745,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -32316,58 +32522,6 @@
    "excerpt": "Cathie Wood’s ARK, a longtime holder of $WGS, knows the company very well. The last time ARKK bought the dip, the stock went on a 120% run.\n\nARKK resumed buying for the first time since August 6, buying shares every day  following the Novem"
   },
   {
-   "post_id": "2125420528622342549",
-   "url": "https://x.com/Clement_Ang17/status/2125420528622342549",
-   "author": "Clement_Ang17",
-   "name": "Clement Ang",
-   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
-   "created_at": "2026-11-25T02:45:17Z",
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "mentioned new lows"
-   ],
-   "yahoo": "SMH",
-   "proxy_note": "priced via SMH",
-   "price_then": {
-    "date": "2026-11-25",
-    "close": 422.46
-   },
-   "price_now": {
-    "date": "2026-12-01",
-    "close": 467.13
-   },
-   "pct": 10.57,
-   "aligned": false,
-   "excerpt": "Update:\n\nThe $SOXX is now living below the 200-day SMA as that MA is beginning to flatten out. Peek the persistent RS new lows (red dots below the RS line) and distribution (selling volume) picking up on the down days.\n\nStage 4 downtrend! 📉"
-  },
-  {
-   "post_id": "2125422428486873210",
-   "url": "https://x.com/Clement_Ang17/status/2125422428486873210",
-   "author": "Clement_Ang17",
-   "name": "Clement Ang",
-   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
-   "created_at": "2026-11-25T02:52:50Z",
-   "key": "NQ",
-   "label": "NQ",
-   "group": "stock",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "mentioned a breakdown"
-   ],
-   "yahoo": "NQ",
-   "proxy_note": "priced via NQ",
-   "price_then": null,
-   "price_now": null,
-   "pct": null,
-   "aligned": null,
-   "excerpt": "Update 2:\n\nSince staged a 'Late Stage Failed Base' breakdown in early October. The $NQ steadily found sellers step in on rejections of the declining 20-EMA. \n\nLately, the rejections have been found at the declining 10-EMA = Sellers are gett"
-  },
-  {
    "post_id": "2127211912819802576",
    "url": "https://x.com/sssjeffpu/status/2127211912819802576",
    "author": "sssjeffpu",
@@ -32592,6 +32746,64 @@
    "pct": null,
    "aligned": null,
    "excerpt": "$VIX back below 20, $VXN at 28 and $VVIX at 90. Not exactly supportive of the bear market narrative. https://t.co/EtAt11Ke38"
+  },
+  {
+   "post_id": "2127940082510541157",
+   "url": "https://x.com/ZeeContrarian1/status/2127940082510541157",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "created_at": "2026-12-02T01:37:05.000Z",
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "called a bear market"
+   ],
+   "yahoo": "^VIX",
+   "proxy_note": "priced via ^VIX",
+   "price_then": {
+    "date": "2026-12-01",
+    "close": 19.26
+   },
+   "price_now": {
+    "date": "2026-12-01",
+    "close": 19.26
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "If you believe this is just a bear market rally, I would absolutely look at the $VIX. I usually don’t recommend using the VIX for hedging, but you can buy a $20 strike call expiring in 13 days for $1.40, with spot $VIX at 19.26. I don’t sub"
+  },
+  {
+   "post_id": "2127938874177663407",
+   "url": "https://x.com/ZeeContrarian1/status/2127938874177663407",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "created_at": "2026-12-02T01:32:17.000Z",
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "said bearish"
+   ],
+   "yahoo": "^VIX",
+   "proxy_note": "priced via ^VIX",
+   "price_then": {
+    "date": "2026-12-01",
+    "close": 19.26
+   },
+   "price_now": {
+    "date": "2026-12-01",
+    "close": 19.26
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "I don’t look at the macro picture. That’s noise. I look at market positioning. We went from extremely bearish positioning ($VIX at 40, Nasdaq down 20%) to fairly neutral positioning ($VIX below 20, Nasdaq down 8%). I like to trade the extre"
   },
   {
    "post_id": "2127854044505133093",
@@ -37288,7 +37500,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 41,
+     "mentions": 42,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -37321,7 +37533,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.25,
-     "mentions": 33,
+     "mentions": 35,
      "traders": {
       "sentimentrader": "bull",
       "dubidubabap": "bull",
@@ -37331,15 +37543,14 @@
     },
     "SEMIS": {
      "bull": 2,
-     "bear": 3,
+     "bear": 2,
      "neutral": 3,
-     "score": -0.125,
-     "mentions": 37,
+     "score": 0.0,
+     "mentions": 36,
      "traders": {
       "MarkRitchie_II": "bull",
       "sssjeffpu": "bull",
       "JLawStock": "bear",
-      "Clement_Ang17": "bear",
       "dubidubabap": "bear",
       "markminervini": "neutral",
       "sentimentrader": "neutral",
@@ -37437,7 +37648,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 12,
+     "mentions": 13,
      "traders": {}
     },
     "USD": {
@@ -37666,16 +37877,6 @@
      "mentions": 2,
      "traders": {
       "pdicarlotrader": "bull"
-     }
-    },
-    "NQ": {
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "score": -1.0,
-     "mentions": 1,
-     "traders": {
-      "Clement_Ang17": "bear"
      }
     },
     "ONDS": {
@@ -38973,7 +39174,6 @@
    }
   },
   "failures": [
-   "NQ",
    "VXN",
    "VVIX",
    "HO",
@@ -39153,5 +39353,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-02T01:12:21Z"
+ "desk_updated": "2026-12-02T03:16:00Z"
 }

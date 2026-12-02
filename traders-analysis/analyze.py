@@ -96,7 +96,7 @@ CASTAG_CANON = {
     "SPX":"SPX","SPY":"SPX","QQQ":"NDX","QQQQ":"NDX","NDX":"NDX","DIA":"DJI","DJI":"DJI",
     "IWM":"RUT","RUT":"RUT","VIX":"VIX","UVXY":"VIX","SMH":"SEMIS","SOXX":"SEMIS","SOX":"SEMIS",
     "XBI":"BIOTECH","XHB":"HOUSING","ITB":"HOUSING","NVDA":"NVDA","PANW":"PANW",
-    "BTC":"BTC","XBT":"BTC","ETH":"ETH","GLD":"GOLD","SLV":"SILVER","TLT":"BONDS","DXY":"USD","UUP":"USD",
+    "BTC":"BTC","XBT":"BTC","BTCC":"BTC","ETH":"ETH","GLD":"GOLD","SLV":"SILVER","TLT":"BONDS","DXY":"USD","UUP":"USD",
     "TSM":"TSMC","TWD":"TWD","KRW":"KRW",
 }
 

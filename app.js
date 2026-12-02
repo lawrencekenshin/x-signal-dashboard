@@ -3,7 +3,7 @@ const COLORS={macro:'var(--macro)',geopolitics:'var(--geo)',crypto:'var(--crypto
 const SHORT={macro:'MACRO',geopolitics:'GEO',crypto:'CRYPTO',aitech:'AI',elon:'ELON',traders:'TRADERS'};
 const TABN={macro:'Macro',geopolitics:'Geopolitics',crypto:'Crypto',aitech:'AI & Tech',elon:'Elon',traders:'Traders'};
 const TOPIC_LABELS=[['all','ALL'],['ai','AI'],['markets','MARKETS'],['geopolitics','GEO']];
-const STYLE_LABELS=[['all','ALL'],['momentum','MOMENTUM'],['technical','TECHNICAL'],['macro','MACRO'],['breadth','BREADTH'],['sentiment','SENTIMENT'],['fx','FX'],['vol','VOL'],['news','NEWS'],['wizards','MARKET WIZARDS'],['usic','USIC'],['twkr','TW/KR']];
+const STYLE_LABELS=[['all','ALL'],['momentum','MOMENTUM'],['technical','TECHNICAL'],['macro','MACRO'],['breadth','BREADTH'],['sentiment','SENTIMENT'],['fx','FX'],['vol','VOL'],['crypto','CRYPTO'],['news','NEWS'],['wizards','MARKET WIZARDS'],['usic','USIC'],['twkr','TW/KR']];
 const sv=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${p}</svg>`;
 const I={
  like:sv('<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>'),

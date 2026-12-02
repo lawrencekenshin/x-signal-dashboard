@@ -1,5 +1,5 @@
 {
-  "_note": "Curated source list. Edit freely: add/remove handles per section. 'id' is the numeric X user id (needed by fetch_live.py; it will look it up if missing). Reasons are based on each account's public bio/role as read from X on 2026-11-28. @elonmusk is in his own 'elon' section with a topic_filter (AI/tech, markets/economy, geopolitics) applied on every build and live refresh. The traders section lists 55 accounts tagged with a style (momentum, technical, macro, breadth, sentiment, fx, vol, news) and a region (TW/KR/ASIA) used by the in-page filter. Non-English posts are translated to English; the original is kept as a tooltip and the card still links to the X post. News and media outlets in the traders list are tagged category=media (and style=news). They still get pulled with the Traders desk, but Trader Lens and the Traders tab keep them in a News & Media section below the traders and exclude them from trader call scoring, stance, consensus, and mention tallies. High-signal accounts may set priority=true, include_replies=true, and a higher max_posts so fetch_live.py keeps their substantive posts (including replies) across the 7-day window and 2-hour refresh.",
+  "_note": "Curated source list. Edit freely: add/remove handles per section. 'id' is the numeric X user id (needed by fetch_live.py; it will look it up if missing). Reasons are based on each account's public bio/role as read from X on 2026-11-28. @elonmusk is in his own 'elon' section with a topic_filter (AI/tech, markets/economy, geopolitics) applied on every build and live refresh. The traders section lists 56 accounts tagged with a style (momentum, technical, macro, breadth, sentiment, fx, vol, crypto, news) and a region (TW/KR/ASIA) used by the in-page filter. Non-English posts are translated to English; the original is kept as a tooltip and the card still links to the X post. News and media outlets in the traders list are tagged category=media (and style=news). They still get pulled with the Traders desk, but Trader Lens and the Traders tab keep them in a News & Media section below the traders and exclude them from trader call scoring, stance, consensus, and mention tallies. High-signal accounts may set priority=true, include_replies=true, and a higher max_posts so fetch_live.py keeps their substantive posts (including replies) across the 7-day window and 2-hour refresh.",
   "macro": [
     {
       "handle": "NickTimiraos",
@@ -1132,6 +1132,36 @@
       "region": "TW",
       "why": "Nikkei Asia tech correspondent covering Greater China tech and the hardware supply chain. Lower posting volume.",
       "max_posts": 3
+    },
+    {
+      "handle": "KillaXBT",
+      "id": "1835749639380779008",
+      "name": "Killa",
+      "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+      "verified": true,
+      "style": "crypto",
+      "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
+      "max_posts": 80,
+      "include_replies": true,
+      "priority": true,
+      "exclude_promo": true,
+      "promo_filter": {
+        "description": "Drop posts promoting KillaLabs sign-ups, waitlists, or courses. Keep BTC and market calls.",
+        "exclude_any": [
+          "killalabs",
+          "killa labs",
+          "join the lab",
+          "join killalabs",
+          "waitlist",
+          "opens every 3",
+          "subscribe to my",
+          "my course",
+          "mentorship",
+          "use my link",
+          "discount code",
+          "sign up here"
+        ]
+      }
     },
     {
       "handle": "Focus_Taiwan",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:05:59Z",
+ "generated_at": "2026-12-02T21:13:22Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 6,
  "history_start": "2026-11-28",
@@ -212,32 +212,9 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 10,
-   "mentions": {
-    "SILVER": 1
-   },
-   "markets": [
-    {
-     "key": "SILVER",
-     "label": "Silver",
-     "group": "commodity",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-11-25T20:32:40Z",
-      "id": "2125689147793043949",
-      "url": "https://x.com/PeterLBrandt/status/2125689147793043949"
-     },
-     "reasons": [
-      "said they have been a buyer",
-      "said buyer of"
-     ],
-     "lean": "bull"
-    }
-   ]
+   "posts": 9,
+   "mentions": {},
+   "markets": []
   },
   {
    "handle": "bbands",
@@ -263,7 +240,7 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 10,
+   "posts": 13,
    "mentions": {
     "NDX": 2,
     "SEMIS": 1,
@@ -566,9 +543,9 @@
     "NDX": 1,
     "VIX": 2,
     "BTC": 1,
-    "OIL": 1,
     "SJM": 1,
-    "BR": 1
+    "BR": 1,
+    "OIL": 1
    },
    "markets": [
     {
@@ -733,9 +710,8 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 34,
+   "posts": 33,
    "mentions": {
-    "HOUSING": 1,
     "SPX": 6,
     "VIX": 2,
     "BONDS": 2,
@@ -875,7 +851,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 47,
+   "posts": 49,
    "mentions": {
     "CRWV": 2,
     "NBIS": 2,
@@ -910,9 +886,11 @@
     "ESTY": 1,
     "IONQ": 1,
     "LMND": 1,
+    "GDDY": 1,
     "ALGM": 1,
     "APP": 1,
     "WDAY": 1,
+    "EBAY": 1,
     "ACLS": 1,
     "BAC": 1,
     "FCX": 1,
@@ -1111,6 +1089,26 @@
      "lean": "bull"
     },
     {
+     "key": "EBAY",
+     "label": "EBAY",
+     "group": "stock",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-02T20:31:29Z",
+      "id": "2128225561608945768",
+      "url": "https://x.com/pdicarlotrader/status/2128225561608945768"
+     },
+     "reasons": [
+      "mentioned a breakout",
+      "described a bounce"
+     ],
+     "lean": "bull"
+    },
+    {
      "key": "SEMIS",
      "label": "Semiconductors",
      "group": "sector",
@@ -1203,14 +1201,34 @@
    "usic": false,
    "why": "Featured in Momentum Masters with Minervini, Ryan and Zanger; discretionary momentum and swing trader.",
    "url": "https://x.com/MarkRitchie_II",
-   "posts": 3,
+   "posts": 4,
    "mentions": {
-    "BIOTECH": 1,
-    "IBB": 1,
+    "IBIT": 1,
+    "SPX": 1,
+    "LLY": 1,
     "NDX": 1,
     "SEMIS": 1
    },
    "markets": [
+    {
+     "key": "IBIT",
+     "label": "IBIT",
+     "group": "stock",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-02T19:33:10Z",
+      "id": "2128210885512437948",
+      "url": "https://x.com/MarkRitchie_II/status/2128210885512437948"
+     },
+     "reasons": [
+      "mentioned new lows"
+     ],
+     "lean": "bear"
+    },
     {
      "key": "SEMIS",
      "label": "Semiconductors",
@@ -1418,13 +1436,13 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 12,
+   "posts": 11,
    "mentions": {
     "CELH": 1,
     "ASTS": 1,
     "CDNA": 2,
-    "NDX": 2,
     "PANW": 1,
+    "NDX": 1,
     "SPX": 3,
     "BIOTECH": 1,
     "NVDA": 1,
@@ -2405,31 +2423,6 @@
    "cues": []
   },
   {
-   "id": "2125668929280602322",
-   "url": "https://x.com/KillaXBT/status/2125668929280602322",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T19:12:20Z",
-   "text": "How I Trade $BTC https://t.co/yDzbGUFcaC",
-   "engagement": 2850,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127501067839848749",
    "url": "https://x.com/ChrisCamillo/status/2127501067839848749",
    "author": "ChrisCamillo",
@@ -2652,60 +2645,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2125689147793043949",
-   "url": "https://x.com/PeterLBrandt/status/2125689147793043949",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-25T20:32:40Z",
-   "text": "I have been a buyer of Silver and Silver assets today https://t.co/XKAjS0FVf7",
-   "engagement": 2026,
-   "mentions": [
-    {
-     "key": "SILVER",
-     "label": "Silver",
-     "group": "commodity",
-     "yahoo": "SI=F",
-     "how": "Silver"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SILVER",
-     "label": "Silver",
-     "group": "commodity",
-     "yahoo": "SI=F",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said they have been a buyer",
-      "said buyer of"
-     ],
-     "how": [
-      "Silver"
-     ],
-     "bull_score": 6,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said they have been a buyer",
-     "match": "I have been a buyer"
-    },
-    {
-     "dir": "bull",
-     "reason": "said buyer of",
-     "match": "buyer of"
-    }
-   ]
   },
   {
    "id": "2127801731266314586",
@@ -5034,31 +4973,6 @@
    "cues": []
   },
   {
-   "id": "2125694439880622224",
-   "url": "https://x.com/JC_ParetsX/status/2125694439880622224",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T20:53:42Z",
-   "text": "People get visibly upset at me when I tell them about an upcoming housing boom in the U.S. \n\nIt's great.",
-   "engagement": 462,
-   "mentions": [
-    {
-     "key": "HOUSING",
-     "label": "Homebuilders",
-     "group": "sector",
-     "yahoo": "XHB",
-     "how": "housing boom"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2124850731492442600",
    "url": "https://x.com/donnelly_brent/status/2124850731492442600",
    "author": "donnelly_brent",
@@ -5605,6 +5519,31 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128205535937741020",
+   "url": "https://x.com/KillaXBT/status/2128205535937741020",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:11:54Z",
+   "text": "I hope you like ranges.\n\nThe last 3 $BTC ranges each lasted exactly 63 days before breaking. We’re currently on day 9 of this one.\n\nFor now, it makes sense to ping pong the range. Bid below the mid range and sell or short above it. Of course, keep your invalidation levels clear. https://t.co/ism4AVceDr",
+   "engagement": 370,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
     }
    ],
    "stances": [],
@@ -6669,31 +6608,6 @@
    "cues": []
   },
   {
-   "id": "2125685488887509365",
-   "url": "https://x.com/LeifSoreide/status/2125685488887509365",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-11-25T20:18:08Z",
-   "text": "Nasdaq was down about 4% at the lows this morning. Then the 3-martini lunch kicked in.\n\nSellers ran out of gas and left early for Thanksgiving. By 3 PM, the Nasdaq was down less than 1%.\n\nNice reversal off the lows, but it happened on a thin holiday tape. I want to see leaders https://t.co/Cxpzj6BH3y",
-   "engagement": 239,
-   "mentions": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127808713243382255",
    "url": "https://x.com/pdicarlotrader/status/2127808713243382255",
    "author": "pdicarlotrader",
@@ -6908,61 +6822,6 @@
    "created_at": "2026-12-01T23:30:22Z",
    "text": "Magnificent 7 Deep Dive 🎥\n\nWe break down every MAG 7 name:\n\n• The 3 with the strongest long-term setups\n• Which names I’m avoiding\n• The key reasons behind each decision\n• What I’m watching next\n\nWatch the full video before making your next move.* https://t.co/XkwFTOD6NL",
    "engagement": 220,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2125252686056456459",
-   "url": "https://x.com/MarkRitchie_II/status/2125252686056456459",
-   "author": "MarkRitchie_II",
-   "name": "Mark Ritchie II",
-   "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-24T15:38:20Z",
-   "text": "This is what screening stocks feels like most of the time...in corrective markets even more so.\n\nRight now most of the names on my prior lists have all gotten the ax.  A decent amount of damage and time needed for screens to rebuild and let some of the cream re-rise to the top.  \n\nThe only growth area looking good, including today is the biotech/medical area.  $IBB trying to reassert itself and a number of names in that group trading or trying to move to new highs is good action.",
-   "engagement": 219,
-   "mentions": [
-    {
-     "key": "BIOTECH",
-     "label": "Biotech",
-     "group": "sector",
-     "yahoo": "XBI",
-     "how": "biotech"
-    },
-    {
-     "key": "IBB",
-     "label": "IBB",
-     "group": "stock",
-     "yahoo": "IBB",
-     "how": "$IBB"
-    }
-   ],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned new highs",
-     "match": "new highs"
-    }
-   ]
-  },
-  {
-   "id": "2125618767078068334",
-   "url": "https://x.com/MarkRitchie_II/status/2125618767078068334",
-   "author": "MarkRitchie_II",
-   "name": "Mark Ritchie II",
-   "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-25T15:53:00Z",
-   "text": "Hey market is looking pretty dodgy here but what a great time to focus on what's most important.  Happy Thanksgiving to all my friends on 'X' here, wishing you all a wonderful day with loved ones!  Don't eat too much, and of course Go Bears! https://t.co/fVLl7XE7VL",
-   "engagement": 217,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -8017,6 +7876,31 @@
      "group": "us_index",
      "yahoo": "^VIX",
      "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128187591703068675",
+   "url": "https://x.com/ZeeContrarian1/status/2128187591703068675",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T18:00:36Z",
+   "text": "$WGS - Short Squeeze Potential\n\n• Public float: 29M shares\n• Shares short: 6.56M\n• Reported short interest: 22.6%\n• Current price: $60\n\nNow look at the major holders:\n\n• Corvex — 4.78M shares\n• Casdin — 3.71M shares\n• Deep Track — 1.80M shares\n• ARK — 1.91M shares\n\nTogether, they hold 12.2M shares, or approximately 41% of the company.\n\nCorvex and Casdin did not reduce their positions last quarter, even when the stock was trading around $100. Deep Track increased its position, and ARK recently started buying again.\n\nI doubt these guys are in a rush to sell at these low price.\n\nIf we exclude these four holders:\n\n• Effective float: 16.8M shares\n• Effective short interest: 39%\n• Average daily volume: 800K shares\n• Estimated time to cover: 5–8 weeks (at 20–30% of daily volume)\n\nNow imagine any of the following three things happen:\n\n1) Collection rates improve.\n2) Congress advances the bipartisan bill.\n3) WGS announces a deal with a major AI company.\n\nIf any one of these three things happens, I believe short covering alone could push $WGS back to $100, which is basically where the stock was three months ago.\n\nAnd that’s without even taking into account new buyers coming into the stock.\n\nFor reference, WGS closed at $104.95 on September 17, less than three months ago.",
+   "engagement": 133,
+   "mentions": [
+    {
+     "key": "WGS",
+     "label": "WGS",
+     "group": "stock",
+     "yahoo": "WGS",
+     "how": "$WGS"
     }
    ],
    "stances": [],
@@ -9105,6 +8989,23 @@
    ]
   },
   {
+   "id": "2128211627166114042",
+   "url": "https://x.com/Chartfest1/status/2128211627166114042",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:36:06Z",
+   "text": "Put/Call ratio currently .78, lowest since first week of October.\n\nNice to see my pinned tweet still works.",
+   "engagement": 103,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2126756358624010294",
    "url": "https://x.com/Chartfest1/status/2126756358624010294",
    "author": "Chartfest1",
@@ -9441,6 +9342,23 @@
    "cues": []
   },
   {
+   "id": "2128211841159745705",
+   "url": "https://x.com/Chartfest1/status/2128211841159745705",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:36:57Z",
+   "text": "It's nice to see the Victory Lappers out in full force today.\n\nThings you can count on: death taxes and victory lapping.",
+   "engagement": 92,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127553928258846825",
    "url": "https://x.com/alphatrends/status/2127553928258846825",
    "author": "alphatrends",
@@ -9702,31 +9620,6 @@
    "cues": []
   },
   {
-   "id": "2128187591703068675",
-   "url": "https://x.com/ZeeContrarian1/status/2128187591703068675",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T18:00:36Z",
-   "text": "$WGS - Short Squeeze Potential\n\n• Public float: 29M shares\n• Shares short: 6.56M\n• Reported short interest: 22.6%\n• Current price: $60\n\nNow look at the major holders:\n\n• Corvex — 4.78M shares\n• Casdin — 3.71M shares\n• Deep Track — 1.80M shares\n• ARK — 1.91M shares\n\nTogether, they hold 12.2M shares, or approximately 41% of the company.\n\nCorvex and Casdin did not reduce their positions last quarter, even when the stock was trading around $100. Deep Track increased its position, and ARK recently started buying again.\n\nI doubt these guys are in a rush to sell at these low price.\n\nIf we exclude these four holders:\n\n• Effective float: 16.8M shares\n• Effective short interest: 39%\n• Average daily volume: 800K shares\n• Estimated time to cover: 5–8 weeks (at 20–30% of daily volume)\n\nNow imagine any of the following three things happen:\n\n1) Collection rates improve.\n2) Congress advances the bipartisan bill.\n3) WGS announces a deal with a major AI company.\n\nIf any one of these three things happens, I believe short covering alone could push $WGS back to $100, which is basically where the stock was three months ago.\n\nAnd that’s without even taking into account new buyers coming into the stock.\n\nFor reference, WGS closed at $104.95 on September 17, less than three months ago.",
-   "engagement": 82,
-   "mentions": [
-    {
-     "key": "WGS",
-     "label": "WGS",
-     "group": "stock",
-     "yahoo": "WGS",
-     "how": "$WGS"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128144016097042532",
    "url": "https://x.com/LeifSoreide/status/2128144016097042532",
    "author": "LeifSoreide",
@@ -9872,6 +9765,29 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2128213781608300715",
+   "url": "https://x.com/MarkRitchie_II/status/2128213781608300715",
+   "author": "MarkRitchie_II",
+   "name": "Mark Ritchie II",
+   "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:44:40Z",
+   "text": "Update #3...Uranium.\n\nWell this one has gotten more interesting in many ways and still very esoteric.  The stocks in this group have gotten KILLED while the underlying commodity didn't move.  Still a pretty nice big base forming and if we can breakout and start trending I'm VERY interested.  \n\nWhat is ironic is that most U308 stocks are like 50-80% off their highs while the commodity is in a base.  There are a # of potential reasons for this however even during this recent sell-off the commodity in the spot market didn't move, while all the liquid metals got creamed!  Not saying it's a tip-off but it could be and this area may be one to have on the radar.  Furthermore if some of the stocks setup up some lower cheats I may play a few for trades as well as when these deeper cyclicals get bombed out and then pivot they can be decent trades.  Not gonna post examples as there aren't any yet but that's more the update and food for thought.",
+   "engagement": 76,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned a breakout",
+     "match": "breakout"
+    }
+   ]
   },
   {
    "id": "2128144554977047010",
@@ -11387,6 +11303,61 @@
    "cues": []
   },
   {
+   "id": "2128210885512437948",
+   "url": "https://x.com/MarkRitchie_II/status/2128210885512437948",
+   "author": "MarkRitchie_II",
+   "name": "Mark Ritchie II",
+   "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:33:10Z",
+   "text": "Update example #2 $IBIT ...I'm totally out and have been since we failed to hold the 50day.  I talked enough about this at the time but sold just over 1/2 into the initial strength to de-risk, trailed out of the remainder when the trend started to weaken.  I actually rolled into 80-delta calls for the remainder as a form of trailing stop and forfeited the premium I had prior paid for with the first leg of the trade.  \n\nThis market is now a complete avoid again, it was a stretch at the time which I caught some grief for and made me like it all the more at the time.  Now there is no pivot and market has made new lows.  I was hoping the low was in and the trade had financed a hold for a bigger move, didn't happen.",
+   "engagement": 48,
+   "mentions": [
+    {
+     "key": "IBIT",
+     "label": "IBIT",
+     "group": "stock",
+     "yahoo": "IBIT",
+     "how": "$IBIT"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "IBIT",
+     "label": "IBIT",
+     "group": "stock",
+     "yahoo": "IBIT",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned new lows"
+     ],
+     "how": [
+      "$IBIT"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned new lows",
+     "match": "new lows"
+    }
+   ]
+  },
+  {
    "id": "2127379670987366653",
    "url": "https://x.com/VolSignals/status/2127379670987366653",
    "author": "VolSignals",
@@ -12176,6 +12147,31 @@
    "cues": []
   },
   {
+   "id": "2128208411762606511",
+   "url": "https://x.com/MarkRitchie_II/status/2128208411762606511",
+   "author": "MarkRitchie_II",
+   "name": "Mark Ritchie II",
+   "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:23:20Z",
+   "text": "Quick update(s) on prior trade/ideas I discussed as examples to how I marry technicals and fundamentals.\n\nFrom Example #1 $LLY, no real change, still long a smaller position and waiting looking for another base to form to add, using MonAlert for trailing stop or combo close below 10wk with some violation at this point.",
+   "engagement": 38,
+   "mentions": [
+    {
+     "key": "LLY",
+     "label": "LLY",
+     "group": "stock",
+     "yahoo": "LLY",
+     "how": "$LLY"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128158262893641922",
    "url": "https://x.com/LindaRaschke/status/2128158262893641922",
    "author": "LindaRaschke",
@@ -12724,6 +12720,31 @@
      "match": "new lows"
     }
    ]
+  },
+  {
+   "id": "2128226248102948892",
+   "url": "https://x.com/pdicarlotrader/status/2128226248102948892",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T20:34:12Z",
+   "text": "$GDDY setting up for +20% move in the next 90 days\n\nWeekly Smart Money Band support is holding and looking for the next leg up\n\n$120+ Target by March 2027 https://t.co/hqYSU2IL32",
+   "engagement": 33,
+   "mentions": [
+    {
+     "key": "GDDY",
+     "label": "GDDY",
+     "group": "stock",
+     "yahoo": "GDDY",
+     "how": "$GDDY"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128115649327333493",
@@ -14170,6 +14191,60 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2128225561608945768",
+   "url": "https://x.com/pdicarlotrader/status/2128225561608945768",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T20:31:29Z",
+   "text": "$EBAY primed for +17% breakout over the next 90 days \n\nCurrently pulling back into the weekly smart money band. \n\nThe bull cycle is still intact, and this is normally where we bounce. \n\nWithin about 60 to 90 days, price normally makes its way back to the most recent high. https://t.co/WUx4HDFDb8",
+   "engagement": 24,
+   "mentions": [
+    {
+     "key": "EBAY",
+     "label": "EBAY",
+     "group": "stock",
+     "yahoo": "EBAY",
+     "how": "$EBAY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "EBAY",
+     "label": "EBAY",
+     "group": "stock",
+     "yahoo": "EBAY",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "mentioned a breakout",
+      "described a bounce"
+     ],
+     "how": [
+      "$EBAY"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned a breakout",
+     "match": "breakout"
+    },
+    {
+     "dir": "bull",
+     "reason": "described a bounce",
+     "match": "bounce"
+    }
+   ]
   },
   {
    "id": "2127376602837422238",
@@ -16529,6 +16604,23 @@
    "cues": []
   },
   {
+   "id": "2128234270087155927",
+   "url": "https://x.com/Chartfest1/status/2128234270087155927",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T21:06:05Z",
+   "text": "8 straight green for RUT",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128096857025069538",
    "url": "https://x.com/trendforce/status/2128096857025069538",
    "author": "trendforce",
@@ -18104,6 +18196,68 @@
    "cues": []
   },
   {
+   "id": "2128203043950694850",
+   "url": "https://x.com/sentimentrader/status/2128203043950694850",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-02T19:02:00Z",
+   "text": "Two S&P 500 stocks, $SJM and $BR, had perfect 10/10 Trend Scores on December 1, yet sentiment was still extremely pessimistic.\n\n$SJM had an Optix reading of just 18.50, while $BR stood at 19.20. Both also had bullish signals in SentimenTrader's Smart Stock Scanner.\n\nCurious whether a stock you own shows a similar gap between trend strength and sentiment? Run the same check using SentimenTrader's Smart Stock Scanner through your AI assistant:https://t.co/P3zAt4ff9O",
+   "engagement": 6,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "SJM",
+     "label": "SJM",
+     "group": "stock",
+     "yahoo": "SJM",
+     "how": "$SJM"
+    },
+    {
+     "key": "BR",
+     "label": "BR",
+     "group": "stock",
+     "yahoo": "BR",
+     "how": "$BR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BR",
+     "label": "BR",
+     "group": "stock",
+     "yahoo": "BR",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bullish"
+     ],
+     "how": [
+      "$BR"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
+  },
+  {
    "id": "2127429189708263469",
    "url": "https://x.com/afzal_57/status/2127429189708263469",
    "author": "afzal_57",
@@ -19087,68 +19241,6 @@
    "cues": []
   },
   {
-   "id": "2128203043950694850",
-   "url": "https://x.com/sentimentrader/status/2128203043950694850",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T19:02:00Z",
-   "text": "Two S&P 500 stocks, $SJM and $BR, had perfect 10/10 Trend Scores on December 1, yet sentiment was still extremely pessimistic.\n\n$SJM had an Optix reading of just 18.50, while $BR stood at 19.20. Both also had bullish signals in SentimenTrader's Smart Stock Scanner.\n\nCurious whether a stock you own shows a similar gap between trend strength and sentiment? Run the same check using SentimenTrader's Smart Stock Scanner through your AI assistant:https://t.co/P3zAt4ff9O",
-   "engagement": 1,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "SJM",
-     "label": "SJM",
-     "group": "stock",
-     "yahoo": "SJM",
-     "how": "$SJM"
-    },
-    {
-     "key": "BR",
-     "label": "BR",
-     "group": "stock",
-     "yahoo": "BR",
-     "how": "$BR"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BR",
-     "label": "BR",
-     "group": "stock",
-     "yahoo": "BR",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bullish"
-     ],
-     "how": [
-      "$BR"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    }
-   ]
-  },
-  {
    "id": "2128165087538298957",
    "url": "https://x.com/dubidubabap/status/2128165087538298957",
    "author": "dubidubabap",
@@ -19671,11 +19763,75 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 204,
+    "posts": 208,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128226800350183583",
+    "url": "https://x.com/NikkeiAsia/status/2128226800350183583",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T20:36:24Z",
+    "text": "Honda debuts first India-made EV, planning exports to other Asian markets https://t.co/5g5M4c4w5l",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128221136152350733",
+    "url": "https://x.com/NikkeiAsia/status/2128221136152350733",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T20:13:53Z",
+    "text": "JAL, Mitsubishi Heavy team on aircraft maintenance as Asia demand grows https://t.co/8U7KqGeOhQ",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128219990264336813",
+    "url": "https://x.com/NikkeiAsia/status/2128219990264336813",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T20:09:20Z",
+    "text": "Singapore's neutrality is ignored by both US and China https://t.co/jIlJEAelMK",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128209814811533442",
+    "url": "https://x.com/NikkeiAsia/status/2128209814811533442",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-02T19:28:54Z",
+    "text": "Jensen Huang makes surprise appearance at Nvidia conference in DC https://t.co/T0Igk43Noy",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128203605010162038",
     "url": "https://x.com/NikkeiAsia/status/2128203605010162038",
@@ -19686,7 +19842,7 @@
     "region": "ASIA",
     "created_at": "2026-12-02T19:04:14Z",
     "text": "Analysis: Taiwan's 'ocean current' threatens KMT's 2028 hopes https://t.co/IDHZKcBK1n",
-    "engagement": 0,
+    "engagement": 1,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -19702,7 +19858,7 @@
     "region": "ASIA",
     "created_at": "2026-12-02T18:08:03Z",
     "text": "Mizuho Trust, Nasdaq to help match Japan companies with overseas investors https://t.co/sJrMkcGvZV",
-    "engagement": 2,
+    "engagement": 3,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -25702,8 +25858,8 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 117,
-   "traders_mentioning": 26,
+   "mentions": 118,
+   "traders_mentioning": 27,
    "bull": 4,
    "bear": 6,
    "neutral": 2,
@@ -25799,7 +25955,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 41,
+   "mentions": 40,
    "traders_mentioning": 13,
    "bull": 3,
    "bear": 3,
@@ -26033,8 +26189,8 @@
    "always": false,
    "yahoo": "XBI",
    "proxy_note": null,
-   "mentions": 8,
-   "traders_mentioning": 7,
+   "mentions": 7,
+   "traders_mentioning": 6,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -26055,8 +26211,8 @@
    "always": false,
    "yahoo": "XHB",
    "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 1,
+   "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -26242,22 +26398,15 @@
    "always": true,
    "yahoo": "SI=F",
    "proxy_note": "priced via SI=F",
-   "mentions": 2,
-   "traders_mentioning": 2,
-   "bull": 1,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
    "bear": 0,
    "neutral": 0,
-   "bulls": [
-    {
-     "handle": "PeterLBrandt",
-     "name": "The Factor Report",
-     "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
+   "bulls": [],
    "bears": [],
    "neutrals": [],
-   "score": 1.0,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-02",
@@ -26898,28 +27047,6 @@
    "price": {
     "date": "2026-12-02",
     "close": 85.59
-   }
-  },
-  {
-   "key": "IBB",
-   "label": "IBB",
-   "group": "stock",
-   "always": false,
-   "yahoo": "IBB",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-02",
-    "close": 226.26
    }
   },
   {
@@ -27732,8 +27859,8 @@
    "always": false,
    "yahoo": "LLY",
    "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -27745,6 +27872,35 @@
    "price": {
     "date": "2026-12-02",
     "close": 1414.98
+   }
+  },
+  {
+   "key": "IBIT",
+   "label": "IBIT",
+   "group": "stock",
+   "always": false,
+   "yahoo": "IBIT",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 1,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [
+    {
+     "handle": "MarkRitchie_II",
+     "name": "Mark Ritchie II",
+     "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
+     "lean": "bear"
+    }
+   ],
+   "neutrals": [],
+   "score": -1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 33.72
    }
   },
   {
@@ -27879,6 +28035,28 @@
    "score": 0.0,
    "flag": null,
    "price": null
+  },
+  {
+   "key": "GDDY",
+   "label": "GDDY",
+   "group": "stock",
+   "always": false,
+   "yahoo": "GDDY",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 103.26
+   }
   },
   {
    "key": "WMT",
@@ -28376,6 +28554,35 @@
    "price": {
     "date": "2026-12-02",
     "close": 175.81
+   }
+  },
+  {
+   "key": "EBAY",
+   "label": "EBAY",
+   "group": "stock",
+   "always": false,
+   "yahoo": "EBAY",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 109.05
    }
   },
   {
@@ -29370,8 +29577,8 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 117,
-   "traders": 26
+   "n": 118,
+   "traders": 27
   },
   {
    "key": "BTC",
@@ -29384,7 +29591,7 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 41,
+   "n": 40,
    "traders": 13
   },
   {
@@ -29430,13 +29637,6 @@
    "traders": 3
   },
   {
-   "key": "BIOTECH",
-   "label": "Biotech",
-   "group": "sector",
-   "n": 8,
-   "traders": 7
-  },
-  {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
@@ -29449,6 +29649,13 @@
    "group": "us_index",
    "n": 8,
    "traders": 5
+  },
+  {
+   "key": "BIOTECH",
+   "label": "Biotech",
+   "group": "sector",
+   "n": 7,
+   "traders": 6
   },
   {
    "key": "WGS",
@@ -29668,13 +29875,6 @@
    "traders": 2
   },
   {
-   "key": "HOUSING",
-   "label": "Homebuilders",
-   "group": "sector",
-   "n": 2,
-   "traders": 2
-  },
-  {
    "key": "IONQ",
    "label": "IONQ",
    "group": "stock",
@@ -29687,6 +29887,13 @@
    "group": "stock",
    "n": 2,
    "traders": 1
+  },
+  {
+   "key": "LLY",
+   "label": "LLY",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
   },
   {
    "key": "MAGS",
@@ -29708,13 +29915,6 @@
    "group": "stock",
    "n": 2,
    "traders": 1
-  },
-  {
-   "key": "SILVER",
-   "label": "Silver",
-   "group": "commodity",
-   "n": 2,
-   "traders": 2
   },
   {
    "key": "SIVE",
@@ -29997,6 +30197,13 @@
    "traders": 1
   },
   {
+   "key": "EBAY",
+   "label": "EBAY",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "ELV",
    "label": "ELV",
    "group": "stock",
@@ -30046,6 +30253,13 @@
    "traders": 1
   },
   {
+   "key": "GDDY",
+   "label": "GDDY",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "GE",
    "label": "GE",
    "group": "stock",
@@ -30081,6 +30295,13 @@
    "traders": 1
   },
   {
+   "key": "HOUSING",
+   "label": "Homebuilders",
+   "group": "sector",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "HPE",
    "label": "HPE",
    "group": "stock",
@@ -30102,8 +30323,8 @@
    "traders": 1
   },
   {
-   "key": "IBB",
-   "label": "IBB",
+   "key": "IBIT",
+   "label": "IBIT",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -30140,13 +30361,6 @@
    "key": "KRW",
    "label": "Korean won",
    "group": "korea",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "LLY",
-   "label": "LLY",
-   "group": "stock",
    "n": 1,
    "traders": 1
   },
@@ -30273,6 +30487,13 @@
    "key": "SHOP",
    "label": "SHOP",
    "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "SILVER",
+   "label": "Silver",
+   "group": "commodity",
    "n": 1,
    "traders": 1
   },
@@ -30483,14 +30704,14 @@
     "group": "stock"
    },
    {
-    "key": "BIOTECH",
-    "label": "Biotech",
-    "group": "sector"
-   },
-   {
     "key": "RUT",
     "label": "Russell 2000",
     "group": "us_index"
+   },
+   {
+    "key": "BIOTECH",
+    "label": "Biotech",
+    "group": "sector"
    },
    {
     "key": "WGS",
@@ -30584,13 +30805,13 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
+      "key": "BIOTECH",
+      "n": 1,
       "lean": null
      },
      {
@@ -30685,12 +30906,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -30786,12 +31007,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 2,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 2,
       "lean": null
      },
@@ -30887,12 +31108,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -30988,12 +31209,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31089,13 +31310,13 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "BIOTECH",
+      "n": 0,
       "lean": null
      },
      {
@@ -31190,12 +31411,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31291,12 +31512,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31392,12 +31613,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31493,12 +31714,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31594,12 +31815,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31695,12 +31916,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31796,12 +32017,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -31897,13 +32118,13 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "BIOTECH",
+      "n": 0,
       "lean": null
      },
      {
@@ -31998,12 +32219,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 1,
       "lean": null
      },
@@ -32099,12 +32320,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32200,12 +32421,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32301,12 +32522,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32402,12 +32623,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32503,12 +32724,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32604,12 +32825,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32705,12 +32926,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32806,12 +33027,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -32907,12 +33128,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33008,12 +33229,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33109,12 +33330,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33210,12 +33431,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33311,12 +33532,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33412,12 +33633,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33469,7 +33690,7 @@
      },
      {
       "key": "SPX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -33513,12 +33734,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33614,13 +33835,13 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
+      "key": "BIOTECH",
+      "n": 1,
       "lean": null
      },
      {
@@ -33715,12 +33936,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33816,12 +34037,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33917,12 +34138,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -33984,7 +34205,7 @@
      },
      {
       "key": "NDX",
-      "n": 2,
+      "n": 1,
       "lean": "bull"
      },
      {
@@ -34018,13 +34239,13 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
+      "key": "BIOTECH",
+      "n": 1,
       "lean": null
      },
      {
@@ -34119,12 +34340,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34220,12 +34441,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34321,12 +34542,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34422,12 +34643,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34523,12 +34744,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34624,12 +34845,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34725,12 +34946,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34826,12 +35047,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -34927,12 +35148,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35028,12 +35249,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35129,12 +35350,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35230,14 +35451,14 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 3,
       "lean": "bull"
+     },
+     {
+      "key": "BIOTECH",
+      "n": 1,
+      "lean": null
      },
      {
       "key": "WGS",
@@ -35331,12 +35552,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35432,12 +35653,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35533,12 +35754,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35634,12 +35855,12 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      },
@@ -35687,36 +35908,6 @@
    "pct": -21.34,
    "aligned": true,
    "excerpt": "This is how I avoided the COVID crash in 2020.\n\nThe $VIX was in backwardation, and I didn’t understand what was happening in the world or its potential implications.\n\nThese are my two red flags when shorting volatility or getting out of the"
-  },
-  {
-   "post_id": "2125689147793043949",
-   "url": "https://x.com/PeterLBrandt/status/2125689147793043949",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "created_at": "2026-11-25T20:32:40Z",
-   "key": "SILVER",
-   "label": "Silver",
-   "group": "commodity",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said they have been a buyer",
-    "said buyer of"
-   ],
-   "yahoo": "SI=F",
-   "proxy_note": "priced via SI=F",
-   "price_then": {
-    "date": "2026-11-25",
-    "close": 40.052
-   },
-   "price_now": {
-    "date": "2026-12-02",
-    "close": 44.45
-   },
-   "pct": 10.98,
-   "aligned": true,
-   "excerpt": "I have been a buyer of Silver and Silver assets today https://t.co/XKAjS0FVf7"
   },
   {
    "post_id": "2127003680935211013",
@@ -37170,6 +37361,35 @@
    "excerpt": "For two weeks this month, one number decided which S&amp;P you were trading\n\nabove 7500 the dips got bought\n\nbelow 7500 the rallies got sold\n\nwhy would one strike do that?\n\nex market maker here.. it comes down to how one big position gets h"
   },
   {
+   "post_id": "2128210885512437948",
+   "url": "https://x.com/MarkRitchie_II/status/2128210885512437948",
+   "author": "MarkRitchie_II",
+   "name": "Mark Ritchie II",
+   "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
+   "created_at": "2026-12-02T19:33:10Z",
+   "key": "IBIT",
+   "label": "IBIT",
+   "group": "stock",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "mentioned new lows"
+   ],
+   "yahoo": "IBIT",
+   "proxy_note": "priced via IBIT",
+   "price_then": {
+    "date": "2026-12-02",
+    "close": 33.72
+   },
+   "price_now": {
+    "date": "2026-12-02",
+    "close": 33.72
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Update example #2 $IBIT ...I'm totally out and have been since we failed to hold the 50day.  I talked enough about this at the time but sold just over 1/2 into the initial strength to de-risk, trailed out of the remainder when the trend sta"
+  },
+  {
    "post_id": "2127416345591517225",
    "url": "https://x.com/pdicarlotrader/status/2127416345591517225",
    "author": "pdicarlotrader",
@@ -37511,6 +37731,36 @@
    "pct": -21.34,
    "aligned": true,
    "excerpt": "@LaminarRed I’d be happy to see anything you published when the VIX was at 12 recommending buying VIX calls or shorting the market. Otherwise, this is just a childish comment.\nI’m sure the GFC was obvious to you too, right? All the warning "
+  },
+  {
+   "post_id": "2128225561608945768",
+   "url": "https://x.com/pdicarlotrader/status/2128225561608945768",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "created_at": "2026-12-02T20:31:29Z",
+   "key": "EBAY",
+   "label": "EBAY",
+   "group": "stock",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "mentioned a breakout",
+    "described a bounce"
+   ],
+   "yahoo": "EBAY",
+   "proxy_note": "priced via EBAY",
+   "price_then": {
+    "date": "2026-12-02",
+    "close": 109.05
+   },
+   "price_now": {
+    "date": "2026-12-02",
+    "close": 109.05
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "$EBAY primed for +17% breakout over the next 90 days \n\nCurrently pulling back into the weekly smart money band. \n\nThe bull cycle is still intact, and this is normally where we bounce. \n\nWithin about 60 to 90 days, price normally makes its w"
   },
   {
    "post_id": "2128133585488294196",
@@ -42940,7 +43190,7 @@
      "bear": 6,
      "neutral": 2,
      "score": -0.167,
-     "mentions": 117,
+     "mentions": 118,
      "traders": {
       "alphatrends": "bull",
       "AndrewThrasher": "bull",
@@ -42961,7 +43211,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 41,
+     "mentions": 40,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -43024,7 +43274,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 8,
+     "mentions": 7,
      "traders": {}
     },
     "HOUSING": {
@@ -43032,7 +43282,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "NVDA": {
@@ -43087,14 +43337,12 @@
      }
     },
     "SILVER": {
-     "bull": 1,
+     "bull": 0,
      "bear": 0,
      "neutral": 0,
-     "score": 1.0,
-     "mentions": 2,
-     "traders": {
-      "PeterLBrandt": "bull"
-     }
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     },
     "OIL": {
      "bull": 1,
@@ -43322,14 +43570,6 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
-     "traders": {}
-    },
-    "IBB": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
      "traders": {}
     },
     "CRDO": {
@@ -43629,8 +43869,18 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
+    },
+    "IBIT": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "MarkRitchie_II": "bear"
+     }
     },
     "GLW": {
      "bull": 0,
@@ -43680,6 +43930,14 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
+     "traders": {}
+    },
+    "GDDY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
      "traders": {}
     },
     "WMT": {
@@ -43853,6 +44111,16 @@
      "traders": {}
     },
     "WDAY": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "EBAY": {
      "bull": 1,
      "bear": 0,
      "neutral": 0,
@@ -44391,10 +44659,6 @@
     "date": "2026-12-02",
     "close": 85.59
    },
-   "IBB": {
-    "date": "2026-12-02",
-    "close": 226.26
-   },
    "CRDO": {
     "date": "2026-12-02",
     "close": 110.66
@@ -44767,6 +45031,14 @@
     "date": "2026-12-02",
     "close": 39.67
    },
+   "SJM": {
+    "date": "2026-12-02",
+    "close": 132.76
+   },
+   "BR": {
+    "date": "2026-12-02",
+    "close": 181.21
+   },
    "STX": {
     "date": "2026-12-02",
     "close": 592.95
@@ -44799,13 +45071,17 @@
     "date": "2026-12-01",
     "close": 2280.0
    },
-   "SJM": {
+   "IBIT": {
     "date": "2026-12-02",
-    "close": 132.76
+    "close": 33.72
    },
-   "BR": {
+   "GDDY": {
     "date": "2026-12-02",
-    "close": 181.21
+    "close": 103.26
+   },
+   "EBAY": {
+    "date": "2026-12-02",
+    "close": 109.05
    }
   },
   "failures": [
@@ -44858,7 +45134,6 @@
    "CELH",
    "ASTS",
    "CDNA",
-   "IBB",
    "CRDO",
    "ONDS",
    "SNAP",
@@ -44892,10 +45167,12 @@
    "ALAB",
    "DDOG",
    "LLY",
+   "IBIT",
    "GLW",
    "BTDR",
    "HUT",
    "LMND",
+   "GDDY",
    "WMT",
    "ALGM",
    "AAPL",
@@ -44918,6 +45195,7 @@
    "SFM",
    "APP",
    "WDAY",
+   "EBAY",
    "MRVL",
    "LITE",
    "COHR",
@@ -45002,5 +45280,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-02T19:05:40Z"
+ "desk_updated": "2026-12-02T21:13:02Z"
 }

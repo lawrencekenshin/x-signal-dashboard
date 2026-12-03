@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:08:00Z",
+ "generated_at": "2026-12-03T23:06:11Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 7,
  "history_start": "2026-11-28",
@@ -321,13 +321,34 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 7,
+   "posts": 8,
    "mentions": {
     "SPX": 1,
     "NDX": 1,
+    "OIL": 1,
     "GOLD": 1
    },
-   "markets": []
+   "markets": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-03T21:53:24Z",
+      "id": "2128608567578316878",
+      "url": "https://x.com/McClellanOsc/status/2128608567578316878"
+     },
+     "reasons": [
+      "called a bottoming indication"
+     ],
+     "lean": "bull"
+    }
+   ]
   },
   {
    "handle": "WillieDelwiche",
@@ -783,10 +804,10 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 81,
+   "posts": 86,
    "mentions": {
-    "SPX": 42,
-    "VIX": 10,
+    "SPX": 43,
+    "VIX": 11,
     "GOLD": 1
    },
    "markets": [
@@ -842,7 +863,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 50,
+   "posts": 51,
    "mentions": {
     "CRWV": 2,
     "NBIS": 2,
@@ -878,6 +899,7 @@
     "IONQ": 1,
     "LMND": 1,
     "GDDY": 1,
+    "GOLD": 1,
     "ALGM": 1,
     "APP": 1,
     "WDAY": 1,
@@ -2198,9 +2220,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 65,
+   "posts": 64,
    "mentions": {
-    "BTC": 41,
+    "BTC": 40,
     "SPX": 3
    },
    "markets": [
@@ -3001,31 +3023,6 @@
    "text": "I don't change my mind, I change my positions. My mind stays neutral while my process is dynamic. The goal is to follow rules, not opinion. https://t.co/xByREEXOkf",
    "engagement": 1210,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126064588798013494",
-   "url": "https://x.com/KillaXBT/status/2126064588798013494",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-26T21:24:32Z",
-   "text": "A tale as old as time. Buy extreme fear.\n\n$BTC’s weekly F&amp;G Index has fallen below 20. Every time that’s happened before, it’s marked a HTF bottom before a move up. https://t.co/aazC82Kbdg",
-   "engagement": 1176,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -4752,6 +4749,31 @@
      "group": "us_index",
      "yahoo": "^NDX",
      "how": "QQQ"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128596793357177285",
+   "url": "https://x.com/KillaXBT/status/2128596793357177285",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:06:37Z",
+   "text": "The macro bottom is close based on history.\n\nIf you measure 500-540d from the halving, every single time $BTC has formed a bottom within that period. \n\nWe are currently 532d from the halving. \n\nSo unless the 4 year cycle is fundementally different, this monthly candle should put https://t.co/AobhaIs3q3",
+   "engagement": 496,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
     }
    ],
    "stances": [],
@@ -9331,6 +9353,31 @@
    "cues": []
   },
   {
+   "id": "2128598666424262761",
+   "url": "https://x.com/VolSignals/status/2128598666424262761",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:14:04Z",
+   "text": "Two weeks ago someone was sitting on $1.07 BILLION in one S&amp;P put position\n\nat Thursday's close it was worth about $188 million\n\nthey didn't sell on the way up.. and they haven't sold on the way back down\n\nso why does one position matter to everybody else? https://t.co/QXuHsfUlyR",
+   "engagement": 107,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128482335972602337",
    "url": "https://x.com/LindaRaschke/status/2128482335972602337",
    "author": "LindaRaschke",
@@ -11070,6 +11117,23 @@
    "cues": []
   },
   {
+   "id": "2128603751690944669",
+   "url": "https://x.com/VolSignals/status/2128603751690944669",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:34:16Z",
+   "text": "STRANGE MARKET HEADING INTO FOMC https://t.co/kHm2JjPm8f",
+   "engagement": 63,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127105464869523477",
    "url": "https://x.com/pdicarlotrader/status/2127105464869523477",
    "author": "pdicarlotrader",
@@ -11240,6 +11304,54 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2128608567578316878",
+   "url": "https://x.com/McClellanOsc/status/2128608567578316878",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:53:24Z",
+   "text": "My latest Chart In Focus article, \"COT Report - Commercial Traders of Crude Oil Futures Show Bottoming Condition\", is posted at my Home page. Direct link to follow in a reply. https://t.co/QXKAAJhgfz",
+   "engagement": 60,
+   "mentions": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "how": "Crude"
+    }
+   ],
+   "stances": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "called a bottoming indication"
+     ],
+     "how": [
+      "Oil"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "called a bottoming indication",
+     "match": "Bottoming"
+    }
+   ]
   },
   {
    "id": "2128142446450405568",
@@ -11435,6 +11547,23 @@
      "match": "bounce"
     }
    ]
+  },
+  {
+   "id": "2128603132980785443",
+   "url": "https://x.com/VolSignals/status/2128603132980785443",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:31:49Z",
+   "text": "every now and then I start to think everything we talk about here at VolSignals is common knowledge\n\nand then I get an email from Cboe and Lightspeed asking me to join a webinar to learn what an index option is",
+   "engagement": 57,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128557562178031920",
@@ -11958,6 +12087,23 @@
      "how": "$DDOG"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128605877271757073",
+   "url": "https://x.com/VolSignals/status/2128605877271757073",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:42:43Z",
+   "text": "This is not how it works\n\nand this mental habit is DANGEROUS\n\nyou cede all control to an omniscient & all powerful entity that never lets you win\n\nbreak free, the mechanics are there for the learning",
+   "engagement": 50,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -13030,6 +13176,31 @@
      "group": "bonds",
      "yahoo": "TLT",
      "how": "$TLT"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128599940679053538",
+   "url": "https://x.com/VolSignals/status/2128599940679053538",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T21:19:07Z",
+   "text": "Great chart, and Goldman's desk had the other half of it this week..\n\nthe last month was the largest covering of VIX futures they have on record\n\nasset managers went from the shortest they've ever been to the longest in years, in about four weeks\n\nand the VIX has dropped 17 points since\n\nso what happens to all that new length? https://t.co/gcizRvoHtF",
+   "engagement": 37,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
     }
    ],
    "stances": [],
@@ -14178,6 +14349,31 @@
    "cues": []
   },
   {
+   "id": "2128620370681065819",
+   "url": "https://x.com/pdicarlotrader/status/2128620370681065819",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T22:40:18Z",
+   "text": "Perfection $GLD 🎯\n\nNext stop, $365 https://t.co/35JzZ0EZeT",
+   "engagement": 28,
+   "mentions": [
+    {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "yahoo": "GC=F",
+     "how": "$GLD"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127703977995510269",
    "url": "https://x.com/MacroMicroMe/status/2127703977995510269",
    "author": "MacroMicroMe",
@@ -15086,31 +15282,6 @@
    "text": "Friday's session against the levels I posted to VS Pro the night before.\n\nOvernight into the open, then the day session through 1:00 PM ET.\n\n(thread) https://t.co/pQOwrHjexH",
    "engagement": 25,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128596793357177285",
-   "url": "https://x.com/KillaXBT/status/2128596793357177285",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T21:06:37Z",
-   "text": "The macro bottom is close based on history.\n\nIf you measure 500-540d from the halving, every single time $BTC has formed a bottom within that period. \n\nWe are currently 532d from the halving. \n\nSo unless the 4 year cycle is fundementally different, this monthly candle should put https://t.co/AobhaIs3q3",
-   "engagement": 24,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -21222,11 +21393,91 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 253,
+    "posts": 258,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128620801540669945",
+    "url": "https://x.com/NikkeiAsia/status/2128620801540669945",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T22:42:01Z",
+    "text": "Japan hotel rates reach new high as visitors explore country https://t.co/f6yjlXmm2Z",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128618527053513006",
+    "url": "https://x.com/NikkeiAsia/status/2128618527053513006",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T22:32:59Z",
+    "text": "China's warm welcome of Kim Jong Un masks power plays over Russia https://t.co/aK9YSJcdWv",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128611758277316884",
+    "url": "https://x.com/NikkeiAsia/status/2128611758277316884",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T22:06:05Z",
+    "text": "US security agency, Big Tech sound alarm over AI threat to encryption https://t.co/vHB8OUb9KP",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128602685855183174",
+    "url": "https://x.com/NikkeiAsia/status/2128602685855183174",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T21:30:02Z",
+    "text": "Japan eyes higher bar for shareholder proposals as corporate burden grows https://t.co/eUWdRfSnbs",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128601556916338931",
+    "url": "https://x.com/NikkeiAsia/status/2128601556916338931",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T21:25:33Z",
+    "text": "Jefferies' Japan venture targets $620mn in revenue: SMBC Nikko head https://t.co/TjMkhNJSXF",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128595874372591666",
     "url": "https://x.com/NikkeiAsia/status/2128595874372591666",
@@ -21237,7 +21488,7 @@
     "region": "ASIA",
     "created_at": "2026-12-03T21:02:58Z",
     "text": "Japan goes small on solar as rest of Asia goes big https://t.co/BUgISooDwx",
-    "engagement": 1,
+    "engagement": 8,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21253,7 +21504,7 @@
     "region": "ASIA",
     "created_at": "2026-12-03T21:00:40Z",
     "text": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers https://t.co/JIgavGFEaa",
-    "engagement": 1,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -28597,7 +28848,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 133,
+   "mentions": 134,
    "traders_mentioning": 27,
    "bull": 3,
    "bear": 7,
@@ -28812,7 +29063,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 38,
+   "mentions": 39,
    "traders_mentioning": 9,
    "bull": 2,
    "bear": 1,
@@ -29024,7 +29275,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 63,
+   "mentions": 62,
    "traders_mentioning": 8,
    "bull": 0,
    "bear": 2,
@@ -29081,8 +29332,8 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 16,
-   "traders_mentioning": 10,
+   "mentions": 17,
+   "traders_mentioning": 11,
    "bull": 1,
    "bear": 1,
    "neutral": 1,
@@ -29146,12 +29397,18 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 6,
-   "traders_mentioning": 5,
-   "bull": 1,
+   "mentions": 7,
+   "traders_mentioning": 6,
+   "bull": 2,
    "bear": 0,
    "neutral": 0,
    "bulls": [
+    {
+     "handle": "McClellanOsc",
+     "name": "Tom McClellan",
+     "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+     "lean": "bull"
+    },
     {
      "handle": "afzal_57",
      "name": "Afzal Lokhandwala",
@@ -32508,14 +32765,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 133,
+   "n": 134,
    "traders": 27
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 63,
+   "n": 62,
    "traders": 8
   },
   {
@@ -32536,7 +32793,7 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 38,
+   "n": 39,
    "traders": 9
   },
   {
@@ -32547,18 +32804,18 @@
    "traders": 9
   },
   {
+   "key": "GOLD",
+   "label": "Gold",
+   "group": "commodity",
+   "n": 17,
+   "traders": 11
+  },
+  {
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
    "n": 16,
    "traders": 8
-  },
-  {
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "n": 16,
-   "traders": 10
   },
   {
    "key": "KOSPI",
@@ -32589,6 +32846,13 @@
    "traders": 6
   },
   {
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "n": 7,
+   "traders": 6
+  },
+  {
    "key": "PANW",
    "label": "Palo Alto",
    "group": "stock",
@@ -32608,13 +32872,6 @@
    "group": "stock",
    "n": 7,
    "traders": 1
-  },
-  {
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "n": 6,
-   "traders": 5
   },
   {
    "key": "SKHYNIX",
@@ -33683,14 +33940,14 @@
     "group": "stock"
    },
    {
-    "key": "BONDS",
-    "label": "US bonds (TLT)",
-    "group": "bonds"
-   },
-   {
     "key": "GOLD",
     "label": "Gold",
     "group": "commodity"
+   },
+   {
+    "key": "BONDS",
+    "label": "US bonds (TLT)",
+    "group": "bonds"
    },
    {
     "key": "MU",
@@ -33784,12 +34041,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33885,12 +34142,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33986,13 +34243,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -34087,12 +34344,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34188,12 +34445,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34289,13 +34546,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -34390,12 +34647,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34491,12 +34748,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34592,12 +34849,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34693,12 +34950,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34794,12 +35051,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34895,13 +35152,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -34996,12 +35253,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35097,12 +35354,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35198,13 +35455,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -35299,12 +35556,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35400,14 +35657,14 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 2,
       "lean": "bear"
+     },
+     {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "MU",
@@ -35501,13 +35758,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -35602,12 +35859,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35703,13 +35960,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 2,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 2,
       "lean": null
      },
      {
@@ -35804,12 +36061,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35905,12 +36162,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36006,12 +36263,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36078,7 +36335,7 @@
      },
      {
       "key": "SPX",
-      "n": 42,
+      "n": 43,
       "lean": "bull"
      },
      {
@@ -36098,7 +36355,7 @@
      },
      {
       "key": "VIX",
-      "n": 10,
+      "n": 11,
       "lean": null
      },
      {
@@ -36107,14 +36364,14 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "MU",
@@ -36208,12 +36465,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36309,12 +36566,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36410,12 +36667,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36511,12 +36768,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36612,12 +36869,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36713,12 +36970,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36814,12 +37071,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36915,12 +37172,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -37016,13 +37273,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -37117,13 +37374,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -37218,12 +37475,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -37319,12 +37576,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -37420,12 +37677,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -37521,12 +37778,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -37622,12 +37879,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -37723,12 +37980,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
@@ -37824,13 +38081,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -37925,12 +38182,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -38026,13 +38283,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -38127,12 +38384,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -38228,12 +38485,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -38329,13 +38586,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -38430,14 +38687,14 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 8,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 4,
       "lean": "neutral"
+     },
+     {
+      "key": "BONDS",
+      "n": 8,
+      "lean": null
      },
      {
       "key": "MU",
@@ -38531,12 +38788,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -38632,12 +38889,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -38733,12 +38990,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -38810,7 +39067,7 @@
      },
      {
       "key": "BTC",
-      "n": 41,
+      "n": 40,
       "lean": "bear"
      },
      {
@@ -38834,12 +39091,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -40351,6 +40608,35 @@
    "pct": -0.89,
    "aligned": false,
    "excerpt": "$SPCX at Daily Smart Money Band resistance once again\n\nNeeds to flip green if we are going to go back to bullish structure https://t.co/kOVzDQvTu0"
+  },
+  {
+   "post_id": "2128608567578316878",
+   "url": "https://x.com/McClellanOsc/status/2128608567578316878",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "created_at": "2026-12-03T21:53:24Z",
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "called a bottoming indication"
+   ],
+   "yahoo": "CL=F",
+   "proxy_note": "priced via CL=F",
+   "price_then": {
+    "date": "2026-12-03",
+    "close": 86.02
+   },
+   "price_now": {
+    "date": "2026-12-03",
+    "close": 86.02
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "My latest Chart In Focus article, \"COT Report - Commercial Traders of Crude Oil Futures Show Bottoming Condition\", is posted at my Home page. Direct link to follow in a reply. https://t.co/QXKAAJhgfz"
   },
   {
    "post_id": "2127517570286989629",
@@ -47764,7 +48050,7 @@
      "bear": 7,
      "neutral": 1,
      "score": -0.364,
-     "mentions": 133,
+     "mentions": 134,
      "traders": {
       "alphatrends": "bull",
       "VolSignals": "bull",
@@ -47819,7 +48105,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.25,
-     "mentions": 38,
+     "mentions": 39,
      "traders": {
       "sentimentrader": "bull",
       "dubidubabap": "bull",
@@ -47882,7 +48168,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 63,
+     "mentions": 62,
      "traders": {
       "dubidubabap": "bear",
       "KillaXBT": "bear"
@@ -47901,7 +48187,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 16,
+     "mentions": 17,
      "traders": {
       "VolSignals": "bull",
       "sentimentrader": "bear",
@@ -47917,12 +48203,13 @@
      "traders": {}
     },
     "OIL": {
-     "bull": 1,
+     "bull": 2,
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {
+      "McClellanOsc": "bull",
       "afzal_57": "bull"
      }
     },
@@ -49971,5 +50258,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-03T21:08:00Z"
+ "desk_updated": "2026-12-03T23:06:00Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:18:26Z",
+ "generated_at": "2026-12-03T03:06:25Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 6,
  "history_start": "2026-11-28",
@@ -212,7 +212,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 8,
+   "posts": 7,
    "mentions": {},
    "markets": []
   },
@@ -817,8 +817,8 @@
      },
      "reasons": [
       "said bullish",
-      "said bought",
-      "said bought (applied to the broader market in this post)"
+      "said bought (applied to the broader market in this post)",
+      "said bought"
      ],
      "lean": "bull"
     },
@@ -1576,8 +1576,10 @@
    "usic": true,
    "why": "Hong Kong-based portfolio manager at SilverCape; 3rd in the 2025 USIC $1M+ stock division at +140.4%.",
    "url": "https://x.com/Clement_Ang17",
-   "posts": 3,
-   "mentions": {},
+   "posts": 4,
+   "mentions": {
+    "SEMIS": 1
+   },
    "markets": []
   },
   {
@@ -1831,7 +1833,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 53,
+   "posts": 55,
    "mentions": {
     "SPX": 13,
     "NDX": 8,
@@ -1857,7 +1859,7 @@
     "RGTI": 1,
     "QBTS": 1,
     "SIVE": 2,
-    "KOSPI": 7,
+    "KOSPI": 8,
     "BONDS": 7,
     "AAPL": 1,
     "COST": 1,
@@ -3058,29 +3060,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2125761770094805383",
-   "url": "https://x.com/PeterLBrandt/status/2125761770094805383",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-26T01:21:15Z",
-   "text": "This is my favorite situation to look at stocks when the broader market has a 10%-plus correction\n\nThen I start looking at companies that make a new 52-week high to see if a pattern is involved\n\nLots of great charts here https://t.co/hncNCh63DJ",
-   "engagement": 1158,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned new highs",
-     "match": "new 52-week high"
-    }
-   ]
   },
   {
    "id": "2127003680935211013",
@@ -9845,6 +9824,54 @@
    "cues": []
   },
   {
+   "id": "2128294778781495632",
+   "url": "https://x.com/VolSignals/status/2128294778781495632",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T01:06:31Z",
+   "text": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the vol crush- or cause it?\n\n(thread) https://t.co/dEdDOk9AIu",
+   "engagement": 68,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
+  },
+  {
    "id": "2127492109024518327",
    "url": "https://x.com/pdicarlotrader/status/2127492109024518327",
    "author": "pdicarlotrader",
@@ -12937,54 +12964,6 @@
    "cues": []
   },
   {
-   "id": "2128294778781495632",
-   "url": "https://x.com/VolSignals/status/2128294778781495632",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T01:06:31Z",
-   "text": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the vol crush- or cause it?\n\n(thread) https://t.co/dEdDOk9AIu",
-   "engagement": 32,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought (applied to the broader market in this post)"
-     ],
-     "how": [
-      "the market (implied)"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
-  },
-  {
    "id": "2128139931910303936",
    "url": "https://x.com/JC_ParetsX/status/2128139931910303936",
    "author": "JC_ParetsX",
@@ -14176,6 +14155,23 @@
    "created_at": "2026-11-28T16:50:54Z",
    "text": "Friday's session against the levels I posted to VS Pro the night before.\n\nOvernight into the open, then the day session through 1:00 PM ET.\n\n(thread) https://t.co/pQOwrHjexH",
    "engagement": 25,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128304841869099375",
+   "url": "https://x.com/dubidubabap/status/2128304841869099375",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T01:46:30Z",
+   "text": "On Dec 2 the National Assembly passed the real estate tax law amendment. After-tax returns on domestic real estate will change significantly.\n\n1. Overhaul of the long-term holding special deduction on capital gains tax\n\n- 2027: holding 40% + residence 40%\n- 2028: holding 20% + residence 60%, deduction cap 2 billion won\n- 2029: holding deduction abolished, residence 80%, deduction cap 1 billion won\n\nFrom 2029 …",
+   "engagement": 24,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -16938,6 +16934,31 @@
    "cues": []
   },
   {
+   "id": "2128308970691690848",
+   "url": "https://x.com/dubidubabap/status/2128308970691690848",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T02:02:55Z",
+   "text": "Starting today (Dec 3), with the amended Foreign Exchange Transactions Act taking effect, fund movements via virtual assets are formally brought into the country's foreign-exchange management system.\n\nThe main changes are:\n\n- Reporting of virtual-asset transfers between domestic and overseas exchanges\n- Reporting of deposits/withdrawals between domestic exchanges and personal wallets\n- The Bank of Korea's foreign-exchange data network …",
+   "engagement": 12,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127816523813404839",
    "url": "https://x.com/dubidubabap/status/2127816523813404839",
    "author": "dubidubabap",
@@ -18433,6 +18454,31 @@
    "cues": []
   },
   {
+   "id": "2128323759543378405",
+   "url": "https://x.com/Clement_Ang17/status/2128323759543378405",
+   "author": "Clement_Ang17",
+   "name": "Clement Ang",
+   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
+   "style": "momentum",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-03T03:01:41Z",
+   "text": "At this juncture we are at best neutral: \n\nGood action and signs of leadership for sure. Conversely, AI infra/semis - do they have more to fall ahead?\n\nThe solution = Actually practice progressive exposure and take it slow. Let the feedback of your trades guide you and continually improve your worst case scenario everyday. \n\nDon't overthink it, one day at a time 😆",
+   "engagement": 5,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "semis"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128156067419095342",
    "url": "https://x.com/dubidubabap/status/2128156067419095342",
    "author": "dubidubabap",
@@ -19695,7 +19741,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 48,
+    "posts": 51,
     "category": "media"
    },
    {
@@ -19706,7 +19752,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 12,
+    "posts": 11,
     "category": "media"
    },
    {
@@ -19717,11 +19763,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 216,
+    "posts": 218,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128321658733891759",
+    "url": "https://x.com/YonhapNews/status/2128321658733891759",
+    "author": "YonhapNews",
+    "name": "Yonhap News Agency",
+    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-03T02:53:20Z",
+    "text": "(LEAD) Top court finalizes 5-yr prison term for ex-first lady in jobs-for-gifts case https://t.co/bncNIgvtqQ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128320510740029810",
+    "url": "https://x.com/JoongAngDaily/status/2128320510740029810",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-03T02:48:46Z",
+    "text": "As discipline and promotions reshape military and police ranks, experts warn that political accountability risks weakening readiness and deepening polarization. \n\nhttps://t.co/ChUc2468tw",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128316291006013907",
+    "url": "https://x.com/NikkeiAsia/status/2128316291006013907",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T02:32:00Z",
+    "text": "TEPCO to transfer nonnuclear businesses to new company, bring in investors https://t.co/ErvevQFCVU",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128307426503926004",
+    "url": "https://x.com/JoongAngDaily/status/2128307426503926004",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-03T01:56:47Z",
+    "text": "Xi Jinping and Kim Jong-un’s summit underscored Pyongyang’s growing backing from Beijing and Moscow, complicating Seoul’s push for denuclearization. \n\nhttps://t.co/j3Us8vyZdI",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128305504677949575",
+    "url": "https://x.com/NikkeiAsia/status/2128305504677949575",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-03T01:49:08Z",
+    "text": "India's top optical fiber maker bullish on data centers despite US backlash https://t.co/aVy5AET0uR",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128302249864556958",
+    "url": "https://x.com/JoongAngDaily/status/2128302249864556958",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-03T01:36:12Z",
+    "text": "Former first lady Kim Keon Hee, wife of Yoon Suk Yeol, faces a Supreme Court ruling at 11 a.m. on her five-year sentence for accepting luxury gifts in exchange for favors. It comes two years to the day after her husband declared martial law. Follow live: https://t.co/o8DWN1yc8s",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128285883929698442",
     "url": "https://x.com/TheKoreaHerald/status/2128285883929698442",
@@ -26009,38 +26151,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2125784578757681200",
-    "url": "https://x.com/YonhapNews/status/2125784578757681200",
-    "author": "YonhapNews",
-    "name": "Yonhap News Agency",
-    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-26T02:51:53Z",
-    "text": "U.S. military confirms inactivation of Apache helicopter squadron in S. Korea https://t.co/xQoJl7n4zj",
-    "engagement": 30,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2125762721362952255",
-    "url": "https://x.com/YonhapNews/status/2125762721362952255",
-    "author": "YonhapNews",
-    "name": "Yonhap News Agency",
-    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-26T01:25:02Z",
-    "text": "(2nd LD) N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes https://t.co/g3Q0a3zgFS",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -26322,8 +26432,8 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 41,
-   "traders_mentioning": 14,
+   "mentions": 42,
+   "traders_mentioning": 15,
    "bull": 2,
    "bear": 2,
    "neutral": 2,
@@ -26752,7 +26862,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 8,
+   "mentions": 9,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -29806,8 +29916,8 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 41,
-   "traders": 14
+   "n": 42,
+   "traders": 15
   },
   {
    "key": "NDX",
@@ -29855,7 +29965,7 @@
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 8,
+   "n": 9,
    "traders": 2
   },
   {
@@ -34730,7 +34840,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -35609,7 +35719,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 7,
+      "n": 8,
       "lean": "bull"
      },
      {
@@ -37437,6 +37547,35 @@
    "excerpt": "an $18 billion bullish bet on the S&amp;P?\n\nthe trade cost about $36 million\n\nthe most it can make is about $6 million\n\nand it's the third one in a week\n\nhere's what actually traded.. and how we know\n\n(thread) https://t.co/Wq87ZMSfWc"
   },
   {
+   "post_id": "2128294778781495632",
+   "url": "https://x.com/VolSignals/status/2128294778781495632",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "created_at": "2026-12-03T01:06:31Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought (applied to the broader market in this post)"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-12-02",
+    "close": 7406.27
+   },
+   "price_now": {
+    "date": "2026-12-02",
+    "close": 7406.27
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the "
+  },
+  {
    "post_id": "2127511866444251168",
    "url": "https://x.com/VolSignals/status/2127511866444251168",
    "author": "VolSignals",
@@ -37750,35 +37889,6 @@
    "pct": -2.22,
    "aligned": false,
    "excerpt": "What I'm watching here...\n\nSo I mentioned a few precedents from the past when the Nasdaq started to get shaky here (https://t.co/AR9JYpWWi7) for some comparisons in this case early 25' and late 18'.  \n\nIn both cases we had valid follow thro"
-  },
-  {
-   "post_id": "2128294778781495632",
-   "url": "https://x.com/VolSignals/status/2128294778781495632",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "created_at": "2026-12-03T01:06:31Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought (applied to the broader market in this post)"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-12-02",
-    "close": 7406.27
-   },
-   "price_now": {
-    "date": "2026-12-02",
-    "close": 7406.27
-   },
-   "pct": 0.0,
-   "aligned": null,
-   "excerpt": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the "
   },
   {
    "post_id": "2127769436413211065",
@@ -43510,7 +43620,7 @@
      "bear": 2,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 41,
+     "mentions": 42,
      "traders": {
       "MarkRitchie_II": "bull",
       "sssjeffpu": "bull",
@@ -43650,7 +43760,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 8,
+     "mentions": 9,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -45544,5 +45654,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-03T01:17:22Z"
+ "desk_updated": "2026-12-03T03:05:50Z"
 }

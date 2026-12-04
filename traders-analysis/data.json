@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:06:11Z",
+ "generated_at": "2026-12-04T01:10:47Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 7,
  "history_start": "2026-11-28",
@@ -788,9 +788,22 @@
    "usic": false,
    "why": "Speculator and investor since 2013; engineer and VC. Posts market-structure notes and leading-stock setups.",
    "url": "https://x.com/Speculator_io",
-   "posts": 3,
+   "posts": 4,
    "mentions": {
-    "SPX": 1
+    "PANW": 1,
+    "NTSK": 1,
+    "FFIV": 1,
+    "SAIL": 1,
+    "RBRK": 1,
+    "QLYS": 1,
+    "ZS": 1,
+    "CRWD": 1,
+    "NET": 1,
+    "TENB": 1,
+    "FTNT": 1,
+    "BAH": 1,
+    "OKTA": 1,
+    "SPX": 2
    },
    "markets": []
   },
@@ -804,9 +817,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 86,
+   "posts": 90,
    "mentions": {
-    "SPX": 43,
+    "SPX": 44,
     "VIX": 11,
     "GOLD": 1
    },
@@ -863,7 +876,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 51,
+   "posts": 55,
    "mentions": {
     "CRWV": 2,
     "NBIS": 2,
@@ -879,6 +892,7 @@
     "SOFI": 1,
     "SPX": 6,
     "NDX": 5,
+    "BTC": 1,
     "CRDO": 2,
     "ONDS": 1,
     "BE": 2,
@@ -894,12 +908,13 @@
     "ALAB": 1,
     "DDOG": 1,
     "GLW": 1,
+    "GOLD": 2,
     "HUT": 1,
     "ESTY": 1,
     "IONQ": 1,
     "LMND": 1,
+    "NET": 2,
     "GDDY": 1,
-    "GOLD": 1,
     "ALGM": 1,
     "APP": 1,
     "WDAY": 1,
@@ -1118,6 +1133,25 @@
      "reasons": [
       "mentioned a breakout",
       "described a bounce"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "NET",
+     "label": "NET",
+     "group": "stock",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-03T23:20:56Z",
+      "id": "2128630593567010842",
+      "url": "https://x.com/pdicarlotrader/status/2128630593567010842"
+     },
+     "reasons": [
+      "mentioned a breakout"
      ],
      "lean": "bull"
     },
@@ -1781,10 +1815,10 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 22,
+   "posts": 21,
    "mentions": {
-    "SEMIS": 4,
-    "NVDA": 5,
+    "SEMIS": 3,
+    "NVDA": 4,
     "SAMSUNG": 1,
     "SPX": 1,
     "TSMC": 2,
@@ -7104,6 +7138,31 @@
    "cues": []
   },
   {
+   "id": "2128634417954385992",
+   "url": "https://x.com/pdicarlotrader/status/2128634417954385992",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:36:08Z",
+   "text": "I might have been wrong about bitcoin:native Bitcoin ❌\n\nAfter this massive sell off, there is a very high chance that the next Bull Cycle might be a failure\n\nIn this video, we break down the current setup\n\nWhat NEEDS to happen to keep my thesis valid\n\nMore importantly, if we will hit $40k",
+   "engagement": 201,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "bitcoin"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128471420938461237",
    "url": "https://x.com/Crowded_Mkt_Rpt/status/2128471420938461237",
    "author": "Crowded_Mkt_Rpt",
@@ -7301,6 +7360,122 @@
      "group": "crypto",
      "yahoo": "BTC-USD",
      "how": "Bitcoin"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128630311974047881",
+   "url": "https://x.com/Speculator_io/status/2128630311974047881",
+   "author": "Speculator_io",
+   "name": "Lin",
+   "avatar": "https://pbs.twimg.com/profile_images/1743608926375968768/k9Rdt1Hj_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:19:49Z",
+   "text": "Cybersecurity continues to be the leading theme in the market right now.\n\n$NTSK Netskope +30.76%\n$FFIV F5 Networks +18.14%\n$SAIL SailPoint +17.65%\n$RBRK Rubrik +16.38%\n$QLYS Qualys +15.37%\n$ZS Zscaler +14.27%\n$PANW Palo Alto +14.17%\n$CRWD CrowdStrike +13.53%\n$NET Cloudflare +13.23%\n$TENB Tenable +12.19%\n$FTNT Fortinet +11.32%\n$BAH Booz Allen Hamilton +11.31%\n$OKTA Okta +10.38%",
+   "engagement": 184,
+   "mentions": [
+    {
+     "key": "PANW",
+     "label": "Palo Alto",
+     "group": "stock",
+     "yahoo": "PANW",
+     "how": "$PANW"
+    },
+    {
+     "key": "NTSK",
+     "label": "NTSK",
+     "group": "stock",
+     "yahoo": "NTSK",
+     "how": "$NTSK"
+    },
+    {
+     "key": "FFIV",
+     "label": "FFIV",
+     "group": "stock",
+     "yahoo": "FFIV",
+     "how": "$FFIV"
+    },
+    {
+     "key": "SAIL",
+     "label": "SAIL",
+     "group": "stock",
+     "yahoo": "SAIL",
+     "how": "$SAIL"
+    },
+    {
+     "key": "RBRK",
+     "label": "RBRK",
+     "group": "stock",
+     "yahoo": "RBRK",
+     "how": "$RBRK"
+    },
+    {
+     "key": "QLYS",
+     "label": "QLYS",
+     "group": "stock",
+     "yahoo": "QLYS",
+     "how": "$QLYS"
+    },
+    {
+     "key": "ZS",
+     "label": "ZS",
+     "group": "stock",
+     "yahoo": "ZS",
+     "how": "$ZS"
+    },
+    {
+     "key": "CRWD",
+     "label": "CRWD",
+     "group": "stock",
+     "yahoo": "CRWD",
+     "how": "$CRWD"
+    },
+    {
+     "key": "NET",
+     "label": "NET",
+     "group": "stock",
+     "yahoo": "NET",
+     "how": "$NET"
+    },
+    {
+     "key": "TENB",
+     "label": "TENB",
+     "group": "stock",
+     "yahoo": "TENB",
+     "how": "$TENB"
+    },
+    {
+     "key": "FTNT",
+     "label": "FTNT",
+     "group": "stock",
+     "yahoo": "FTNT",
+     "how": "$FTNT"
+    },
+    {
+     "key": "BAH",
+     "label": "BAH",
+     "group": "stock",
+     "yahoo": "BAH",
+     "how": "$BAH"
+    },
+    {
+     "key": "OKTA",
+     "label": "OKTA",
+     "group": "stock",
+     "yahoo": "OKTA",
+     "how": "$OKTA"
     },
     {
      "key": "SPX",
@@ -12091,6 +12266,23 @@
    "cues": []
   },
   {
+   "id": "2128634158880825837",
+   "url": "https://x.com/VolSignals/status/2128634158880825837",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:35:06Z",
+   "text": "Everyone - \nyou'll never guess what tomorrow's KEY BALANCE LEVEL is?",
+   "engagement": 50,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128605877271757073",
    "url": "https://x.com/VolSignals/status/2128605877271757073",
    "author": "VolSignals",
@@ -12519,6 +12711,31 @@
    "cues": []
   },
   {
+   "id": "2128635079731581201",
+   "url": "https://x.com/pdicarlotrader/status/2128635079731581201",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:38:45Z",
+   "text": "$GLD has bounced 9% off the Smart Money low and I think there is still more room to run over the next couple weeks\n\nToday, we will cover that long term buy zone \n\nWe will cover why I think $360 - $370 is on the horizon, and what comes after that\n\nDon't miss it! 👇 https://t.co/Knla3FCeCW",
+   "engagement": 45,
+   "mentions": [
+    {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "yahoo": "GC=F",
+     "how": "$GLD"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127416345591517225",
    "url": "https://x.com/pdicarlotrader/status/2127416345591517225",
    "author": "pdicarlotrader",
@@ -12645,38 +12862,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126113756828852412",
-   "url": "https://x.com/trendforce/status/2126113756828852412",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T00:39:55Z",
-   "text": "The neocloud shortcut may be closing. Rumors say neoclouds could lose access to #NVIDIA chips if any capacity is rented to Chinese firms, putting a premium on China's big CSPs' self-owned Southeast Asia data centers. https://t.co/XyjHmMHCAP",
-   "engagement": 44,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "chips"
-    },
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "NVIDIA"
     }
    ],
    "stances": [],
@@ -13725,6 +13910,31 @@
    ]
   },
   {
+   "id": "2128634744795533329",
+   "url": "https://x.com/pdicarlotrader/status/2128634744795533329",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:37:25Z",
+   "text": "$NET up over +14% today and this Bull Cycle continues STRONG 💪\n\nI alerted my team about this setup just two weeks ago when we were trading at discounted pricing\n\nToday, we will break down the cycle and setup for $NET \n\nI will cover how to find setups like this, and what's next https://t.co/d9XuXfMzcB",
+   "engagement": 33,
+   "mentions": [
+    {
+     "key": "NET",
+     "label": "NET",
+     "group": "stock",
+     "yahoo": "NET",
+     "how": "$NET"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128226248102948892",
    "url": "https://x.com/pdicarlotrader/status/2128226248102948892",
    "author": "pdicarlotrader",
@@ -13996,6 +14206,31 @@
    "text": "This is the way... https://t.co/axzDLbNWYT",
    "engagement": 33,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128633840017043895",
+   "url": "https://x.com/VolSignals/status/2128633840017043895",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:33:50Z",
+   "text": "payrolls beat the forecast 6 times this year\n\nthe S&amp;P finished higher on 3 of them\n\nit missed 5 times.. and the S&amp;P finished higher on 3 of those too\n\nso if the number doesn't tell you the direction, what does?\n\n(thread) https://t.co/mKMFoePfJS",
+   "engagement": 32,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -14272,6 +14507,23 @@
      "match": "plunged"
     }
    ]
+  },
+  {
+   "id": "2128635969561657426",
+   "url": "https://x.com/VolSignals/status/2128635969561657426",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:42:17Z",
+   "text": "Tomorrow's payrolls print at 8:30 am et is the shortest gamma NFP setup of all of 2026.\n\nResearch out to VS Pro now showcases every single NFP 0DTE position of the year and the resulting response, highlights the bank takes into tomorrow, and details the probable paths through the position\n\nWe start our morning meeting early for tomorrow's NFP, as sometimes the instantaneous responses are precisely aligned with the position (great learning opp)\n\nsee you all at 8:15am ET sharp 🍻",
+   "engagement": 29,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128465301859881083",
@@ -15061,6 +15313,23 @@
      "match": "shorting"
     }
    ]
+  },
+  {
+   "id": "2128638028243742736",
+   "url": "https://x.com/VolSignals/status/2128638028243742736",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:50:28Z",
+   "text": "Monday at 7 pm et, we will go through actual positions and the probable paths they create into and through the FOMC\n\nfun fact, this analysis can be very useful\n\nI gave a  speech in September, the weekend after FOMC.\n\nI prepared my slides the weekend before.\n\ndidn't even edit! https://t.co/9K1xfIGl3H",
+   "engagement": 25,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128439820980818362",
@@ -16313,6 +16582,54 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2128630593567010842",
+   "url": "https://x.com/pdicarlotrader/status/2128630593567010842",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-03T23:20:56Z",
+   "text": "Called out $NET long setup in our Private Academy November 27th\n\n30%+ breakout within just two weeks\n\nSimple Smart Money Band Play\n\nIf I was long short term on $NET, this is the time to start taking profit https://t.co/LLUGHziA9D",
+   "engagement": 20,
+   "mentions": [
+    {
+     "key": "NET",
+     "label": "NET",
+     "group": "stock",
+     "yahoo": "NET",
+     "how": "$NET"
+    }
+   ],
+   "stances": [
+    {
+     "key": "NET",
+     "label": "NET",
+     "group": "stock",
+     "yahoo": "NET",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "mentioned a breakout"
+     ],
+     "how": [
+      "$NET"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned a breakout",
+     "match": "breakout"
+    }
+   ]
   },
   {
    "id": "2128507567097741612",
@@ -21360,7 +21677,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 64,
+    "posts": 68,
     "category": "media"
    },
    {
@@ -21371,7 +21688,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 57,
+    "posts": 58,
     "category": "media"
    },
    {
@@ -21393,11 +21710,155 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 258,
+    "posts": 262,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128653779780133003",
+    "url": "https://x.com/NikkeiAsia/status/2128653779780133003",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T00:53:04Z",
+    "text": "Japan eyes higher bar for shareholder proposals as corporate burden grows\nhttps://t.co/hXc4fF3SdA",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128653391593189594",
+    "url": "https://x.com/JoongAngDaily/status/2128653391593189594",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T00:51:31Z",
+    "text": "Korea’s market rescue mission: Can a multibillion-dollar fund stop the bleeding? \nhttps://t.co/YsdUCtXDkN",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128648151221571764",
+    "url": "https://x.com/TheKoreaHerald/status/2128648151221571764",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T00:30:42Z",
+    "text": "Seoul shares start sharply higher on chip gains\n#Kospi #Kosdaq #stocks #updates\nhttps://t.co/I3ufdRJrvZ https://t.co/BNbKVGTWFG",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128647992638878049",
+    "url": "https://x.com/NikkeiAsia/status/2128647992638878049",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T00:30:04Z",
+    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n\nNvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing\nhttps://t.co/z4ugXT2wIz",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128646568567800193",
+    "url": "https://x.com/NikkeiAsia/status/2128646568567800193",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T00:24:24Z",
+    "text": "China to invite gig workers to Communist Party congress as delegates\nhttps://t.co/VmiRewpidq",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128644246248849806",
+    "url": "https://x.com/TheKoreaHerald/status/2128644246248849806",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T00:15:11Z",
+    "text": "As automakers race to bring new models to market faster, French artificial intelligence company Mistral AI sees an opportunity for South Korean manufacturers to sharpen their competitive edge by applying AI to one of the most complex and time-consuming stages of vehicle https://t.co/R3puwzk7tL",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128643731129606305",
+    "url": "https://x.com/TheKoreaHerald/status/2128643731129606305",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T00:13:08Z",
+    "text": "President Lee Jae Myung vowed Thursday to bring the Dec. 3 insurrection to a definitive end by holding those responsible accountable and establishing institutional safeguards to protect South Korea’s democracy. \n\nhttps://t.co/Bq2DAILzsg https://t.co/Q4UnPZeflJ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128643527655522407",
+    "url": "https://x.com/TheKoreaHerald/status/2128643527655522407",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T00:12:19Z",
+    "text": "South Korea’s National Security Office said Thursday that the government would develop a unified strategy for dealing with the US through closer coordination between ministries.\n\nhttps://t.co/4yNMQ2oi6I https://t.co/Vu42r6IQQk",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128640620717559818",
+    "url": "https://x.com/NikkeiAsia/status/2128640620717559818",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T00:00:46Z",
+    "text": "Jensen Huang's Senate testimony: Key takeaways and what's next https://t.co/zZoHcqqxPL",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128620801540669945",
     "url": "https://x.com/NikkeiAsia/status/2128620801540669945",
@@ -28848,7 +29309,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 134,
+   "mentions": 136,
    "traders_mentioning": 27,
    "bull": 3,
    "bear": 7,
@@ -29112,7 +29573,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 46,
+   "mentions": 45,
    "traders_mentioning": 14,
    "bull": 2,
    "bear": 2,
@@ -29211,7 +29672,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 21,
+   "mentions": 20,
    "traders_mentioning": 9,
    "bull": 0,
    "bear": 0,
@@ -29233,8 +29694,8 @@
    "always": false,
    "yahoo": "PANW",
    "proxy_note": null,
-   "mentions": 7,
-   "traders_mentioning": 3,
+   "mentions": 8,
+   "traders_mentioning": 4,
    "bull": 2,
    "bear": 1,
    "neutral": 0,
@@ -29275,8 +29736,8 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 62,
-   "traders_mentioning": 8,
+   "mentions": 63,
+   "traders_mentioning": 9,
    "bull": 0,
    "bear": 2,
    "neutral": 0,
@@ -29332,7 +29793,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 17,
+   "mentions": 18,
    "traders_mentioning": 11,
    "bull": 1,
    "bear": 1,
@@ -30127,15 +30588,22 @@
    "always": false,
    "yahoo": "NET",
    "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 2,
-   "bull": 0,
+   "mentions": 6,
+   "traders_mentioning": 4,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-03",
@@ -30149,8 +30617,8 @@
    "always": false,
    "yahoo": "CRWD",
    "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 2,
+   "mentions": 4,
+   "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30191,6 +30659,226 @@
    "price": {
     "date": "2026-12-03",
     "close": 115.27
+   }
+  },
+  {
+   "key": "NTSK",
+   "label": "NTSK",
+   "group": "stock",
+   "always": false,
+   "yahoo": "NTSK",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 28.32
+   }
+  },
+  {
+   "key": "FFIV",
+   "label": "FFIV",
+   "group": "stock",
+   "always": false,
+   "yahoo": "FFIV",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 392.325
+   }
+  },
+  {
+   "key": "SAIL",
+   "label": "SAIL",
+   "group": "stock",
+   "always": false,
+   "yahoo": "SAIL",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 23.34
+   }
+  },
+  {
+   "key": "RBRK",
+   "label": "RBRK",
+   "group": "stock",
+   "always": false,
+   "yahoo": "RBRK",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 118.3139
+   }
+  },
+  {
+   "key": "QLYS",
+   "label": "QLYS",
+   "group": "stock",
+   "always": false,
+   "yahoo": "QLYS",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 211.24
+   }
+  },
+  {
+   "key": "ZS",
+   "label": "ZS",
+   "group": "stock",
+   "always": false,
+   "yahoo": "ZS",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 308.5
+   }
+  },
+  {
+   "key": "TENB",
+   "label": "TENB",
+   "group": "stock",
+   "always": false,
+   "yahoo": "TENB",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 49.89
+   }
+  },
+  {
+   "key": "FTNT",
+   "label": "FTNT",
+   "group": "stock",
+   "always": false,
+   "yahoo": "FTNT",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 147.84
+   }
+  },
+  {
+   "key": "BAH",
+   "label": "BAH",
+   "group": "stock",
+   "always": false,
+   "yahoo": "BAH",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-02",
+    "close": 88.07
+   }
+  },
+  {
+   "key": "OKTA",
+   "label": "OKTA",
+   "group": "stock",
+   "always": false,
+   "yahoo": "OKTA",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 242.615
    }
   },
   {
@@ -30539,50 +31227,6 @@
    }
   },
   {
-   "key": "ZS",
-   "label": "ZS",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ZS",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 308.5
-   }
-  },
-  {
-   "key": "OKTA",
-   "label": "OKTA",
-   "group": "stock",
-   "always": false,
-   "yahoo": "OKTA",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 242.615
-   }
-  },
-  {
    "key": "IBM",
    "label": "IBM",
    "group": "stock",
@@ -30644,28 +31288,6 @@
    "score": 0.0,
    "flag": null,
    "price": null
-  },
-  {
-   "key": "FFIV",
-   "label": "FFIV",
-   "group": "stock",
-   "always": false,
-   "yahoo": "FFIV",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 392.325
-   }
   },
   {
    "key": "COIN",
@@ -32489,28 +33111,6 @@
    }
   },
   {
-   "key": "RBRK",
-   "label": "RBRK",
-   "group": "stock",
-   "always": false,
-   "yahoo": "RBRK",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 118.3139
-   }
-  },
-  {
    "key": "GFS",
    "label": "GFS",
    "group": "stock",
@@ -32765,22 +33365,15 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 134,
+   "n": 136,
    "traders": 27
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 62,
-   "traders": 8
-  },
-  {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 46,
-   "traders": 14
+   "n": 63,
+   "traders": 9
   },
   {
    "key": "NDX",
@@ -32788,6 +33381,13 @@
    "group": "us_index",
    "n": 45,
    "traders": 15
+  },
+  {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 45,
+   "traders": 14
   },
   {
    "key": "VIX",
@@ -32800,14 +33400,14 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 21,
+   "n": 20,
    "traders": 9
   },
   {
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
-   "n": 17,
+   "n": 18,
    "traders": 11
   },
   {
@@ -32832,6 +33432,13 @@
    "traders": 3
   },
   {
+   "key": "PANW",
+   "label": "Palo Alto",
+   "group": "stock",
+   "n": 8,
+   "traders": 4
+  },
+  {
    "key": "RUT",
    "label": "Russell 2000",
    "group": "us_index",
@@ -32853,13 +33460,6 @@
    "traders": 6
   },
   {
-   "key": "PANW",
-   "label": "Palo Alto",
-   "group": "stock",
-   "n": 7,
-   "traders": 3
-  },
-  {
    "key": "TSMC",
    "label": "TSMC",
    "group": "taiwan",
@@ -32872,6 +33472,13 @@
    "group": "stock",
    "n": 7,
    "traders": 1
+  },
+  {
+   "key": "NET",
+   "label": "NET",
+   "group": "stock",
+   "n": 6,
+   "traders": 4
   },
   {
    "key": "SKHYNIX",
@@ -32930,6 +33537,13 @@
    "traders": 3
   },
   {
+   "key": "CRWD",
+   "label": "CRWD",
+   "group": "stock",
+   "n": 4,
+   "traders": 3
+  },
+  {
    "key": "DJI",
    "label": "Dow Jones",
    "group": "us_index",
@@ -32958,13 +33572,6 @@
    "traders": 3
   },
   {
-   "key": "CRWD",
-   "label": "CRWD",
-   "group": "stock",
-   "n": 3,
-   "traders": 2
-  },
-  {
    "key": "IBM",
    "label": "IBM",
    "group": "stock",
@@ -32988,13 +33595,6 @@
   {
    "key": "NBIS",
    "label": "NBIS",
-   "group": "stock",
-   "n": 3,
-   "traders": 2
-  },
-  {
-   "key": "NET",
-   "label": "NET",
    "group": "stock",
    "n": 3,
    "traders": 2
@@ -33084,6 +33684,13 @@
    "traders": 1
   },
   {
+   "key": "FFIV",
+   "label": "FFIV",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "GH",
    "label": "GH",
    "group": "stock",
@@ -33133,11 +33740,25 @@
    "traders": 1
   },
   {
+   "key": "OKTA",
+   "label": "OKTA",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "OSCR",
    "label": "OSCR",
    "group": "stock",
    "n": 2,
    "traders": 1
+  },
+  {
+   "key": "RBRK",
+   "label": "RBRK",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
   },
   {
    "key": "SIVE",
@@ -33159,6 +33780,13 @@
    "group": "fx",
    "n": 2,
    "traders": 1
+  },
+  {
+   "key": "ZS",
+   "label": "ZS",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
   },
   {
    "key": "AAPL",
@@ -33315,6 +33943,13 @@
    "traders": 1
   },
   {
+   "key": "BAH",
+   "label": "BAH",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "BBW",
    "label": "BBW",
    "group": "stock",
@@ -33455,13 +34090,6 @@
    "traders": 1
   },
   {
-   "key": "FFIV",
-   "label": "FFIV",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "FLY",
    "label": "FLY",
    "group": "stock",
@@ -33471,6 +34099,13 @@
   {
    "key": "FTI",
    "label": "FTI",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "FTNT",
+   "label": "FTNT",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33637,8 +34272,8 @@
    "traders": 1
   },
   {
-   "key": "OKTA",
-   "label": "OKTA",
+   "key": "NTSK",
+   "label": "NTSK",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33686,6 +34321,13 @@
    "traders": 1
   },
   {
+   "key": "QLYS",
+   "label": "QLYS",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "QXO",
    "label": "QXO",
    "group": "stock",
@@ -33700,15 +34342,15 @@
    "traders": 1
   },
   {
-   "key": "RBRK",
-   "label": "RBRK",
+   "key": "RGTI",
+   "label": "RGTI",
    "group": "stock",
    "n": 1,
    "traders": 1
   },
   {
-   "key": "RGTI",
-   "label": "RGTI",
+   "key": "SAIL",
+   "label": "SAIL",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33780,6 +34422,13 @@
    "key": "TAIEX",
    "label": "TAIEX",
    "group": "taiwan",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "TENB",
+   "label": "TENB",
+   "group": "stock",
    "n": 1,
    "traders": 1
   },
@@ -33868,13 +34517,6 @@
    "traders": 1
   },
   {
-   "key": "ZS",
-   "label": "ZS",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "ZTS",
    "label": "ZTS",
    "group": "stock",
@@ -33920,14 +34562,14 @@
     "group": "crypto"
    },
    {
-    "key": "SEMIS",
-    "label": "Semiconductors",
-    "group": "sector"
-   },
-   {
     "key": "NDX",
     "label": "Nasdaq 100",
     "group": "us_index"
+   },
+   {
+    "key": "SEMIS",
+    "label": "Semiconductors",
+    "group": "sector"
    },
    {
     "key": "VIX",
@@ -33955,6 +34597,11 @@
     "group": "stock"
    },
    {
+    "key": "PANW",
+    "label": "Palo Alto",
+    "group": "stock"
+   },
+   {
     "key": "RUT",
     "label": "Russell 2000",
     "group": "us_index"
@@ -33963,11 +34610,6 @@
     "key": "BIOTECH",
     "label": "Biotech",
     "group": "sector"
-   },
-   {
-    "key": "PANW",
-    "label": "Palo Alto",
-    "group": "stock"
    },
    {
     "key": "WGS",
@@ -34021,13 +34663,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -34056,6 +34698,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
@@ -34063,11 +34710,6 @@
      {
       "key": "BIOTECH",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 0,
       "lean": null
      },
      {
@@ -34122,13 +34764,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -34157,6 +34799,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 2,
+      "lean": "bull"
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
@@ -34165,11 +34812,6 @@
       "key": "BIOTECH",
       "n": 0,
       "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 2,
-      "lean": "bull"
      },
      {
       "key": "WGS",
@@ -34223,13 +34865,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 4,
+      "key": "NDX",
+      "n": 5,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 5,
+      "key": "SEMIS",
+      "n": 4,
       "lean": null
      },
      {
@@ -34258,6 +34900,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 2,
       "lean": null
@@ -34265,11 +34912,6 @@
      {
       "key": "BIOTECH",
       "n": 2,
-      "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 0,
       "lean": null
      },
      {
@@ -34324,12 +34966,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -34359,17 +35001,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -34425,12 +35067,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -34460,17 +35102,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -34526,12 +35168,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -34561,17 +35203,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 1,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -34627,12 +35269,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -34662,17 +35304,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -34728,12 +35370,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -34763,17 +35405,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -34829,14 +35471,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 2,
       "lean": "bear"
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -34864,17 +35506,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -34930,12 +35572,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
@@ -34965,17 +35607,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35031,12 +35673,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35066,17 +35708,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35132,13 +35774,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -35167,17 +35809,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35233,12 +35875,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35268,17 +35910,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35334,13 +35976,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -35369,17 +36011,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 1,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35435,14 +36077,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 11,
       "lean": "bear"
+     },
+     {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -35470,6 +36112,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 1,
       "lean": null
@@ -35477,11 +36124,6 @@
      {
       "key": "BIOTECH",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 0,
       "lean": null
      },
      {
@@ -35536,12 +36178,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35571,17 +36213,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35637,14 +36279,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 2,
       "lean": "bull"
+     },
+     {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -35672,17 +36314,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35738,12 +36380,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35773,17 +36415,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35839,12 +36481,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35874,17 +36516,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35940,12 +36582,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35975,17 +36617,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36041,12 +36683,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36076,17 +36718,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36142,12 +36784,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36177,17 +36819,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36234,7 +36876,7 @@
      },
      {
       "key": "SPX",
-      "n": 1,
+      "n": 2,
       "lean": null
      },
      {
@@ -36243,12 +36885,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36278,17 +36920,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36335,7 +36977,7 @@
      },
      {
       "key": "SPX",
-      "n": 43,
+      "n": 44,
       "lean": "bull"
      },
      {
@@ -36344,12 +36986,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36379,17 +37021,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36441,18 +37083,18 @@
      },
      {
       "key": "BTC",
-      "n": 0,
+      "n": 1,
       "lean": null
-     },
-     {
-      "key": "SEMIS",
-      "n": 3,
-      "lean": "neutral"
      },
      {
       "key": "NDX",
       "n": 5,
       "lean": "bull"
+     },
+     {
+      "key": "SEMIS",
+      "n": 3,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -36466,7 +37108,7 @@
      },
      {
       "key": "GOLD",
-      "n": 1,
+      "n": 2,
       "lean": null
      },
      {
@@ -36480,17 +37122,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36546,12 +37188,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36581,17 +37223,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36647,12 +37289,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36682,17 +37324,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36748,13 +37390,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -36783,17 +37425,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36849,12 +37491,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36884,17 +37526,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36950,14 +37592,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "NDX",
       "n": 1,
       "lean": "neutral"
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -36985,17 +37627,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37051,14 +37693,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": "bear"
-     },
-     {
       "key": "NDX",
       "n": 2,
       "lean": "neutral"
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": "bear"
      },
      {
       "key": "VIX",
@@ -37086,6 +37728,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
@@ -37093,11 +37740,6 @@
      {
       "key": "BIOTECH",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 0,
       "lean": null
      },
      {
@@ -37152,12 +37794,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37187,17 +37829,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37253,12 +37895,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37288,17 +37930,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37354,13 +37996,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -37389,17 +38031,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37455,14 +38097,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -37490,6 +38132,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 1,
+      "lean": "bull"
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
@@ -37498,11 +38145,6 @@
       "key": "BIOTECH",
       "n": 1,
       "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 1,
-      "lean": "bull"
      },
      {
       "key": "WGS",
@@ -37556,13 +38198,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -37591,17 +38233,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37657,12 +38299,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37692,17 +38334,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37758,13 +38400,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -37793,17 +38435,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37859,12 +38501,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37894,17 +38536,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37960,12 +38602,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37995,17 +38637,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38061,13 +38703,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -38096,17 +38738,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38162,12 +38804,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38197,17 +38839,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38263,13 +38905,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -38298,17 +38940,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38364,14 +39006,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "NDX",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -38399,17 +39041,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38465,13 +39107,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 4,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 3,
       "lean": null
      },
      {
@@ -38481,7 +39123,7 @@
      },
      {
       "key": "NVDA",
-      "n": 5,
+      "n": 4,
       "lean": null
      },
      {
@@ -38500,17 +39142,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38566,12 +39208,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38601,17 +39243,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38667,13 +39309,13 @@
       "lean": "bear"
      },
      {
-      "key": "SEMIS",
-      "n": 25,
+      "key": "NDX",
+      "n": 10,
       "lean": "bear"
      },
      {
-      "key": "NDX",
-      "n": 10,
+      "key": "SEMIS",
+      "n": 25,
       "lean": "bear"
      },
      {
@@ -38702,6 +39344,11 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 4,
+      "lean": "bear"
+     },
+     {
       "key": "RUT",
       "n": 3,
       "lean": "bull"
@@ -38710,11 +39357,6 @@
       "key": "BIOTECH",
       "n": 1,
       "lean": null
-     },
-     {
-      "key": "PANW",
-      "n": 4,
-      "lean": "bear"
      },
      {
       "key": "WGS",
@@ -38768,12 +39410,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38803,17 +39445,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38869,12 +39511,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38904,17 +39546,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -38970,12 +39612,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -39005,17 +39647,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -39071,12 +39713,12 @@
       "lean": "bear"
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -39106,17 +39748,17 @@
       "lean": null
      },
      {
+      "key": "PANW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -41392,6 +42034,35 @@
    "pct": 0.1,
    "aligned": null,
    "excerpt": "The S&amp;P 500 has rebounded since November 20.\nSentimenTrader's Risk On / Off Indicator has climbed from 14.29 to 33.33.\nRisk appetite is recovering, but the market remains in risk-off territory.\n\nUse the market data behind this move to t"
+  },
+  {
+   "post_id": "2128630593567010842",
+   "url": "https://x.com/pdicarlotrader/status/2128630593567010842",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "created_at": "2026-12-03T23:20:56Z",
+   "key": "NET",
+   "label": "NET",
+   "group": "stock",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "mentioned a breakout"
+   ],
+   "yahoo": "NET",
+   "proxy_note": "priced via NET",
+   "price_then": {
+    "date": "2026-12-03",
+    "close": 387.9
+   },
+   "price_now": {
+    "date": "2026-12-03",
+    "close": 387.9
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Called out $NET long setup in our Private Academy November 27th\n\n30%+ breakout within just two weeks\n\nSimple Smart Money Band Play\n\nIf I was long short term on $NET, this is the time to start taking profit https://t.co/LLUGHziA9D"
   },
   {
    "post_id": "2090146790360433128",
@@ -48050,7 +48721,7 @@
      "bear": 7,
      "neutral": 1,
      "score": -0.364,
-     "mentions": 134,
+     "mentions": 136,
      "traders": {
       "alphatrends": "bull",
       "VolSignals": "bull",
@@ -48118,7 +48789,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 46,
+     "mentions": 45,
      "traders": {
       "MarkRitchie_II": "bull",
       "sssjeffpu": "bull",
@@ -48148,7 +48819,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 21,
+     "mentions": 20,
      "traders": {}
     },
     "PANW": {
@@ -48156,7 +48827,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {
       "OliverKell_": "bull",
       "LeifSoreide": "bull",
@@ -48168,7 +48839,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 62,
+     "mentions": 63,
      "traders": {
       "dubidubabap": "bear",
       "KillaXBT": "bear"
@@ -48187,7 +48858,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 17,
+     "mentions": 18,
      "traders": {
       "VolSignals": "bull",
       "sentimentrader": "bear",
@@ -48464,19 +49135,21 @@
      "traders": {}
     },
     "NET": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 3,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 6,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
     },
     "CRWD": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "CRDO": {
@@ -48488,6 +49161,86 @@
      "traders": {
       "pdicarlotrader": "bull"
      }
+    },
+    "NTSK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FFIV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "SAIL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "RBRK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "QLYS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ZS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "TENB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FTNT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BAH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OKTA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
     },
     "ONDS": {
      "bull": 0,
@@ -48615,22 +49368,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "ZS": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "OKTA": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
     "IBM": {
      "bull": 0,
      "bear": 0,
@@ -48653,14 +49390,6 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
-     "traders": {}
-    },
-    "FFIV": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
      "traders": {}
     },
     "COIN": {
@@ -49323,14 +50052,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "RBRK": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
     "GFS": {
      "bull": 0,
      "bear": 0,
@@ -49620,6 +50341,22 @@
     "date": "2026-12-03",
     "close": 115.27
    },
+   "FFIV": {
+    "date": "2026-12-03",
+    "close": 392.325
+   },
+   "RBRK": {
+    "date": "2026-12-03",
+    "close": 118.3139
+   },
+   "ZS": {
+    "date": "2026-12-03",
+    "close": 308.5
+   },
+   "OKTA": {
+    "date": "2026-12-03",
+    "close": 242.615
+   },
    "ONDS": {
     "date": "2026-12-03",
     "close": 4.5557
@@ -49672,14 +50409,6 @@
     "date": "2026-12-03",
     "close": 599.96
    },
-   "ZS": {
-    "date": "2026-12-03",
-    "close": 308.5
-   },
-   "OKTA": {
-    "date": "2026-12-03",
-    "close": 242.615
-   },
    "IBM": {
     "date": "2026-12-03",
     "close": 270.935
@@ -49687,10 +50416,6 @@
    "ACN": {
     "date": "2026-12-03",
     "close": 245.67
-   },
-   "FFIV": {
-    "date": "2026-12-03",
-    "close": 392.325
    },
    "COIN": {
     "date": "2026-12-03",
@@ -50000,10 +50725,6 @@
     "date": "2026-12-03",
     "close": 55.29
    },
-   "RBRK": {
-    "date": "2026-12-03",
-    "close": 118.3139
-   },
    "GFS": {
     "date": "2026-12-03",
     "close": 41.525
@@ -50051,6 +50772,30 @@
    "2330.TW": {
     "date": "2026-12-02",
     "close": 2310.0
+   },
+   "NTSK": {
+    "date": "2026-12-02",
+    "close": 28.32
+   },
+   "SAIL": {
+    "date": "2026-12-02",
+    "close": 23.34
+   },
+   "QLYS": {
+    "date": "2026-12-02",
+    "close": 211.24
+   },
+   "TENB": {
+    "date": "2026-12-02",
+    "close": 49.89
+   },
+   "FTNT": {
+    "date": "2026-12-02",
+    "close": 147.84
+   },
+   "BAH": {
+    "date": "2026-12-02",
+    "close": 88.07
    }
   },
   "failures": [
@@ -50110,6 +50855,16 @@
    "NET",
    "CRWD",
    "CRDO",
+   "NTSK",
+   "FFIV",
+   "SAIL",
+   "RBRK",
+   "QLYS",
+   "ZS",
+   "TENB",
+   "FTNT",
+   "BAH",
+   "OKTA",
    "ONDS",
    "SNAP",
    "ZIM",
@@ -50123,11 +50878,8 @@
    "UBER",
    "KNSA",
    "CAT",
-   "ZS",
-   "OKTA",
    "IBM",
    "ACN",
-   "FFIV",
    "COIN",
    "IONQ",
    "RGTI",
@@ -50205,7 +50957,6 @@
    "EXPE",
    "AEHR",
    "OXY",
-   "RBRK",
    "GFS",
    "CRM",
    "SJM",
@@ -50258,5 +51009,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-03T23:06:00Z"
+ "desk_updated": "2026-12-04T01:10:25Z"
 }

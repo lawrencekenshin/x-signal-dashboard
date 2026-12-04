@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:08:04Z",
+ "generated_at": "2026-12-04T09:15:28Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 7,
  "history_start": "2026-11-28",
@@ -1744,7 +1744,7 @@
    "usic": false,
    "why": "Award-winning Taipei-based journalist and chip watcher (Culpium).",
    "url": "https://x.com/tculpan",
-   "posts": 6,
+   "posts": 5,
    "mentions": {
     "TSMC": 2
    },
@@ -1879,14 +1879,14 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 68,
+   "posts": 69,
    "mentions": {
-    "SPX": 17,
+    "SPX": 18,
     "NDX": 11,
-    "VIX": 4,
-    "SEMIS": 26,
+    "VIX": 5,
+    "SEMIS": 27,
     "PANW": 4,
-    "BTC": 13,
+    "BTC": 14,
     "ETH": 5,
     "GOLD": 4,
     "MSFT": 2,
@@ -1905,8 +1905,8 @@
     "RGTI": 1,
     "QBTS": 1,
     "SIVE": 2,
-    "KOSPI": 11,
-    "BONDS": 8,
+    "KOSPI": 12,
+    "BONDS": 9,
     "AAPL": 1,
     "COST": 1,
     "JPM": 1,
@@ -1933,9 +1933,9 @@
     "COHR": 1,
     "SMTC": 1,
     "AXTI": 1,
-    "SAMSUNG": 3,
-    "SKHYNIX": 3,
-    "KRW": 1,
+    "SAMSUNG": 4,
+    "SKHYNIX": 4,
+    "KRW": 2,
     "RUT": 3,
     "NVDA": 8,
     "MU": 3,
@@ -1982,13 +1982,13 @@
      "group": "us_index",
      "bull": 2,
      "bear": 4,
-     "neutral": 1,
+     "neutral": 2,
      "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-03T16:59:26Z",
-      "id": "2128534586183520519",
-      "url": "https://x.com/dubidubabap/status/2128534586183520519"
+      "stance": "neutral",
+      "confidence": "low",
+      "created_at": "2026-12-04T08:27:01Z",
+      "id": "2128768022626361410",
+      "url": "https://x.com/dubidubabap/status/2128768022626361410"
      },
      "reasons": [
       "mentioned a drawdown",
@@ -1999,7 +1999,8 @@
       "called a bottoming indication (applied to the broader market in this post)",
       "described a bounce (applied to the broader market in this post)",
       "mentioned a plunge (applied to the broader market in this post)",
-      "said crashing (applied to the broader market in this post)"
+      "said crashing (applied to the broader market in this post)",
+      "pointed to support (applied to the broader market in this post)"
      ],
      "lean": "bear"
     },
@@ -2030,19 +2031,39 @@
      "label": "KOSPI",
      "group": "korea",
      "bull": 2,
-     "bear": 0,
+     "bear": 1,
      "neutral": 0,
      "latest": {
-      "stance": "bull",
+      "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-01T10:14:14Z",
-      "id": "2127707837447155759",
-      "url": "https://x.com/dubidubabap/status/2127707837447155759"
+      "created_at": "2026-12-04T08:27:01Z",
+      "id": "2128768022626361410",
+      "url": "https://x.com/dubidubabap/status/2128768022626361410"
      },
      "reasons": [
-      "said bought"
+      "said bought",
+      "said crashing"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "bull": 0,
+     "bear": 3,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-04T08:27:01Z",
+      "id": "2128768022626361410",
+      "url": "https://x.com/dubidubabap/status/2128768022626361410"
+     },
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "lean": "bear"
     },
     {
      "key": "GOLD",
@@ -2063,25 +2084,6 @@
       "said bought"
      ],
      "lean": "neutral"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "bull": 0,
-     "bear": 2,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "low",
-      "created_at": "2026-12-03T16:59:26Z",
-      "id": "2128534586183520519",
-      "url": "https://x.com/dubidubabap/status/2128534586183520519"
-     },
-     "reasons": [
-      "mentioned a plunge"
-     ],
-     "lean": "bear"
     },
     {
      "key": "VIX",
@@ -2173,6 +2175,25 @@
       "created_at": "2026-12-02T15:04:35Z",
       "id": "2128143295943700928",
       "url": "https://x.com/dubidubabap/status/2128143295943700928"
+     },
+     "reasons": [
+      "said bought"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-04T08:27:01Z",
+      "id": "2128768022626361410",
+      "url": "https://x.com/dubidubabap/status/2128768022626361410"
      },
      "reasons": [
       "said bought"
@@ -8893,23 +8914,6 @@
    "usic": false,
    "created_at": "2026-11-30T16:30:05Z",
    "text": "Does not look good for getting this signal today, but the DJIA is joining the NYSE Composite in climbing back above their 200MAs, so that's something. https://t.co/sbGcHJNFQF",
-   "engagement": 123,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126230369016197310",
-   "url": "https://x.com/tculpan/status/2126230369016197310",
-   "author": "tculpan",
-   "name": "Tim Culpan",
-   "avatar": "https://pbs.twimg.com/profile_images/497556132395638785/MBFB0iEx_bigger.jpeg",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T08:23:18Z",
-   "text": "Scene in Taipei:\nHuge crowd forming at Taipei’s Da-an Park in support of DPP Taipei Mayoral candidate @pumashen \nShen cancelled his election-eve rally after KMT booked all the major rally spots. \nSo supporters have spontaneously gathered to catch a glimpse of his cavalcade https://t.co/Tk1nWYGbrh",
    "engagement": 123,
    "mentions": [],
    "stances": [],
@@ -20086,6 +20090,184 @@
    "cues": []
   },
   {
+   "id": "2128768022626361410",
+   "url": "https://x.com/dubidubabap/status/2128768022626361410",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T08:27:01Z",
+   "text": "Dec 4 Korean market close: KOSPI plunges 5% as doubts grow over the AI investment cycle\n\nKOSPI rose to 5,682.55 in the morning but fell to 5,241.55 within hours — a 7.76% drop from the intraday high. Sell-side sidecars were triggered on both KOSPI and KOSDAQ.\n\n1. Market close\n- KOSPI: 5,241.55 (-5.01%)\n- KOSDAQ: 711.39 (-5.92%)\n- KOSPI200 futures: 812.80 (-5.38%)\n- KOSPI 127 up / 759 down\n- KOSDAQ 288 up / 1,404 down\n\nThe market opened higher on the Philadelphia Semiconductor Index's overnight strength, but turned into a panic sell-off as news of OpenAI's slowing growth coincided with Bitcoin's plunge. It broke not only the 5,500 level cleared the previous day but also the 5,350 short-term support zone. Closing near the intraday low is also a burden.\n\n2. OpenAI's growth slowdown and the AI infrastructure investment cycle\nAccording to the WSJ, OpenAI's annualized revenue at the end of November was about $50B, roughly flat from two months earlier and about 20% below its internal Q4 forecast. Selling concentrated in Korean chips and growth stocks:\n- Samsung Electronics ($005930): -6.07%\n- SK Hynix ($000660): -6.28%\n- Samsung Electro-Mechanics ($009150): -8.96%\n- Rainbow Robotics ($277810): -14.09%\nThe key question for the AI industry now is how quickly revenue and cash flow match the huge infrastructure investment. If AI service revenue growth keeps slowing, payback periods lengthen and dependence on external funding rises. Higher funding costs affect data-center build schedules and accelerator orders, and could ultimately lower growth expectations across the supply chain — HBM, server memory, optical, power equipment. Chipmakers' earnings estimates, built on high utilization and supply shortages, are sensitive to changes in demand growth. Watch for real changes in Big Tech capex guidance, data-center project timelines and long-term memory supply contracts.\n\n3. Foreign spot/futures flows and program selling\n- Foreign spot: ~KRW 1 trillion net sold\n- Institutional spot: KRW 458.6B net bought\n- Retail spot: KRW 439.5B net sold\n- Foreign futures: 8,542 contracts net bought\n- Institutional futures: 9,729 contracts net sold\n- Non-arbitrage program: KRW 1.2829 trillion net sold\n- Futures basis: +1.27pt → +0.15pt\nThe most interesting part is that foreigners sold heavily in spot while net buying 8,542 futures contracts — possibly short covering, spot/futures rebalancing or pre-expiry position cleanup; check open interest. KRW 1.28T of non-arbitrage program selling hit basket-level selling across large caps. Next session, watch whether foreign spot selling eases and the basis recovers.\n\n4. Post-quantum cryptography / security names rallied despite the crash\n- Korea Information Certificate Authority ($053300): +29.94%\n- Xgate ($356680): +22.63%\n- Shinsung Delta Tech ($065350): +29.97%\nWith cryptographic vulnerabilities and the PQC transition in focus, money flowed into security and quantum themes; KICA volume was 25.2x its 20-day average. A real PQC transition could drive replacement demand for authentication/encryption at banks, government, cloud and telecoms; to find real beneficiaries, check technology, product certification, customer adoption, actual contracts and recurring revenue. Beware short-term volatility in quantum-theme stocks with little real security business.\n\n5. Key technical levels\nKOSPI — first support 5,103 (20-day MA); short-term resistance 5,323–5,350\nKOSPI200 futures — support 790.54; resistance 826.26; further resistance 860.00\nSamsung Electronics — support 180,000–188,000 won; resistance 194,040 won\nSK Hynix — 20-day MA 1,178,350 won\nEven with a technical rebound, check whether volume, breadth and foreign flows recover.\n\n6. Upcoming\n- Dec 4 22:30 KST: US nonfarm payrolls\n- Dec 10 early morning KST: FOMC rate decision and dot plot\n- Dec 10: Korean futures/options quadruple-witching expiry\nUS policy decision and Korean derivatives expiry land on the same day next week; foreign futures positions, rollovers and program trading could amplify volatility.\n\n7. Overall\nKorean stocks had rebounded quickly on chipmakers' earnings growth expectations and foreign inflows. Because flows and momentum were concentrated in large-cap chips, the whole index takes a big hit when AI growth expectations wobble. Key indicators after today's plunge: whether foreign spot and program selling eases; futures basis and open interest; US long-term yields and credit spreads; Big Tech 2027 capex outlooks; Samsung and SK Hynix 2027 earnings estimates. If earnings outlooks hold while prices fall, valuation pressure eases; if estimates start getting cut, fair-value assessments change. Now is the time to closely examine the growth rate of AI infrastructure and the pace of capital payback — the market's medium-term direction will be decided by the durability of the AI investment cycle and companies' real earnings growth.",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "volatility"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semiconductor"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "Bitcoin"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "yields"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "KOSPI"
+    },
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "$005930"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "$000660"
+    },
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "how": "KRW"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "KRW"
+     ],
+     "bull_score": 6,
+     "bear_score": 0
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "low",
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "how": [
+      "Bitcoin"
+     ],
+     "bull_score": 0,
+     "bear_score": 1
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "said crashing"
+     ],
+     "how": [
+      "Korea"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "neutral",
+     "confidence": "low",
+     "reasons": [
+      "pointed to support (applied to the broader market in this post)",
+      "mentioned a plunge (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 1,
+     "bear_score": 1
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    },
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    },
+    {
+     "dir": "bull",
+     "reason": "pointed to support",
+     "match": "support zone"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a plunge",
+     "match": "plunge"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a plunge",
+     "match": "plunge"
+    },
+    {
+     "dir": "bear",
+     "reason": "said crashing",
+     "match": "crash"
+    }
+   ]
+  },
+  {
    "id": "2128697560944783810",
    "url": "https://x.com/trendforce/status/2128697560944783810",
    "author": "trendforce",
@@ -21871,7 +22053,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 79,
+    "posts": 83,
     "category": "media"
    },
    {
@@ -21882,7 +22064,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 78,
+    "posts": 77,
     "category": "media"
    },
    {
@@ -21893,7 +22075,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 63,
+    "posts": 66,
     "category": "media"
    },
    {
@@ -21904,7 +22086,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 9,
+    "posts": 10,
     "category": "media"
    },
    {
@@ -21915,11 +22097,155 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 278,
+    "posts": 282,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128768543877677204",
+    "url": "https://x.com/Focus_Taiwan/status/2128768543877677204",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-04T08:29:06Z",
+    "text": "Shares in Taiwan tumbled more than 1,000 points Friday, led by tech stocks, with the sell-off sparked by growing fears of tighter U.S. scrutiny of chip exports after #Nvidia Corp. CEO #Jensen Huang was grilled in a Senate hearing, dealers said.\nhttps://t.co/ElkGHSSRW0",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128764891993416026",
+    "url": "https://x.com/JoongAngDaily/status/2128764891993416026",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T08:14:35Z",
+    "text": "The appellate court said aiding the enemy requires actual harm to South Korea’s military interests, while others convicted over the alleged drone operation also received reduced terms. \n\nhttps://t.co/IrfkiuplDX",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128763484842152199",
+    "url": "https://x.com/NikkeiAsia/status/2128763484842152199",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T08:08:59Z",
+    "text": "Afghanistan's new route to China may be a road to nowhere https://t.co/fl53Z5YqaT",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128762959778492680",
+    "url": "https://x.com/YonhapNews/status/2128762959778492680",
+    "author": "YonhapNews",
+    "name": "Yonhap News Agency",
+    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T08:06:54Z",
+    "text": "(LEAD) Ex-President Yoon gets reduced 23-yr term over N.K. drone incursion charges https://t.co/CVZ25LJ1uB",
+    "engagement": 6,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128758565716603309",
+    "url": "https://x.com/NikkeiAsia/status/2128758565716603309",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T07:49:27Z",
+    "text": "WATCH &amp; READ:\nJensen Huang's  Senate testimony\n\nClick here to read more: \nhttps://t.co/q6iQxi1aIP https://t.co/3ud30qwTQO",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128757701018825068",
+    "url": "https://x.com/Focus_Taiwan/status/2128757701018825068",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-04T07:46:00Z",
+    "text": "Taiwan Semiconductor Manufacturing Co. (#TSMC) said Friday it would continue working with authorities to evaluate potential sites for new facilities after the Cabinet approved a plan to expand #Longtan Science Park in Taoyuan on Wednesday. https://t.co/pffy1RPQtA",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128756690195492876",
+    "url": "https://x.com/NikkeiAsia/status/2128756690195492876",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T07:41:59Z",
+    "text": "India set to expand parliament, reserve 33% of seats for women https://t.co/8ssrEJyueL",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128751999231332619",
+    "url": "https://x.com/TheKoreaHerald/status/2128751999231332619",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T07:23:21Z",
+    "text": "South Korean brokerages are moving to overhaul their overseas stock trading systems ahead of Wall Street's shift to a 23-hour trading day beginning Sunday, led by Nasdaq, Intercontinental Exchange's NYSE Arca, Cboe EDGX, MEMX and 24X. \n\nhttps://t.co/zscC3Zjufi https://t.co/p7KVMnakIV",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128751036764492216",
+    "url": "https://x.com/NikkeiAsia/status/2128751036764492216",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T07:19:32Z",
+    "text": "Japan's Kioxia unveils share buyback of up to $13.6bn https://t.co/P1G4BxtCKQ",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128747623733489770",
     "url": "https://x.com/NikkeiAsia/status/2128747623733489770",
@@ -21930,7 +22256,7 @@
     "region": "ASIA",
     "created_at": "2026-12-04T07:05:58Z",
     "text": "AI threats spark cybersecurity stock rally across Asia https://t.co/OWss9rPBrB",
-    "engagement": 0,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21953,6 +22279,38 @@
     "original_text": ""
    },
    {
+    "id": "2128746121493111087",
+    "url": "https://x.com/Focus_Taiwan/status/2128746121493111087",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-04T07:00:00Z",
+    "text": "A New Taipei man who stabbed a female co-worker to death after she rejected his romantic advances was given a final life sentence by the Supreme Court on Friday. https://t.co/wjgWlV0mLF",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128745173081281012",
+    "url": "https://x.com/TheKoreaHerald/status/2128745173081281012",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T06:56:14Z",
+    "text": "Formed by the hitmaker behind some of Twice and Apink's biggest hits and featuring former child dance prodigy Haeun, the rookie girl group Unchild is gaining momentum, with the music video for its latest single, \"Ting Ting,\" approaching 12 million views on YouTube in less than a month. \n\nhttps://t.co/DJx22FDSV0",
+    "engagement": 37,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
     "id": "2128743671314964893",
     "url": "https://x.com/NikkeiAsia/status/2128743671314964893",
     "author": "NikkeiAsia",
@@ -21962,6 +22320,54 @@
     "region": "ASIA",
     "created_at": "2026-12-04T06:50:16Z",
     "text": "Chinese businessman who wrote letter criticizing Xi sees company sink https://t.co/sb2V7ZQXrW",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128743609088229528",
+    "url": "https://x.com/JoongAngDaily/status/2128743609088229528",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T06:50:01Z",
+    "text": "Jecheon, North Chungcheong, is under review as South Korean officials assess whether it can meet the tournament’s accommodation and transportation needs.\n\nhttps://t.co/qd7GKFmFAU",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128739111531909231",
+    "url": "https://x.com/TheKoreaHerald/status/2128739111531909231",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T06:32:08Z",
+    "text": "Nine in 10 South Koreans used streaming services in 2026, with Netflix maintaining its lead among paid platforms, according to a government survey. \n\nhttps://t.co/bHm9k7sw4q https://t.co/JMgaTJLsna",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128738574027862115",
+    "url": "https://x.com/Focus_Taiwan/status/2128738574027862115",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-04T06:30:00Z",
+    "text": "Taiwanese pitcher Tseng Jyun-yue (曾峻岳) has agreed to a minor league contract with the New York Mets, American sports news outlet The Athletic reported Friday. https://t.co/xPIz07yYmF",
     "engagement": 1,
     "category": "media",
     "translated": false,
@@ -21978,7 +22384,7 @@
     "region": "ASIA",
     "created_at": "2026-12-04T06:27:55Z",
     "text": "India raises rates by 50 basis points to 6%, biggest hike in 4 years https://t.co/mrLRCInlaw",
-    "engagement": 1,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21994,7 +22400,23 @@
     "region": "ASIA",
     "created_at": "2026-12-04T06:16:34Z",
     "text": "Editor's Choice: Can Japan's maglev ambitions compete in Asia's high-speed rail race? https://t.co/dLV53tLBoC",
-    "engagement": 5,
+    "engagement": 10,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128734474116423740",
+    "url": "https://x.com/JoongAngDaily/status/2128734474116423740",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-04T06:13:43Z",
+    "text": "Five historic Korean ceremonial flags whose conservation was supported by game developer Riot Games will go on public display for the first time at a special exhibition at the National Palace Museum of Korea from Saturday.\n\nhttps://t.co/9Tc5IYZFir",
+    "engagement": 0,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -29967,70 +30389,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2126240536612766094",
-    "url": "https://x.com/TheKoreaHerald/status/2126240536612766094",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-27T09:03:42Z",
-    "text": "A man in his 70s staggered backward before collapsing headfirst onto the floor of a subway platform in Seongnam, Gyeonggi Province. As other bystanders hesitated, three middle school girls rushed to his aid, checking his condition and calling for help before beginning CPR. https://t.co/QAK8k2Awj1",
-    "engagement": 179,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126239005893071185",
-    "url": "https://x.com/TheKoreaHerald/status/2126239005893071185",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-27T08:57:37Z",
-    "text": "School meals were disrupted at nearly a third of schools nationwide Friday as school workers staged a one-day strike, demanding higher pay and better working conditions. \n\nhttps://t.co/mhCxSRdOzx https://t.co/0t8SzOVjsk",
-    "engagement": 12,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126238774145294459",
-    "url": "https://x.com/TheKoreaHerald/status/2126238774145294459",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-27T08:56:42Z",
-    "text": "The Korea Meteorological Administration has expanded its heavy snow text alert service nationwide, warning that sudden cold snaps could trigger heavy snowfall despite the warmer winter. \n\nhttps://t.co/wei6wPH84S https://t.co/hMlYyNQfw8",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126238556666355950",
-    "url": "https://x.com/TheKoreaHerald/status/2126238556666355950",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-27T08:55:50Z",
-    "text": "The Education Ministry received 306 reports of suspected cheating in the week after South Korea’s national college entrance exam, or Suneung, on Nov. 19, following President Lee Jae Myung’s pledge to offer rewards of at least 100 million won ($74,700) per confirmed case. https://t.co/ufFS0lJwgX",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -30042,7 +30400,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 140,
+   "mentions": 141,
    "traders_mentioning": 28,
    "bull": 3,
    "bear": 7,
@@ -30257,7 +30615,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 39,
+   "mentions": 40,
    "traders_mentioning": 9,
    "bull": 2,
    "bear": 1,
@@ -30306,7 +30664,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 47,
+   "mentions": 48,
    "traders_mentioning": 14,
    "bull": 2,
    "bear": 2,
@@ -30469,7 +30827,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 63,
+   "mentions": 64,
    "traders_mentioning": 9,
    "bull": 0,
    "bear": 2,
@@ -30626,7 +30984,7 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 16,
+   "mentions": 17,
    "traders_mentioning": 8,
    "bull": 0,
    "bear": 0,
@@ -30736,7 +31094,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 12,
+   "mentions": 13,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -30765,7 +31123,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -30787,7 +31145,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -30809,15 +31167,22 @@
    "always": true,
    "yahoo": "KRW=X",
    "proxy_note": "USD/KRW",
-   "mentions": 1,
+   "mentions": 2,
    "traders_mentioning": 1,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-03",
@@ -34098,15 +34463,22 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 140,
+   "n": 141,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 63,
+   "n": 64,
    "traders": 9
+  },
+  {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 48,
+   "traders": 14
   },
   {
    "key": "NDX",
@@ -34116,17 +34488,10 @@
    "traders": 15
   },
   {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 47,
-   "traders": 14
-  },
-  {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 39,
+   "n": 40,
    "traders": 9
   },
   {
@@ -34147,14 +34512,14 @@
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 16,
+   "n": 17,
    "traders": 8
   },
   {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 12,
+   "n": 13,
    "traders": 2
   },
   {
@@ -34193,6 +34558,13 @@
    "traders": 6
   },
   {
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
+   "n": 7,
+   "traders": 4
+  },
+  {
    "key": "TSMC",
    "label": "TSMC",
    "group": "taiwan",
@@ -34210,13 +34582,6 @@
    "key": "NET",
    "label": "NET",
    "group": "stock",
-   "n": 6,
-   "traders": 4
-  },
-  {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
    "n": 6,
    "traders": 4
   },
@@ -34263,6 +34628,13 @@
    "traders": 3
   },
   {
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
+   "group": "korea",
+   "n": 5,
+   "traders": 2
+  },
+  {
    "key": "ANT",
    "label": "ANT",
    "group": "stock",
@@ -34287,13 +34659,6 @@
    "key": "MSFT",
    "label": "MSFT",
    "group": "stock",
-   "n": 4,
-   "traders": 2
-  },
-  {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
    "n": 4,
    "traders": 2
   },
@@ -34450,6 +34815,13 @@
    "group": "stock",
    "n": 2,
    "traders": 2
+  },
+  {
+   "key": "KRW",
+   "label": "Korean won",
+   "group": "korea",
+   "n": 2,
+   "traders": 1
   },
   {
    "key": "LITE",
@@ -34942,13 +35314,6 @@
    "traders": 1
   },
   {
-   "key": "KRW",
-   "label": "Korean won",
-   "group": "korea",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "LMND",
    "label": "LMND",
    "group": "stock",
@@ -35295,14 +35660,14 @@
     "group": "crypto"
    },
    {
-    "key": "NDX",
-    "label": "Nasdaq 100",
-    "group": "us_index"
-   },
-   {
     "key": "SEMIS",
     "label": "Semiconductors",
     "group": "sector"
+   },
+   {
+    "key": "NDX",
+    "label": "Nasdaq 100",
+    "group": "us_index"
    },
    {
     "key": "VIX",
@@ -35396,13 +35761,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -35497,13 +35862,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -35598,13 +35963,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 6,
+      "key": "SEMIS",
+      "n": 5,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 5,
+      "key": "NDX",
+      "n": 6,
       "lean": null
      },
      {
@@ -35699,12 +36064,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35800,12 +36165,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -35901,12 +36266,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -36002,12 +36367,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -36103,12 +36468,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -36204,14 +36569,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 2,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 2,
+      "lean": "bear"
      },
      {
       "key": "VIX",
@@ -36305,12 +36670,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 1,
       "lean": null
      },
@@ -36406,12 +36771,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -36507,13 +36872,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -36608,12 +36973,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -36709,13 +37074,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -36810,14 +37175,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 11,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 11,
+      "lean": "bear"
      },
      {
       "key": "VIX",
@@ -36911,12 +37276,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37012,14 +37377,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 2,
-      "lean": "bull"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 2,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -37113,12 +37478,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37214,12 +37579,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37315,12 +37680,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37416,12 +37781,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37517,12 +37882,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37618,12 +37983,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37719,12 +38084,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -37820,14 +38185,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 5,
-      "lean": "bull"
-     },
-     {
       "key": "SEMIS",
       "n": 3,
       "lean": "neutral"
+     },
+     {
+      "key": "NDX",
+      "n": 5,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -37921,12 +38286,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -38022,12 +38387,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -38123,13 +38488,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -38224,12 +38589,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -38325,14 +38690,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": "neutral"
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "NDX",
+      "n": 1,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -38426,14 +38791,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 2,
-      "lean": "neutral"
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bear"
+     },
+     {
+      "key": "NDX",
+      "n": 2,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -38527,12 +38892,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -38628,12 +38993,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -38729,13 +39094,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -38830,14 +39195,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -38931,13 +39296,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -39032,12 +39397,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -39133,13 +39498,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -39234,12 +39599,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -39335,12 +39700,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -39436,13 +39801,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -39537,12 +39902,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -39638,13 +40003,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -39739,14 +40104,14 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "NDX",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -39840,13 +40205,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 3,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 3,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -39941,12 +40306,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -40013,7 +40378,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 11,
+      "n": 12,
       "lean": "bull"
      },
      {
@@ -40023,22 +40388,27 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "SPX",
-      "n": 17,
+      "n": 18,
       "lean": "bear"
      },
      {
       "key": "BTC",
-      "n": 13,
+      "n": 14,
+      "lean": "bear"
+     },
+     {
+      "key": "SEMIS",
+      "n": 27,
       "lean": "bear"
      },
      {
@@ -40047,13 +40417,8 @@
       "lean": "bear"
      },
      {
-      "key": "SEMIS",
-      "n": 26,
-      "lean": "bear"
-     },
-     {
       "key": "VIX",
-      "n": 4,
+      "n": 5,
       "lean": "bull"
      },
      {
@@ -40068,7 +40433,7 @@
      },
      {
       "key": "BONDS",
-      "n": 8,
+      "n": 9,
       "lean": null
      },
      {
@@ -40143,12 +40508,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -40244,12 +40609,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -40345,12 +40710,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -40446,12 +40811,12 @@
       "lean": "bear"
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -43199,6 +43564,93 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "Dec 3 US stock market midday check\n\nAs bitcoin plunges, the semiconductor sector is rebounding strongly. Clear differentiation is showing up across risk assets inside the market.\n\n1. Key market moves\n\n- S&P 500: recovered to flat from -0.5%"
+  },
+  {
+   "post_id": "2128768022626361410",
+   "url": "https://x.com/dubidubabap/status/2128768022626361410",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-04T08:27:01Z",
+   "key": "KRW",
+   "label": "Korean won",
+   "group": "korea",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "KRW=X",
+   "proxy_note": "USD/KRW",
+   "price_then": {
+    "date": "2026-12-03",
+    "close": 1319.48
+   },
+   "price_now": {
+    "date": "2026-12-03",
+    "close": 1319.48
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Dec 4 Korean market close: KOSPI plunges 5% as doubts grow over the AI investment cycle\n\nKOSPI rose to 5,682.55 in the morning but fell to 5,241.55 within hours — a 7.76% drop from the intraday high. Sell-side sidecars were triggered on bot"
+  },
+  {
+   "post_id": "2128768022626361410",
+   "url": "https://x.com/dubidubabap/status/2128768022626361410",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-04T08:27:01Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "low",
+   "reasons": [
+    "mentioned a plunge"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-03",
+    "close": 53738.2188
+   },
+   "price_now": {
+    "date": "2026-12-03",
+    "close": 53738.2188
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Dec 4 Korean market close: KOSPI plunges 5% as doubts grow over the AI investment cycle\n\nKOSPI rose to 5,682.55 in the morning but fell to 5,241.55 within hours — a 7.76% drop from the intraday high. Sell-side sidecars were triggered on bot"
+  },
+  {
+   "post_id": "2128768022626361410",
+   "url": "https://x.com/dubidubabap/status/2128768022626361410",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-04T08:27:01Z",
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "said crashing"
+   ],
+   "yahoo": "^KS11",
+   "proxy_note": "priced via ^KS11",
+   "price_then": {
+    "date": "2026-12-02",
+    "close": 5348.8599
+   },
+   "price_now": {
+    "date": "2026-12-02",
+    "close": 5348.8599
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Dec 4 Korean market close: KOSPI plunges 5% as doubts grow over the AI investment cycle\n\nKOSPI rose to 5,682.55 in the morning but fell to 5,241.55 within hours — a 7.76% drop from the intraday high. Sell-side sidecars were triggered on bot"
   },
   {
    "post_id": "2127707837447155759",
@@ -49425,7 +49877,7 @@
      "bear": 7,
      "neutral": 1,
      "score": -0.364,
-     "mentions": 140,
+     "mentions": 141,
      "traders": {
       "alphatrends": "bull",
       "VolSignals": "bull",
@@ -49480,7 +49932,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.25,
-     "mentions": 39,
+     "mentions": 40,
      "traders": {
       "sentimentrader": "bull",
       "dubidubabap": "bull",
@@ -49493,7 +49945,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 47,
+     "mentions": 48,
      "traders": {
       "MarkRitchie_II": "bull",
       "sssjeffpu": "bull",
@@ -49543,7 +49995,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 63,
+     "mentions": 64,
      "traders": {
       "dubidubabap": "bear",
       "KillaXBT": "bear"
@@ -49593,7 +50045,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 16,
+     "mentions": 17,
      "traders": {}
     },
     "USD": {
@@ -49633,7 +50085,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 12,
+     "mentions": 13,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -49643,7 +50095,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {}
     },
     "SKHYNIX": {
@@ -49651,16 +50103,18 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {}
     },
     "KRW": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "dubidubabap": "bull"
+     }
     },
     "CRWV": {
      "bull": 0,
@@ -51713,5 +52167,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-04T07:10:00Z"
+ "desk_updated": "2026-12-04T09:15:00Z"
 }

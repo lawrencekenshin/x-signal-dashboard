@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:13:19Z",
+ "generated_at": "2026-12-04T13:16:19Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 7,
  "history_start": "2026-11-28",
@@ -250,14 +250,33 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 18,
+   "posts": 20,
    "mentions": {
     "NDX": 2,
-    "BTC": 1,
+    "BTC": 2,
     "SEMIS": 1,
     "SPX": 1
    },
    "markets": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-04T12:33:39Z",
+      "id": "2128830088464449861",
+      "url": "https://x.com/Chartfest1/status/2128830088464449861"
+     },
+     "reasons": [
+      "said bullish"
+     ],
+     "lean": "bull"
+    },
     {
      "key": "NDX",
      "label": "Nasdaq 100",
@@ -289,11 +308,12 @@
    "usic": false,
    "why": "Independent macro charting account and Substack; self-described former fund manager (pseudonymous).",
    "url": "https://x.com/MacroCharts",
-   "posts": 3,
+   "posts": 4,
    "mentions": {
     "SPX": 1,
     "NDX": 1,
-    "SEMIS": 1
+    "SEMIS": 1,
+    "BTC": 1
    },
    "markets": []
   },
@@ -703,10 +723,10 @@
    "url": "https://x.com/JC_ParetsX",
    "posts": 38,
    "mentions": {
-    "SPX": 7,
-    "VIX": 2,
     "BONDS": 2,
     "BTC": 1,
+    "SPX": 6,
+    "VIX": 1,
     "GOLD": 1
    },
    "markets": [
@@ -798,7 +818,7 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 91,
+   "posts": 93,
    "mentions": {
     "SPX": 44,
     "VIX": 11,
@@ -1801,9 +1821,9 @@
    "mentions": {
     "SEMIS": 3,
     "NVDA": 5,
+    "TSMC": 3,
     "SAMSUNG": 1,
     "SPX": 1,
-    "TSMC": 2,
     "SKHYNIX": 1
    },
    "markets": []
@@ -1840,33 +1860,14 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 69,
+   "posts": 68,
    "mentions": {
-    "SPX": 18,
-    "NDX": 11,
-    "VIX": 5,
-    "SEMIS": 27,
-    "PANW": 4,
-    "BTC": 14,
-    "ETH": 5,
-    "GOLD": 4,
-    "MSFT": 2,
-    "GOOGL": 2,
-    "AMZN": 2,
-    "CRWD": 2,
-    "ZS": 1,
-    "OKTA": 1,
-    "IBM": 3,
-    "ACN": 1,
-    "HO": 2,
-    "FFIV": 1,
-    "MSTR": 2,
-    "COIN": 2,
-    "IONQ": 1,
-    "RGTI": 1,
-    "QBTS": 1,
+    "SPX": 17,
+    "BTC": 11,
+    "ETH": 2,
+    "SEMIS": 24,
     "SIVE": 2,
-    "KOSPI": 12,
+    "PANW": 3,
     "BONDS": 9,
     "AAPL": 1,
     "COST": 1,
@@ -1878,6 +1879,7 @@
     "ARES": 1,
     "CTAS": 1,
     "WCN": 1,
+    "CRWD": 1,
     "LULU": 1,
     "ADBE": 1,
     "MELI": 1,
@@ -1886,22 +1888,28 @@
     "QXO": 1,
     "ZTS": 1,
     "SFM": 1,
-    "BIOTECH": 1,
-    "SILVER": 1,
-    "USD": 2,
     "MRVL": 1,
     "LITE": 2,
     "COHR": 1,
     "SMTC": 1,
     "AXTI": 1,
+    "TAIEX": 1,
+    "USD": 1,
+    "KOSPI": 11,
     "SAMSUNG": 4,
     "SKHYNIX": 4,
     "KRW": 2,
+    "NDX": 9,
     "RUT": 3,
     "NVDA": 8,
     "MU": 3,
     "PLTR": 1,
     "NET": 2,
+    "IBM": 2,
+    "MSFT": 1,
+    "GOOGL": 1,
+    "HO": 1,
+    "VIX": 3,
     "TSMC": 2,
     "INTC": 1,
     "AMKR": 1,
@@ -1922,10 +1930,14 @@
     "WLFI": 1,
     "DJI": 3,
     "RBRK": 1,
+    "COIN": 1,
     "CRM": 1,
+    "MSTR": 1,
     "HOUSING": 1,
+    "AMZN": 1,
     "TSLA": 1,
     "SPCX": 1,
+    "GOLD": 2,
     "AMD": 1,
     "SNDK": 1,
     "STX": 1,
@@ -1941,8 +1953,8 @@
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
-     "bull": 2,
-     "bear": 4,
+     "bull": 1,
+     "bear": 3,
      "neutral": 2,
      "latest": {
       "stance": "neutral",
@@ -1952,60 +1964,15 @@
       "url": "https://x.com/dubidubabap/status/2128768022626361410"
      },
      "reasons": [
-      "mentioned a drawdown",
-      "mentioned a drawdown (applied to the broader market in this post)",
       "mentioned a breakout (applied to the broader market in this post)",
       "mentioned new highs (applied to the broader market in this post)",
       "talked about shorting (applied to the broader market in this post)",
-      "called a bottoming indication (applied to the broader market in this post)",
       "described a bounce (applied to the broader market in this post)",
-      "mentioned a plunge (applied to the broader market in this post)",
       "said crashing (applied to the broader market in this post)",
+      "mentioned a plunge (applied to the broader market in this post)",
       "pointed to support (applied to the broader market in this post)"
      ],
      "lean": "bear"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 3,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "low",
-      "created_at": "2026-12-03T16:59:26Z",
-      "id": "2128534586183520519",
-      "url": "https://x.com/dubidubabap/status/2128534586183520519"
-     },
-     "reasons": [
-      "mentioned a drawdown (applied to the broader market in this post)",
-      "called a bottoming indication (applied to the broader market in this post)",
-      "described a bounce (applied to the broader market in this post)",
-      "mentioned a plunge (applied to the broader market in this post)"
-     ],
-     "lean": "bear"
-    },
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "bull": 2,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-04T08:27:01Z",
-      "id": "2128768022626361410",
-      "url": "https://x.com/dubidubabap/status/2128768022626361410"
-     },
-     "reasons": [
-      "said bought",
-      "said crashing"
-     ],
-     "lean": "bull"
     },
     {
      "key": "BTC",
@@ -2027,44 +1994,43 @@
      "lean": "bear"
     },
     {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 2,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-03T16:59:26Z",
+      "id": "2128534586183520519",
+      "url": "https://x.com/dubidubabap/status/2128534586183520519"
+     },
+     "reasons": [
+      "mentioned a plunge (applied to the broader market in this post)"
+     ],
+     "lean": "bear"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
      "bull": 1,
      "bear": 1,
      "neutral": 0,
      "latest": {
-      "stance": "bull",
+      "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-02T16:31:10Z",
-      "id": "2128165087538298957",
-      "url": "https://x.com/dubidubabap/status/2128165087538298957"
+      "created_at": "2026-12-04T08:27:01Z",
+      "id": "2128768022626361410",
+      "url": "https://x.com/dubidubabap/status/2128768022626361410"
      },
      "reasons": [
-      "said risk-off",
+      "said crashing",
       "said bought"
      ],
      "lean": "neutral"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "low",
-      "created_at": "2026-11-27T11:52:51Z",
-      "id": "2126283106907021460",
-      "url": "https://x.com/dubidubabap/status/2126283106907021460"
-     },
-     "reasons": [
-      "said bought",
-      "mentioned a drawdown"
-     ],
-     "lean": "bull"
     },
     {
      "key": "WCN",
@@ -2162,6 +2128,25 @@
      "lean": "bull"
     },
     {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-02T16:31:10Z",
+      "id": "2128165087538298957",
+      "url": "https://x.com/dubidubabap/status/2128165087538298957"
+     },
+     "reasons": [
+      "said bought"
+     ],
+     "lean": "bull"
+    },
+    {
      "key": "RUT",
      "label": "Russell 2000",
      "group": "us_index",
@@ -2237,9 +2222,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 63,
+   "posts": 62,
    "mentions": {
-    "BTC": 38,
+    "BTC": 37,
     "SPX": 3
    },
    "markets": [
@@ -3951,6 +3936,29 @@
    "cues": []
   },
   {
+   "id": "2128807292724285690",
+   "url": "https://x.com/KillaXBT/status/2128807292724285690",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T11:03:04Z",
+   "text": "You are already starting to see targets get lower and lower. \n\nThis is typical, it happens every bear market. \n\nYou’ll see people who think they’ll snipe the bottom.\n\nYou’ll see people who believe they know better than everybody else.\n\nLet this cycle be a lesson that nobody knows",
+   "engagement": 706,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
+  },
+  {
    "id": "2128406453174030377",
    "url": "https://x.com/KillaXBT/status/2128406453174030377",
    "author": "KillaXBT",
@@ -4298,31 +4306,6 @@
    "created_at": "2026-12-03T16:45:42Z",
    "text": "Interesting times ahead.\n\nUSDT.D has just created a new ATH sweeping the 2021 high. \n\nCrucial point for $BTC because if we do not remain accept below then it opens the doors to sub-50K &amp; lower. https://t.co/2PuFTZNZDa",
    "engagement": 568,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126298762532225477",
-   "url": "https://x.com/KillaXBT/status/2126298762532225477",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T12:55:04Z",
-   "text": "What I expect for $BTC on the LTFs.\n\nEvery range we’ve formed after a major leg down has followed a similar pattern, we’ve front run the lows several times, and some of them were never swept.\n\nThe only time we did sweep the low was during the previous 60K range, when we took out https://t.co/RmHetXn6cJ https://t.co/EfiVn709tf",
-   "engagement": 558,
    "mentions": [
     {
      "key": "BTC",
@@ -5136,124 +5119,6 @@
    ]
   },
   {
-   "id": "2126283106907021460",
-   "url": "https://x.com/dubidubabap/status/2126283106907021460",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T11:52:51Z",
-   "text": "If you believe in the long-term upward drift of the U.S. stock market, the VIX 35–40 zone is worth remembering.\n\nI backtested VIX, the S&P 500 ETF ($SPY), and the Nasdaq 100 ETF ($QQQ) across 5,759 trading days from January 2004 through November 2026.\n\nI looked at returns, the risk of further declines after a purchase, and how often the buying opportunities appear.\n\n1. Average 1-year return after buying, by VIX zone\n\nResults are for the S&P 500.\n\n- VIX below 20: +11.51%\n- VIX 20–25: +7.89%\n- VIX 25–30: +10.40%\n- VIX 30–35: +19.21%\n- VIX 35–40: +28.64%\n- VIX 40–45: +39.05%\n- VIX 45–50: +38.62%\n- VIX 50 or higher: +35.49%\n\nThe average return across 5,380 evaluable trading days was 12.22%.\n\nReturns after buying rose sharply from VIX 30, and in the 40–45 zone they were about 3.2 times the overall average.\n\n2. When fear gets too large, the risk of further declines also rises.\n\nShare of cases with an additional decline of 10% or more from the purchase price within one year:\n\n- VIX 30–35: 19.07%\n- VIX 35–40: 20.27%\n- VIX 40–45: 37.31%\n- VIX 45–50: 56.76%\n- VIX 50 or higher: 73.33%\n\nExtreme fear at VIX 50 or higher often appears as risks in the financial system and credit markets are expanding.\n\nIn those periods, even if long-term returns are high, you may have to endure substantial losses before the bottom is in.\n\nConsidering both returns and further-drawdown risk, the VIX 35–40 zone was attractive.\n\n3. I re-tested after reducing repeat signals from the same crisis.\n\nI counted only the first break of each VIX threshold after it had not been exceeded in the prior 63 trading days.\n\nAverage 1-year return after buying:\n\nVIX / S&P 500 / Nasdaq 100\n\n- 25: +11.13% / +15.58%\n- 30: +15.85% / +23.43%\n- 35: +19.77% / +25.98%\n- 38: +23.46% / +31.90%\n- 40: +22.50% / +30.51%\n- 45: +22.87% / +32.80%\n- 50: +24.20% / +38.60%\n\nEven with repeat signals reduced, the VIX 35–40 zone still looked attractive. The improvement in Nasdaq 100 returns was especially large.\n\n4. The most interesting result came as fear was easing.\n\nI compared buying on the first break above VIX 40 with buying after VIX later fell back below 30.\n\nBuy on a break above VIX 40\n\n- S&P 500 average 1-year return: +22.50%\n- Nasdaq 100 average 1-year return: +30.51%\n- S&P 500 average additional drawdown: -12.81%\n\nBuy after a break above 40, then a break back below 30\n\n- S&P 500 average 1-year return: +27.99%\n- Nasdaq 100 average 1-year return: +31.37%\n- S&P 500 average additional drawdown: -3.97%\n\nBuying as fear was easing produced higher returns and a much smaller additional drawdown.\n\nThat is from seven cases, so it is worth further testing.\n\nUsing both the absolute level of the VIX and its direction lets you combine contrarian buying with trend-following.\n\n5. If you wait only for extreme fear, you miss a large share of opportunities.\n\nAmong 13 episodes in which the VIX first broke 30, the number that also reached each higher threshold within the next 63 trading days:\n\n- VIX 30: 13\n- VIX 35: 9\n- VIX 40: 6\n- VIX 45: 5\n- VIX 50: 3\n\nIf you waited only for VIX 40, you would have missed more than half the buying opportunities. If you waited for VIX 50, you could have bought in only 3 of 13 episodes.\n\nIn a market that drifts higher over the long run, time spent waiting in cash is also a cost.\n\n6. Overall conclusion\n\nBased on this study, a purchase rule like the following can be considered:\n\n- VIX 30 or higher: start buying in stages\n- VIX 35–40: the core candidate zone\n- VIX 40–45: a zone with high historical average returns\n- VIX 50 or higher: check the financial system and credit risk\n- After a VIX spike, a break back below 30: add as fear eases\n\nIn this correction, the VIX rose as high as 35.89 on the November 20 close.\n\nThe market has already entered a zone that has historically been attractive for investors.\n\nIf you believe in the long-term earnings growth of U.S. companies and the upward drift of the equity market, each spike in fear is a chance to allocate capital.\n\nThe absolute level of the VIX shows how anxious the market is; its direction shows whether that anxiety is growing or easing.\n\nLooking at both helps you judge when to put capital to work in the middle of fear.\n\n* Buys at the next session's close after a signal, using dividend-adjusted prices, 252-trading-day holds. Trading costs and taxes excluded. This is research on a public data set, and samples in extreme-volatility zones are limited. Further optimization of the rules and out-of-sample testing are still needed.",
-   "engagement": 405,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "said bought",
-      "mentioned a drawdown"
-     ],
-     "how": [
-      "VIX"
-     ],
-     "bull_score": 3,
-     "bear_score": 1
-    },
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "mentioned a drawdown",
-      "mentioned a drawdown (applied to the broader market in this post)"
-     ],
-     "how": [
-      "S&P 500",
-      "$SPY"
-     ],
-     "bull_score": 0,
-     "bear_score": 10
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "mentioned a drawdown (applied to the broader market in this post)"
-     ],
-     "how": [
-      "$QQQ",
-      "Nasdaq 100"
-     ],
-     "bull_score": 0,
-     "bear_score": 6
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    }
-   ]
-  },
-  {
    "id": "2126375426771534328",
    "url": "https://x.com/OliverKell_/status/2126375426771534328",
    "author": "OliverKell_",
@@ -5622,38 +5487,6 @@
    "text": "If you were wondering what \"prices take the stairs up and the elevator down\" meant in regards to markets, you are seeing it today.",
    "engagement": 351,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126290868974064083",
-   "url": "https://x.com/JC_ParetsX/status/2126290868974064083",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T12:23:42Z",
-   "text": "A week ago the S&amp;P500 Volatility Index hit 40. It's since then collapsed down to 25. This is only the 3rd time we've seen the VIX hit 40 during this bull market. https://t.co/57nu114IJV",
-   "engagement": 346,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P500"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -7112,29 +6945,6 @@
    "cues": []
   },
   {
-   "id": "2128807292724285690",
-   "url": "https://x.com/KillaXBT/status/2128807292724285690",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-04T11:03:04Z",
-   "text": "You are already starting to see targets get lower and lower. \n\nThis is typical, it happens every bear market. \n\nYou’ll see people who think they’ll snipe the bottom.\n\nYou’ll see people who believe they know better than everybody else.\n\nLet this cycle be a lesson that nobody knows",
-   "engagement": 196,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    }
-   ]
-  },
-  {
    "id": "2128174990877237615",
    "url": "https://x.com/PeterLBrandt/status/2128174990877237615",
    "author": "PeterLBrandt",
@@ -8147,6 +7957,31 @@
      "group": "stock",
      "yahoo": "AMD",
      "how": "$AMD"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128822551715655747",
+   "url": "https://x.com/MacroCharts/status/2128822551715655747",
+   "author": "MacroCharts",
+   "name": "Macro Charts",
+   "avatar": "https://pbs.twimg.com/profile_images/1120572144834969600/23v4IVwg_bigger.png",
+   "style": "macro",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:03:42Z",
+   "text": "\"Bitcoin is dead.\" https://t.co/NPC1A6PPJA",
+   "engagement": 142,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "Bitcoin"
     }
    ],
    "stances": [],
@@ -10184,6 +10019,23 @@
    "cues": []
   },
   {
+   "id": "2128807339130270053",
+   "url": "https://x.com/Chartfest1/status/2128807339130270053",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T11:03:15Z",
+   "text": "Yesterday's equity put/call ratio was .47. Lowest since early November.",
+   "engagement": 86,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128463496702570982",
    "url": "https://x.com/Chartfest1/status/2128463496702570982",
    "author": "Chartfest1",
@@ -10892,6 +10744,54 @@
    "cues": []
   },
   {
+   "id": "2128830088464449861",
+   "url": "https://x.com/Chartfest1/status/2128830088464449861",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:33:39Z",
+   "text": "Today I am reminded why one should never mention BTC on Twitter.\n\nToo many folks have very strong (bullish) views on it.",
+   "engagement": 65,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bullish"
+     ],
+     "how": [
+      "BTC"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
+  },
+  {
    "id": "2127937795368902872",
    "url": "https://x.com/jam_croissant/status/2127937795368902872",
    "author": "jam_croissant",
@@ -11036,164 +10936,6 @@
    "text": "Regarding the Dec-31 7250 puts we're watching- \n\nAndy brought something important to my attention\n\nstay tuned I will explain https://t.co/YfKLNLoZcC",
    "engagement": 64,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126301518790074465",
-   "url": "https://x.com/dubidubabap/status/2126301518790074465",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T13:06:01Z",
-   "text": "A rumor is spreading that OpenAI or Anthropic has found a new algorithm that can break RSA cryptography with ordinary computers, without a quantum computer.\n\nNature covered this on November 26, and on the 27th researchers at Zhejiang University published a theoretical algorithm, building on prior OpenAI work, that reduces the computational complexity of the elliptic-curve discrete logarithm problem.\n\nIf practical cryptanalysis were demonstrated, the leadership of the global cybersecurity industry itself could change.\n\n1. A crisis for incumbent cybersecurity firms\n\nMany people assume cybersecurity companies would benefit if security threats increase.\n\nBut what if the AI companies that develop technology capable of neutralizing existing cryptography also develop and sell the new defenses themselves?\n\nDecades of accumulated technology and patents would lose value, and incumbents' competitive edge would weaken.\n\nAnthropic and OpenAI have already released AI-based security tools that detect, analyze, and patch software vulnerabilities.\n\nAI firms' entry into cybersecurity has already begun.\n\n2. Security technology becomes a commodity\n\nImagine Microsoft ($MSFT), Alphabet ($GOOGL), and Amazon ($AMZN) folding new AI-based security into their existing cloud and enterprise software as a default feature.\n\nCompanies would have less need to subscribe to several security services separately, and incumbents' pricing power would weaken.\n\nPalo Alto Networks ($PANW), CrowdStrike ($CRWD), Zscaler ($ZS), Okta ($OKTA) and others may have to spend heavily on R&D to keep existing products competitive — and also compete with AI firms on price.\n\nEven as the cybersecurity market grows, incumbents' operating margins and valuations could fall at the same time.\n\n3. The industry's added value migrates to AI companies\n\nIf the best AI models discover new vulnerabilities, analyze attack techniques, and also develop defenses, the industry's core advantage will shift to model performance and the ability to apply it in real security environments.\n\nIf incumbents become structurally dependent on external AI models, the fees they pay AI companies will also rise.\n\nAI companies would then absorb value beyond their existing businesses, into cybersecurity itself.\n\nThe key question is how much of the value of incumbents' customer data, regulatory certifications, distribution, and incident-response capability will endure.\n\n4. A market for replacing cryptographic systems\n\nReplacing the cryptographic infrastructure of financial institutions, governments, and industrial facilities worldwide takes years.\n\nFirms that migrate and integrate cryptography in existing systems — IBM ($IBM), Accenture ($ACN), Thales ($HO, Paris), F5 ($FFIV) — could see large opportunities.\n\nCrypto-agility, the ability to adopt a new algorithm quickly whenever one appears, will become an important capability.\n\n5. Risks for crypto and quantum computing\n\nIf elliptic-curve cryptography were also broken in a practical way, the digital-signature and ownership systems of Bitcoin and Ethereum would be threatened.\n\nStrategy ($MSTR), Coinbase ($COIN) and others would be directly exposed to falling asset values and damaged market trust.\n\nQuantum-computing firms such as IonQ ($IONQ), Rigetti Computing ($RGTI), and D-Wave Quantum ($QBTS) could also see their future market size and valuations reassessed if ordinary computers' capabilities improve dramatically through algorithms.\n\nIf trust in digital assets weakens, physical assets such as gold could see a relative safe-haven bid.\n\n6. Technological moats in the AI era\n\nThis episode illustrates a scenario in which AI destroys incumbents' technological moats and also captures the new markets created in the process.\n\nA practical RSA/ECC-breaking algorithm has not been officially confirmed. But AI companies' push into the security market is already real.\n\nA barrier built with decades of R&D can be weakened by a single mathematical discovery, and AI firms can then fold the new technology into existing platforms and take share.\n\nThis will show up not only in cybersecurity but in software, finance, drug discovery, semiconductor design, and other industries.\n\nIn the AI era, who captures the value created in an industry matters as much as the industry's growth rate.\n\nYou can correctly forecast a market that will grow explosively and still be invested in the companies that lose that market.",
-   "engagement": 64,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "semiconductor"
-    },
-    {
-     "key": "PANW",
-     "label": "Palo Alto",
-     "group": "stock",
-     "yahoo": "PANW",
-     "how": "$PANW"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    },
-    {
-     "key": "ETH",
-     "label": "Ethereum",
-     "group": "crypto",
-     "yahoo": "ETH-USD",
-     "how": "Ethereum"
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "how": "gold"
-    },
-    {
-     "key": "MSFT",
-     "label": "MSFT",
-     "group": "stock",
-     "yahoo": "MSFT",
-     "how": "$MSFT"
-    },
-    {
-     "key": "GOOGL",
-     "label": "GOOGL",
-     "group": "stock",
-     "yahoo": "GOOGL",
-     "how": "$GOOGL"
-    },
-    {
-     "key": "AMZN",
-     "label": "AMZN",
-     "group": "stock",
-     "yahoo": "AMZN",
-     "how": "$AMZN"
-    },
-    {
-     "key": "CRWD",
-     "label": "CRWD",
-     "group": "stock",
-     "yahoo": "CRWD",
-     "how": "$CRWD"
-    },
-    {
-     "key": "ZS",
-     "label": "ZS",
-     "group": "stock",
-     "yahoo": "ZS",
-     "how": "$ZS"
-    },
-    {
-     "key": "OKTA",
-     "label": "OKTA",
-     "group": "stock",
-     "yahoo": "OKTA",
-     "how": "$OKTA"
-    },
-    {
-     "key": "IBM",
-     "label": "IBM",
-     "group": "stock",
-     "yahoo": "IBM",
-     "how": "$IBM"
-    },
-    {
-     "key": "ACN",
-     "label": "ACN",
-     "group": "stock",
-     "yahoo": "ACN",
-     "how": "$ACN"
-    },
-    {
-     "key": "HO",
-     "label": "HO",
-     "group": "stock",
-     "yahoo": "HO",
-     "how": "$HO"
-    },
-    {
-     "key": "FFIV",
-     "label": "FFIV",
-     "group": "stock",
-     "yahoo": "FFIV",
-     "how": "$FFIV"
-    },
-    {
-     "key": "MSTR",
-     "label": "MSTR",
-     "group": "stock",
-     "yahoo": "MSTR",
-     "how": "$MSTR"
-    },
-    {
-     "key": "COIN",
-     "label": "COIN",
-     "group": "stock",
-     "yahoo": "COIN",
-     "how": "$COIN"
-    },
-    {
-     "key": "IONQ",
-     "label": "IONQ",
-     "group": "stock",
-     "yahoo": "IONQ",
-     "how": "$IONQ"
-    },
-    {
-     "key": "RGTI",
-     "label": "RGTI",
-     "group": "stock",
-     "yahoo": "RGTI",
-     "how": "$RGTI"
-    },
-    {
-     "key": "QBTS",
-     "label": "QBTS",
-     "group": "stock",
-     "yahoo": "QBTS",
-     "how": "$QBTS"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -12331,6 +12073,40 @@
    "cues": []
   },
   {
+   "id": "2128813953316986959",
+   "url": "https://x.com/JC_ParetsX/status/2128813953316986959",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T11:29:32Z",
+   "text": "Historically investors lose money when assets they own are in downtrends  h/t @biancoresearch https://t.co/WNkZKqfHIC",
+   "engagement": 48,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128810095714660842",
+   "url": "https://x.com/VolSignals/status/2128810095714660842",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T11:14:12Z",
+   "text": "Groundhog day\nbut what does the position tell us about the response?\n\ntoday's Morning Meeting starts at 8:15am so we can walk through the influence live 🎯 https://t.co/14jZ1z9or9",
+   "engagement": 48,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128210885512437948",
    "url": "https://x.com/MarkRitchie_II/status/2128210885512437948",
    "author": "MarkRitchie_II",
@@ -13155,6 +12931,23 @@
    "created_at": "2026-12-01T13:26:00Z",
    "text": "AI cuts inflation but raises real rates?\n\n@Nouriel Roubini says AI could reduce inflation, as goods and services get cheaper while higher growth and capex push real rates up.\n\nWatch the full U Got Options episode with him and David Brown here\nhttps://t.co/Kt1StMFXJy https://t.co/avxfkkuAfs",
    "engagement": 39,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128830285768700286",
+   "url": "https://x.com/Chartfest1/status/2128830285768700286",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:34:26Z",
+   "text": "Gosh, gee, do you think someone knew this yesterday? nah, can't be. \n\nCan it? https://t.co/jqK1RLXvB2",
+   "engagement": 38,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -14801,31 +14594,6 @@
    "cues": []
   },
   {
-   "id": "2126291810679230592",
-   "url": "https://x.com/dubidubabap/status/2126291810679230592",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T12:27:26Z",
-   "text": "Korea's unreasonable drug-pricing policy is feeding Japan's medical and tourism industries.\n\nA four-week supply of Mounjaro 2.5 mg costs about 300,000 won in Korea, and about 60,000 won at some clinics in Japan — a fivefold difference.\n\nKoreans have been flocking to Tsushima to buy the drug; December ferry tickets have sold out, Yamato Transport has stopped a parcel-pickup service, and clinics aimed at Korean Mounjaro patients are being planned.\n\nObesity is a chronic disease recognized by the WHO. It leads to diabetes, hypertension, cardiovascular disease, and many other complications. Yet in Korea there is still social mockery that treats obesity drugs as \"pig medicine.\"\n\nIf scientific progress has made more diseases treatable, it is the government's role to make sure people can receive treatment at a reasonable cost.\n\nJapan cut Mounjaro's price by 25% this August. Korea is keeping a high uninsured price and sending both medical spending and related consumption overseas.\n\nThe Ministry of Health and Welfare should explain why price negotiations are delayed, and why the public has to pay several times more for the same medicine.\n\nTreating obesity early, and reducing complications and long-term social costs, is in the national interest as well.\n\nThe fact that people have to pack a passport and board a ferry to treat an illness says a lot about the state of Korea's health policy.",
-   "engagement": 27,
-   "mentions": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "how": "Korea"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2116467077943099568",
    "url": "https://x.com/JLawStock/status/2116467077943099568",
    "author": "JLawStock",
@@ -15837,209 +15605,21 @@
    "cues": []
   },
   {
-   "id": "2126277588960289156",
-   "url": "https://x.com/dubidubabap/status/2126277588960289156",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "id": "2128821630554313043",
+   "url": "https://x.com/trendforce/status/2128821630554313043",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
    "style": "",
-   "region": "KR",
+   "region": "TW",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-27T11:30:56Z",
-   "text": "Have global financial markets put in a bottom?\n\nLooking at Korean and U.S. equities together with gold, silver, copper, and other major assets, I judge that global markets are moving from a liquidation phase into a bottoming phase.\n\nThe most notable part of this rebound is that assets of very different character are rallying hard at the same time.\n\n1. A broad rebound across global assets\n\nMoves in major markets on November 27:\n\n- KOSPI +4.34%\n- KOSDAQ +8.13%\n- Nasdaq futures up more than 2%\n- S&P 500 futures up more than 1.6%\n- Gold futures about +4%\n- Silver futures about +10%\n- Copper futures +5.1%\n\nOne reason equities and precious metals sold off together in the recent decline was a broad reduction in risk exposure and a need to raise cash.\n\nWhen institutions and hedge funds face larger losses and need to post margin or meet redemptions, they monetize holdings. Selling then happens regardless of company earnings or an asset's intrinsic value.\n\nThe sharp drop in gold, a traditional safe haven, should be viewed in that light as well.\n\nToday's simultaneous rebound in equities, precious metals, and industrial metals is a signal that selling pressure across the market is easing.\n\n2. A sizable amount of deleveraging has already taken place.\n\nGlobal fund flows for the week through November 25:\n\n- Global equity funds: $22.7 billion of net outflows\n- U.S. equity funds: $30.6 billion of net outflows\n- Tech funds: $7.6 billion of net outflows\n- Gold and precious-metals funds: $2.1 billion of net outflows\n- Global bond funds: $3.5 billion of net outflows\n\nGlobal equity funds saw their largest weekly outflow in 14 months.\n\nIn addition, the Options Clearing Corporation applied an extra 10% holiday margin on November 25, ahead of Thanksgiving, to accounts holding CME positions.\n\nWhen volatility is already elevated and additional collateral is required, the pressure on leveraged participants to cut positions grows.\n\nThat market structure likely also played a role in the recent plunge and the sharp rebound around the holiday.\n\nIn a market that has already seen large redemptions and position cuts, even a decline in new selling can produce a sizable bounce. Add short-covering and bargain hunting, and the rally can extend further.\n\n3. Cash and futures flows in the Korean market\n\nToday, foreigners were net buyers of about 1.13 trillion won in the KOSPI and about 300 billion won in the KOSDAQ. Institutions also bought heavily in both markets.\n\nBuying spread across the market, including semiconductors, batteries, biotech, machinery, and brokers.\n\nThe KOSDAQ's rise of more than 8% in particular shows risk appetite recovering quickly.\n\nForeigners were, however, net sellers of about 450 billion won of KOSPI 200 futures.\n\nCheap buying in the cash market combined with futures used for risk management, existing-position liquidation, and arbitrage was likely all at work.\n\nIf foreign cash buying continues next week and futures flows also improve, confidence that the domestic market is bottoming will rise.\n\n4. Changes in the U.S. market and options\n\nIn the U.S., the market began to cut its intraday losses sharply just before Thanksgiving.\n\nToday pre-market buying is coming into AI infrastructure and semiconductors, and the VIX, which had risen to 28.29, has come down to around 24.60 pre-market.\n\nBut VIX futures are still in backwardation, with the front month above later months. That means the options market is still pricing short-term volatility risk as elevated.\n\nOpen interest in futures is also worth watching.\n\nIf prices rise while open interest falls, short-covering may be leading the bounce. If prices rise together with rising open interest and inflows into the cash market, that supports the case for new risk-taking.\n\nWhether the VIX futures term structure returns to a normal contango as the market stabilizes is another important checkpoint.\n\n5. Watch silver and copper more than gold\n\nSilver futures rose about 10% today, and copper futures more than 5%.\n\nGold is influenced by safe-haven demand, but silver also has a large industrial component, and copper reflects expectations for manufacturing and capex.\n\nSilver and copper bouncing harder than gold, with tech stocks rallying alongside, suggests risk-off sentiment is easing.\n\nExpectations of Chinese capital-market support and the closing of existing short positions are also contributing to the rebound.\n\nIf this continues next week, it will be an important basis for judging a recovery in global risk appetite.\n\nBitcoin is bouncing too, but U.S. spot Bitcoin ETFs have seen about $3.05 billion of net outflows over the past seven sessions.\n\nWe need to watch whether actual spot money comes back in after the price recovers.\n\n6. Rates and credit are still pressing the market\n\nU.S. financial conditions are still quite tight.\n\n- U.S. 10-year Treasury yield: around 4.9%\n- U.S. 30-year Treasury yield: around 5.3%\n- October PCE inflation: 3.8%\n- October core PCE inflation: 3.3%\n- U.S. high-yield credit spread: 372 bp\n- The dollar: on track for a third straight month of gains\n\nThe market has almost fully priced a 25 bp rate hike at the December FOMC.\n\nThe direction of credit spreads matters in particular.\n\nThis AI infrastructure cycle is centered on industries that need huge capital spending — data centers, GPUs, power facilities, optical networking, cooling.\n\nWhen Treasury yields and credit spreads rise together, companies' funding costs go up and the return on new projects falls. That can eventually affect investment timelines and capex.\n\nIf earnings growth and capex expansion at AI-related companies hold up even with high rates, the recent equity correction could be a good opportunity.\n\nIf credit spreads also start to tighten as stocks rebound, confidence in this recovery will increase further.\n\n7. Overall judgment\n\nI judge that global financial markets are in the early stage of putting in a bottom after substantial deleveraging.\n\nThe joint rebound in equities and precious metals, falling volatility, and the turn to foreign buying in the Korean cash market are all constructive changes.\n\nWhat to watch next:\n\n1. Continued foreign buying in cash and futures\n2. A decline in the VIX and a normalization of the futures term structure\n3. Stability in U.S. Treasury yields and real rates\n4. Tighter high-yield credit spreads\n5. A softer dollar\n6. A turn back to net inflows in global funds and spot ETFs\n7. Defense of prior lows in any retest\n\nMarket bottoms form as existing selling is exhausted. An uptrend then develops as new money comes in.\n\nThere are signs that the first of those processes is well advanced.\n\nToday is a shortened U.S. session after Thanksgiving. What matters is whether this holds in a normal trading environment next week.\n\nThis is the time to watch companies that bounce before the market, companies that hold up relatively well when the market sells off again, and companies that reclaim prior highs on volume.\n\nThe leaders of the next uptrend usually show their relative strength as the market as a whole begins to recover.\n\nThis rebound has raised the odds of a short-term bottom. How well the market holds in the next pullback will be the key to judging a medium-term trend change.",
-   "engagement": 23,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "semiconductors"
-    },
-    {
-     "key": "BIOTECH",
-     "label": "Biotech",
-     "group": "sector",
-     "yahoo": "XBI",
-     "how": "biotech"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "how": "gold"
-    },
-    {
-     "key": "SILVER",
-     "label": "Silver",
-     "group": "commodity",
-     "yahoo": "SI=F",
-     "how": "silver"
-    },
-    {
-     "key": "BONDS",
-     "label": "US bonds (TLT)",
-     "group": "bonds",
-     "yahoo": "TLT",
-     "how": "bond"
-    },
-    {
-     "key": "USD",
-     "label": "US dollar",
-     "group": "fx",
-     "yahoo": "DX-Y.NYB",
-     "how": "The dollar"
-    },
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "how": "KOSPI"
-    }
-   ],
-   "stances": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought"
-     ],
-     "how": [
-      "KOSDAQ"
-     ],
-     "bull_score": 3,
-     "bear_score": 0
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "said risk-off"
-     ],
-     "how": [
-      "gold"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    },
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "called a bottoming indication (applied to the broader market in this post)",
-      "described a bounce (applied to the broader market in this post)",
-      "mentioned a plunge (applied to the broader market in this post)"
-     ],
-     "how": [
-      "S&P 500"
-     ],
-     "bull_score": 5,
-     "bear_score": 1
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "called a bottoming indication (applied to the broader market in this post)",
-      "described a bounce (applied to the broader market in this post)",
-      "mentioned a plunge (applied to the broader market in this post)"
-     ],
-     "how": [
-      "Nasdaq"
-     ],
-     "bull_score": 5,
-     "bear_score": 1
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    },
-    {
-     "dir": "bull",
-     "reason": "called a bottoming indication",
-     "match": "bottoming"
-    },
-    {
-     "dir": "bull",
-     "reason": "called a bottoming indication",
-     "match": "bottoming"
-    },
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "bounce"
-    },
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "bounce"
-    },
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "bounce"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a plunge",
-     "match": "plunge"
-    },
-    {
-     "dir": "bear",
-     "reason": "said risk-off",
-     "match": "risk-off"
-    }
-   ]
+   "created_at": "2026-12-04T12:00:02Z",
+   "text": "Coupling 62.9M CPO/NPO optical engines in 2028 one at a time with active alignment would take about 1,500 tools. With passive alignment, that drops to about 12 under ideal conditions, roughly 120X fewer. 2027 is the validation year. More: https://t.co/JuNfMlIXSw 🔗 https://t.co/32dIat1qoh",
+   "engagement": 22,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128143295943700928",
@@ -16328,6 +15908,31 @@
    "text": "@WiL_AI_aM I am still long &amp; in spot. Maybe if you read my posts you would know that.",
    "engagement": 22,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128829267827921115",
+   "url": "https://x.com/trendforce/status/2128829267827921115",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:30:23Z",
+   "text": "#MediaTek, together with Ayar Labs, has taped out three #CPO and NPO optical engine designs on #TSMC’s COUPE platform! With sampling and customer validation up next, this could give MediaTek an edge in AI #ASIC. 💡More: https://t.co/CLIJRqmPrt 🔗",
+   "engagement": 21,
+   "mentions": [
+    {
+     "key": "TSMC",
+     "label": "TSMC",
+     "group": "taiwan",
+     "yahoo": "TSM",
+     "how": "TSMC"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -16739,23 +16344,6 @@
    "cues": []
   },
   {
-   "id": "2126285059485241527",
-   "url": "https://x.com/trendforce/status/2126285059485241527",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T12:00:37Z",
-   "text": "Global AI compute supply is projected to more than double in 2027. But how many tokens that compute produces depends on two variables: model tier and workload type.\n\nThat makes routing workloads to the right model tier a growing cost priority. More: https://t.co/YAnZWKtIsM 🔗 https://t.co/0vkjFm0Sbd",
-   "engagement": 20,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2083255706875256887",
    "url": "https://x.com/DeMarkAnalytics/status/2083255706875256887",
    "author": "DeMarkAnalytics",
@@ -17002,6 +16590,31 @@
      "match": "bearish"
     }
    ]
+  },
+  {
+   "id": "2128823366354362674",
+   "url": "https://x.com/dubidubabap/status/2128823366354362674",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:06:56Z",
+   "text": "I posted earlier about technical analysis, and it seems to have struck a nerve with more chart traders than I expected.\n\nDrawing lines on a chart to find support and resistance is intuitive, so many retail investors like it. But when you quantify and backtest it, the excess returns of many trading techniques disappear.\n\n- People draw different lines on the same chart.\n- Interpretation changes with the time frame.\n- When a prediction misses, they draw a new trendline.\n- They remember the wins and forget the losses.\n\nFinancial markets should be analyzed statistically and approached probabilistically. A strategy with an 80% win rate can lose money, and one with a 40% win rate can make money. What matters is the probability distribution of P&L and the expected value.\n\nMoreover, this is the AI era. Institutions and quant funds pour huge capital, data and compute into finding market inefficiencies.\n\nIn this environment, arbitrary line drawing without statistical evidence or reproducibility is close to market voodoo. The more you day-trade this way, the more likely you are to hand profits to professional participants with better information and technology.\n\nThe real statistics are harsh too.\n\n97% of retail investors who day-traded Brazilian index futures for more than 300 days lost money. In Taiwan, fewer than 1% of day traders consistently earned excess returns after trading costs.\n\nThanks to AI, retail investors can now verify their own trading strategies.\n\nIf you're truly confident in your technique, prove it with data and probabilities.",
+   "engagement": 18,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128497484196388924",
@@ -18574,23 +18187,6 @@
    ]
   },
   {
-   "id": "2128807339130270053",
-   "url": "https://x.com/Chartfest1/status/2128807339130270053",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-04T11:03:15Z",
-   "text": "Yesterday's equity put/call ratio was .47. Lowest since early November.",
-   "engagement": 12,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128503434538356757",
    "url": "https://x.com/tculpan/status/2128503434538356757",
    "author": "tculpan",
@@ -18876,23 +18472,6 @@
    "usic": false,
    "created_at": "2026-11-28T02:50:23Z",
    "text": "A huge tip every sole proprietor or incorporated business owner needs to know in the age of AI search.\n\nSince November 10, OpenAI has offered a service that lets businesses register themselves directly in ChatGPT. Think of it as the ChatGPT version of a Google Business Profile.\n\nWhen people search ChatGPT for products or services and [look for] businesses… (post continues)",
-   "engagement": 12,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126300277787509081",
-   "url": "https://x.com/trendforce/status/2126300277787509081",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T13:01:05Z",
-   "text": "China’s #AI race hits a speed bump! Amid tighter anti-distillation safeguards and U.S. compute curbs, Zhipu’s GLM-5.5 is reportedly behind schedule, while Moonshot’s release cycle could jump from 6 to 12+ months.💡More: https://t.co/8C0RLoo9Rv 🔗",
    "engagement": 12,
    "mentions": [],
    "stances": [],
@@ -19511,6 +19090,23 @@
    "cues": []
   },
   {
+   "id": "2128813017416528006",
+   "url": "https://x.com/VolSignals/status/2128813017416528006",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T11:25:49Z",
+   "text": "AI knows what's up https://t.co/HcFZDBWZkv",
+   "engagement": 9,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128660635269652620",
    "url": "https://x.com/dubidubabap/status/2128660635269652620",
    "author": "dubidubabap",
@@ -19574,8 +19170,8 @@
    "cues": []
   },
   {
-   "id": "2126297820219277543",
-   "url": "https://x.com/dubidubabap/status/2126297820219277543",
+   "id": "2128814170720379069",
+   "url": "https://x.com/dubidubabap/status/2128814170720379069",
    "author": "dubidubabap",
    "name": "ByungJun Ahn",
    "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
@@ -19583,16 +19179,16 @@
    "region": "KR",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-27T12:51:19Z",
-   "text": "As AI labs have been publishing results on long-standing mathematical problems, one of the most important open questions in computer science — P vs NP — is drawing attention.\n\nIf AI were to prove P=NP with a practical algorithm, everything from cryptocurrencies and the financial system to drug discovery, energy, semiconductors, and space exploration could enter a new phase.\n\n1. What is P vs NP?\n\nImagine a puzzle of 1,000 pieces.\n\nFinishing it yourself requires trying a huge number of combinations. But if someone hands you a completed puzzle, checking that it is correct is easy.\n\nIn computer science, problems whose answers can be found efficiently are class P; problems whose candidate answers can be verified efficiently are class NP.\n\nSince 1971, humanity has been asking:\n\nIf you can quickly check whether an answer is correct, can you also find the answer itself quickly?\n\nThat is the P vs NP problem.\n\nThe Clay Mathematics Institute named it one of the seven Millennium Prize Problems, with a $1 million prize.\n\n2. Why is P=NP suddenly in the spotlight?\n\nBecause AI's ability to do mathematical research is advancing at a remarkable pace.\n\n* October: OpenAI and Anthropic each published work attempting to refute the Exponential Time Hypothesis (ETH).\n* November 20: A mathematician affiliated with Anthropic announced a proof of the 167-year-old Riemann hypothesis found with Claude.\n* November 22: A public research project appeared that is trying to resolve P vs NP with multiple AI agents.\n* November 23: OpenAI and Anthropic published proof research on VP≠VNP, an algebraic analogue of P vs NP.\n* November 26: Nature reported rumors of cryptographic breakthroughs at major AI labs.\n* November 27: Zhejiang University researchers, building on prior OpenAI work, published a theoretical algorithm that lowers the complexity of the elliptic-curve discrete logarithm problem.\n\nRumors of a related P=BQP proof connected to MIT have also been circulating.\n\nProofs of P=NP and P=BQP have not been confirmed, and the major papers that have been released are still being verified.\n\nWhat is clear is that AI has begun to seriously take on mathematical problems humanity has studied for decades.\n\nSo imagine a world in which a practical P=NP algorithm has been found.\n\n3. The locks on the digital world come off\n\nModern civilization is built on the premise that certain math problems require astronomical computation to solve.\n\nBanks, Bitcoin, state secrets, military communications, digital signatures, and internet authentication all depend on this.\n\nA practical P=NP algorithm could neutralize a large part of modern cryptography. Even post-quantum cryptography would need its security re-examined.\n\nDecades of accumulated encrypted data would be at risk, and the ownership of digital assets and the balance of intelligence among nations could be shaken.\n\nHumanity would have to redesign information-security systems from the ground up.\n\n4. The pace of scientific discovery explodes\n\nDrug candidates, protein structures, new alloys, superconductors, next-generation batteries, fusion-reactor design.\n\nUntil now, searching and testing huge numbers of candidates has cost enormous time and money.\n\nIf the cost of solving verifiable search problems fell sharply, AI could find new candidates in areas that would be hard for a human to reach in a lifetime.\n\nOne can imagine treatments for rare diseases, room-temperature, ambient-pressure superconductors, highly efficient fusion plants, and entirely new materials.\n\nThe bigger bottleneck may become the time needed for real experiments and manufacturing, not the discovery itself.\n\n5. AI begins to improve itself\n\nThis is the most interesting part.\n\nImagine AI discovering algorithms that raise its own computational efficiency, and the improved AI then discovering even better algorithms.\n\nIntelligence improves → research ability improves → new algorithms are found → intelligence improves further.\n\nIf that loop repeats, technical progress that took humanity decades could be compressed into years or months.\n\nThe technological singularity of science fiction would become a live research topic.\n\n6. Changes in capitalism and scarcity\n\nEconomic activity is full of optimization problems: semiconductor design, factory operations, logistics, power grids, urban planning, resource allocation.\n\nIf AI solved these efficiently, the goods and services that can be produced with the same resources could increase sharply.\n\nBarriers built from decades of technology and trillions of won in capex could be weakened by a single new algorithm.\n\nThe very standards by which we value energy, labor, knowledge, and capital — and their scarcity — would change.\n\n7. Humanity searching the universe's blueprint\n\nGiven enough observational data and verification conditions, AI could search vast mathematical models that explain natural laws.\n\nResearch could extend into areas of physics that were out of reach because of limits on human intellect and computing.\n\nNew energy sources, materials that survive extreme environments, innovative spacecraft designs, interstellar exploration technology.\n\nWe would again be exploring the limits of what humanity can build within the laws of physics.\n\nOf course, even if P=NP holds, the limits of physical law and computational impossibility remain, and such a future would still require practical algorithms and further scientific discoveries.\n\nBut the history of civilization has been a process of steadily lowering the cost of finding the right answer.\n\nLanguage, writing, printing, computers, the internet, and now artificial intelligence.\n\nPerhaps the strongest constraint the universe imposed on intelligent life was computational complexity, as much as the speed of light.\n\nHumanity is now making semiconductors from elements forged in stars, and using the AI that runs on those semiconductors to challenge the universe's most fundamental mathematical limits.\n\nOn the day those limits are overcome, how quickly could civilization advance?",
-   "engagement": 9,
+   "created_at": "2026-12-04T11:30:24Z",
+   "text": "The end of futures is liquidation. No matter how much you make, repeating high-leverage trades can eventually cost you everything.\n\nJames Wynn is a stark example of how leverage affects human psychology and behavior.\n\nHe invested in PEPE when its market cap was only $600K, and when it was $4.2M he predicted it would grow to $4.2B.\n\nHe actually turned thousands of dollars into millions and became one of the most famous memecoin traders in crypto.\n\nIn March 2025 his life began to change dramatically when he started trading futures on Hyperliquid.\n\n1. 2025, huge success\n- About $46.5M in profit in under two months\n- About $25.2M profit on a PEPE long\n- Entered a $1.27B Bitcoin long at 40x leverage\n- Account value reached $90.32M\nHe became the most famous trader on Hyperliquid. That was enough to quit and enjoy lifelong financial freedom. But his bets kept growing.\n\n2. The start of the fall\n- Switched from a Bitcoin long to a large short\n- Lost 94% of account assets in just 8 days\n- Claimed market makers were hunting his liquidations\n- Asked followers for donations\n- Received $20,460 in donations and went back to trading futures\n\n3. Late 2025 through 2026\n- November 2025: liquidated 12 times in 12 hours\n- Repeated 40x leveraged Bitcoin shorts\n- Declared the memecoin market over\n- Entered a 50x leveraged S&P 500 short\n- Liquidated 22 times on S&P 500 trades alone\n- November 2026: liquidated 15 times in just one hour\n- Started trading PEPE again\n- December 1: even a ~$1,600 PEPE position was liquidated\n\nAs of December 4, 2026, his public Hyperliquid account is in dire shape:\n- Perpetual futures account value: effectively $0\n- Cumulative account P&L: about -$22.07M\n\nSomeone who once ran a $1.27B position is now getting liquidated on a $1,600 position.\n\nIt brings to mind Icarus in Greek mythology. The price of flying too close to the sun was terrible.\n\nIn high-leverage trading, the most dangerous experience may be a streak of success. Repeated big wins make you overconfident in your judgment, grow your bet size, and lead you to accept risks you once couldn't bear.\n\nMake $1M and you want $10M; make $10M and you want $100M. Even with $100M, $1B catches your eye.\n\nManaging $100M at 4% a year would yield $4M a year pre-tax. Yet he takes on 40x leverage again.\n\nThat's why gambling is scary: it's hard to stop not only when you're losing, but also when you're winning too much.\n\nHundreds of successes can become meaningless before a single fatal failure.\n\nTo build wealth long-term, you need steady cash flow, productive assets, and time for compounding to work.\n\nThe ability to make money and the ability to keep it are entirely different. What matters in markets is not how much you once made, but how much you ultimately kept.",
+   "engagement": 8,
    "mentions": [
     {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "semiconductors"
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
     },
     {
      "key": "BTC",
@@ -19602,11 +19198,11 @@
      "how": "Bitcoin"
     },
     {
-     "key": "ETH",
-     "label": "Ethereum",
-     "group": "crypto",
-     "yahoo": "ETH-USD",
-     "how": "ETH"
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "yield"
     }
    ],
    "stances": [],
@@ -20585,6 +20181,23 @@
    "cues": []
   },
   {
+   "id": "2128825684042649644",
+   "url": "https://x.com/dubidubabap/status/2128825684042649644",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:16:09Z",
+   "text": "There's a simple way to raise the quality of whatever you make with AI: always ask for Red Team verification during the process.\n\nAI tends to justify the logic of its own output and go along with the user's intent. So rather than simply asking it to review, it's more effective to assign it the role of a critical verifier.\n\n- Find logical errors and faulty assumptions.\n- Don't go along with the creator's intent or existing conclusions.\n- Examine every major scenario in which it could fail.\n- Evaluate commercial viability, completeness and practicality coldly.\n- Classify the severity of problems found and propose concrete fixes.\n\nIf possible, separate the AI used to create from the AI used to verify. Verifying in an independent session that doesn't share the prior conversation context is even more effective.\n\nCreate → Red Team verification → revise → re-verify.\n\nJust repeating this loop can improve the quality of output in software development, investment strategy, research, content creation and more.\n\nPeople who use AI well are as good at finding and fixing flaws in output as they are at producing it.",
+   "engagement": 5,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128156067419095342",
    "url": "https://x.com/dubidubabap/status/2128156067419095342",
    "author": "dubidubabap",
@@ -21370,6 +20983,48 @@
    "cues": []
   },
   {
+   "id": "2128834823351599390",
+   "url": "https://x.com/dubidubabap/status/2128834823351599390",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:52:28Z",
+   "text": "A few days ago I wrote that an AI-made song hit No. 1 on the Melon chart and SBS Inkigayo, and now the National Assembly has started debating a so-called 'Meomuru law'.\n\nThe Korea Music Copyright Association proposed verifying creative contribution through AI-detection technology and expert review, and at the forum some even argued copyright should be recognized only if human creative contribution is at least 51%.\n\nBy what standard would you even quantify a creator's contribution?\n\nSoftware developers, translators, designers, video producers, web-novel writers and many other professions are already going through AI-driven structural change.\n\nIf an AI-built game becomes a hit, will we review the developer's contribution? If AI-written software makes money, will we pay compensation to existing developers?\n\nI don't see why the music industry should be held to a separate standard.\n\nUnauthorized use of existing works and rights infringement obviously must be addressed. But I can't agree with the idea of using legislation to make up for competition and lost income caused by technological progress.\n\nAI's biggest economic value is that it gives individuals who lacked capital and expertise a chance to create and enter markets.\n\nIf each industry starts erecting entry barriers according to incumbents' interests, it will only weaken Korea's AI competitiveness.\n\nThe world is using AI to lower creation costs and open new markets, while Korea already seems intent on screening who is qualified to create.\n\nhttps://t.co/NuRiH5z2zp",
+   "engagement": 1,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128828238877384814",
+   "url": "https://x.com/dubidubabap/status/2128828238877384814",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T12:26:18Z",
+   "text": "We've already felt AI personas being used in ads; now even weather forecasters are being replaced by AI.\n\nFor companies, it cuts labor and production costs while producing content 24 hours a day.\n\nGoing forward, young people may struggle just to get their first chance to build a career.\n\nhttps://t.co/x9DU0YrNPR",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128165087538298957",
    "url": "https://x.com/dubidubabap/status/2128165087538298957",
    "author": "dubidubabap",
@@ -21655,38 +21310,6 @@
    "cues": []
   },
   {
-   "id": "2126296111107444776",
-   "url": "https://x.com/dubidubabap/status/2126296111107444776",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T12:44:32Z",
-   "text": "I previously wrote that rumors of a P=BQP proof, and AI's mathematical discoveries, could threaten the technological moats of existing industries. A notable follow-up paper was published today.\n\nOn November 27, researchers at Zhejiang University posted on the IACR ePrint archive a deterministic algorithm that claims to solve the elliptic-curve discrete logarithm problem on ordinary computers in sub-exponential time.\n\nThe digital-signature systems of Bitcoin and Ethereum rest on the mathematical premise that deriving a private key from a public key is extremely hard. This research is an approach that theoretically lowers that computational difficulty.\n\nWhat is especially notable is the starting point.\n\nThe core algorithm from OpenAI's Exponential Time Hypothesis (ETH) refutation work, published only last October, has led to follow-on cryptography research in just a month.\n\nAI mathematical discovery → a new algorithm → extension into another field.\n\nA process in which technical progress accelerates in a chain is showing up in actual research.\n\nThe paper assumes OpenAI's prior work as a premise, and it has not been shown that Bitcoin can be broken in practical time and cost.\n\nFrom an investment standpoint, what matters is the gap between the pace of technical progress and the pace of response.\n\nA new algorithm can appear in months, but replacing the cryptographic infrastructure of financial institutions and companies worldwide takes years. That is why investment in cryptographic migration and cybersecurity is structurally set to rise.\n\nWhen valuing technology companies going forward, how long a moat can last will matter as much as how deep it is.\n\nAs AI speeds up technical progress, the economic life of existing technology is getting shorter.\n\nhttps://t.co/0PrTTM1ogA",
-   "engagement": 1,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    },
-    {
-     "key": "ETH",
-     "label": "Ethereum",
-     "group": "crypto",
-     "yahoo": "ETH-USD",
-     "how": "Ethereum"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2071746012067332314",
    "url": "https://x.com/JohnNetto/status/2071746012067332314",
    "author": "JohnNetto",
@@ -21831,7 +21454,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 84,
+    "posts": 83,
     "category": "media"
    },
    {
@@ -21875,11 +21498,91 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 289,
+    "posts": 292,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2128836788630278649",
+    "url": "https://x.com/NikkeiAsia/status/2128836788630278649",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T13:00:16Z",
+    "text": "Good morning, America. This was our most read story while you were sleeping.\n\nJapan's Kioxia unveils share buyback of up to $13.6bn\nhttps://t.co/T7hGDAU3ue",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128829606119792762",
+    "url": "https://x.com/Focus_Taiwan/status/2128829606119792762",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-04T12:31:44Z",
+    "text": "TSMC obtained approval from the Ministry of Economic Affairs (MOEA) Friday to invest 282 billion Japanese yen (US$1.88 billion) in the establishment of a joint venture with Sony Semiconductor Solutions Corp. in Japan, according to the ministry. https://t.co/1EqeKlrHGI https://t.co/4ZS1iRbR2Z",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128821671612002628",
+    "url": "https://x.com/NikkeiAsia/status/2128821671612002628",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T12:00:12Z",
+    "text": "MediaTek-Denso car chip project stalls as Toyota holds back\n\nSetback comes as carmaker explores options to catch up on self-driving\nhttps://t.co/1a1oHpR4qk",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128814094337593666",
+    "url": "https://x.com/NikkeiAsia/status/2128814094337593666",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T11:30:06Z",
+    "text": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing\n\nCEO says tracking end users is 'nearly impossible' as lawmakers challenge compliance\nhttps://t.co/kT7eqZrwvx",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128810088215597262",
+    "url": "https://x.com/Focus_Taiwan/status/2128810088215597262",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-04T11:14:11Z",
+    "text": "Premier Cho Jung-tai (卓榮泰) said Friday that the Cabinet is open to a legislative proposal to raise the National Financial Stabilization Fund's operating scale fourfold to NT$2 trillion (US$60.64 billion).\nhttps://t.co/deIdXur1Gj https://t.co/wXMDzn3FPv",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128806579797471496",
     "url": "https://x.com/NikkeiAsia/status/2128806579797471496",
@@ -21890,7 +21593,7 @@
     "region": "ASIA",
     "created_at": "2026-12-04T11:00:14Z",
     "text": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers\n\nJapanese chipmaker plans to overhaul factory into semiconductor production hub\nhttps://t.co/0HS5Y421X5",
-    "engagement": 0,
+    "engagement": 7,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -30167,54 +29870,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2126296229864734964",
-    "url": "https://x.com/Focus_Taiwan/status/2126296229864734964",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-27T12:45:00Z",
-    "text": "Taiwan's economy is forecast to grow 13.28 percent in 2026, the fastest pace in 48 years, as robust global demand for #AI applications is expected to sustain strong economic growth through the fourth quarter, the #DGBAS said Friday. https://t.co/bSIFAB8l4G",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126284920750248403",
-    "url": "https://x.com/Focus_Taiwan/status/2126284920750248403",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-27T12:00:04Z",
-    "text": "Mostly cloudy to sunny skies are forecast across Taiwan on Saturday, when local elections will be held, although temperatures are expected to be cooler overnight, according to the Central Weather Administration. https://t.co/DdwzJPWlth",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126273579990041026",
-    "url": "https://x.com/Focus_Taiwan/status/2126273579990041026",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-27T11:15:00Z",
-    "text": "Taiwan has no plans to rename its representative office in Lithuania, the Ministry of Foreign Affairs (#MOFA) said Friday, calling for mutual respect after Lithuanian leaders warned of the possibility of unilaterally changing the office's status. https://t.co/lXdJeLivN2",
-    "engagement": 22,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -30226,7 +29881,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 140,
+   "mentions": 138,
    "traders_mentioning": 28,
    "bull": 3,
    "bear": 6,
@@ -30311,7 +29966,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 47,
+   "mentions": 45,
    "traders_mentioning": 15,
    "bull": 3,
    "bear": 3,
@@ -30435,9 +30090,9 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 40,
+   "mentions": 37,
    "traders_mentioning": 9,
-   "bull": 2,
+   "bull": 1,
    "bear": 1,
    "neutral": 1,
    "bulls": [
@@ -30445,12 +30100,6 @@
      "handle": "sentimentrader",
      "name": "SentimenTrader",
      "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -30470,8 +30119,8 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.25,
-   "flag": "split",
+   "score": 0.0,
+   "flag": null,
    "price": {
     "date": "2026-12-03",
     "close": 18.69
@@ -30484,7 +30133,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 48,
+   "mentions": 45,
    "traders_mentioning": 14,
    "bull": 2,
    "bear": 2,
@@ -30539,8 +30188,8 @@
    "always": false,
    "yahoo": "XBI",
    "proxy_note": null,
-   "mentions": 7,
-   "traders_mentioning": 6,
+   "mentions": 6,
+   "traders_mentioning": 5,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30605,7 +30254,7 @@
    "always": false,
    "yahoo": "PANW",
    "proxy_note": null,
-   "mentions": 8,
+   "mentions": 7,
    "traders_mentioning": 4,
    "bull": 2,
    "bear": 1,
@@ -30647,12 +30296,19 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 63,
-   "traders_mentioning": 9,
-   "bull": 0,
+   "mentions": 61,
+   "traders_mentioning": 10,
+   "bull": 1,
    "bear": 2,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "Chartfest1",
+     "name": "Helene Meisler",
+     "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [
     {
      "handle": "dubidubabap",
@@ -30668,7 +30324,7 @@
     }
    ],
    "neutrals": [],
-   "score": -1.0,
+   "score": -0.333,
    "flag": null,
    "price": {
     "date": "2026-12-03",
@@ -30682,7 +30338,7 @@
    "always": true,
    "yahoo": "ETH-USD",
    "proxy_note": null,
-   "mentions": 5,
+   "mentions": 2,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -30704,16 +30360,22 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 19,
+   "mentions": 17,
    "traders_mentioning": 11,
-   "bull": 1,
+   "bull": 2,
    "bear": 1,
-   "neutral": 1,
+   "neutral": 0,
    "bulls": [
     {
      "handle": "VolSignals",
      "name": "VolSignals",
      "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+     "lean": "bull"
+    },
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -30725,15 +30387,8 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
-    }
-   ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": 0.333,
    "flag": null,
    "price": {
     "date": "2026-12-03",
@@ -30747,8 +30402,8 @@
    "always": true,
    "yahoo": "SI=F",
    "proxy_note": "priced via SI=F",
-   "mentions": 3,
-   "traders_mentioning": 3,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30826,7 +30481,7 @@
    "always": true,
    "yahoo": "DX-Y.NYB",
    "proxy_note": "priced via DXY",
-   "mentions": 2,
+   "mentions": 1,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -30848,8 +30503,8 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 1,
-   "traders_mentioning": 1,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30870,7 +30525,7 @@
    "always": true,
    "yahoo": "TSM",
    "proxy_note": "priced via TSM (ADR)",
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -30914,22 +30569,22 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 13,
+   "mentions": 12,
    "traders_mentioning": 2,
-   "bull": 1,
+   "bull": 0,
    "bear": 0,
-   "neutral": 0,
-   "bulls": [
+   "neutral": 1,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "bull"
+     "lean": "neutral"
     }
    ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-02",
@@ -31082,7 +30737,7 @@
    "always": false,
    "yahoo": "AMZN",
    "proxy_note": null,
-   "mentions": 5,
+   "mentions": 4,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -31228,7 +30883,7 @@
    "always": false,
    "yahoo": "GOOGL",
    "proxy_note": null,
-   "mentions": 5,
+   "mentions": 4,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 1,
@@ -31528,7 +31183,7 @@
    "always": false,
    "yahoo": "CRWD",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 3,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -31601,8 +31256,8 @@
    "always": false,
    "yahoo": "FFIV",
    "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 1,
+   "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -31689,8 +31344,8 @@
    "always": false,
    "yahoo": "ZS",
    "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 1,
+   "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -31777,8 +31432,8 @@
    "always": false,
    "yahoo": "OKTA",
    "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 1,
+   "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -31998,7 +31653,7 @@
    "always": false,
    "yahoo": "MSTR",
    "proxy_note": null,
-   "mentions": 3,
+   "mentions": 2,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -32020,7 +31675,7 @@
    "always": false,
    "yahoo": "MSFT",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 3,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -32135,157 +31790,6 @@
    "price": {
     "date": "2026-12-03",
     "close": 599.96
-   }
-  },
-  {
-   "key": "IBM",
-   "label": "IBM",
-   "group": "stock",
-   "always": false,
-   "yahoo": "IBM",
-   "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 270.935
-   }
-  },
-  {
-   "key": "ACN",
-   "label": "ACN",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ACN",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 245.67
-   }
-  },
-  {
-   "key": "HO",
-   "label": "HO",
-   "group": "stock",
-   "always": false,
-   "yahoo": "HO",
-   "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": null
-  },
-  {
-   "key": "COIN",
-   "label": "COIN",
-   "group": "stock",
-   "always": false,
-   "yahoo": "COIN",
-   "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 99.56
-   }
-  },
-  {
-   "key": "IONQ",
-   "label": "IONQ",
-   "group": "stock",
-   "always": false,
-   "yahoo": "IONQ",
-   "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 34.04
-   }
-  },
-  {
-   "key": "RGTI",
-   "label": "RGTI",
-   "group": "stock",
-   "always": false,
-   "yahoo": "RGTI",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 12.015
-   }
-  },
-  {
-   "key": "QBTS",
-   "label": "QBTS",
-   "group": "stock",
-   "always": false,
-   "yahoo": "QBTS",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-03",
-    "close": 10.653
    }
   },
   {
@@ -32664,6 +32168,28 @@
    "score": -1.0,
    "flag": null,
    "price": null
+  },
+  {
+   "key": "IONQ",
+   "label": "IONQ",
+   "group": "stock",
+   "always": false,
+   "yahoo": "IONQ",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 34.04
+   }
   },
   {
    "key": "LMND",
@@ -33629,6 +33155,47 @@
    }
   },
   {
+   "key": "IBM",
+   "label": "IBM",
+   "group": "stock",
+   "always": false,
+   "yahoo": "IBM",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 270.935
+   }
+  },
+  {
+   "key": "HO",
+   "label": "HO",
+   "group": "stock",
+   "always": false,
+   "yahoo": "HO",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
+  },
+  {
    "key": "HUM",
    "label": "HUM",
    "group": "stock",
@@ -34044,6 +33611,28 @@
    }
   },
   {
+   "key": "COIN",
+   "label": "COIN",
+   "group": "stock",
+   "always": false,
+   "yahoo": "COIN",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-03",
+    "close": 99.56
+   }
+  },
+  {
    "key": "CRM",
    "label": "CRM",
    "group": "stock",
@@ -34276,35 +33865,35 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 140,
+   "n": 138,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 63,
-   "traders": 9
-  },
-  {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 48,
-   "traders": 14
+   "n": 61,
+   "traders": 10
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 47,
+   "n": 45,
    "traders": 15
+  },
+  {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 45,
+   "traders": 14
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 40,
+   "n": 37,
    "traders": 9
   },
   {
@@ -34315,13 +33904,6 @@
    "traders": 9
   },
   {
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "n": 19,
-   "traders": 11
-  },
-  {
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
@@ -34329,10 +33911,17 @@
    "traders": 8
   },
   {
+   "key": "GOLD",
+   "label": "Gold",
+   "group": "commodity",
+   "n": 17,
+   "traders": 11
+  },
+  {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 13,
+   "n": 12,
    "traders": 2
   },
   {
@@ -34343,13 +33932,6 @@
    "traders": 3
   },
   {
-   "key": "PANW",
-   "label": "Palo Alto",
-   "group": "stock",
-   "n": 8,
-   "traders": 4
-  },
-  {
    "key": "RUT",
    "label": "Russell 2000",
    "group": "us_index",
@@ -34357,11 +33939,11 @@
    "traders": 5
   },
   {
-   "key": "BIOTECH",
-   "label": "Biotech",
-   "group": "sector",
-   "n": 7,
-   "traders": 6
+   "key": "TSMC",
+   "label": "TSMC",
+   "group": "taiwan",
+   "n": 8,
+   "traders": 4
   },
   {
    "key": "OIL",
@@ -34371,6 +33953,13 @@
    "traders": 6
   },
   {
+   "key": "PANW",
+   "label": "Palo Alto",
+   "group": "stock",
+   "n": 7,
+   "traders": 4
+  },
+  {
    "key": "SKHYNIX",
    "label": "SK Hynix",
    "group": "korea",
@@ -34378,11 +33967,11 @@
    "traders": 4
   },
   {
-   "key": "TSMC",
-   "label": "TSMC",
-   "group": "taiwan",
-   "n": 7,
-   "traders": 4
+   "key": "BIOTECH",
+   "label": "Biotech",
+   "group": "sector",
+   "n": 6,
+   "traders": 5
   },
   {
    "key": "NET",
@@ -34406,29 +33995,8 @@
    "traders": 2
   },
   {
-   "key": "AMZN",
-   "label": "AMZN",
-   "group": "stock",
-   "n": 5,
-   "traders": 3
-  },
-  {
    "key": "BE",
    "label": "BE",
-   "group": "stock",
-   "n": 5,
-   "traders": 3
-  },
-  {
-   "key": "ETH",
-   "label": "Ethereum",
-   "group": "crypto",
-   "n": 5,
-   "traders": 1
-  },
-  {
-   "key": "GOOGL",
-   "label": "GOOGL",
    "group": "stock",
    "n": 5,
    "traders": 3
@@ -34448,15 +34016,15 @@
    "traders": 2
   },
   {
-   "key": "ANT",
-   "label": "ANT",
+   "key": "AMZN",
+   "label": "AMZN",
    "group": "stock",
    "n": 4,
    "traders": 3
   },
   {
-   "key": "CRWD",
-   "label": "CRWD",
+   "key": "ANT",
+   "label": "ANT",
    "group": "stock",
    "n": 4,
    "traders": 3
@@ -34469,11 +34037,11 @@
    "traders": 2
   },
   {
-   "key": "MSFT",
-   "label": "MSFT",
+   "key": "GOOGL",
+   "label": "GOOGL",
    "group": "stock",
    "n": 4,
-   "traders": 2
+   "traders": 3
   },
   {
    "key": "TSLA",
@@ -34483,11 +34051,11 @@
    "traders": 3
   },
   {
-   "key": "IBM",
-   "label": "IBM",
+   "key": "CRWD",
+   "label": "CRWD",
    "group": "stock",
    "n": 3,
-   "traders": 1
+   "traders": 3
   },
   {
    "key": "IREN",
@@ -34497,8 +34065,8 @@
    "traders": 2
   },
   {
-   "key": "MSTR",
-   "label": "MSTR",
+   "key": "MSFT",
+   "label": "MSFT",
    "group": "stock",
    "n": 3,
    "traders": 2
@@ -34509,13 +34077,6 @@
    "group": "stock",
    "n": 3,
    "traders": 2
-  },
-  {
-   "key": "SILVER",
-   "label": "Silver",
-   "group": "commodity",
-   "n": 3,
-   "traders": 3
   },
   {
    "key": "SNAP",
@@ -34567,13 +34128,6 @@
    "traders": 1
   },
   {
-   "key": "COIN",
-   "label": "COIN",
-   "group": "stock",
-   "n": 2,
-   "traders": 1
-  },
-  {
    "key": "CRDO",
    "label": "CRDO",
    "group": "stock",
@@ -34595,11 +34149,11 @@
    "traders": 1
   },
   {
-   "key": "FFIV",
-   "label": "FFIV",
-   "group": "stock",
+   "key": "ETH",
+   "label": "Ethereum",
+   "group": "crypto",
    "n": 2,
-   "traders": 2
+   "traders": 1
   },
   {
    "key": "GH",
@@ -34616,18 +34170,11 @@
    "traders": 2
   },
   {
-   "key": "HO",
-   "label": "HO",
+   "key": "IBM",
+   "label": "IBM",
    "group": "stock",
    "n": 2,
    "traders": 1
-  },
-  {
-   "key": "IONQ",
-   "label": "IONQ",
-   "group": "stock",
-   "n": 2,
-   "traders": 2
   },
   {
    "key": "KRW",
@@ -34658,8 +34205,8 @@
    "traders": 1
   },
   {
-   "key": "OKTA",
-   "label": "OKTA",
+   "key": "MSTR",
+   "label": "MSTR",
    "group": "stock",
    "n": 2,
    "traders": 2
@@ -34679,6 +34226,13 @@
    "traders": 2
   },
   {
+   "key": "SILVER",
+   "label": "Silver",
+   "group": "commodity",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "SIVE",
    "label": "SIVE",
    "group": "stock",
@@ -34693,16 +34247,9 @@
    "traders": 2
   },
   {
-   "key": "USD",
-   "label": "US dollar",
-   "group": "fx",
-   "n": 2,
-   "traders": 1
-  },
-  {
-   "key": "ZS",
-   "label": "ZS",
-   "group": "stock",
+   "key": "TAIEX",
+   "label": "TAIEX",
+   "group": "taiwan",
    "n": 2,
    "traders": 2
   },
@@ -34716,13 +34263,6 @@
   {
    "key": "ACLS",
    "label": "ACLS",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "ACN",
-   "label": "ACN",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -34910,6 +34450,13 @@
    "traders": 1
   },
   {
+   "key": "COIN",
+   "label": "COIN",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "COST",
    "label": "COST",
    "group": "stock",
@@ -35008,6 +34555,13 @@
    "traders": 1
   },
   {
+   "key": "FFIV",
+   "label": "FFIV",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "FLY",
    "label": "FLY",
    "group": "stock",
@@ -35064,6 +34618,13 @@
    "traders": 1
   },
   {
+   "key": "HO",
+   "label": "HO",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "HOOD",
    "label": "HOOD",
    "group": "stock",
@@ -35101,6 +34662,13 @@
   {
    "key": "IBIT",
    "label": "IBIT",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "IONQ",
+   "label": "IONQ",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -35190,6 +34758,13 @@
    "traders": 1
   },
   {
+   "key": "OKTA",
+   "label": "OKTA",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "ONDS",
    "label": "ONDS",
    "group": "stock",
@@ -35225,13 +34800,6 @@
    "traders": 1
   },
   {
-   "key": "QBTS",
-   "label": "QBTS",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "QLYS",
    "label": "QLYS",
    "group": "stock",
@@ -35248,13 +34816,6 @@
   {
    "key": "RAL",
    "label": "RAL",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "RGTI",
-   "label": "RGTI",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -35330,13 +34891,6 @@
    "traders": 1
   },
   {
-   "key": "TAIEX",
-   "label": "TAIEX",
-   "group": "taiwan",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "TENB",
    "label": "TENB",
    "group": "stock",
@@ -35368,6 +34922,13 @@
    "key": "UBER",
    "label": "UBER",
    "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "USD",
+   "label": "US dollar",
+   "group": "fx",
    "n": 1,
    "traders": 1
   },
@@ -35428,6 +34989,13 @@
    "traders": 1
   },
   {
+   "key": "ZS",
+   "label": "ZS",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "ZTS",
    "label": "ZTS",
    "group": "stock",
@@ -35473,14 +35041,14 @@
     "group": "crypto"
    },
    {
-    "key": "SEMIS",
-    "label": "Semiconductors",
-    "group": "sector"
-   },
-   {
     "key": "NDX",
     "label": "Nasdaq 100",
     "group": "us_index"
+   },
+   {
+    "key": "SEMIS",
+    "label": "Semiconductors",
+    "group": "sector"
    },
    {
     "key": "VIX",
@@ -35493,23 +35061,18 @@
     "group": "stock"
    },
    {
-    "key": "GOLD",
-    "label": "Gold",
-    "group": "commodity"
-   },
-   {
     "key": "BONDS",
     "label": "US bonds (TLT)",
     "group": "bonds"
    },
    {
-    "key": "MU",
-    "label": "MU",
-    "group": "stock"
+    "key": "GOLD",
+    "label": "Gold",
+    "group": "commodity"
    },
    {
-    "key": "PANW",
-    "label": "Palo Alto",
+    "key": "MU",
+    "label": "MU",
     "group": "stock"
    },
    {
@@ -35518,14 +35081,19 @@
     "group": "us_index"
    },
    {
-    "key": "BIOTECH",
-    "label": "Biotech",
-    "group": "sector"
+    "key": "PANW",
+    "label": "Palo Alto",
+    "group": "stock"
    },
    {
     "key": "OIL",
     "label": "Crude oil",
     "group": "commodity"
+   },
+   {
+    "key": "BIOTECH",
+    "label": "Biotech",
+    "group": "sector"
    }
   ],
   "rows": [
@@ -35574,13 +35142,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -35594,12 +35162,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35609,23 +35177,23 @@
       "lean": null
      },
      {
+      "key": "RUT",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "OIL",
-      "n": 0,
       "lean": null
      }
     ]
@@ -35675,13 +35243,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -35695,12 +35263,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35710,22 +35278,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 2,
-      "lean": "bull"
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
+      "n": 2,
+      "lean": "bull"
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -35776,13 +35344,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 5,
+      "key": "NDX",
+      "n": 6,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 6,
+      "key": "SEMIS",
+      "n": 5,
       "lean": null
      },
      {
@@ -35796,22 +35364,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -35821,13 +35384,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 2,
+      "key": "PANW",
+      "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
+      "n": 2,
       "lean": null
      }
     ]
@@ -35877,12 +35445,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35897,12 +35465,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35912,22 +35480,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -35978,12 +35546,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -35998,12 +35566,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36013,22 +35581,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36079,12 +35647,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36099,22 +35667,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -36124,13 +35687,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 2,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
+      "n": 0,
       "lean": null
      }
     ]
@@ -36180,12 +35748,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36200,12 +35768,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36215,22 +35783,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36281,12 +35849,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36301,12 +35869,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36316,22 +35884,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36378,18 +35946,18 @@
      },
      {
       "key": "BTC",
-      "n": 1,
-      "lean": null
-     },
-     {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": null
+      "n": 2,
+      "lean": "bull"
      },
      {
       "key": "NDX",
       "n": 2,
       "lean": "bear"
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -36402,12 +35970,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36417,22 +35985,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36479,16 +36047,16 @@
      },
      {
       "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
       "key": "NDX",
+      "n": 1,
+      "lean": null
+     },
+     {
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
@@ -36503,12 +36071,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36518,22 +36086,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36584,12 +36152,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36604,12 +36172,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36619,22 +36187,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36685,13 +36253,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -36705,22 +36273,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -36730,7 +36293,7 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36738,6 +36301,11 @@
       "key": "OIL",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "BIOTECH",
+      "n": 0,
+      "lean": null
      }
     ]
    },
@@ -36786,12 +36354,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -36806,12 +36374,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36821,22 +36389,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36887,13 +36455,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -36907,12 +36475,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36922,22 +36490,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 1,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -36988,14 +36556,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 11,
       "lean": "bear"
+     },
+     {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -37008,22 +36576,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37033,13 +36596,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "PANW",
+      "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
+      "n": 1,
       "lean": null
      }
     ]
@@ -37089,12 +36657,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37109,12 +36677,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37124,22 +36692,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37190,14 +36758,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 2,
       "lean": "bull"
+     },
+     {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -37210,22 +36778,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
-      "lean": "bear"
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
-      "lean": null
+      "key": "GOLD",
+      "n": 2,
+      "lean": "bear"
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37235,13 +36798,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
+      "n": 0,
       "lean": null
      }
     ]
@@ -37291,12 +36859,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37311,22 +36879,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37336,12 +36899,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37392,12 +36960,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37412,12 +36980,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37427,22 +36995,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37484,7 +37052,7 @@
      },
      {
       "key": "SPX",
-      "n": 7,
+      "n": 6,
       "lean": "bear"
      },
      {
@@ -37493,18 +37061,18 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "VIX",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -37513,22 +37081,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 2,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37538,12 +37101,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37594,12 +37162,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37614,12 +37182,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37629,22 +37197,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37695,12 +37263,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37715,12 +37283,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37730,22 +37298,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37796,12 +37364,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37816,12 +37384,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37831,22 +37399,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 0,
+      "key": "PANW",
+      "n": 1,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37897,12 +37465,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -37917,22 +37485,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
-      "lean": null
+      "key": "GOLD",
+      "n": 1,
+      "lean": "bull"
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37942,12 +37505,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -37998,14 +37566,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 3,
-      "lean": "neutral"
-     },
-     {
       "key": "NDX",
       "n": 5,
       "lean": "bull"
+     },
+     {
+      "key": "SEMIS",
+      "n": 3,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -38018,13 +37586,13 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
@@ -38033,22 +37601,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38099,12 +37667,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38119,12 +37687,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38134,22 +37702,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38200,12 +37768,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38220,12 +37788,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38235,22 +37803,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38301,13 +37869,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -38321,12 +37889,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38336,22 +37904,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38402,12 +37970,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38422,12 +37990,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38437,22 +38005,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38503,14 +38071,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "NDX",
       "n": 1,
       "lean": "neutral"
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -38523,12 +38091,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38538,22 +38106,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38604,14 +38172,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": "bear"
-     },
-     {
       "key": "NDX",
       "n": 2,
       "lean": "neutral"
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": "bear"
      },
      {
       "key": "VIX",
@@ -38624,12 +38192,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38639,23 +38207,23 @@
       "lean": null
      },
      {
+      "key": "RUT",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "OIL",
-      "n": 0,
       "lean": null
      }
     ]
@@ -38705,12 +38273,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38725,12 +38293,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38740,22 +38308,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -38806,12 +38374,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -38826,22 +38394,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -38851,13 +38414,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
+      "n": 0,
       "lean": null
      }
     ]
@@ -38907,13 +38475,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
@@ -38927,22 +38495,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -38952,12 +38515,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39008,14 +38576,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NDX",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "SEMIS",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -39028,12 +38596,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39043,23 +38611,23 @@
       "lean": null
      },
      {
+      "key": "RUT",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "PANW",
       "n": 1,
       "lean": "bull"
      },
      {
-      "key": "RUT",
+      "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
       "key": "BIOTECH",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "OIL",
-      "n": 0,
       "lean": null
      }
     ]
@@ -39109,13 +38677,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -39129,12 +38697,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39144,22 +38712,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39210,12 +38778,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -39230,12 +38798,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39245,22 +38813,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39311,13 +38879,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -39331,12 +38899,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39346,22 +38914,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39412,12 +38980,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -39432,12 +39000,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39447,22 +39015,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39513,12 +39081,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -39533,12 +39101,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 1,
       "lean": null
      },
@@ -39548,22 +39116,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39614,13 +39182,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -39634,13 +39202,13 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
@@ -39649,17 +39217,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -39667,6 +39230,11 @@
       "key": "OIL",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "BIOTECH",
+      "n": 0,
+      "lean": null
      }
     ]
    },
@@ -39715,12 +39283,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -39735,12 +39303,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39750,22 +39318,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39816,13 +39384,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
@@ -39836,22 +39404,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -39861,12 +39424,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39917,14 +39485,14 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "NDX",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "SEMIS",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "VIX",
@@ -39937,12 +39505,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39952,22 +39520,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -39994,7 +39562,7 @@
      },
      {
       "key": "TSMC",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -40018,13 +39586,13 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 3,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 3,
       "lean": null
      },
      {
@@ -40038,12 +39606,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40053,22 +39621,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -40119,12 +39687,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -40139,22 +39707,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -40164,13 +39727,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
+      "n": 0,
       "lean": null
      }
     ]
@@ -40186,13 +39754,13 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
       "key": "KOSPI",
-      "n": 12,
-      "lean": "bull"
+      "n": 11,
+      "lean": "neutral"
      },
      {
       "key": "TSMC",
@@ -40211,28 +39779,28 @@
      },
      {
       "key": "SPX",
-      "n": 18,
+      "n": 17,
       "lean": "bear"
      },
      {
       "key": "BTC",
-      "n": 14,
-      "lean": "bear"
-     },
-     {
-      "key": "SEMIS",
-      "n": 27,
-      "lean": "bear"
-     },
-     {
-      "key": "NDX",
       "n": 11,
       "lean": "bear"
      },
      {
+      "key": "NDX",
+      "n": 9,
+      "lean": "bear"
+     },
+     {
+      "key": "SEMIS",
+      "n": 24,
+      "lean": "bear"
+     },
+     {
       "key": "VIX",
-      "n": 5,
-      "lean": "bull"
+      "n": 3,
+      "lean": null
      },
      {
       "key": "NVDA",
@@ -40240,14 +39808,14 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 4,
-      "lean": "neutral"
-     },
-     {
       "key": "BONDS",
       "n": 9,
       "lean": null
+     },
+     {
+      "key": "GOLD",
+      "n": 2,
+      "lean": "bull"
      },
      {
       "key": "MU",
@@ -40255,22 +39823,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 4,
-      "lean": "bear"
-     },
-     {
       "key": "RUT",
       "n": 3,
       "lean": "bull"
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
-      "lean": null
+      "key": "PANW",
+      "n": 3,
+      "lean": "bear"
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -40321,12 +39889,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -40341,12 +39909,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40356,22 +39924,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -40422,12 +39990,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -40442,12 +40010,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40457,22 +40025,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -40523,12 +40091,12 @@
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -40543,12 +40111,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40558,22 +40126,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -40620,16 +40188,16 @@
      },
      {
       "key": "BTC",
-      "n": 38,
+      "n": 37,
       "lean": "bear"
      },
      {
-      "key": "SEMIS",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
@@ -40644,12 +40212,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40659,22 +40227,22 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BIOTECH",
       "n": 0,
       "lean": null
      }
@@ -41118,95 +40686,6 @@
    "pct": -8.71,
    "aligned": false,
    "excerpt": "$BTC\n\nLong term holders are still sitting on significant unrealized losses, which fits with why I’m bullish on the HTFs. I’ve been bullish since 62K &amp; will continue to be.\n\nMy advice would be to build long term bags/low leverage swings "
-  },
-  {
-   "post_id": "2126283106907021460",
-   "url": "https://x.com/dubidubabap/status/2126283106907021460",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:52:51Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "said bought",
-    "mentioned a drawdown"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 23.81
-   },
-   "price_now": {
-    "date": "2026-12-03",
-    "close": 18.69
-   },
-   "pct": -21.5,
-   "aligned": false,
-   "excerpt": "If you believe in the long-term upward drift of the U.S. stock market, the VIX 35–40 zone is worth remembering.\n\nI backtested VIX, the S&P 500 ETF ($SPY), and the Nasdaq 100 ETF ($QQQ) across 5,759 trading days from January 2004 through Nov"
-  },
-  {
-   "post_id": "2126283106907021460",
-   "url": "https://x.com/dubidubabap/status/2126283106907021460",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:52:51Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "mentioned a drawdown",
-    "mentioned a drawdown (applied to the broader market in this post)"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 7297.4902
-   },
-   "price_now": {
-    "date": "2026-12-03",
-    "close": 7408.6699
-   },
-   "pct": 1.52,
-   "aligned": false,
-   "excerpt": "If you believe in the long-term upward drift of the U.S. stock market, the VIX 35–40 zone is worth remembering.\n\nI backtested VIX, the S&P 500 ETF ($SPY), and the Nasdaq 100 ETF ($QQQ) across 5,759 trading days from January 2004 through Nov"
-  },
-  {
-   "post_id": "2126283106907021460",
-   "url": "https://x.com/dubidubabap/status/2126283106907021460",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:52:51Z",
-   "key": "NDX",
-   "label": "Nasdaq 100",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "mentioned a drawdown (applied to the broader market in this post)"
-   ],
-   "yahoo": "^NDX",
-   "proxy_note": "priced via ^NDX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 26726.3906
-   },
-   "price_now": {
-    "date": "2026-12-03",
-    "close": 27681.7656
-   },
-   "pct": 3.57,
-   "aligned": false,
-   "excerpt": "If you believe in the long-term upward drift of the U.S. stock market, the VIX 35–40 zone is worth remembering.\n\nI backtested VIX, the S&P 500 ETF ($SPY), and the Nasdaq 100 ETF ($QQQ) across 5,759 trading days from January 2004 through Nov"
   },
   {
    "post_id": "2126375426771534328",
@@ -42047,6 +41526,35 @@
    "excerpt": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the "
   },
   {
+   "post_id": "2128830088464449861",
+   "url": "https://x.com/Chartfest1/status/2128830088464449861",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "created_at": "2026-12-04T12:33:39Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bullish"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-03",
+    "close": 53738.2188
+   },
+   "price_now": {
+    "date": "2026-12-03",
+    "close": 53738.2188
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Today I am reminded why one should never mention BTC on Twitter.\n\nToo many folks have very strong (bullish) views on it."
+  },
+  {
    "post_id": "2127511866444251168",
    "url": "https://x.com/VolSignals/status/2127511866444251168",
    "author": "VolSignals",
@@ -42651,126 +42159,6 @@
    "pct": 1.15,
    "aligned": true,
    "excerpt": "The VXN cycled from the top of its 84 day range to below 33%, triggering a buy signal for the Nasdaq 100. After similar signals, the index was higher a year later 82% of the time, with a median gain of 19.7%. Volatility indexes for Alphabet"
-  },
-  {
-   "post_id": "2126277588960289156",
-   "url": "https://x.com/dubidubabap/status/2126277588960289156",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:30:56Z",
-   "key": "KOSPI",
-   "label": "KOSPI",
-   "group": "korea",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought"
-   ],
-   "yahoo": "^KS11",
-   "proxy_note": "priced via ^KS11",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 4915.6802
-   },
-   "price_now": {
-    "date": "2026-12-02",
-    "close": 5348.8599
-   },
-   "pct": 8.81,
-   "aligned": true,
-   "excerpt": "Have global financial markets put in a bottom?\n\nLooking at Korean and U.S. equities together with gold, silver, copper, and other major assets, I judge that global markets are moving from a liquidation phase into a bottoming phase.\n\nThe mos"
-  },
-  {
-   "post_id": "2126277588960289156",
-   "url": "https://x.com/dubidubabap/status/2126277588960289156",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:30:56Z",
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "said risk-off"
-   ],
-   "yahoo": "GC=F",
-   "proxy_note": "priced via GC=F",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 3639.6001
-   },
-   "price_now": {
-    "date": "2026-12-03",
-    "close": 3765.1001
-   },
-   "pct": 3.45,
-   "aligned": false,
-   "excerpt": "Have global financial markets put in a bottom?\n\nLooking at Korean and U.S. equities together with gold, silver, copper, and other major assets, I judge that global markets are moving from a liquidation phase into a bottoming phase.\n\nThe mos"
-  },
-  {
-   "post_id": "2126277588960289156",
-   "url": "https://x.com/dubidubabap/status/2126277588960289156",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:30:56Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "called a bottoming indication (applied to the broader market in this post)",
-    "described a bounce (applied to the broader market in this post)",
-    "mentioned a plunge (applied to the broader market in this post)"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 7297.4902
-   },
-   "price_now": {
-    "date": "2026-12-03",
-    "close": 7408.6699
-   },
-   "pct": 1.52,
-   "aligned": true,
-   "excerpt": "Have global financial markets put in a bottom?\n\nLooking at Korean and U.S. equities together with gold, silver, copper, and other major assets, I judge that global markets are moving from a liquidation phase into a bottoming phase.\n\nThe mos"
-  },
-  {
-   "post_id": "2126277588960289156",
-   "url": "https://x.com/dubidubabap/status/2126277588960289156",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-11-27T11:30:56Z",
-   "key": "NDX",
-   "label": "Nasdaq 100",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "called a bottoming indication (applied to the broader market in this post)",
-    "described a bounce (applied to the broader market in this post)",
-    "mentioned a plunge (applied to the broader market in this post)"
-   ],
-   "yahoo": "^NDX",
-   "proxy_note": "priced via ^NDX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 26726.3906
-   },
-   "price_now": {
-    "date": "2026-12-03",
-    "close": 27681.7656
-   },
-   "pct": 3.57,
-   "aligned": true,
-   "excerpt": "Have global financial markets put in a bottom?\n\nLooking at Korean and U.S. equities together with gold, silver, copper, and other major assets, I judge that global markets are moving from a liquidation phase into a bottoming phase.\n\nThe mos"
   },
   {
    "post_id": "2128143295943700928",
@@ -49632,7 +49020,7 @@
      "bear": 6,
      "neutral": 1,
      "score": -0.3,
-     "mentions": 140,
+     "mentions": 138,
      "traders": {
       "alphatrends": "bull",
       "VolSignals": "bull",
@@ -49651,7 +49039,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 47,
+     "mentions": 45,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -49682,14 +49070,13 @@
      }
     },
     "VIX": {
-     "bull": 2,
+     "bull": 1,
      "bear": 1,
      "neutral": 1,
-     "score": 0.25,
-     "mentions": 40,
+     "score": 0.0,
+     "mentions": 37,
      "traders": {
       "sentimentrader": "bull",
-      "dubidubabap": "bull",
       "ZeeContrarian1": "bear",
       "markminervini": "neutral"
      }
@@ -49699,7 +49086,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 48,
+     "mentions": 45,
      "traders": {
       "MarkRitchie_II": "bull",
       "sssjeffpu": "bull",
@@ -49713,7 +49100,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 6,
      "traders": {}
     },
     "HOUSING": {
@@ -49737,7 +49124,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 8,
+     "mentions": 7,
      "traders": {
       "OliverKell_": "bull",
       "LeifSoreide": "bull",
@@ -49745,12 +49132,13 @@
      }
     },
     "BTC": {
-     "bull": 0,
+     "bull": 1,
      "bear": 2,
      "neutral": 0,
-     "score": -1.0,
-     "mentions": 63,
+     "score": -0.333,
+     "mentions": 61,
      "traders": {
+      "Chartfest1": "bull",
       "dubidubabap": "bear",
       "KillaXBT": "bear"
      }
@@ -49760,19 +49148,19 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 2,
      "traders": {}
     },
     "GOLD": {
-     "bull": 1,
+     "bull": 2,
      "bear": 1,
-     "neutral": 1,
-     "score": 0.0,
-     "mentions": 19,
+     "neutral": 0,
+     "score": 0.333,
+     "mentions": 17,
      "traders": {
       "VolSignals": "bull",
-      "sentimentrader": "bear",
-      "dubidubabap": "neutral"
+      "dubidubabap": "bull",
+      "sentimentrader": "bear"
      }
     },
     "SILVER": {
@@ -49780,7 +49168,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 2,
      "traders": {}
     },
     "OIL": {
@@ -49807,7 +49195,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "TAIEX": {
@@ -49815,7 +49203,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "TSMC": {
@@ -49823,7 +49211,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "TWD": {
@@ -49835,13 +49223,13 @@
      "traders": {}
     },
     "KOSPI": {
-     "bull": 1,
+     "bull": 0,
      "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 13,
+     "neutral": 1,
+     "score": 0.0,
+     "mentions": 12,
      "traders": {
-      "dubidubabap": "bull"
+      "dubidubabap": "neutral"
      }
     },
     "SAMSUNG": {
@@ -49899,7 +49287,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 4,
      "traders": {}
     },
     "AMD": {
@@ -49951,7 +49339,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 5,
+     "mentions": 4,
      "traders": {
       "pdicarlotrader": "bear"
      }
@@ -50059,7 +49447,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 3,
      "traders": {}
     },
     "CRDO": {
@@ -50085,7 +49473,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "SAIL": {
@@ -50117,7 +49505,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "TENB": {
@@ -50149,7 +49537,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "ONDS": {
@@ -50231,7 +49619,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 2,
      "traders": {}
     },
     "MSFT": {
@@ -50239,7 +49627,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 3,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -50271,62 +49659,6 @@
      "traders": {}
     },
     "CAT": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "IBM": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 3,
-     "traders": {}
-    },
-    "ACN": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "HO": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 2,
-     "traders": {}
-    },
-    "COIN": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 2,
-     "traders": {}
-    },
-    "IONQ": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 2,
-     "traders": {}
-    },
-    "RGTI": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "QBTS": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -50469,6 +49801,14 @@
      "traders": {
       "pdicarlotrader": "bear"
      }
+    },
+    "IONQ": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     },
     "LMND": {
      "bull": 0,
@@ -50818,6 +50158,22 @@
      "mentions": 1,
      "traders": {}
     },
+    "IBM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "HO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
     "HUM": {
      "bull": 0,
      "bear": 0,
@@ -50963,6 +50319,14 @@
      "traders": {}
     },
     "GFS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "COIN": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -51343,30 +50707,6 @@
     "date": "2026-12-03",
     "close": 599.96
    },
-   "IBM": {
-    "date": "2026-12-03",
-    "close": 270.935
-   },
-   "ACN": {
-    "date": "2026-12-03",
-    "close": 245.67
-   },
-   "COIN": {
-    "date": "2026-12-03",
-    "close": 99.56
-   },
-   "IONQ": {
-    "date": "2026-12-03",
-    "close": 34.04
-   },
-   "RGTI": {
-    "date": "2026-12-03",
-    "close": 12.015
-   },
-   "QBTS": {
-    "date": "2026-12-03",
-    "close": 10.653
-   },
    "OSCR": {
     "date": "2026-12-03",
     "close": 24.79
@@ -51426,6 +50766,10 @@
    "HUT": {
     "date": "2026-12-03",
     "close": 66.945
+   },
+   "IONQ": {
+    "date": "2026-12-03",
+    "close": 34.04
    },
    "LMND": {
     "date": "2026-12-03",
@@ -51591,6 +50935,10 @@
     "date": "2026-12-03",
     "close": 184.01
    },
+   "IBM": {
+    "date": "2026-12-03",
+    "close": 270.935
+   },
    "HUM": {
     "date": "2026-12-03",
     "close": 434.905
@@ -51663,6 +51011,10 @@
     "date": "2026-12-03",
     "close": 41.525
    },
+   "COIN": {
+    "date": "2026-12-03",
+    "close": 99.56
+   },
    "CRM": {
     "date": "2026-12-03",
     "close": 176.55
@@ -51711,9 +51063,9 @@
   "failures": [
    "VXN",
    "VVIX",
-   "HO",
    "ESTY",
    "SIVE",
+   "HO",
    "WLFI"
   ],
   "ok": [
@@ -51788,12 +51140,6 @@
    "UBER",
    "KNSA",
    "CAT",
-   "IBM",
-   "ACN",
-   "COIN",
-   "IONQ",
-   "RGTI",
-   "QBTS",
    "OSCR",
    "SPCX",
    "TREX",
@@ -51809,6 +51155,7 @@
    "GLW",
    "BTDR",
    "HUT",
+   "IONQ",
    "LMND",
    "GDDY",
    "WMT",
@@ -51850,6 +51197,7 @@
    "BAC",
    "FCX",
    "PLTR",
+   "IBM",
    "HUM",
    "ELV",
    "FLY",
@@ -51868,6 +51216,7 @@
    "AEHR",
    "OXY",
    "GFS",
+   "COIN",
    "CRM",
    "SJM",
    "BR",
@@ -51919,5 +51268,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-04T11:11:00Z"
+ "desk_updated": "2026-12-04T13:15:00Z"
 }

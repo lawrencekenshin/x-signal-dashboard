@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:15:32Z",
+ "generated_at": "2026-12-05T13:16:16Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 8,
  "history_start": "2026-11-28",
@@ -277,12 +277,11 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 19,
+   "posts": 16,
    "mentions": {
     "BTC": 2,
-    "SEMIS": 1,
-    "NDX": 1,
-    "SPX": 1
+    "SPX": 1,
+    "SEMIS": 1
    },
    "markets": [
     {
@@ -303,25 +302,6 @@
       "said bullish"
      ],
      "lean": "bull"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-11-28T12:41:07Z",
-      "id": "2126657641405366703",
-      "url": "https://x.com/Chartfest1/status/2126657641405366703"
-     },
-     "reasons": [
-      "mentioned new lows"
-     ],
-     "lean": "bear"
     }
    ]
   },
@@ -439,11 +419,11 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 50,
+   "posts": 49,
    "mentions": {
-    "SPX": 11,
+    "SPX": 10,
     "NDX": 9,
-    "VIX": 11,
+    "VIX": 10,
     "ANT": 1,
     "WGS": 6,
     "VXX": 1,
@@ -468,7 +448,7 @@
      "label": "VIX / vol",
      "group": "us_index",
      "bull": 0,
-     "bear": 6,
+     "bear": 5,
      "neutral": 0,
      "latest": {
       "stance": "bear",
@@ -573,11 +553,11 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 25,
+   "posts": 26,
    "mentions": {
-    "GOLD": 3,
-    "SPX": 8,
-    "NDX": 2,
+    "GOLD": 4,
+    "SPX": 9,
+    "NDX": 3,
     "VIX": 2,
     "BTC": 1,
     "SEMIS": 1,
@@ -613,6 +593,25 @@
      "lean": "bear"
     },
     {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "bull": 2,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-05T12:00:01Z",
+      "id": "2129184013138964693",
+      "url": "https://x.com/sentimentrader/status/2129184013138964693"
+     },
+     "reasons": [
+      "cited a buy signal"
+     ],
+     "lean": "bull"
+    },
+    {
      "key": "GOLD",
      "label": "Gold",
      "group": "commodity",
@@ -630,25 +629,6 @@
       "mentioned a plunge"
      ],
      "lean": "bear"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-02T14:26:00Z",
-      "id": "2128133585488294196",
-      "url": "https://x.com/sentimentrader/status/2128133585488294196"
-     },
-     "reasons": [
-      "cited a buy signal"
-     ],
-     "lean": "bull"
     },
     {
      "key": "VIX",
@@ -769,7 +749,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 39,
+   "posts": 37,
    "mentions": {
     "BTC": 2,
     "SPX": 6,
@@ -868,7 +848,7 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 88,
+   "posts": 89,
    "mentions": {
     "SPX": 42,
     "VIX": 9,
@@ -1581,7 +1561,7 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 13,
+   "posts": 14,
    "mentions": {
     "PANW": 2,
     "NET": 1,
@@ -1589,7 +1569,7 @@
     "ASTS": 1,
     "CDNA": 2,
     "NDX": 1,
-    "SPX": 4,
+    "SPX": 5,
     "BIOTECH": 1,
     "NVDA": 1,
     "LLY": 1
@@ -1721,9 +1701,11 @@
    "usic": true,
    "why": "Hong Kong-based portfolio manager at SilverCape; 3rd in the 2025 USIC $1M+ stock division at +140.4%.",
    "url": "https://x.com/Clement_Ang17",
-   "posts": 13,
+   "posts": 14,
    "mentions": {
     "SEMIS": 1,
+    "BTCUSD": 1,
+    "ETHUSD": 1,
     "SPX": 2
    },
    "markets": []
@@ -2321,9 +2303,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 65,
+   "posts": 63,
    "mentions": {
-    "BTC": 39,
+    "BTC": 38,
     "SPX": 4
    },
    "markets": [
@@ -3082,31 +3064,6 @@
    "cues": []
   },
   {
-   "id": "2126655848416002337",
-   "url": "https://x.com/KillaXBT/status/2126655848416002337",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:34:00Z",
-   "text": "Interestingly, $BTC is starting to look a lot like it did in 2015.\n\nPrice fell back to the lows, much like we’ve seen this time, before making a recovery.\n\nThe main difference is that we’ve formed 3 lows this time, compared with two in 2015. https://t.co/C9D51VdbFn",
-   "engagement": 1166,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128996658201370736",
    "url": "https://x.com/KillaXBT/status/2128996658201370736",
    "author": "KillaXBT",
@@ -3259,6 +3216,42 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129170350722183612",
+   "url": "https://x.com/KillaXBT/status/2129170350722183612",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-05T11:05:44Z",
+   "text": "Full arsenal has been deployed.\n\nThere will be no more additional buys here on $BTC from me.\n\nAs we speak, I’m currently down 30%, and that’s completely fine. This is what I signed up for. This is what I have to endure. It’s as simple as that. No crying in the casino.\n\nIn terms of invalidation on spot, there is none. Maybe we have another 5–10% left to go, but enduring a 30% drawdown for the possibility of 120–150% from my entry is something I’m satisfied with.\n\nPeople say BTC is going to zero every cycle. We’re at the pinnacle of capitulation and despair. Sentiment is at rock bottom. I’d argue it’s a lot worse than during FTX because of how long this bear cycle has lasted.\n\nBut again, this is what you have to sign up for when you’re a buyer.\n\nSo yes, you can clown me for being early. You can clown me for being underwater. But in 1-2 years from now, we all know we’ll be looking back on this moment and laughing, as if BTC was on the brink of extinction.\n\nYour prime objective now is survival. Buy spot if you can’t endure the drawdowns or add margin. Don’t overposition or oversize. Make sure your position size is relative and reasonable for your account.\n\nThe year 2026 is coming to an end: the year of accumulation before the bull run begins. Yes, we went lower than I anticipated, but that doesn’t change anything for my long term positions.\n\nThe only time I’ll look for continuation longs is when we genuinely flip and maintain bullish structure. Until then, it’s survival and accumulation.\n\nBelieve.",
+   "engagement": 1078,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a drawdown",
+     "match": "drawdown"
+    }
+   ]
   },
   {
    "id": "2128446340862546174",
@@ -6825,42 +6818,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2129170350722183612",
-   "url": "https://x.com/KillaXBT/status/2129170350722183612",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-05T11:05:44Z",
-   "text": "Full arsenal has been deployed.\n\nThere will be no more additional buys here on $BTC from me.\n\nAs we speak, I’m currently down 30%, and that’s completely fine. This is what I signed up for. This is what I have to endure. It’s as simple as that. No crying in the casino.\n\nIn terms of invalidation on spot, there is none. Maybe we have another 5–10% left to go, but enduring a 30% drawdown for the possibility of 120–150% from my entry is something I’m satisfied with.\n\nPeople say BTC is going to zero every cycle. We’re at the pinnacle of capitulation and despair. Sentiment is at rock bottom. I’d argue it’s a lot worse than during FTX because of how long this bear cycle has lasted.\n\nBut again, this is what you have to sign up for when you’re a buyer.\n\nSo yes, you can clown me for being early. You can clown me for being underwater. But in 1-2 years from now, we all know we’ll be looking back on this moment and laughing, as if BTC was on the brink of extinction.\n\nYour prime objective now is survival. Buy spot if you can’t endure the drawdowns or add margin. Don’t overposition or oversize. Make sure your position size is relative and reasonable for your account.\n\nThe year 2026 is coming to an end: the year of accumulation before the bull run begins. Yes, we went lower than I anticipated, but that doesn’t change anything for my long term positions.\n\nThe only time I’ll look for continuation longs is when we genuinely flip and maintain bullish structure. Until then, it’s survival and accumulation.\n\nBelieve.",
-   "engagement": 210,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    }
-   ]
   },
   {
    "id": "2127801503889211564",
@@ -12010,6 +11967,31 @@
    "cues": []
   },
   {
+   "id": "2129190365844443618",
+   "url": "https://x.com/LeifSoreide/status/2129190365844443618",
+   "author": "LeifSoreide",
+   "name": "Leif Soreide",
+   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-05T12:25:16Z",
+   "text": "Enjoying the sunrise while the market still sleeps. Starting tomorrow night stocks trade 23 hours a day, so now I can get stopped out in my sleep too 🌴😆 https://t.co/V91N954UMm",
+   "engagement": 56,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128183674218889530",
    "url": "https://x.com/LindaRaschke/status/2128183674218889530",
    "author": "LindaRaschke",
@@ -12909,6 +12891,38 @@
    "cues": []
   },
   {
+   "id": "2129192159727505852",
+   "url": "https://x.com/Clement_Ang17/status/2129192159727505852",
+   "author": "Clement_Ang17",
+   "name": "Clement Ang",
+   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
+   "style": "momentum",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-05T12:32:24Z",
+   "text": "Who is ready to see $BTCUSD &lt; $40k and $ETHUSD &lt; $1k this weekend? 😮 https://t.co/CiNZWZiIyd",
+   "engagement": 45,
+   "mentions": [
+    {
+     "key": "BTCUSD",
+     "label": "BTCUSD",
+     "group": "stock",
+     "yahoo": "BTCUSD",
+     "how": "$BTCUSD"
+    },
+    {
+     "key": "ETHUSD",
+     "label": "ETHUSD",
+     "group": "stock",
+     "yahoo": "ETHUSD",
+     "how": "$ETHUSD"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128967364209524900",
    "url": "https://x.com/alphatrends/status/2128967364209524900",
    "author": "alphatrends",
@@ -13572,23 +13586,6 @@
    "cues": []
   },
   {
-   "id": "2126648657378464151",
-   "url": "https://x.com/JC_ParetsX/status/2126648657378464151",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:05:25Z",
-   "text": "I'm old enough to remember when stocks going up used to make people happy. https://t.co/Abg8A95pLi",
-   "engagement": 40,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2103592654789644293",
    "url": "https://x.com/DeMarkAnalytics/status/2103592654789644293",
    "author": "DeMarkAnalytics",
@@ -13768,6 +13765,31 @@
      "group": "bonds",
      "yahoo": "TLT",
      "how": "$TLT"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129183783534702763",
+   "url": "https://x.com/Chartfest1/status/2129183783534702763",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-05T11:59:06Z",
+   "text": "Saturday Poll\n\nThe next 100 points for the S&amp;P?",
+   "engagement": 37,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
     }
    ],
    "stances": [],
@@ -14049,23 +14071,6 @@
    "cues": []
   },
   {
-   "id": "2126658887717965953",
-   "url": "https://x.com/Chartfest1/status/2126658887717965953",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:46:04Z",
-   "text": "Friday had the lowest put/call ratio (.83) since early November. \n\nIt turned the 10 dma of the put/call ratio down. https://t.co/nP5XNQI2V0",
-   "engagement": 36,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2108610541472321956",
    "url": "https://x.com/DeMarkAnalytics/status/2108610541472321956",
    "author": "DeMarkAnalytics",
@@ -14250,54 +14255,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2126657641405366703",
-   "url": "https://x.com/Chartfest1/status/2126657641405366703",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:41:07Z",
-   "text": "Naz had the fewest stocks making new lows since late August.",
-   "engagement": 34,
-   "mentions": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Naz"
-    }
-   ],
-   "stances": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "mentioned new lows"
-     ],
-     "how": [
-      "Naz"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned new lows",
-     "match": "new lows"
-    }
-   ]
   },
   {
    "id": "2128701575984193726",
@@ -14678,48 +14635,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126660379434512525",
-   "url": "https://x.com/JC_ParetsX/status/2126660379434512525",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:52:00Z",
-   "text": "The most important price in all of financial markets https://t.co/2t10DXGJFZ",
-   "engagement": 32,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126647369655800259",
-   "url": "https://x.com/Chartfest1/status/2126647369655800259",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:00:18Z",
-   "text": "Saturday Poll.\n\nThe next 100 points for the S&amp;P?",
-   "engagement": 32,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
     }
    ],
    "stances": [],
@@ -15698,61 +15613,6 @@
    ]
   },
   {
-   "id": "2126662511386673225",
-   "url": "https://x.com/ZeeContrarian1/status/2126662511386673225",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T13:00:28Z",
-   "text": "@LaminarRed I’d be happy to see anything you published when the VIX was at 12 recommending buying VIX calls or shorting the market. Otherwise, this is just a childish comment.\nI’m sure the GFC was obvious to you too, right? All the warning signs were there.\n\nEverybody is a genius in",
-   "engagement": 26,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    },
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "talked about shorting"
-     ],
-     "how": [
-      "VIX"
-     ],
-     "bull_score": 0,
-     "bear_score": 3
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "talked about shorting",
-     "match": "shorting"
-    }
-   ]
-  },
-  {
    "id": "2128891399311421700",
    "url": "https://x.com/KillaXBT/status/2128891399311421700",
    "author": "KillaXBT",
@@ -16302,23 +16162,6 @@
    "cues": []
   },
   {
-   "id": "2126653842875924532",
-   "url": "https://x.com/Chartfest1/status/2126653842875924532",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T12:26:02Z",
-   "text": "Transports are green for the month.",
-   "engagement": 23,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128821630554313043",
    "url": "https://x.com/trendforce/status/2128821630554313043",
    "author": "trendforce",
@@ -16812,23 +16655,6 @@
      "how": "$ACLS"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126663703537840438",
-   "url": "https://x.com/KillaXBT/status/2126663703537840438",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T13:05:13Z",
-   "text": "@que3cha All I am doing is sharing my analysis. Sharing comparisons &amp; what I am observing.",
-   "engagement": 21,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -17922,6 +17748,23 @@
      "how": "$GH"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129199504817529140",
+   "url": "https://x.com/VolSignals/status/2129199504817529140",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-05T13:01:35Z",
+   "text": "Increasingly sure of this one https://t.co/g0zbQStTrZ",
+   "engagement": 16,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -19830,6 +19673,68 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129184013138964693",
+   "url": "https://x.com/sentimentrader/status/2129184013138964693",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-05T12:00:01Z",
+   "text": "The VXN cycled from the top of its 84 day range to below 33%, triggering a buy signal for the Nasdaq 100. After similar signals, the index was higher a year later 82% of the time, with a median gain of 19.7%.\n\nHealth care hit a one year high against the S&P 500 on Nov 24, up 27% over six months. One year after similar signals, XLV was higher 75% of the time, with a median gain of 8.0%, but beat the S&P 500 in only 45% of cases.\n\nGold miners gained about 14% in five sessions as panic eased. 97% are above their 10 day averages, but only 18% are above their 50 day averages.\n\nSix reports across five asset groups this week.\n\nNasdaq 100 • Health Care • Gold Miners • Platinum • India\n\nThe full studies behind these signals are on SentimenTrader: https://t.co/b4bYfxwjQW",
+   "engagement": 9,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq 100"
+    },
+    {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "yahoo": "GC=F",
+     "how": "Gold"
+    }
+   ],
+   "stances": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "cited a buy signal"
+     ],
+     "how": [
+      "Nasdaq 100"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "cited a buy signal",
+     "match": "buy signal"
+    }
+   ]
   },
   {
    "id": "2128813017416528006",
@@ -22071,7 +21976,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 80,
+    "posts": 70,
     "category": "media"
    },
    {
@@ -22115,7 +22020,7 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 333,
+    "posts": 331,
     "category": "media"
    }
   ],
@@ -22130,7 +22035,7 @@
     "region": "ASIA",
     "created_at": "2026-12-05T11:00:11Z",
     "text": "Fuel prices are fueling protests across Indonesia, as the government spends billions to keep gasoline cheap.\nhttps://t.co/OEdILqbwKx",
-    "engagement": 2,
+    "engagement": 18,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -22146,7 +22051,7 @@
     "region": "TW",
     "created_at": "2026-12-05T10:33:57Z",
     "text": "Taiwan's Ministry of Transportation and Communications (MOTC) is planning a 32-kilometer #autonomous bus trial between Taoyuan International Airport and New Taipei's #Tamsui District, with a detailed construction proposal expected in 2027. https://t.co/HeJZAUJvaK",
-    "engagement": 1,
+    "engagement": 2,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -22162,7 +22067,7 @@
     "region": "ASIA",
     "created_at": "2026-12-05T10:00:14Z",
     "text": "This was our most read story of the week.\n\nNvidia's AI supply chain stretched to limit by latest US export controls\nhttps://t.co/BdQr2y2feB",
-    "engagement": 0,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -22178,7 +22083,7 @@
     "region": "KR",
     "created_at": "2026-12-05T08:58:27Z",
     "text": "U.S. President Donald Trump said Friday that he expects to meet North Korean leader Kim Jong-un again “at some point,” saying the two have a good relationship. \nhttps://t.co/KhNTiS6YfQ",
-    "engagement": 1,
+    "engagement": 3,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -22194,7 +22099,7 @@
     "region": "ASIA",
     "created_at": "2026-12-05T08:57:50Z",
     "text": "Chinese startup Neolix has become the first company to gain approval from Belgian authorities to test fully autonomous vans for last-mile deliveries and waste collection.\n\nThe company started testing Level 4 robovans in Brussels from Monday for a year.\n\nhttps://t.co/iJriOk1qHR",
-    "engagement": 13,
+    "engagement": 16,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -22210,7 +22115,7 @@
     "region": "TW",
     "created_at": "2026-12-05T08:30:00Z",
     "text": "President Lai Ching-te (賴清德) said Saturday that strengthening Taiwan's self-defense capabilities by increasing the defense budget was a responsibility shared by all Taiwanese citizens and should not be seen as a provocation against China. https://t.co/d3ge2BJpyk https://t.co/9WLNPLKySI",
-    "engagement": 7,
+    "engagement": 11,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -22226,7 +22131,7 @@
     "region": "ASIA",
     "created_at": "2026-12-05T08:28:15Z",
     "text": "Militants attack Barrick gold mine in Pakistan, take foreign hostages https://t.co/I6VS66cFT0",
-    "engagement": 72,
+    "engagement": 101,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -30951,198 +30856,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2126664065476861997",
-    "url": "https://x.com/NikkeiAsia/status/2126664065476861997",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-28T13:06:39Z",
-    "text": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city https://t.co/pDgFrfBusd",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126663826842218917",
-    "url": "https://x.com/Focus_Taiwan/status/2126663826842218917",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T13:05:42Z",
-    "text": "Democratic Progressive Party legislator Ho Hsin-chun declared victory over the Kuomintang's Johnny Chiang in Saturday's Taichung mayoral election, putting the DPP on course to regain control of Taiwan's second-most populous city after eight years.\nhttps://t.co/my3xddRXu8",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126660532795244705",
-    "url": "https://x.com/Focus_Taiwan/status/2126660532795244705",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:52:37Z",
-    "text": "Pingtung County Magistrate Chou Chun-mi of the ruling Democratic Progressive Party declared victory Saturday after defeating opposition Kuomintang lawmaker Su Ching-chuan to win a second term.\nhttps://t.co/Lav6WmuN3i",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126658306710339757",
-    "url": "https://x.com/Focus_Taiwan/status/2126658306710339757",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:43:46Z",
-    "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party is set to become Tainan's first female mayor after defeating her main rival, Kuomintang candidate Hsieh Lung-chieh, in Saturday's mayoral election.\nhttps://t.co/WhWL1IYpTY",
-    "engagement": 11,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126658170747830408",
-    "url": "https://x.com/Focus_Taiwan/status/2126658170747830408",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:43:13Z",
-    "text": "Taipei Mayor Chiang Wan-an of the Kuomintang declared victory in Saturday's mayoral election over his Democratic Progressive Party challenger, Legislator Puma Shen.\nhttps://t.co/fK5Qmvqbth",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126655049174814977",
-    "url": "https://x.com/Focus_Taiwan/status/2126655049174814977",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:30:49Z",
-    "text": "Incumbent Taoyuan Mayor Chang San-cheng of the Kuomintang declared victory in Saturday's mayoral election, saying he had defeated Huang Shih-chieh of the Democratic Progressive Party to secure a second four-year term.\nhttps://t.co/8j3hbRkWmD",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126653670897152202",
-    "url": "https://x.com/Focus_Taiwan/status/2126653670897152202",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:25:21Z",
-    "text": "Lai Jui-lung of the Democratic Progressive Party declared victory over Kuomintang candidate Ko Chih-en in Saturday's Kaohsiung mayoral election, putting the DPP on course to retain control of the southern port city.\nhttps://t.co/OpU46ymWZ9",
-    "engagement": 11,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126650196058947988",
-    "url": "https://x.com/Focus_Taiwan/status/2126650196058947988",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:11:32Z",
-    "text": "Huxi Township chief Chen Chen-chung claimed victory in the Penghu magistrate race Saturday, a result that could return the county to Kuomintang rule after four years under the Democratic Progressive Party.\nhttps://t.co/RMlLKMOBXa",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126647606302671331",
-    "url": "https://x.com/Focus_Taiwan/status/2126647606302671331",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T12:01:15Z",
-    "text": "Miaoli County Magistrate Chung Tung-chin of the Kuomintang declared victory in his bid for a second term at around 6 p.m. Saturday over Democratic Progressive Party challenger Chen Pin-an.\nhttps://t.co/lxFnOXkCmu",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126642969495376173",
-    "url": "https://x.com/Focus_Taiwan/status/2126642969495376173",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T11:42:49Z",
-    "text": "Lawmaker Chen Ting-fei of the ruling Democratic Progressive Party claimed victory in Saturday's Tainan mayoral election over her main rival, Kuomintang candidate Hsieh Lung-chieh, and is set to become the city's first female mayor.\nhttps://t.co/Dq63Ga1CmC",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126641497542140147",
-    "url": "https://x.com/Focus_Taiwan/status/2126641497542140147",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T11:36:58Z",
-    "text": "Keelung Mayor Hsieh Kuo-liang of the Kuomintang declared victory in his bid for reelection Saturday, saying he had defeated his main challenger, Democratic Progressive Party candidate Tung Tzu-wei, in a closely contested race.\nhttps://t.co/y7Ir06TeXn",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126641021488337072",
-    "url": "https://x.com/NikkeiAsia/status/2126641021488337072",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-28T11:35:05Z",
-    "text": "Analysis: US grants Mao Zedong's 'chairman' title to Xi Jinping\n\nWill Donald Trump's flattery help Xi achieve his political ambitions in 2027?\nhttps://t.co/ihWQfZjiOj",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -31154,7 +30867,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 139,
+   "mentions": 140,
    "traders_mentioning": 28,
    "bull": 5,
    "bear": 6,
@@ -31252,9 +30965,9 @@
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
    "mentions": 45,
-   "traders_mentioning": 15,
+   "traders_mentioning": 14,
    "bull": 3,
-   "bear": 3,
+   "bear": 2,
    "neutral": 2,
    "bulls": [
     {
@@ -31277,12 +30990,6 @@
     }
    ],
    "bears": [
-    {
-     "handle": "Chartfest1",
-     "name": "Helene Meisler",
-     "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-     "lean": "bear"
-    },
     {
      "handle": "ZeeContrarian1",
      "name": "Z",
@@ -31310,7 +31017,7 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.0,
+   "score": 0.143,
    "flag": "split",
    "price": {
     "date": "2026-12-04",
@@ -31375,7 +31082,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 31,
+   "mentions": 30,
    "traders_mentioning": 9,
    "bull": 1,
    "bear": 1,
@@ -31587,7 +31294,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 69,
+   "mentions": 68,
    "traders_mentioning": 11,
    "bull": 1,
    "bear": 1,
@@ -31652,7 +31359,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 19,
+   "mentions": 20,
    "traders_mentioning": 11,
    "bull": 2,
    "bear": 1,
@@ -33531,6 +33238,44 @@
    }
   },
   {
+   "key": "BTCUSD",
+   "label": "BTCUSD",
+   "group": "stock",
+   "always": false,
+   "yahoo": "BTCUSD",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
+  },
+  {
+   "key": "ETHUSD",
+   "label": "ETHUSD",
+   "group": "stock",
+   "always": false,
+   "yahoo": "ETHUSD",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
+  },
+  {
    "key": "AND",
    "label": "AND",
    "group": "stock",
@@ -35359,14 +35104,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 139,
+   "n": 140,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 69,
+   "n": 68,
    "traders": 11
   },
   {
@@ -35381,13 +35126,13 @@
    "label": "Nasdaq 100",
    "group": "us_index",
    "n": 45,
-   "traders": 15
+   "traders": 14
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 31,
+   "n": 30,
    "traders": 9
   },
   {
@@ -35401,7 +35146,7 @@
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
-   "n": 19,
+   "n": 20,
    "traders": 11
   },
   {
@@ -35923,6 +35668,13 @@
    "traders": 1
   },
   {
+   "key": "BTCUSD",
+   "label": "BTCUSD",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "CAT",
    "label": "CAT",
    "group": "stock",
@@ -36030,6 +35782,13 @@
   {
    "key": "ESTY",
    "label": "ESTY",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "ETHUSD",
+   "label": "ETHUSD",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -37513,8 +37272,8 @@
      },
      {
       "key": "NDX",
-      "n": 1,
-      "lean": "bear"
+      "n": 0,
+      "lean": null
      },
      {
       "key": "VIX",
@@ -38104,7 +37863,7 @@
      },
      {
       "key": "SPX",
-      "n": 11,
+      "n": 10,
       "lean": "bear"
      },
      {
@@ -38124,7 +37883,7 @@
      },
      {
       "key": "VIX",
-      "n": 11,
+      "n": 10,
       "lean": "bear"
      },
      {
@@ -38306,7 +38065,7 @@
      },
      {
       "key": "SPX",
-      "n": 8,
+      "n": 9,
       "lean": "bear"
      },
      {
@@ -38321,7 +38080,7 @@
      },
      {
       "key": "NDX",
-      "n": 2,
+      "n": 3,
       "lean": "bull"
      },
      {
@@ -38336,7 +38095,7 @@
      },
      {
       "key": "GOLD",
-      "n": 3,
+      "n": 4,
       "lean": "bear"
      },
      {
@@ -40124,7 +39883,7 @@
      },
      {
       "key": "SPX",
-      "n": 4,
+      "n": 5,
       "lean": "neutral"
      },
      {
@@ -41745,7 +41504,7 @@
      },
      {
       "key": "BTC",
-      "n": 39,
+      "n": 38,
       "lean": "neutral"
      },
      {
@@ -43572,35 +43331,6 @@
    "excerpt": "The S&amp;P 500 has rebounded 6.3% since November 20.\nYet the NYSE New High/New Low Line has fallen to its lowest level since January 6.\nPrices are recovering, but market breadth isn't.\nSee the chart behind this move: https://t.co/lBrnxhQ7Q"
   },
   {
-   "post_id": "2126657641405366703",
-   "url": "https://x.com/Chartfest1/status/2126657641405366703",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "created_at": "2026-11-28T12:41:07Z",
-   "key": "NDX",
-   "label": "Nasdaq 100",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "mentioned new lows"
-   ],
-   "yahoo": "^NDX",
-   "proxy_note": "priced via ^NDX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 26726.3906
-   },
-   "price_now": {
-    "date": "2026-12-04",
-    "close": 26895.3867
-   },
-   "pct": 0.63,
-   "aligned": false,
-   "excerpt": "Naz had the fewest stocks making new lows since late August."
-  },
-  {
    "post_id": "2127782858508972415",
    "url": "https://x.com/MarkRitchie_II/status/2127782858508972415",
    "author": "MarkRitchie_II",
@@ -43803,35 +43533,6 @@
    "pct": -4.62,
    "aligned": false,
    "excerpt": "$WDAY Weekly 📈\n\nBouncing off Weekly Smart Money Discount Band\n\nExpecting a breakout back towards swing high in the next 60 - 90 days \n\nStop loss would happen if the band closes red https://t.co/A02DLuzS1O"
-  },
-  {
-   "post_id": "2126662511386673225",
-   "url": "https://x.com/ZeeContrarian1/status/2126662511386673225",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "created_at": "2026-11-28T13:00:28Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "talked about shorting"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 23.81
-   },
-   "price_now": {
-    "date": "2026-12-04",
-    "close": 21.67
-   },
-   "pct": -8.99,
-   "aligned": true,
-   "excerpt": "@LaminarRed I’d be happy to see anything you published when the VIX was at 12 recommending buying VIX calls or shorting the market. Otherwise, this is just a childish comment.\nI’m sure the GFC was obvious to you too, right? All the warning "
   },
   {
    "post_id": "2128225561608945768",
@@ -44294,6 +43995,35 @@
    "pct": -2.28,
    "aligned": true,
    "excerpt": "(Condensed English translation) Dec 1 US market close and outlook. After the late-November plunge, both Korean and US stocks are rebounding strongly, close to my earlier liquidation-and-bottom scenario.\n1. Close: S&P 500 +0.81%, Nasdaq +1.3"
+  },
+  {
+   "post_id": "2129184013138964693",
+   "url": "https://x.com/sentimentrader/status/2129184013138964693",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "created_at": "2026-12-05T12:00:01Z",
+   "key": "NDX",
+   "label": "Nasdaq 100",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "cited a buy signal"
+   ],
+   "yahoo": "^NDX",
+   "proxy_note": "priced via ^NDX",
+   "price_then": {
+    "date": "2026-12-04",
+    "close": 26895.3867
+   },
+   "price_now": {
+    "date": "2026-12-04",
+    "close": 26895.3867
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "The VXN cycled from the top of its 84 day range to below 33%, triggering a buy signal for the Nasdaq 100. After similar signals, the index was higher a year later 82% of the time, with a median gain of 19.7%.\n\nHealth care hit a one year hig"
   },
   {
    "post_id": "2128534586183520519",
@@ -52158,7 +51888,7 @@
      "bear": 6,
      "neutral": 1,
      "score": -0.083,
-     "mentions": 139,
+     "mentions": 140,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52176,15 +51906,14 @@
     },
     "NDX": {
      "bull": 3,
-     "bear": 3,
+     "bear": 2,
      "neutral": 2,
-     "score": 0.0,
+     "score": 0.143,
      "mentions": 45,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
       "LeifSoreide": "bull",
-      "Chartfest1": "bear",
       "ZeeContrarian1": "bear",
       "dubidubabap": "bear",
       "MarkRitchie_II": "neutral",
@@ -52214,7 +51943,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 31,
+     "mentions": 30,
      "traders": {
       "sentimentrader": "bull",
       "ZeeContrarian1": "bear",
@@ -52277,7 +52006,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 69,
+     "mentions": 68,
      "traders": {
       "Chartfest1": "bull",
       "dubidubabap": "bear",
@@ -52297,7 +52026,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 19,
+     "mentions": 20,
      "traders": {
       "VolSignals": "bull",
       "dubidubabap": "bull",
@@ -52965,6 +52694,22 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
+     "traders": {}
+    },
+    "BTCUSD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ETHUSD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
      "traders": {}
     },
     "AND": {
@@ -54310,6 +54055,8 @@
   "failures": [
    "VXN",
    "VVIX",
+   "BTCUSD",
+   "ETHUSD",
    "AND",
    "ESTY",
    "SIVE",
@@ -54524,5 +54271,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-05T11:13:00Z"
+ "desk_updated": "2026-12-05T13:14:00Z"
 }

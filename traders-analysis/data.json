@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:17:03Z",
+ "generated_at": "2026-12-05T01:07:32Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 8,
  "history_start": "2026-11-28",
@@ -245,7 +245,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 14,
+   "posts": 17,
    "mentions": {
     "RAL": 1,
     "BTC": 1,
@@ -439,12 +439,11 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 62,
+   "posts": 52,
    "mentions": {
-    "VIX": 15,
-    "SPX": 16,
-    "NDX": 11,
-    "BTC": 3,
+    "SPX": 12,
+    "NDX": 9,
+    "VIX": 12,
     "ANT": 1,
     "WGS": 6,
     "VXX": 1,
@@ -456,6 +455,7 @@
     "GDXJ": 1,
     "VXN": 1,
     "VVIX": 1,
+    "BTC": 2,
     "BIOTECH": 1,
     "KNSA": 1,
     "RUT": 1,
@@ -468,7 +468,7 @@
      "label": "VIX / vol",
      "group": "us_index",
      "bull": 0,
-     "bear": 8,
+     "bear": 6,
      "neutral": 0,
      "latest": {
       "stance": "bear",
@@ -478,9 +478,8 @@
       "url": "https://x.com/ZeeContrarian1/status/2128415301641609576"
      },
      "reasons": [
-      "talked about shorting",
-      "said crashing",
       "mentioned a drawdown",
+      "talked about shorting",
       "called a bear market",
       "said bearish"
      ],
@@ -840,7 +839,7 @@
    "usic": false,
    "why": "Speculator and investor since 2013; engineer and VC. Posts market-structure notes and leading-stock setups.",
    "url": "https://x.com/Speculator_io",
-   "posts": 4,
+   "posts": 3,
    "mentions": {
     "PANW": 1,
     "NTSK": 1,
@@ -929,7 +928,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 55,
+   "posts": 54,
    "mentions": {
     "TSLA": 3,
     "GOOGL": 2,
@@ -2322,10 +2321,10 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 67,
+   "posts": 68,
    "mentions": {
     "BTC": 39,
-    "SPX": 3
+    "SPX": 4
    },
    "markets": [
     {
@@ -2558,61 +2557,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2126479142036103335",
-   "url": "https://x.com/ZeeContrarian1/status/2126479142036103335",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:51:50Z",
-   "text": "This is how I avoided the COVID crash in 2020.\n\nThe $VIX was in backwardation, and I didn’t understand what was happening in the world or its potential implications.\n\nThese are my two red flags when shorting volatility or getting out of the markets completely: $VIX backwardation https://t.co/h9Sb3da7P0",
-   "engagement": 2834,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "$VIX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "talked about shorting",
-      "said crashing"
-     ],
-     "how": [
-      "volatility",
-      "$VIX"
-     ],
-     "bull_score": 0,
-     "bear_score": 5
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "talked about shorting",
-     "match": "shorting"
-    },
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crash"
-    }
-   ]
   },
   {
    "id": "2125625285194244511",
@@ -3037,6 +2981,23 @@
    "cues": []
   },
   {
+   "id": "2128990948944380005",
+   "url": "https://x.com/KillaXBT/status/2128990948944380005",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T23:12:51Z",
+   "text": "We are -67% from ATH.",
+   "engagement": 1432,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128470591430685131",
    "url": "https://x.com/KillaXBT/status/2128470591430685131",
    "author": "KillaXBT",
@@ -3182,6 +3143,31 @@
      "group": "crypto",
      "yahoo": "BTC-USD",
      "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128996658201370736",
+   "url": "https://x.com/KillaXBT/status/2128996658201370736",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-04T23:35:32Z",
+   "text": "Painful to say the least. \n\nWill most likely be some time before the market recovers. \n\nYes I am still in my longs &amp; fully spot allocated. Far deeper than a lot of us expected but it is what it is. \n\nFear &amp; Greed index is sitting at 2. \n\nLet the months-long choppy range begin.",
+   "engagement": 1155,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
     }
    ],
    "stances": [],
@@ -4982,52 +4968,6 @@
    "cues": []
   },
   {
-   "id": "2126466022760743048",
-   "url": "https://x.com/ZeeContrarian1/status/2126466022760743048",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T23:59:42Z",
-   "text": "Investing is easy. The problem isn’t the game. It’s your mind. It invents stories, creates theories and fears things that are often already fully priced in.\nEvery time the S&amp;P falls 10% and $VIX spikes, my playbook is simple:\n\nShort volatility. Buy the Nasdaq. Fuck Bitcoin. https://t.co/s8uomfMaaO https://t.co/hyd6zW2Qou",
-   "engagement": 455,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "$VIX"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128888952858010080",
    "url": "https://x.com/PradeepBonde/status/2128888952858010080",
    "author": "PradeepBonde",
@@ -5161,6 +5101,23 @@
    "created_at": "2026-12-03T11:35:50Z",
    "text": "In a sense, what’s happening right now reminds me of the early days of COVID. You see a few hacks here and there, things are clearly not going well, but you don’t yet understand the potential magnitude of the event or how far it could spill over into the broader financial system.",
    "engagement": 422,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128995857764876602",
+   "url": "https://x.com/PeterLBrandt/status/2128995857764876602",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-04T23:32:21Z",
+   "text": "By my count, cryptos have the potential to lose more than $3.2 TRILLION from the highs\nNow, create the narrative for this https://t.co/LjlV6Dl77U",
+   "engagement": 415,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -5835,23 +5792,6 @@
      "how": "$VIX"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126455174139138520",
-   "url": "https://x.com/Speculator_io/status/2126455174139138520",
-   "author": "Speculator_io",
-   "name": "Lin",
-   "avatar": "https://pbs.twimg.com/profile_images/1743608926375968768/k9Rdt1Hj_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T23:16:35Z",
-   "text": "This is how often market corrections happen:\n\n-5% dips: every 4 months\n-10% corrections: every 1 year\n-15% drawdowns: every 2 years\n-20% bear markets: every 3.5 years\n-30% crashes: every 10 years",
-   "engagement": 298,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -6865,6 +6805,23 @@
    "created_at": "2026-12-01T23:30:22Z",
    "text": "Magnificent 7 Deep Dive 🎥\n\nWe break down every MAG 7 name:\n\n• The 3 with the strongest long-term setups\n• Which names I’m avoiding\n• The key reasons behind each decision\n• What I’m watching next\n\nWatch the full video before making your next move.* https://t.co/XkwFTOD6NL",
    "engagement": 220,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2128993830037029301",
+   "url": "https://x.com/PeterLBrandt/status/2128993830037029301",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-04T23:24:18Z",
+   "text": "I try not to hold opinions or narratives about any market\nI want to be agnostic and just read the chart\nWhile still slightly unreadable, this chart looks like a disaster waiting https://t.co/8oiPPAnYj2",
+   "engagement": 218,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -9854,23 +9811,6 @@
    ]
   },
   {
-   "id": "2128990948944380005",
-   "url": "https://x.com/KillaXBT/status/2128990948944380005",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-04T23:12:51Z",
-   "text": "We are -67% from ATH.",
-   "engagement": 103,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128211627166114042",
    "url": "https://x.com/Chartfest1/status/2128211627166114042",
    "author": "Chartfest1",
@@ -10148,6 +10088,31 @@
    "cues": []
   },
   {
+   "id": "2128991011116388797",
+   "url": "https://x.com/CFlanders7/status/2128991011116388797",
+   "author": "CFlanders7",
+   "name": "Christian Flanders",
+   "avatar": "https://pbs.twimg.com/profile_images/2018155035184541696/zrOJJYbc_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-04T23:13:06Z",
+   "text": "Stage 4 downtrend in BTC continues",
+   "engagement": 96,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128556697392210403",
    "url": "https://x.com/pdicarlotrader/status/2128556697392210403",
    "author": "pdicarlotrader",
@@ -10251,23 +10216,6 @@
      "match": "bullish"
     }
    ]
-  },
-  {
-   "id": "2126476979817812242",
-   "url": "https://x.com/ZeeContrarian1/status/2126476979817812242",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:43:14Z",
-   "text": "@amitisinvesting Mate, I appreciate the content and the interviews you bring us, but understanding a subject and actually making money from it are two very different things.\n\nMy general recommendation to podcast hosts is simple: either publish your track record so we know whose investment advice",
-   "engagement": 94,
-   "mentions": [],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2128475856058392973",
@@ -11007,29 +10955,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2126482118088012109",
-   "url": "https://x.com/ZeeContrarian1/status/2126482118088012109",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T01:03:39Z",
-   "text": "@apsoccer76 Volmageddon was probably the worst day of my investing career. I got hit really hard. I was very cocky at the time, but that experience made me a much better and more humble investor. The lessons I learned helped me avoid the COVID crash two years later. That’s the beauty of the",
-   "engagement": 72,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crash"
-    }
-   ]
   },
   {
    "id": "2128844574176972827",
@@ -12268,6 +12193,23 @@
      "match": "bounce"
     }
    ]
+  },
+  {
+   "id": "2129006382720618895",
+   "url": "https://x.com/PeterLBrandt/status/2129006382720618895",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-05T00:14:11Z",
+   "text": "Great pattern, but probably not enough volume for me to consider it https://t.co/1uPNImgGtP",
+   "engagement": 53,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128864192929337575",
@@ -14053,23 +13995,6 @@
    "usic": false,
    "created_at": "2026-11-28T06:21:06Z",
    "text": "@EdKopci10556 I’m not sure what your problem is. I’m just trying to find out how many of my followers are actively trading. I feel sorry for you, fella. Maybe if you were less toxic, you’d get further in life.",
-   "engagement": 37,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126480319259770924",
-   "url": "https://x.com/ZeeContrarian1/status/2126480319259770924",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:56:30Z",
-   "text": "@lisdwmyhd Never let the future disturb you. You will meet it, if you have to, with the same weapons of reason which today arm you against the present.",
    "engagement": 37,
    "mentions": [],
    "stances": [],
@@ -17003,23 +16928,6 @@
    "cues": []
   },
   {
-   "id": "2126472998035050955",
-   "url": "https://x.com/pdicarlotrader/status/2126472998035050955",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:27:25Z",
-   "text": "Black Friday is Live 🚨\n\nTHT Private Academy for $1,600 for the full year.\n\nNormally $200 a month. That's $2,400 a year. Code BFRIDAY26 saves you $800.\n\nHere's what you get:\n\n→ Smart Money Bands, my private indicator, plus the THT Web App and its research, planning, and analysis",
-   "engagement": 21,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128630593567010842",
    "url": "https://x.com/pdicarlotrader/status/2128630593567010842",
    "author": "pdicarlotrader",
@@ -18486,61 +18394,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2126477449231782224",
-   "url": "https://x.com/ZeeContrarian1/status/2126477449231782224",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:45:06Z",
-   "text": "@BD841619 You raise a very good point. Shorting the $VIX is not for everyone.\n\nMy general rule is simple: if I don’t understand the event driving volatility, I stay away. In this case, the situation is clear to me, and the Nasdaq is already down 20%.\n\nWhen COVID hit, I actually recommended",
-   "engagement": 15,
-   "mentions": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "$VIX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "talked about shorting"
-     ],
-     "how": [
-      "$VIX"
-     ],
-     "bull_score": 0,
-     "bear_score": 3
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "talked about shorting",
-     "match": "Shorting"
-    }
-   ]
   },
   {
    "id": "2128378412658266182",
@@ -20891,31 +20744,6 @@
    "cues": []
   },
   {
-   "id": "2126464676158668816",
-   "url": "https://x.com/ZeeContrarian1/status/2126464676158668816",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-27T23:54:21Z",
-   "text": "@shaxphere This might be true for individual stocks, but not for major market indices.\nWhen an index is down 20%, you buy. No questions asked. If it falls another 10%, you buy twice as much. No questions asked.\nUnless you’re a trader destined to lose money trying to time the market, history",
-   "engagement": 7,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2123855588497232036",
    "url": "https://x.com/afzal_57/status/2123855588497232036",
    "author": "afzal_57",
@@ -21117,54 +20945,6 @@
    "cues": []
   },
   {
-   "id": "2126476156119736763",
-   "url": "https://x.com/ZeeContrarian1/status/2126476156119736763",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:39:58Z",
-   "text": "@DavidDuart93052 Just because Stanley Druckenmiller is bearish doesn’t mean he’s right. I admire his thought process, his mental models and his ability to reason, but I don’t blindly follow his views or copy his trades.\nI have my own investment framework, and I’m pretty sure my P&amp;L over the past",
-   "engagement": 6,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "said bearish",
-     "match": "bearish"
-    }
-   ]
-  },
-  {
-   "id": "2126466873617510802",
-   "url": "https://x.com/ZeeContrarian1/status/2126466873617510802",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:03:05Z",
-   "text": "@ArieLJLit Spend some time this weekend sitting with yourself and reflecting on how absurd it is to speak with such certainty about what the market will do next.\nOnly fools speak in certainties. Smart people think in probabilities.\n\nHopefully, being proven so wrong will make you reconsider",
-   "engagement": 6,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2122738369700696304",
    "url": "https://x.com/afzal_57/status/2122738369700696304",
    "author": "afzal_57",
@@ -21184,31 +20964,6 @@
      "group": "stock",
      "yahoo": "MU",
      "how": "$MU"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128991011116388797",
-   "url": "https://x.com/CFlanders7/status/2128991011116388797",
-   "author": "CFlanders7",
-   "name": "Christian Flanders",
-   "avatar": "https://pbs.twimg.com/profile_images/2018155035184541696/zrOJJYbc_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-12-04T23:13:06Z",
-   "text": "Stage 4 downtrend in BTC continues",
-   "engagement": 5,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "BTC"
     }
    ],
    "stances": [],
@@ -21701,31 +21456,6 @@
      "match": "bought"
     }
    ]
-  },
-  {
-   "id": "2126475331556999401",
-   "url": "https://x.com/ZeeContrarian1/status/2126475331556999401",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-28T00:36:41Z",
-   "text": "@jdeconcepts101 I don’t follow other people’s market views. I have my own investment framework, which has generated an 11,000% return over the past 15 years.\nWhy would I care what others think the market will do next?",
-   "engagement": 4,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2128713926313709895",
@@ -22536,7 +22266,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 81,
+    "posts": 80,
     "category": "media"
    },
    {
@@ -22580,11 +22310,59 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 324,
+    "posts": 325,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2129014149959106832",
+    "url": "https://x.com/NikkeiAsia/status/2129014149959106832",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-05T00:45:03Z",
+    "text": "JR East to provide India with E5 bullet trains, aiming to stay in project\n\nJapan hopes shipment in 2027 will help secure long-delayed infrastructure export deal\nhttps://t.co/em2yq7x8Ve",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128997195458195641",
+    "url": "https://x.com/NikkeiAsia/status/2128997195458195641",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T23:37:40Z",
+    "text": "Nvidia probes Taiwan shipments, delays earnings filing https://t.co/U6dIa16WnG",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2128996546901356588",
+    "url": "https://x.com/NikkeiAsia/status/2128996546901356588",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-04T23:35:06Z",
+    "text": "Linear thinking: Can Japan's fastest train speed up inland economies?\n\nMomentous impact of first shinkansen's 'Golden Route' hard to replicate\nhttps://t.co/0lg1RcFwym https://t.co/bjJTTYdtx0",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2128983138961367551",
     "url": "https://x.com/NikkeiAsia/status/2128983138961367551",
@@ -31384,54 +31162,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2126481294326440100",
-    "url": "https://x.com/NikkeiAsia/status/2126481294326440100",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-28T01:00:23Z",
-    "text": "Japan looks to space for security with defense force update https://t.co/DIj2ftI4jY",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126477445318512786",
-    "url": "https://x.com/NikkeiAsia/status/2126477445318512786",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-28T00:45:05Z",
-    "text": "Indonesian leader chases Sukarno's phantom with defiant posture\n\nSame 'sense of own greatness' drives Prabowo into fights with Singapore and financial markets\nhttps://t.co/0k6RWgf3mz",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126469636032250241",
-    "url": "https://x.com/Focus_Taiwan/status/2126469636032250241",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-28T00:14:03Z",
-    "text": "https://t.co/kkjTXQwIPK\n Polls opened across Taiwan at 8 a.m. Saturday for the \"9-in-1\" local elections and a referendum on nuclear power, with voters choosing local government leaders and representatives and deciding whether to abolish the country's nuclear-free energy policy.",
-    "engagement": 13,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -31443,7 +31173,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 146,
+   "mentions": 143,
    "traders_mentioning": 28,
    "bull": 5,
    "bear": 6,
@@ -31540,7 +31270,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 47,
+   "mentions": 45,
    "traders_mentioning": 15,
    "bull": 3,
    "bear": 3,
@@ -31664,7 +31394,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 37,
+   "mentions": 34,
    "traders_mentioning": 9,
    "bull": 1,
    "bear": 1,
@@ -31876,7 +31606,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 69,
+   "mentions": 68,
    "traders_mentioning": 11,
    "bull": 1,
    "bear": 1,
@@ -35648,14 +35378,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 146,
+   "n": 143,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 69,
+   "n": 68,
    "traders": 11
   },
   {
@@ -35669,14 +35399,14 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 47,
+   "n": 45,
    "traders": 15
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 37,
+   "n": 34,
    "traders": 9
   },
   {
@@ -38393,12 +38123,12 @@
      },
      {
       "key": "SPX",
-      "n": 16,
+      "n": 12,
       "lean": "bear"
      },
      {
       "key": "BTC",
-      "n": 3,
+      "n": 2,
       "lean": null
      },
      {
@@ -38408,12 +38138,12 @@
      },
      {
       "key": "NDX",
-      "n": 11,
+      "n": 9,
       "lean": "bear"
      },
      {
       "key": "VIX",
-      "n": 15,
+      "n": 12,
       "lean": "bear"
      },
      {
@@ -42029,7 +41759,7 @@
      },
      {
       "key": "SPX",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
@@ -42097,36 +41827,6 @@
   ]
  },
  "calls": [
-  {
-   "post_id": "2126479142036103335",
-   "url": "https://x.com/ZeeContrarian1/status/2126479142036103335",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "created_at": "2026-11-28T00:51:50Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "talked about shorting",
-    "said crashing"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 23.81
-   },
-   "price_now": {
-    "date": "2026-12-04",
-    "close": 21.67
-   },
-   "pct": -8.99,
-   "aligned": true,
-   "excerpt": "This is how I avoided the COVID crash in 2020.\n\nThe $VIX was in backwardation, and I didn’t understand what was happening in the world or its potential implications.\n\nThese are my two red flags when shorting volatility or getting out of the"
-  },
   {
    "post_id": "2128870149663203699",
    "url": "https://x.com/markminervini/status/2128870149663203699",
@@ -44468,35 +44168,6 @@
    "pct": -0.01,
    "aligned": null,
    "excerpt": "What happens when the S&amp;P 500 is near its highs but market breadth starts to deteriorate?\n\nWhen the McClellan Summation Index crossed below zero while the S&amp;P 500 was within 2% of its 252-day high, the index was higher six months la"
-  },
-  {
-   "post_id": "2126477449231782224",
-   "url": "https://x.com/ZeeContrarian1/status/2126477449231782224",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "created_at": "2026-11-28T00:45:06Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "talked about shorting"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 23.81
-   },
-   "price_now": {
-    "date": "2026-12-04",
-    "close": 21.67
-   },
-   "pct": -8.99,
-   "aligned": true,
-   "excerpt": "@BD841619 You raise a very good point. Shorting the $VIX is not for everyone.\n\nMy general rule is simple: if I don’t understand the event driving volatility, I stay away. In this case, the situation is clear to me, and the Nasdaq is already"
   },
   {
    "post_id": "2126787812087550457",
@@ -52477,7 +52148,7 @@
      "bear": 6,
      "neutral": 1,
      "score": -0.083,
-     "mentions": 146,
+     "mentions": 143,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52498,7 +52169,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 47,
+     "mentions": 45,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -52533,7 +52204,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 37,
+     "mentions": 34,
      "traders": {
       "sentimentrader": "bull",
       "ZeeContrarian1": "bear",
@@ -52596,7 +52267,7 @@
      "bear": 1,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 69,
+     "mentions": 68,
      "traders": {
       "Chartfest1": "bull",
       "dubidubabap": "bear",
@@ -54843,5 +54514,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-04T23:13:00Z"
+ "desk_updated": "2026-12-05T01:06:00Z"
 }

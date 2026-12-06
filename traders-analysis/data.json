@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:14:23Z",
+ "generated_at": "2026-12-06T15:12:29Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 9,
  "history_start": "2026-11-28",
@@ -119,17 +119,13 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 16,
+   "posts": 15,
    "mentions": {
-    "SPX": 6,
-    "NDX": 7,
-    "SEMIS": 6,
-    "RUT": 2,
-    "BIOTECH": 2,
-    "BTC": 4,
-    "GOLD": 3,
-    "MAGS": 3,
+    "SPX": 5,
+    "NDX": 6,
+    "SEMIS": 5,
     "DCTH": 2,
+    "BTC": 3,
     "TREX": 1,
     "ANT": 2,
     "ANS": 1,
@@ -137,6 +133,8 @@
     "ANTQ": 1,
     "ANTZ": 1,
     "NVDA": 1,
+    "GOLD": 2,
+    "MAGS": 2,
     "MU": 1,
     "NBIS": 1,
     "AND": 1,
@@ -144,7 +142,9 @@
     "SPCX": 1,
     "WMT": 1,
     "IREN": 1,
-    "GOOGL": 1
+    "GOOGL": 1,
+    "RUT": 1,
+    "BIOTECH": 1
    },
    "markets": [
     {
@@ -419,7 +419,7 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 46,
+   "posts": 45,
    "mentions": {
     "NDX": 9,
     "VIX": 10,
@@ -539,7 +539,7 @@
    "usic": false,
    "why": "Jason Shapiro's Crowded Market Report; featured as The Contrarian in Schwager's Unknown Market Wizards.",
    "url": "https://x.com/Crowded_Mkt_Rpt",
-   "posts": 6,
+   "posts": 5,
    "mentions": {
     "BTC": 1
    },
@@ -750,7 +750,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 36,
+   "posts": 34,
    "mentions": {
     "BTC": 3,
     "SPX": 5,
@@ -829,9 +829,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 72,
+   "posts": 71,
    "mentions": {
-    "SPX": 34,
+    "SPX": 33,
     "VIX": 5,
     "GOLD": 1
    },
@@ -1542,7 +1542,7 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 14,
+   "posts": 13,
    "mentions": {
     "PANW": 2,
     "NET": 1,
@@ -1550,32 +1550,12 @@
     "ASTS": 1,
     "CDNA": 2,
     "NDX": 1,
-    "SPX": 5,
+    "SPX": 4,
     "BIOTECH": 1,
     "NVDA": 1,
     "LLY": 1
    },
    "markets": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 1,
-     "neutral": 1,
-     "latest": {
-      "stance": "neutral",
-      "confidence": "low",
-      "created_at": "2026-12-03T17:00:03Z",
-      "id": "2128534740479115431",
-      "url": "https://x.com/LeifSoreide/status/2128534740479115431"
-     },
-     "reasons": [
-      "mentioned a breakout (applied to the broader market in this post)",
-      "mentioned a drawdown (applied to the broader market in this post)"
-     ],
-     "lean": "neutral"
-    },
     {
      "key": "PANW",
      "label": "Palo Alto",
@@ -1613,6 +1593,26 @@
       "described a bounce"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 1,
+     "latest": {
+      "stance": "neutral",
+      "confidence": "low",
+      "created_at": "2026-12-03T17:00:03Z",
+      "id": "2128534740479115431",
+      "url": "https://x.com/LeifSoreide/status/2128534740479115431"
+     },
+     "reasons": [
+      "mentioned a breakout (applied to the broader market in this post)",
+      "mentioned a drawdown (applied to the broader market in this post)"
+     ],
+     "lean": "bear"
     }
    ]
   },
@@ -1922,7 +1922,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 65,
+   "posts": 64,
    "mentions": {
     "BTC": 16,
     "SEMIS": 25,
@@ -2299,24 +2299,24 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 5,
-     "bear": 4,
-     "neutral": 1,
+     "bear": 5,
+     "neutral": 0,
      "latest": {
-      "stance": "bull",
+      "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-06T12:10:34Z",
-      "id": "2129549055680262623",
-      "url": "https://x.com/KillaXBT/status/2129549055680262623"
+      "created_at": "2026-12-06T14:17:20Z",
+      "id": "2129580955966824866",
+      "url": "https://x.com/KillaXBT/status/2129580955966824866"
      },
      "reasons": [
       "said bought",
-      "called a bear market",
       "said bearish",
+      "called a bear market",
       "called a bottoming indication",
       "said bullish",
       "described a bounce"
      ],
-     "lean": "bull"
+     "lean": "neutral"
     }
    ]
   }
@@ -3307,60 +3307,6 @@
    "cues": []
   },
   {
-   "id": "2127030179360858136",
-   "url": "https://x.com/KillaXBT/status/2127030179360858136",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T13:21:27Z",
-   "text": "At the end of the day, I would rather be a buyer at -50% than a seller.\n\nIf that means I have to endure tempoarary pain, temporary draw down, that is completely fine.\n\nThe money I have invested in $BTC I have accepted can go to zero. In doing so, I have 0 emotion to my bags.\n\nI happend to play the bear market perfectly. Capturing the entire drop with multiple shorts. I only bought after we tested 60K. So if we do test 52K or if we do deviate below 50s to mid 40s, I can assure you I couldn't really care less. I am a trader & a investor.\n\nAnd as a investor, I do not care about being -20/-30% on spot holdings. All that matters to me is increasing risk when I believe the risk metrics align significantly in my favour which I believe they do. \n\nSo my plan is & will remain exactly the same despite any prolonged chop/range or even extended weakness into Q1. \n\nI was wrong about the continuation long at 76K, and that’s fine. I’m confident I’ll catch the next continuation longs through 2027. \n\nIt was my first swing loss in 1.5 years.\n\nOne thing I’ll always do is stay true to myself. I have the balls to admit when I’m wrong, and I don’t delete my posts. Most importantly, I don’t hide behind 2 sided scenarios like so many others. I also don't flip flop all over the place either. \n\nI was right for a long time, and one loss doesn’t erase my 7-8 wins in a row.\n\nThe bears can laugh for now. When we reach 126K, I’ll have the last laugh, and so will everyone who followed me and stuck to the same plan.\n\nBuying here has been my plan since I called the top at 100K+. (Some older posts as reference below)\n\nUntil then, exposed to markets. Risk On.",
-   "engagement": 931,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "neutral",
-     "confidence": "low",
-     "reasons": [
-      "said bought",
-      "called a bear market"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 3,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    },
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    }
-   ]
-  },
-  {
    "id": "2127790120464011743",
    "url": "https://x.com/KillaXBT/status/2127790120464011743",
    "author": "KillaXBT",
@@ -3393,6 +3339,61 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129549055680262623",
+   "url": "https://x.com/KillaXBT/status/2129549055680262623",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T12:10:34Z",
+   "text": "Imagine holding for 2,000 days only to be sitting at a loss.\n\nWe’ve just deviated 40% below the previous ATH. At some point, this has to snap. Otherwise, there’s basically no reason to invest in $BTC long term for the average normie.\n\nAssuming you bought the pico top and don’t have a DCA strategy. But honestly, I think it’s quite sad looking at it from this perspective. If a normie wants to invest in crypto and just buys without any knowledge of the markets, there’s a 90% chance they’ll be sitting in losses. Whereas if they buy the S&P 500, there’s a very good chance they’ll be in profit within five years, even after the retracements.\n\nIf we keep deviating significantly below previous ATHs, people are constantly going to round trip years of gains. \n\nThat’s why I lean heavily on the idea that BTC eventually has to decouple and show more strength.\n\nRealistically, if BTC bottoms in the 30-40K region, the next logical target is 160-180K. Following the same four-year cycle retracements and drops, we’d then drop another 50-60%, putting the next bottom around 70-90K. That would mean deviating significantly below the previous cycle ATH yet again, wiping out another four to five years of gains for passive buyers.\n\nIf you’re in crypto, you basically need to be a lot more experienced and buy the drawdowns significantly to outperform. It’s no longer an asset for normies or people with little market knowledge. It’s a game for more advanced investors and traders.\n\nJust my two thoughts.",
+   "engagement": 883,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
   },
   {
    "id": "2127107523354464474",
@@ -3521,29 +3522,6 @@
      "dir": "bear",
      "reason": "said bearish",
      "match": "bearish"
-    }
-   ]
-  },
-  {
-   "id": "2127033098550362155",
-   "url": "https://x.com/JC_ParetsX/status/2127033098550362155",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T13:33:03Z",
-   "text": "The richest guy in the world is about to get a whole lot richer when Tesla breaks out of this multi-year base to new all-time highs. https://t.co/Tetzw56BxF",
-   "engagement": 809,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned new highs",
-     "match": "new all-time highs"
     }
    ]
   },
@@ -4216,61 +4194,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2129549055680262623",
-   "url": "https://x.com/KillaXBT/status/2129549055680262623",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T12:10:34Z",
-   "text": "Imagine holding for 2,000 days only to be sitting at a loss.\n\nWe’ve just deviated 40% below the previous ATH. At some point, this has to snap. Otherwise, there’s basically no reason to invest in $BTC long term for the average normie.\n\nAssuming you bought the pico top and don’t have a DCA strategy. But honestly, I think it’s quite sad looking at it from this perspective. If a normie wants to invest in crypto and just buys without any knowledge of the markets, there’s a 90% chance they’ll be sitting in losses. Whereas if they buy the S&P 500, there’s a very good chance they’ll be in profit within five years, even after the retracements.\n\nIf we keep deviating significantly below previous ATHs, people are constantly going to round trip years of gains. \n\nThat’s why I lean heavily on the idea that BTC eventually has to decouple and show more strength.\n\nRealistically, if BTC bottoms in the 30-40K region, the next logical target is 160-180K. Following the same four-year cycle retracements and drops, we’d then drop another 50-60%, putting the next bottom around 70-90K. That would mean deviating significantly below the previous cycle ATH yet again, wiping out another four to five years of gains for passive buyers.\n\nIf you’re in crypto, you basically need to be a lot more experienced and buy the drawdowns significantly to outperform. It’s no longer an asset for normies or people with little market knowledge. It’s a game for more advanced investors and traders.\n\nJust my two thoughts.",
-   "engagement": 577,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 3,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
   },
   {
    "id": "2127364439028445349",
@@ -5417,6 +5340,54 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129580955966824866",
+   "url": "https://x.com/KillaXBT/status/2129580955966824866",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T14:17:20Z",
+   "text": "The 60K low is equivalent to the 29K low in 2021. \n\nAnything within this lower region is technically manipulation before HTF expansion\n\nThe level we really don’t want to lose is the 2023 range high. Breaking below that would be a doomsday scenario. A deeper retracement than the FTX collapse and a break from the pattern of bear market drawdowns becoming less severe each cycle percentage wise.\n\nWhen $BTC reclaims 60K, that’s the level I’ll be watching to flip for continuation higher.",
+   "engagement": 355,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "called a bear market"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
   },
   {
    "id": "2118430216968454611",
@@ -6734,23 +6705,6 @@
    "cues": []
   },
   {
-   "id": "2127031868377968885",
-   "url": "https://x.com/VolSignals/status/2127031868377968885",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T13:28:10Z",
-   "text": "Yes. https://t.co/oi1H4bmOj6 https://t.co/PSedvw6Ru4",
-   "engagement": 213,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127801503889211564",
    "url": "https://x.com/LeifSoreide/status/2127801503889211564",
    "author": "LeifSoreide",
@@ -7944,6 +7898,23 @@
    "cues": []
   },
   {
+   "id": "2129543027962036661",
+   "url": "https://x.com/JC_ParetsX/status/2129543027962036661",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T11:46:37Z",
+   "text": "By the time they're telling your parents all the things we've known for a long time (notice how this only happens after the stock crashed), you're probably not early to the story. You're most likely way too late. https://t.co/yBNMhF40zU",
+   "engagement": 154,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129331501007270095",
    "url": "https://x.com/VolSignals/status/2129331501007270095",
    "author": "VolSignals",
@@ -8393,80 +8364,6 @@
    "cues": []
   },
   {
-   "id": "2127053829896364500",
-   "url": "https://x.com/alphatrends/status/2127053829896364500",
-   "author": "alphatrends",
-   "name": "Brian Shannon, CMT",
-   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T14:55:26Z",
-   "text": "Stock Market, #Bitcoin &amp; Gold Analysis\n$SPY $QQQ $IWM $SMH $XBI (failed HnS Pattern) $MAGS $GLD etc https://t.co/Gjq12boZM9",
-   "engagement": 139,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    },
-    {
-     "key": "RUT",
-     "label": "Russell 2000",
-     "group": "us_index",
-     "yahoo": "IWM",
-     "how": "$IWM"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "$SMH"
-    },
-    {
-     "key": "BIOTECH",
-     "label": "Biotech",
-     "group": "sector",
-     "yahoo": "XBI",
-     "how": "$XBI"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "how": "$GLD"
-    },
-    {
-     "key": "MAGS",
-     "label": "MAGS",
-     "group": "stock",
-     "yahoo": "MAGS",
-     "how": "$MAGS"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127872120847749513",
    "url": "https://x.com/VolSignals/status/2127872120847749513",
    "author": "VolSignals",
@@ -8478,23 +8375,6 @@
    "usic": false,
    "created_at": "2026-12-01T21:07:02Z",
    "text": "Guess who's back? https://t.co/7r4s6VpxCd",
-   "engagement": 138,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127049996453417200",
-   "url": "https://x.com/Crowded_Mkt_Rpt/status/2127049996453417200",
-   "author": "Crowded_Mkt_Rpt",
-   "name": "Crowded Market Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1998181699705094144/A4j0-d2d_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-29T14:40:12Z",
-   "text": "This guy has become so hated he may be worth listening to now https://t.co/RMLFX5YIuj",
    "engagement": 138,
    "mentions": [],
    "stances": [],
@@ -8575,79 +8455,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2127041044017479907",
-   "url": "https://x.com/VolSignals/status/2127041044017479907",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T14:04:38Z",
-   "text": "Why does the S&amp;P sometimes get stuck on one number all afternoon?\n\nex market maker here.. this is the mechanic, and three days from this year where you can see it https://t.co/pl4F9bDIpf",
-   "engagement": 131,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127032601449730519",
-   "url": "https://x.com/LeifSoreide/status/2127032601449730519",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-11-29T13:31:05Z",
-   "text": "\"Chop is the enemy of my account. Everyone's account, right? Chop lures you.\"\n\nThat's been this market for weeks. Breakouts work just long enough to pull you in, then reverse and take back your last two wins. That's how you end up overtrading.\n\nSo I trade smaller, step aside when it's not working, and size up when it is.\n\nRichard and I got into exactly how I handle these markets.\n\nHappy Sunday! A like, a comment, or a free Hype helps him get discovered.\n\nhttps://t.co/PZLMUdayeA",
-   "engagement": 129,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "mentioned a breakout (applied to the broader market in this post)"
-     ],
-     "how": [
-      "the market (implied)"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned a breakout",
-     "match": "Breakouts"
-    }
-   ]
   },
   {
    "id": "2127125711194616288",
@@ -9679,23 +9486,6 @@
    "created_at": "2026-12-02T17:53:57Z",
    "text": "But above all, I start out asking, \"What is the Play for the Day\".  Then it is up to Mr. Market to see what it offers.",
    "engagement": 106,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127028858620969059",
-   "url": "https://x.com/JC_ParetsX/status/2127028858620969059",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T13:16:12Z",
-   "text": "The average software stock is only 2.5% away from closing the month at the highest levels in American history. https://t.co/SNHZ8VNTjJ",
-   "engagement": 105,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -10868,23 +10658,6 @@
      "how": "S&P"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129543027962036661",
-   "url": "https://x.com/JC_ParetsX/status/2129543027962036661",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T11:46:37Z",
-   "text": "By the time they're telling your parents all the things we've known for a long time (notice how this only happens after the stock crashed), you're probably not early to the story. You're most likely way too late. https://t.co/yBNMhF40zU",
-   "engagement": 69,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -13506,6 +13279,23 @@
    "cues": []
   },
   {
+   "id": "2129577851783397628",
+   "url": "https://x.com/VolSignals/status/2129577851783397628",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T14:05:00Z",
+   "text": "This call spread was worth 13x what it cost on a Friday afternoon.\n\nBy Tuesday's close it was worth zero.\n\nThat same day $24 million of a nearly identical spread was sold.. and this one was held into expiry\n\n(thread) https://t.co/5SE7f2bgzz https://t.co/XvPlN2xFHi",
+   "engagement": 39,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129251213506170943",
    "url": "https://x.com/McClellanOsc/status/2129251213506170943",
    "author": "McClellanOsc",
@@ -15104,23 +14894,6 @@
    "cues": []
   },
   {
-   "id": "2127053836280091078",
-   "url": "https://x.com/dubidubabap/status/2127053836280091078",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T14:55:27Z",
-   "text": "23-hour trading in US stocks: a new opportunity for Korean investors?\n\nOn the 23-hour US stock trading I mentioned earlier, there are concerns abroad that sharp drops will become frequent in the illiquid overnight market, driven by large sell orders and cascading stop-loss selling.\n\nFor Korean investors, it could actually be a new investment opportunity https://t.co/A5skpglkxK",
-   "engagement": 27,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2116467077943099568",
    "url": "https://x.com/JLawStock/status/2116467077943099568",
    "author": "JLawStock",
@@ -16607,23 +16380,6 @@
    "usic": false,
    "created_at": "2026-11-30T12:23:58Z",
    "text": "Not evidence of a weakening consumer... https://t.co/eJsFG0OPnG",
-   "engagement": 20,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127041081485439277",
-   "url": "https://x.com/ZeeContrarian1/status/2127041081485439277",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T14:04:46Z",
-   "text": "@Pieter_vdperre It’s also much easier to rotate between sectors, both operationally and psychologically, when all you have to do is sell a single ETF rather than ten individual stocks in that sector.",
    "engagement": 20,
    "mentions": [],
    "stances": [],
@@ -19686,6 +19442,23 @@
    "cues": []
   },
   {
+   "id": "2129543173005250594",
+   "url": "https://x.com/dubidubabap/status/2129543173005250594",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T11:47:12Z",
+   "text": "Bud Light, the No. 1 beer in the US market for more than 20 years, lost its market dominance after a single marketing controversy.\n\nAfter its 2023 collaboration with a transgender influencer, a boycott spread, and by July 2024 it had fallen to third place by US retail sales.\n\nAccording to a study published in 2026, purchases of the product by households that used to buy Bud Light regularly fell 34–37%.\n\nThere are counterexamples.\n\nIn 2018 Nike made Colin Kaepernick, controversial for his protest against racism, the face of an ad campaign. Despite a boycott, short-term online sales rose.\n\nIn 2020 Goya Foods faced a boycott after its CEO's remarks supporting Trump, but a buy-in campaign by supporters actually raised sales 22%. That effect, however, vanished within three weeks.\n\nWhat matters here is consumers' buying habits.\n\nThe moment a customer who drank Bud Light every week switches to a rival beer, the company loses years of future revenue.\n\nBy contrast, there's no guarantee that someone who backs a company on social media and buys its product once or twice becomes a long-term customer.\n\nLosing existing customers and gaining new ones have asymmetric economic value.\n\nEspecially in markets like beer, with many substitutes and low switching costs, changed consumption habits can persist even after a boycott ends. Companies then have to spend extra on advertising and discounts to win customers back.\n\nTrying to win new customer segments is necessary. But whether to change the existing brand or nurture a separate new brand in the process must be decided on strictly economic grounds.\n\nWhat executives must know is who supports their brand, who actually pays, and who will still be buying the product 10 years from now.\n\nApplause on social media disappears in a day, but loyal customers generate cash flow for decades.",
+   "engagement": 7,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128882388293825021",
    "url": "https://x.com/trendforce/status/2128882388293825021",
    "author": "trendforce",
@@ -20243,23 +20016,6 @@
      "how": "$MU"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129543173005250594",
-   "url": "https://x.com/dubidubabap/status/2129543173005250594",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T11:47:12Z",
-   "text": "Bud Light, the No. 1 beer in the US market for more than 20 years, lost its market dominance after a single marketing controversy.\n\nAfter its 2023 collaboration with a transgender influencer, a boycott spread, and by July 2024 it had fallen to third place by US retail sales.\n\nAccording to a study published in 2026, purchases of the product by households that used to buy Bud Light regularly fell 34–37%.\n\nThere are counterexamples.\n\nIn 2018 Nike made Colin Kaepernick, controversial for his protest against racism, the face of an ad campaign. Despite a boycott, short-term online sales rose.\n\nIn 2020 Goya Foods faced a boycott after its CEO's remarks supporting Trump, but a buy-in campaign by supporters actually raised sales 22%. That effect, however, vanished within three weeks.\n\nWhat matters here is consumers' buying habits.\n\nThe moment a customer who drank Bud Light every week switches to a rival beer, the company loses years of future revenue.\n\nBy contrast, there's no guarantee that someone who backs a company on social media and buys its product once or twice becomes a long-term customer.\n\nLosing existing customers and gaining new ones have asymmetric economic value.\n\nEspecially in markets like beer, with many substitutes and low switching costs, changed consumption habits can persist even after a boycott ends. Companies then have to spend extra on advertising and discounts to win customers back.\n\nTrying to win new customer segments is necessary. But whether to change the existing brand or nurture a separate new brand in the process must be decided on strictly economic grounds.\n\nWhat executives must know is who supports their brand, who actually pays, and who will still be buying the product 10 years from now.\n\nApplause on social media disappears in a day, but loyal customers generate cash flow for decades.",
-   "engagement": 5,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -21361,7 +21117,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 46,
+    "posts": 45,
     "category": "media"
    },
    {
@@ -21405,11 +21161,91 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 325,
+    "posts": 329,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2129587940841898271",
+    "url": "https://x.com/NikkeiAsia/status/2129587940841898271",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T14:45:05Z",
+    "text": "Philippines' Ayala hopes deeper Mitsubishi ties boost property business\n\nNext-generation family leader says partnership goes beyond capital\nhttps://t.co/3jrpJCO1LB https://t.co/F3HWnTK7jb",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129582078341566525",
+    "url": "https://x.com/NikkeiAsia/status/2129582078341566525",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T14:21:47Z",
+    "text": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US https://t.co/rLNoaq47L8",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129581959680544995",
+    "url": "https://x.com/NikkeiAsia/status/2129581959680544995",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T14:21:19Z",
+    "text": "Evictions in India's Assam alarm Bengali-speaking Muslims\n\nExperts say official rhetoric echoes Myanmar's anti-Rohingya narrative\n\nhttps://t.co/Nr5Dp9pJ0Z https://t.co/4I8GmsJr9C",
+    "engagement": 15,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129576624257462484",
+    "url": "https://x.com/NikkeiAsia/status/2129576624257462484",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T14:00:07Z",
+    "text": "Could this Pacific island become the world's next independent nation?\nBougainville is pushing for independence by 2030, but Papua New Guinea's parliament has rejected its bid.\nhttps://t.co/evdyRVBT8h https://t.co/Hb4cfZrpbv",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129570151452360890",
+    "url": "https://x.com/NikkeiAsia/status/2129570151452360890",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T13:34:24Z",
+    "text": "El Nino highlights India's lagging battery storage as hydropower takes hit\n\nCoal use has ramped up, pressuring stocks, as demand rises but hydro generation falls\n\nhttps://t.co/23LDmsFir9",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2129559758214406349",
     "url": "https://x.com/NikkeiAsia/status/2129559758214406349",
@@ -21420,7 +21256,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T12:53:06Z",
     "text": "Pakistan's Habib Bank to launch remittance service in Europe\n\nPartnership with Belmoney and RemitONE marks Pakistan's first RaaS offering\n\nhttps://t.co/yHN9QG1eTJ",
-    "engagement": 0,
+    "engagement": 2,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21436,7 +21272,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T12:32:07Z",
     "text": "China's Neolix becomes first to test robovan in Europe\n\nBrussels is initial trial site, with startup also making moves in Portugal and Japan\n\nhttps://t.co/BSuv9a6GgC https://t.co/6O2xXFXLwT",
-    "engagement": 4,
+    "engagement": 6,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21452,7 +21288,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T12:30:07Z",
     "text": "India set to expand parliament, reserve 33% of seats for women\n\nCritics say huge electoral reform could help PM Modi's party\n\nIndia will possibly have the most female lawmakers among countries that elect them democratically.\n\nhttps://t.co/xW6q9iPk9f https://t.co/EOsiyCxfk9",
-    "engagement": 2,
+    "engagement": 5,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21468,7 +21304,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T12:15:08Z",
     "text": "'Capitalist' competition drives China's rise in research\n\nUniversity of Tokyo professor says Chinese academia aggressively rewards talent\nhttps://t.co/up7lcpU8tf",
-    "engagement": 4,
+    "engagement": 7,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21500,7 +21336,7 @@
     "region": "TW",
     "created_at": "2026-12-06T12:00:02Z",
     "text": "Taiwan Semiconductor Manufacturing Co.'s (#TSMC) expansion in Arizona will not reduce U.S. reliance on Taiwan chips before President #DonaldTrump leaves office, a U.S. scholar said Saturday. https://t.co/nhoONujeg0",
-    "engagement": 0,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21516,7 +21352,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T11:21:03Z",
     "text": "Militants attack Barrick gold mine in Pakistan, take foreign hostages\n\nMore than 950 rescued; three foreigners and five Pakistanis killed\n\nhttps://t.co/3TmygyolWy",
-    "engagement": 12,
+    "engagement": 23,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -29649,38 +29485,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127051216886616343",
-    "url": "https://x.com/NikkeiAsia/status/2127051216886616343",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-29T14:45:03Z",
-    "text": "Indonesian leader chases Sukarno's phantom with defiant posture\n\nSame 'sense of own greatness' drives Prabowo into fights with Singapore and financial markets\nhttps://t.co/WGOFoFIb4g",
-    "engagement": 37,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127036104012390759",
-    "url": "https://x.com/Focus_Taiwan/status/2127036104012390759",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-29T13:45:00Z",
-    "text": "#KMT Chairperson Cheng Li-wun has called off a planned visit to the United Kingdom next week to focus on party affairs following the KMT's weaker-than-expected performance in Saturday's local elections, a party official said Sunday.\n#DPP\n#TPP\nhttps://t.co/8tSj9UME0z",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -29692,11 +29496,11 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 130,
+   "mentions": 127,
    "traders_mentioning": 28,
    "bull": 5,
-   "bear": 5,
-   "neutral": 1,
+   "bear": 6,
+   "neutral": 0,
    "bulls": [
     {
      "handle": "markminervini",
@@ -29749,6 +29553,12 @@
      "lean": "bear"
     },
     {
+     "handle": "LeifSoreide",
+     "name": "Leif Soreide",
+     "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+     "lean": "bear"
+    },
+    {
      "handle": "CFlanders7",
      "name": "Christian Flanders",
      "avatar": "https://pbs.twimg.com/profile_images/2018155035184541696/zrOJJYbc_bigger.jpg",
@@ -29761,15 +29571,8 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [
-    {
-     "handle": "LeifSoreide",
-     "name": "Leif Soreide",
-     "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-     "lean": "neutral"
-    }
-   ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": -0.091,
    "flag": "split",
    "price": {
     "date": "2026-12-04",
@@ -29783,7 +29586,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 43,
+   "mentions": 42,
    "traders_mentioning": 14,
    "bull": 3,
    "bear": 2,
@@ -29872,7 +29675,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 9,
+   "mentions": 8,
    "traders_mentioning": 6,
    "bull": 1,
    "bear": 0,
@@ -29944,7 +29747,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 49,
+   "mentions": 48,
    "traders_mentioning": 15,
    "bull": 3,
    "bear": 2,
@@ -30005,7 +29808,7 @@
    "always": false,
    "yahoo": "XBI",
    "proxy_note": null,
-   "mentions": 7,
+   "mentions": 6,
    "traders_mentioning": 6,
    "bull": 0,
    "bear": 0,
@@ -30113,22 +29916,16 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 72,
+   "mentions": 71,
    "traders_mentioning": 12,
-   "bull": 2,
+   "bull": 1,
    "bear": 1,
-   "neutral": 0,
+   "neutral": 1,
    "bulls": [
     {
      "handle": "Chartfest1",
      "name": "Helene Meisler",
      "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "KillaXBT",
-     "name": "Killa",
-     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -30140,8 +29937,15 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [],
-   "score": 0.333,
+   "neutrals": [
+    {
+     "handle": "KillaXBT",
+     "name": "Killa",
+     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+     "lean": "neutral"
+    }
+   ],
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-05",
@@ -30177,7 +29981,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 19,
+   "mentions": 18,
    "traders_mentioning": 11,
    "bull": 2,
    "bear": 1,
@@ -31521,28 +31325,6 @@
    }
   },
   {
-   "key": "MAGS",
-   "label": "MAGS",
-   "group": "stock",
-   "always": false,
-   "yahoo": "MAGS",
-   "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-04",
-    "close": 65.4
-   }
-  },
-  {
    "key": "VXN",
    "label": "VXN",
    "group": "stock",
@@ -32091,6 +31873,28 @@
    "price": {
     "date": "2026-12-04",
     "close": 112.93
+   }
+  },
+  {
+   "key": "MAGS",
+   "label": "MAGS",
+   "group": "stock",
+   "always": false,
+   "yahoo": "MAGS",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-04",
+    "close": 65.4
    }
   },
   {
@@ -33963,28 +33767,28 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 130,
+   "n": 127,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 72,
+   "n": 71,
    "traders": 12
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 49,
+   "n": 48,
    "traders": 15
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 43,
+   "n": 42,
    "traders": 14
   },
   {
@@ -34002,18 +33806,18 @@
    "traders": 10
   },
   {
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "n": 19,
-   "traders": 11
-  },
-  {
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
    "n": 18,
    "traders": 9
+  },
+  {
+   "key": "GOLD",
+   "label": "Gold",
+   "group": "commodity",
+   "n": 18,
+   "traders": 11
   },
   {
    "key": "KOSPI",
@@ -34030,13 +33834,6 @@
    "traders": 4
   },
   {
-   "key": "RUT",
-   "label": "Russell 2000",
-   "group": "us_index",
-   "n": 9,
-   "traders": 6
-  },
-  {
    "key": "PANW",
    "label": "Palo Alto",
    "group": "stock",
@@ -34044,10 +33841,10 @@
    "traders": 4
   },
   {
-   "key": "BIOTECH",
-   "label": "Biotech",
-   "group": "sector",
-   "n": 7,
+   "key": "RUT",
+   "label": "Russell 2000",
+   "group": "us_index",
+   "n": 8,
    "traders": 6
   },
   {
@@ -34077,6 +33874,13 @@
    "group": "taiwan",
    "n": 7,
    "traders": 4
+  },
+  {
+   "key": "BIOTECH",
+   "label": "Biotech",
+   "group": "sector",
+   "n": 6,
+   "traders": 6
   },
   {
    "key": "TSLA",
@@ -34198,13 +34002,6 @@
    "traders": 2
   },
   {
-   "key": "MAGS",
-   "label": "MAGS",
-   "group": "stock",
-   "n": 3,
-   "traders": 1
-  },
-  {
    "key": "MSFT",
    "label": "MSFT",
    "group": "stock",
@@ -34312,6 +34109,13 @@
   {
    "key": "LITE",
    "label": "LITE",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
+  },
+  {
+   "key": "MAGS",
+   "label": "MAGS",
    "group": "stock",
    "n": 2,
    "traders": 1
@@ -35250,18 +35054,23 @@
     "group": "stock"
    },
    {
-    "key": "GOLD",
-    "label": "Gold",
-    "group": "commodity"
-   },
-   {
     "key": "BONDS",
     "label": "US bonds (TLT)",
     "group": "bonds"
    },
    {
+    "key": "GOLD",
+    "label": "Gold",
+    "group": "commodity"
+   },
+   {
     "key": "MU",
     "label": "MU",
+    "group": "stock"
+   },
+   {
+    "key": "PANW",
+    "label": "Palo Alto",
     "group": "stock"
    },
    {
@@ -35270,19 +35079,14 @@
     "group": "us_index"
    },
    {
-    "key": "PANW",
-    "label": "Palo Alto",
-    "group": "stock"
-   },
-   {
-    "key": "BIOTECH",
-    "label": "Biotech",
-    "group": "sector"
-   },
-   {
     "key": "NET",
     "label": "NET",
     "group": "stock"
+   },
+   {
+    "key": "OIL",
+    "label": "Crude oil",
+    "group": "commodity"
    }
   ],
   "rows": [
@@ -35351,12 +35155,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35366,22 +35170,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -35452,12 +35256,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35467,23 +35271,23 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 2,
       "lean": "bull"
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
       "lean": null
      }
     ]
@@ -35524,22 +35328,22 @@
      },
      {
       "key": "SPX",
-      "n": 6,
+      "n": 5,
       "lean": "bull"
      },
      {
       "key": "BTC",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
       "key": "SEMIS",
-      "n": 6,
+      "n": 5,
       "lean": null
      },
      {
       "key": "NDX",
-      "n": 7,
+      "n": 6,
       "lean": null
      },
      {
@@ -35553,13 +35357,13 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 3,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
@@ -35568,22 +35372,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 2,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -35654,12 +35458,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35669,22 +35473,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -35755,12 +35559,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -35770,22 +35574,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -35856,17 +35660,22 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
+      "key": "GOLD",
+      "n": 2,
+      "lean": null
+     },
+     {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -35876,18 +35685,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NET",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 2,
       "lean": null
      }
     ]
@@ -35957,22 +35761,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -35982,12 +35781,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36058,12 +35862,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36073,22 +35877,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36159,12 +35963,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36174,22 +35978,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36260,12 +36064,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36275,22 +36079,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36361,12 +36165,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36376,22 +36180,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36462,22 +36266,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -36487,7 +36286,7 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
@@ -36495,6 +36294,11 @@
       "key": "NET",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
+      "lean": "bull"
      }
     ]
    },
@@ -36563,12 +36367,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36578,22 +36382,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36664,12 +36468,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36679,22 +36483,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36765,17 +36569,22 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
+      "key": "GOLD",
+      "n": 2,
+      "lean": null
+     },
+     {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -36785,17 +36594,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "NET",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
-      "lean": null
-     },
-     {
-      "key": "NET",
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36866,12 +36670,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -36881,22 +36685,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -36967,22 +36771,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 4,
-      "lean": "bear"
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
-      "lean": null
+      "key": "GOLD",
+      "n": 4,
+      "lean": "bear"
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -36992,13 +36791,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
       "lean": null
      }
     ]
@@ -37068,22 +36872,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37093,12 +36892,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37169,12 +36973,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37184,22 +36988,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37270,17 +37074,22 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 2,
       "lean": null
      },
      {
+      "key": "GOLD",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "PANW",
       "n": 0,
       "lean": null
      },
@@ -37290,17 +37099,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "BIOTECH",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37371,12 +37175,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37386,22 +37190,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37472,12 +37276,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37487,22 +37291,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37573,12 +37377,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37588,23 +37392,23 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 1,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
       "lean": null
      }
     ]
@@ -37645,7 +37449,7 @@
      },
      {
       "key": "SPX",
-      "n": 34,
+      "n": 33,
       "lean": "bull"
      },
      {
@@ -37674,22 +37478,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
-      "lean": null
+      "key": "GOLD",
+      "n": 1,
+      "lean": "bull"
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -37699,12 +37498,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37775,13 +37579,13 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
@@ -37790,17 +37594,12 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
@@ -37808,6 +37607,11 @@
       "key": "NET",
       "n": 2,
       "lean": "bull"
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
      }
     ]
    },
@@ -37876,12 +37680,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37891,22 +37695,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -37977,12 +37781,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -37992,22 +37796,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38078,12 +37882,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38093,22 +37897,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38179,12 +37983,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38194,22 +37998,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38280,12 +38084,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38295,22 +38099,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38381,12 +38185,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38396,22 +38200,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38482,12 +38286,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38497,22 +38301,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38583,22 +38387,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -38608,13 +38407,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
       "lean": null
      }
     ]
@@ -38684,22 +38488,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -38709,12 +38508,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38756,8 +38560,8 @@
      },
      {
       "key": "SPX",
-      "n": 5,
-      "lean": "neutral"
+      "n": 4,
+      "lean": "bear"
      },
      {
       "key": "BTC",
@@ -38785,12 +38589,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38800,23 +38604,23 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 2,
       "lean": "bull"
      },
      {
-      "key": "BIOTECH",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
       "key": "NET",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
       "lean": null
      }
     ]
@@ -38886,12 +38690,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -38901,22 +38705,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -38987,12 +38791,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39002,22 +38806,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39088,12 +38892,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39103,22 +38907,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39189,12 +38993,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39204,22 +39008,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39290,12 +39094,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 1,
       "lean": null
      },
@@ -39305,22 +39109,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39391,13 +39195,13 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
@@ -39406,17 +39210,12 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
@@ -39424,6 +39223,11 @@
       "key": "NET",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
+      "lean": "bull"
      }
     ]
    },
@@ -39492,12 +39296,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39507,22 +39311,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39593,22 +39397,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -39618,12 +39417,17 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39694,12 +39498,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39709,22 +39513,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39795,12 +39599,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -39810,22 +39614,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -39896,22 +39700,17 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "MU",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -39921,13 +39720,18 @@
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
       "lean": null
      }
     ]
@@ -39997,14 +39801,14 @@
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
-      "lean": "bull"
-     },
-     {
       "key": "BONDS",
       "n": 9,
       "lean": null
+     },
+     {
+      "key": "GOLD",
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "MU",
@@ -40012,23 +39816,23 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 3,
-      "lean": "bull"
-     },
-     {
       "key": "PANW",
       "n": 3,
       "lean": "bear"
      },
      {
-      "key": "BIOTECH",
-      "n": 0,
-      "lean": null
+      "key": "RUT",
+      "n": 3,
+      "lean": "bull"
      },
      {
       "key": "NET",
       "n": 2,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
       "lean": null
      }
     ]
@@ -40098,12 +39902,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40113,22 +39917,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -40199,12 +40003,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40214,22 +40018,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -40300,12 +40104,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40315,22 +40119,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -40378,7 +40182,7 @@
      {
       "key": "BTC",
       "n": 38,
-      "lean": "bull"
+      "lean": "neutral"
      },
      {
       "key": "SEMIS",
@@ -40401,12 +40205,12 @@
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
@@ -40416,22 +40220,22 @@
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "PANW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "BIOTECH",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
       "key": "NET",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -40497,6 +40301,35 @@
    "pct": -1.32,
    "aligned": true,
    "excerpt": "How the hell do you expect to ever beat the indices if you don’t have the guts to buy when the Nasdaq is down 20% and the $VIX is at 40?\nYou seriously thought you’d sit through another 10% drawdown and magically know when to buy? If a 20% c"
+  },
+  {
+   "post_id": "2129549055680262623",
+   "url": "https://x.com/KillaXBT/status/2129549055680262623",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-06T12:10:34Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-05",
+    "close": 43062.9609
+   },
+   "price_now": {
+    "date": "2026-12-05",
+    "close": 43062.9609
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Imagine holding for 2,000 days only to be sitting at a loss.\n\nWe’ve just deviated 40% below the previous ATH. At some point, this has to snap. Otherwise, there’s basically no reason to invest in $BTC long term for the average normie.\n\nAssum"
   },
   {
    "post_id": "2064365486218060139",
@@ -40726,35 +40559,6 @@
    "pct": -5.06,
    "aligned": false,
    "excerpt": "Bottoming phase $BTC w/ @KillaXBT https://t.co/oKhyq0BasO"
-  },
-  {
-   "post_id": "2129549055680262623",
-   "url": "https://x.com/KillaXBT/status/2129549055680262623",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-12-06T12:10:34Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-05",
-    "close": 43062.9609
-   },
-   "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
-   },
-   "pct": 0.0,
-   "aligned": null,
-   "excerpt": "Imagine holding for 2,000 days only to be sitting at a loss.\n\nWe’ve just deviated 40% below the previous ATH. At some point, this has to snap. Otherwise, there’s basically no reason to invest in $BTC long term for the average normie.\n\nAssum"
   },
   {
    "post_id": "2127714214563168623",
@@ -40992,6 +40796,35 @@
    "pct": -1.08,
    "aligned": true,
    "excerpt": "First sign of fear after yesterday's sell off. Usually it takes weeks of worsening readings before a bottom...if its even a bottom. The bear market in 2022 started with extreme readings and the market just kept selling off anyways. Let's se"
+  },
+  {
+   "post_id": "2129580955966824866",
+   "url": "https://x.com/KillaXBT/status/2129580955966824866",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-06T14:17:20Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "called a bear market"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-05",
+    "close": 43062.9609
+   },
+   "price_now": {
+    "date": "2026-12-05",
+    "close": 43062.9609
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "The 60K low is equivalent to the 29K low in 2021. \n\nAnything within this lower region is technically manipulation before HTF expansion\n\nThe level we really don’t want to lose is the 2023 range high. Breaking below that would be a doomsday s"
   },
   {
    "post_id": "2128237540683764049",
@@ -41487,35 +41320,6 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "$SPY still having issues with the Daily Smart Money Band\n\nIf we can't recover into next week I would expect one more 3% - 6% sell off down towards November lows\n \nI am still long term bullish, but we need to take this level out before we ca"
-  },
-  {
-   "post_id": "2127032601449730519",
-   "url": "https://x.com/LeifSoreide/status/2127032601449730519",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-   "created_at": "2026-11-29T13:31:05Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "mentioned a breakout (applied to the broader market in this post)"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-11-27",
-    "close": 7297.4902
-   },
-   "price_now": {
-    "date": "2026-12-04",
-    "close": 7297.0698
-   },
-   "pct": -0.01,
-   "aligned": null,
-   "excerpt": "\"Chop is the enemy of my account. Everyone's account, right? Chop lures you.\"\n\nThat's been this market for weeks. Breakouts work just long enough to pull you in, then reverse and take back your last two wins. That's how you end up overtradi"
   },
   {
    "post_id": "2127864649052045744",
@@ -52163,10 +51967,10 @@
    "markets": {
     "SPX": {
      "bull": 5,
-     "bear": 5,
-     "neutral": 1,
-     "score": 0.0,
-     "mentions": 130,
+     "bear": 6,
+     "neutral": 0,
+     "score": -0.091,
+     "mentions": 127,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52176,9 +51980,9 @@
       "ZeeContrarian1": "bear",
       "sentimentrader": "bear",
       "JLawStock": "bear",
+      "LeifSoreide": "bear",
       "CFlanders7": "bear",
-      "dubidubabap": "bear",
-      "LeifSoreide": "neutral"
+      "dubidubabap": "bear"
      }
     },
     "NDX": {
@@ -52186,7 +51990,7 @@
      "bear": 2,
      "neutral": 2,
      "score": 0.143,
-     "mentions": 43,
+     "mentions": 42,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -52210,7 +52014,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 9,
+     "mentions": 8,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -52232,7 +52036,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.167,
-     "mentions": 49,
+     "mentions": 48,
      "traders": {
       "sentimentrader": "bull",
       "MarkRitchie_II": "bull",
@@ -52247,7 +52051,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 6,
      "traders": {}
     },
     "HOUSING": {
@@ -52279,15 +52083,15 @@
      }
     },
     "BTC": {
-     "bull": 2,
+     "bull": 1,
      "bear": 1,
-     "neutral": 0,
-     "score": 0.333,
-     "mentions": 72,
+     "neutral": 1,
+     "score": 0.0,
+     "mentions": 71,
      "traders": {
       "Chartfest1": "bull",
-      "KillaXBT": "bull",
-      "dubidubabap": "bear"
+      "dubidubabap": "bear",
+      "KillaXBT": "neutral"
      }
     },
     "ETH": {
@@ -52303,7 +52107,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 19,
+     "mentions": 18,
      "traders": {
       "VolSignals": "bull",
       "dubidubabap": "bull",
@@ -52779,14 +52583,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "MAGS": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 3,
-     "traders": {}
-    },
     "VXN": {
      "bull": 0,
      "bear": 0,
@@ -52982,6 +52778,14 @@
      }
     },
     "GLW": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "MAGS": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -53952,10 +53756,6 @@
     "date": "2026-12-04",
     "close": 99.52
    },
-   "MAGS": {
-    "date": "2026-12-04",
-    "close": 65.4
-   },
    "RAL": {
     "date": "2026-12-04",
     "close": 75.94
@@ -54035,6 +53835,10 @@
    "GLW": {
     "date": "2026-12-04",
     "close": 112.93
+   },
+   "MAGS": {
+    "date": "2026-12-04",
+    "close": 65.4
    },
    "BTDR": {
     "date": "2026-12-04",
@@ -54431,7 +54235,6 @@
    "EWTX",
    "ZIM",
    "GDXJ",
-   "MAGS",
    "RAL",
    "HOOD",
    "MSTR",
@@ -54452,6 +54255,7 @@
    "DDOG",
    "IBIT",
    "GLW",
+   "MAGS",
    "BTDR",
    "HUT",
    "IONQ",
@@ -54570,5 +54374,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-06T13:14:00Z"
+ "desk_updated": "2026-12-06T15:13:00Z"
 }

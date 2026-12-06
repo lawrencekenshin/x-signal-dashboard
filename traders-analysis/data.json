@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T15:12:29Z",
+ "generated_at": "2026-12-06T17:14:50Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
- "history_days": 9,
+ "history_days": 10,
  "history_start": "2026-11-28",
  "history_short": false,
  "traders": [
@@ -15,12 +15,12 @@
    "usic": true,
    "why": "Two-time U.S. Investing Championship winner; author of Trade Like a Stock Market Wizard; Stock Market Wizards interviewee.",
    "url": "https://x.com/markminervini",
-   "posts": 9,
+   "posts": 11,
    "mentions": {
     "VIX": 2,
     "SEMIS": 1,
     "BIOTECH": 1,
-    "SPX": 2
+    "SPX": 4
    },
    "markets": [
     {
@@ -829,9 +829,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 71,
+   "posts": 69,
    "mentions": {
-    "SPX": 33,
+    "SPX": 31,
     "VIX": 5,
     "GOLD": 1
    },
@@ -1879,10 +1879,10 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 19,
+   "posts": 18,
    "mentions": {
     "SEMIS": 4,
-    "TSMC": 3,
+    "TSMC": 2,
     "SAMSUNG": 1,
     "SPX": 1,
     "NVDA": 3,
@@ -2290,7 +2290,7 @@
    "url": "https://x.com/KillaXBT",
    "posts": 58,
    "mentions": {
-    "BTC": 38,
+    "BTC": 37,
     "SPX": 3
    },
    "markets": [
@@ -2299,7 +2299,7 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 5,
-     "bear": 5,
+     "bear": 4,
      "neutral": 0,
      "latest": {
       "stance": "bear",
@@ -2311,12 +2311,12 @@
      "reasons": [
       "said bought",
       "said bearish",
-      "called a bear market",
       "called a bottoming indication",
+      "called a bear market",
       "said bullish",
       "described a bounce"
      ],
-     "lean": "neutral"
+     "lean": "bull"
     }
    ]
   }
@@ -2967,6 +2967,31 @@
    "cues": []
   },
   {
+   "id": "2129596305869504997",
+   "url": "https://x.com/markminervini/status/2129596305869504997",
+   "author": "markminervini",
+   "name": "Mark Minervini",
+   "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": true,
+   "usic": true,
+   "created_at": "2026-12-06T15:18:19Z",
+   "text": "I see all these platforms and sites giving you prompts and ways to come up with the perfect screen. \nFinding the stocks is the least important part. We’re all looking at the same names.\nWhat matters is how you manage the position—how you control risk, maximize reward, and decide where your money is best used. It’s knowing when to act, when to wait, and what not to do. That’s where discipline separates the champions from everyone else.\nTrading isn’t just science. If it were, everything could go into a spreadsheet and computers would do it all. And if trading were that simple, the market would eventually price everything perfectly. The real edge comes from how you think and act when the answer isn’t obvious.",
+   "engagement": 1378,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2052424741311664305",
    "url": "https://x.com/dryan310/status/2052424741311664305",
    "author": "dryan310",
@@ -3549,54 +3574,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2127077117691077110",
-   "url": "https://x.com/KillaXBT/status/2127077117691077110",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T16:27:58Z",
-   "text": "The Bear Market Floor. \n\nWe are testing the STH MVRV. \n\nEach time $BTC has formed a major low, price has generally respected that level on subsequent retests. \n\nLet's see if this time is any different. https://t.co/GSCfsTQdXR",
-   "engagement": 784,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "called a bear market"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "Bear Market"
-    }
-   ]
   },
   {
    "id": "2128008209340248565",
@@ -4246,6 +4223,54 @@
    "cues": []
   },
   {
+   "id": "2129580955966824866",
+   "url": "https://x.com/KillaXBT/status/2129580955966824866",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T14:17:20Z",
+   "text": "The 60K low is equivalent to the 29K low in 2021. \n\nAnything within this lower region is technically manipulation before HTF expansion\n\nThe level we really don’t want to lose is the 2023 range high. Breaking below that would be a doomsday scenario. A deeper retracement than the FTX collapse and a break from the pattern of bear market drawdowns becoming less severe each cycle percentage wise.\n\nWhen $BTC reclaims 60K, that’s the level I’ll be watching to flip for continuation higher.",
+   "engagement": 565,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "called a bear market"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
+  },
+  {
    "id": "2127845308357107949",
    "url": "https://x.com/ChrisCamillo/status/2127845308357107949",
    "author": "ChrisCamillo",
@@ -4501,6 +4526,23 @@
      "how": "BTC"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129609117044236453",
+   "url": "https://x.com/KillaXBT/status/2129609117044236453",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T16:09:14Z",
+   "text": "The fed will step in and save the markets next year. \n\nThis has literally been the playbook for decades. \n\nNo reason to believe otherwise.",
+   "engagement": 501,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -5340,54 +5382,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2129580955966824866",
-   "url": "https://x.com/KillaXBT/status/2129580955966824866",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T14:17:20Z",
-   "text": "The 60K low is equivalent to the 29K low in 2021. \n\nAnything within this lower region is technically manipulation before HTF expansion\n\nThe level we really don’t want to lose is the 2023 range high. Breaking below that would be a doomsday scenario. A deeper retracement than the FTX collapse and a break from the pattern of bear market drawdowns becoming less severe each cycle percentage wise.\n\nWhen $BTC reclaims 60K, that’s the level I’ll be watching to flip for continuation higher.",
-   "engagement": 355,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "called a bear market"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    }
-   ]
   },
   {
    "id": "2118430216968454611",
@@ -9692,48 +9686,6 @@
    "cues": []
   },
   {
-   "id": "2127069222580752706",
-   "url": "https://x.com/JC_ParetsX/status/2127069222580752706",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T15:56:36Z",
-   "text": "It's about time. It's weird how long it took them. https://t.co/YeMS4osopl",
-   "engagement": 101,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127062619215311076",
-   "url": "https://x.com/VolSignals/status/2127062619215311076",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T15:30:21Z",
-   "text": "what matters more for the S&amp;P next week.. where the index goes, or where implied vol goes?\n\nwith market makers short about $260 million of vega, I think it's vol\n\n(thread) https://t.co/B6JcuC8Hc6",
-   "engagement": 100,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128547674693489035",
    "url": "https://x.com/LindaRaschke/status/2128547674693489035",
    "author": "LindaRaschke",
@@ -10777,6 +10729,23 @@
    "cues": []
   },
   {
+   "id": "2129577851783397628",
+   "url": "https://x.com/VolSignals/status/2129577851783397628",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T14:05:00Z",
+   "text": "This call spread was worth 13x what it cost on a Friday afternoon.\n\nBy Tuesday's close it was worth zero.\n\nThat same day $24 million of a nearly identical spread was sold.. and this one was held into expiry\n\n(thread) https://t.co/5SE7f2bgzz https://t.co/XvPlN2xFHi",
+   "engagement": 67,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127412116219134257",
    "url": "https://x.com/pdicarlotrader/status/2127412116219134257",
    "author": "pdicarlotrader",
@@ -11675,6 +11644,31 @@
    "cues": []
   },
   {
+   "id": "2129595968454578203",
+   "url": "https://x.com/markminervini/status/2129595968454578203",
+   "author": "markminervini",
+   "name": "Mark Minervini",
+   "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": true,
+   "usic": true,
+   "created_at": "2026-12-06T15:16:59Z",
+   "text": "News flash: Finding the right stocks is the least important part. We’re all looking at the same names.\nWhat matters is how you manage the position—how you control risk, maximize reward, and decide where your money is best used. It’s knowing when to act, when to wait, and what not to do. That’s where discipline separates the champions from everyone else.\nTrading isn’t just science. If it were, everything could go into a spreadsheet and computers would do it all. And if trading were that simple, the market would eventually price everything perfectly. The real edge comes from how you think and act when the answer isn’t obvious.",
+   "engagement": 56,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128183674218889530",
    "url": "https://x.com/LindaRaschke/status/2128183674218889530",
    "author": "LindaRaschke",
@@ -11754,6 +11748,23 @@
    "created_at": "2026-11-21T13:47:22Z",
    "text": "Bull markets take you to levels you never thought you would see.\nBear markets take you to levels you never thought you would see again.",
    "engagement": 55,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129607949282660513",
+   "url": "https://x.com/jackschwager/status/2129607949282660513",
+   "author": "jackschwager",
+   "name": "Jack Schwager",
+   "avatar": "https://pbs.twimg.com/profile_images/2028543630/JS_Photo_Barcelona_bigger.jpg",
+   "style": "",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-06T16:04:35Z",
+   "text": "After all my years of trading and studying traders, if I were allowed only one succinct piece of advice to give to aspiring traders, it would be, “Cut your losses; the sooner, the better.” -George Coyle @gfc4 180/n https://t.co/b9PLYapuJD",
+   "engagement": 54,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -11954,23 +11965,6 @@
      "how": "$ALAB"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127071085824720978",
-   "url": "https://x.com/jackschwager/status/2127071085824720978",
-   "author": "jackschwager",
-   "name": "Jack Schwager",
-   "avatar": "https://pbs.twimg.com/profile_images/2028543630/JS_Photo_Barcelona_bigger.jpg",
-   "style": "",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-29T16:04:00Z",
-   "text": "Market Wizards The Next Generation Quotes:  If you are an aspiring trader, you need to examine what you want out of the markets, which is an individual matter. - Jack Schwager @jackschwager 173/n https://t.co/b9PLYapuJD",
-   "engagement": 53,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -12879,31 +12873,6 @@
    "cues": []
   },
   {
-   "id": "2127060693614505999",
-   "url": "https://x.com/VolSignals/status/2127060693614505999",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T15:22:42Z",
-   "text": "one more number on this morning's thread..\n\n35 times this year the S&P spent its last two hours inside 15 points\n\nthe next session covered more ground than that ENTIRE quiet day 23 of those 35 times\n\na quiet close tells you where the hedging was. it doesn't tell you tomorrow is quiet\n\nhttps://t.co/CeHdMpU2Sp",
-   "engagement": 44,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128169529436164142",
    "url": "https://x.com/ZeeContrarian1/status/2128169529436164142",
    "author": "ZeeContrarian1",
@@ -13275,23 +13244,6 @@
      "how": "$VIX"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129577851783397628",
-   "url": "https://x.com/VolSignals/status/2129577851783397628",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T14:05:00Z",
-   "text": "This call spread was worth 13x what it cost on a Friday afternoon.\n\nBy Tuesday's close it was worth zero.\n\nThat same day $24 million of a nearly identical spread was sold.. and this one was held into expiry\n\n(thread) https://t.co/5SE7f2bgzz https://t.co/XvPlN2xFHi",
-   "engagement": 39,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -16407,6 +16359,23 @@
      "how": "$AMGN"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129601000633663587",
+   "url": "https://x.com/JC_ParetsX/status/2129601000633663587",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T15:36:59Z",
+   "text": "Expect to hear about TNA a lot more next year.",
+   "engagement": 19,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -20584,31 +20553,6 @@
    "cues": []
   },
   {
-   "id": "2127070637860520075",
-   "url": "https://x.com/trendforce/status/2127070637860520075",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T16:02:13Z",
-   "text": "Trump to Attend TSMC Arizona Expansion, 2nm Fab May Land in Texas\n\n📰 Source:\nhttps://t.co/uNYwtli6mQ https://t.co/Cjrfd87e1a",
-   "engagement": 2,
-   "mentions": [
-    {
-     "key": "TSMC",
-     "label": "TSMC",
-     "group": "taiwan",
-     "yahoo": "TSM",
-     "how": "TSMC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2079706244152258872",
    "url": "https://x.com/ChengTingFang/status/2079706244152258872",
    "author": "ChengTingFang",
@@ -21167,6 +21111,22 @@
   ],
   "posts": [
    {
+    "id": "2129597944424702380",
+    "url": "https://x.com/NikkeiAsia/status/2129597944424702380",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T15:24:50Z",
+    "text": "Japan to let drone developers use defense training sites for testing https://t.co/6TbvEHmlrn",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
     "id": "2129587940841898271",
     "url": "https://x.com/NikkeiAsia/status/2129587940841898271",
     "author": "NikkeiAsia",
@@ -21176,7 +21136,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T14:45:05Z",
     "text": "Philippines' Ayala hopes deeper Mitsubishi ties boost property business\n\nNext-generation family leader says partnership goes beyond capital\nhttps://t.co/3jrpJCO1LB https://t.co/F3HWnTK7jb",
-    "engagement": 0,
+    "engagement": 2,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21192,7 +21152,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T14:21:47Z",
     "text": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US https://t.co/rLNoaq47L8",
-    "engagement": 4,
+    "engagement": 7,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21208,7 +21168,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T14:21:19Z",
     "text": "Evictions in India's Assam alarm Bengali-speaking Muslims\n\nExperts say official rhetoric echoes Myanmar's anti-Rohingya narrative\n\nhttps://t.co/Nr5Dp9pJ0Z https://t.co/4I8GmsJr9C",
-    "engagement": 15,
+    "engagement": 30,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21224,7 +21184,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T14:00:07Z",
     "text": "Could this Pacific island become the world's next independent nation?\nBougainville is pushing for independence by 2030, but Papua New Guinea's parliament has rejected its bid.\nhttps://t.co/evdyRVBT8h https://t.co/Hb4cfZrpbv",
-    "engagement": 4,
+    "engagement": 9,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21240,7 +21200,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T13:34:24Z",
     "text": "El Nino highlights India's lagging battery storage as hydropower takes hit\n\nCoal use has ramped up, pressuring stocks, as demand rises but hydro generation falls\n\nhttps://t.co/23LDmsFir9",
-    "engagement": 8,
+    "engagement": 12,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -29469,22 +29429,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127068985166336275",
-    "url": "https://x.com/NikkeiAsia/status/2127068985166336275",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-29T15:55:39Z",
-    "text": "Approval of Japan's Takaichi slips to 60% but tops 50% for 14th month https://t.co/XpTSSGmPt2",
-    "engagement": 19,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -29916,16 +29860,22 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 71,
+   "mentions": 70,
    "traders_mentioning": 12,
-   "bull": 1,
+   "bull": 2,
    "bear": 1,
-   "neutral": 1,
+   "neutral": 0,
    "bulls": [
     {
      "handle": "Chartfest1",
      "name": "Helene Meisler",
      "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+     "lean": "bull"
+    },
+    {
+     "handle": "KillaXBT",
+     "name": "Killa",
+     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -29937,19 +29887,12 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [
-    {
-     "handle": "KillaXBT",
-     "name": "Killa",
-     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-     "lean": "neutral"
-    }
-   ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": 0.333,
    "flag": null,
    "price": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    }
   },
   {
@@ -29970,8 +29913,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-12-05",
-    "close": 1309.05
+    "date": "2026-12-06",
+    "close": 1447.45
    }
   },
   {
@@ -30035,7 +29978,7 @@
    "flag": null,
    "price": {
     "date": "2026-12-04",
-    "close": 45.683
+    "close": 46.123
    }
   },
   {
@@ -30146,7 +30089,7 @@
    "always": true,
    "yahoo": "TSM",
    "proxy_note": "priced via TSM (ADR)",
-   "mentions": 7,
+   "mentions": 6,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -30179,8 +30122,8 @@
    "score": 0.0,
    "flag": null,
    "price": {
-    "date": "2026-12-04",
-    "close": 32.918
+    "date": "2026-12-06",
+    "close": 33.039
    }
   },
   {
@@ -30281,8 +30224,8 @@
    "score": 1.0,
    "flag": null,
    "price": {
-    "date": "2026-12-05",
-    "close": 1322.7
+    "date": "2026-12-06",
+    "close": 1318.08
    }
   },
   {
@@ -33774,7 +33717,7 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 71,
+   "n": 70,
    "traders": 12
   },
   {
@@ -33869,13 +33812,6 @@
    "traders": 4
   },
   {
-   "key": "TSMC",
-   "label": "TSMC",
-   "group": "taiwan",
-   "n": 7,
-   "traders": 4
-  },
-  {
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
@@ -33886,6 +33822,13 @@
    "key": "TSLA",
    "label": "TSLA",
    "group": "stock",
+   "n": 6,
+   "traders": 4
+  },
+  {
+   "key": "TSMC",
+   "label": "TSMC",
+   "group": "taiwan",
    "n": 6,
    "traders": 4
   },
@@ -35126,7 +35069,7 @@
      },
      {
       "key": "SPX",
-      "n": 2,
+      "n": 4,
       "lean": "bull"
      },
      {
@@ -37449,7 +37392,7 @@
      },
      {
       "key": "SPX",
-      "n": 33,
+      "n": 31,
       "lean": "bull"
      },
      {
@@ -39555,7 +39498,7 @@
      },
      {
       "key": "TSMC",
-      "n": 3,
+      "n": 2,
       "lean": null
      },
      {
@@ -40181,8 +40124,8 @@
      },
      {
       "key": "BTC",
-      "n": 38,
-      "lean": "neutral"
+      "n": 37,
+      "lean": "bull"
      },
      {
       "key": "SEMIS",
@@ -40320,12 +40263,12 @@
    "yahoo": "BTC-USD",
    "proxy_note": "priced via BTC-USD",
    "price_then": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
    "pct": 0.0,
    "aligned": null,
@@ -40379,41 +40322,12 @@
     "close": 52760.8906
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -18.38,
+   "pct": -11.44,
    "aligned": true,
    "excerpt": "$BTC - swing long.\n\nDespite all the quantum news, the risks and the bearish narratives, I’m still holding my swing long and my spot positions.\n\nWe’re in a very uncomfortable period. This has been the longest bear cycle, which is why I’d arg"
-  },
-  {
-   "post_id": "2127077117691077110",
-   "url": "https://x.com/KillaXBT/status/2127077117691077110",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-11-29T16:27:58Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "called a bear market"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-11-29",
-    "close": 59959.4844
-   },
-   "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
-   },
-   "pct": -28.18,
-   "aligned": true,
-   "excerpt": "The Bear Market Floor. \n\nWe are testing the STH MVRV. \n\nEach time $BTC has formed a major low, price has generally respected that level on subsequent retests. \n\nLet's see if this time is any different. https://t.co/GSCfsTQdXR"
   },
   {
    "post_id": "2128439018400383192",
@@ -40437,10 +40351,10 @@
     "close": 52760.8906
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -18.38,
+   "pct": -11.44,
    "aligned": true,
    "excerpt": "2026.\n\nThe year of FUD.\nThe year of bad news.\nThe year of bearish narratives.\n\nEvery excuse in the book will be deployed to keep you from buying. Recession fears. Regulatory threats. Black swan headlines. \n\nThe same script we’ve seen before"
   },
@@ -40466,10 +40380,10 @@
     "close": 59959.4844
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -28.18,
+   "pct": -22.07,
    "aligned": true,
    "excerpt": "$BTC | The monthly open pivot is approaching.\n\n8 of the last 9 monthly opens led to a decent move higher.\n\nMost of the time, the move higher happened when BTC was forming a bearish narrative into the 1st. Something worth noting this time ar"
   },
@@ -40553,12 +40467,41 @@
     "close": 45358.2891
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -5.06,
-   "aligned": false,
+   "pct": 3.02,
+   "aligned": true,
    "excerpt": "Bottoming phase $BTC w/ @KillaXBT https://t.co/oKhyq0BasO"
+  },
+  {
+   "post_id": "2129580955966824866",
+   "url": "https://x.com/KillaXBT/status/2129580955966824866",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-06T14:17:20Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "called a bear market"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-06",
+    "close": 46726.9805
+   },
+   "price_now": {
+    "date": "2026-12-06",
+    "close": 46726.9805
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "The 60K low is equivalent to the 29K low in 2021. \n\nAnything within this lower region is technically manipulation before HTF expansion\n\nThe level we really don’t want to lose is the 2023 range high. Breaking below that would be a doomsday s"
   },
   {
    "post_id": "2127714214563168623",
@@ -40643,10 +40586,10 @@
     "close": 58867.9922
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -26.85,
+   "pct": -20.62,
    "aligned": false,
    "excerpt": "Sometimes, all you need to do is invert the $BTC chart.\n\nPerspective is everything. Looking at the inverted chart, it’s hard to be bullish up here, isn’t it?\n\nAll into Q4, where the bottom usually forms. https://t.co/nn9DC05RnF"
   },
@@ -40672,10 +40615,10 @@
     "close": 58867.9922
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -26.85,
+   "pct": -20.62,
    "aligned": false,
    "excerpt": "$BTC\n\nLong term holders are still sitting on significant unrealized losses, which fits with why I’m bullish on the HTFs. I’ve been bullish since 62K &amp; will continue to be.\n\nMy advice would be to build long term bags/low leverage swings "
   },
@@ -40732,11 +40675,11 @@
     "close": 45358.2891
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -5.06,
-   "aligned": false,
+   "pct": 3.02,
+   "aligned": true,
    "excerpt": "Every time net exposure has pushed deeply negative, it’s been around a local $BTC bottom.\n\nTraders are piling into shorts as price falls, often when selling gradually becomes exhausted. If BTC starts reclaiming levels, those shorts will be "
   },
   {
@@ -40796,35 +40739,6 @@
    "pct": -1.08,
    "aligned": true,
    "excerpt": "First sign of fear after yesterday's sell off. Usually it takes weeks of worsening readings before a bottom...if its even a bottom. The bear market in 2022 started with extreme readings and the market just kept selling off anyways. Let's se"
-  },
-  {
-   "post_id": "2129580955966824866",
-   "url": "https://x.com/KillaXBT/status/2129580955966824866",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-12-06T14:17:20Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "called a bear market"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-05",
-    "close": 43062.9609
-   },
-   "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
-   },
-   "pct": 0.0,
-   "aligned": null,
-   "excerpt": "The 60K low is equivalent to the 29K low in 2021. \n\nAnything within this lower region is technically manipulation before HTF expansion\n\nThe level we really don’t want to lose is the 2023 range high. Breaking below that would be a doomsday s"
   },
   {
    "post_id": "2128237540683764049",
@@ -41598,11 +41512,11 @@
     "close": 45358.2891
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -5.06,
-   "aligned": false,
+   "pct": 3.02,
+   "aligned": true,
    "excerpt": "Today I am reminded why one should never mention BTC on Twitter.\n\nToo many folks have very strong (bullish) views on it."
   },
   {
@@ -41861,11 +41775,11 @@
     "close": 45358.2891
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -5.06,
-   "aligned": true,
+   "pct": 3.02,
+   "aligned": false,
    "excerpt": "Bitcoin breaks below 50K. This drop needs to be viewed a bit differently from past Bitcoin bear markets.\n\nEven before the daily close, Binance perpetual futures volume topped 460,000 BTC, and the daily RSI plunged to 15.16. The drawdown fro"
   },
   {
@@ -42639,10 +42553,10 @@
     "close": 52760.8906
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -18.38,
+   "pct": -11.44,
    "aligned": true,
    "excerpt": "Dec 3 US stock market midday check\n\nAs bitcoin plunges, the semiconductor sector is rebounding strongly. Clear differentiation is showing up across risk assets inside the market.\n\n1. Key market moves\n\n- S&P 500: recovered to flat from -0.5%"
   },
@@ -42726,11 +42640,11 @@
     "close": 1316.39
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 1322.7
+    "date": "2026-12-06",
+    "close": 1318.08
    },
-   "pct": 0.48,
-   "aligned": true,
+   "pct": 0.13,
+   "aligned": null,
    "excerpt": "Dec 4 Korean market close: KOSPI plunges 5% as doubts grow over the AI investment cycle\n\nKOSPI rose to 5,682.55 in the morning but fell to 5,241.55 within hours — a 7.76% drop from the intraday high. Sell-side sidecars were triggered on bot"
   },
   {
@@ -42755,11 +42669,11 @@
     "close": 45358.2891
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -5.06,
-   "aligned": true,
+   "pct": 3.02,
+   "aligned": false,
    "excerpt": "Dec 4 Korean market close: KOSPI plunges 5% as doubts grow over the AI investment cycle\n\nKOSPI rose to 5,682.55 in the morning but fell to 5,241.55 within hours — a 7.76% drop from the intraday high. Sell-side sidecars were triggered on bot"
   },
   {
@@ -42868,14 +42782,14 @@
    "proxy_note": "priced via BTC-USD",
    "price_then": {
     "date": "2026-12-05",
-    "close": 43062.9609
+    "close": 43018.3359
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": 0.0,
-   "aligned": null,
+   "pct": 8.62,
+   "aligned": false,
    "excerpt": "I re-applied the Bitcoin halving-cycle analysis I wrote last July to the current market.\n\nThe interesting point: the time from halving to the cycle top was quite similar across the three cycles, but this drawdown is lasting longer than in t"
   },
   {
@@ -42958,11 +42872,11 @@
     "close": 45358.2891
    },
    "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
-   "pct": -5.06,
-   "aligned": false,
+   "pct": 3.02,
+   "aligned": true,
    "excerpt": "Also, looking at Bitcoin's monthly chart, upside momentum is getting weaker with each cycle.\n\nIn past bull markets the monthly RSI often went above 90, but this cycle it stayed in the 70s even as price set new all-time highs. Meanwhile bear"
   }
  ],
@@ -53474,6 +53388,1519 @@
      "traders": {}
     }
    }
+  },
+  {
+   "date": "2026-12-07",
+   "markets": {
+    "SPX": {
+     "bull": 5,
+     "bear": 6,
+     "neutral": 0,
+     "score": -0.091,
+     "mentions": 127,
+     "traders": {
+      "markminervini": "bull",
+      "alphatrends": "bull",
+      "VolSignals": "bull",
+      "pdicarlotrader": "bull",
+      "martinlukkt": "bull",
+      "ZeeContrarian1": "bear",
+      "sentimentrader": "bear",
+      "JLawStock": "bear",
+      "LeifSoreide": "bear",
+      "CFlanders7": "bear",
+      "dubidubabap": "bear"
+     }
+    },
+    "NDX": {
+     "bull": 3,
+     "bear": 2,
+     "neutral": 2,
+     "score": 0.143,
+     "mentions": 42,
+     "traders": {
+      "sentimentrader": "bull",
+      "pdicarlotrader": "bull",
+      "LeifSoreide": "bull",
+      "ZeeContrarian1": "bear",
+      "dubidubabap": "bear",
+      "MarkRitchie_II": "neutral",
+      "JLawStock": "neutral"
+     }
+    },
+    "DJI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "RUT": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 8,
+     "traders": {
+      "dubidubabap": "bull"
+     }
+    },
+    "VIX": {
+     "bull": 1,
+     "bear": 1,
+     "neutral": 1,
+     "score": 0.0,
+     "mentions": 26,
+     "traders": {
+      "sentimentrader": "bull",
+      "ZeeContrarian1": "bear",
+      "markminervini": "neutral"
+     }
+    },
+    "SEMIS": {
+     "bull": 3,
+     "bear": 2,
+     "neutral": 1,
+     "score": 0.167,
+     "mentions": 48,
+     "traders": {
+      "sentimentrader": "bull",
+      "MarkRitchie_II": "bull",
+      "sssjeffpu": "bull",
+      "JLawStock": "bear",
+      "dubidubabap": "bear",
+      "pdicarlotrader": "neutral"
+     }
+    },
+    "BIOTECH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 6,
+     "traders": {}
+    },
+    "HOUSING": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "NVDA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 20,
+     "traders": {}
+    },
+    "PANW": {
+     "bull": 2,
+     "bear": 1,
+     "neutral": 0,
+     "score": 0.333,
+     "mentions": 8,
+     "traders": {
+      "OliverKell_": "bull",
+      "LeifSoreide": "bull",
+      "dubidubabap": "bear"
+     }
+    },
+    "BTC": {
+     "bull": 2,
+     "bear": 1,
+     "neutral": 0,
+     "score": 0.333,
+     "mentions": 70,
+     "traders": {
+      "Chartfest1": "bull",
+      "KillaXBT": "bull",
+      "dubidubabap": "bear"
+     }
+    },
+    "ETH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "GOLD": {
+     "bull": 2,
+     "bear": 1,
+     "neutral": 0,
+     "score": 0.333,
+     "mentions": 18,
+     "traders": {
+      "VolSignals": "bull",
+      "dubidubabap": "bull",
+      "sentimentrader": "bear"
+     }
+    },
+    "SILVER": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "OIL": {
+     "bull": 2,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 7,
+     "traders": {
+      "McClellanOsc": "bull",
+      "afzal_57": "bull"
+     }
+    },
+    "BONDS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 18,
+     "traders": {}
+    },
+    "USD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "TAIEX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "TSMC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 6,
+     "traders": {}
+    },
+    "TWD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 0,
+     "traders": {}
+    },
+    "KOSPI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 1,
+     "score": 0.0,
+     "mentions": 11,
+     "traders": {
+      "dubidubabap": "neutral"
+     }
+    },
+    "SAMSUNG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 5,
+     "traders": {}
+    },
+    "SKHYNIX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 7,
+     "traders": {}
+    },
+    "KRW": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "dubidubabap": "bull"
+     }
+    },
+    "AMZN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "BE": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 5,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "TSLA": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 6,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "GOOGL": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 4,
+     "traders": {
+      "pdicarlotrader": "bear"
+     }
+    },
+    "ANT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "WGS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 6,
+     "traders": {}
+    },
+    "VXX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IREN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "CRWV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "NBIS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "SN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "PCOR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "NET": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 7,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "CELH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ASTS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CDNA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "SNAP": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "AMD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "MU": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 10,
+     "traders": {}
+    },
+    "INTC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
+    "CRWD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "NTSK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FFIV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SAIL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "RBRK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "QLYS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ZS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "TENB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FTNT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BAH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OKTA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ONDS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SPCX": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 5,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "IBB": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "MarkRitchie_II": "bull"
+     }
+    },
+    "LLY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "AMRX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ETON": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "KOD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ORKA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "TGTX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SYRE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "EWTX": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "MarkRitchie_II": "bull"
+     }
+    },
+    "ZIM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "GDXJ": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "VXN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "VVIX": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "ZeeContrarian1": "bear"
+     }
+    },
+    "RAL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "HOOD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MSTR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
+    "MSFT": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 3,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "DCTH": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "alphatrends": "bull"
+     }
+    },
+    "BTCUSD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ETHUSD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "UBER": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "KNSA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "APP": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "CAT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OSCR": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "TREX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ANS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ANTD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ANTQ": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ANTZ": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SHOP": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ALAB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "DDOG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IBIT": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "MarkRitchie_II": "bear"
+     }
+    },
+    "GLW": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "MAGS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "AND": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BTDR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "HUT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ESTY": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "pdicarlotrader": "bear"
+     }
+    },
+    "IONQ": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "TEM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "LMND": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SIVE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "GDDY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "WMT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ALGM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AAPL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "COST": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "JPM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "KO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "GE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "APO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ARES": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CTAS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "WCN": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "dubidubabap": "bull"
+     }
+    },
+    "LULU": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ADBE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MELI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MOH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BBW": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "QXO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ZTS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SFM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "WDAY": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "EBAY": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
+    "MRVL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "LITE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "COHR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SMTC": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "dubidubabap": "bull"
+     }
+    },
+    "AXTI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ACLS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AMGN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "DXCM": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "DeMarkAnalytics": "bear"
+     }
+    },
+    "PPLT": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "sentimentrader": "bull"
+     }
+    },
+    "AVGO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "DAR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FTI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "GH": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "XLI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BAC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FCX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "PLTR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "IBM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "HO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "HUM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ELV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "FLY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AMKR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "TXN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SLB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CBRS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "BABA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CSCO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "DELL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "HPE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CEG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "GEV": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ETN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "XRP": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BNB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SOL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "EXPE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AEHR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OXY": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "GFS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "COIN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "CRM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "SJM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "BR": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "sentimentrader": "bull"
+     }
+    },
+    "SNDK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "STX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "WDC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "TTMI": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "NEM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "B": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AEM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "NTRA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    }
+   }
   }
  ],
  "price": {
@@ -53521,12 +54948,12 @@
     "close": 466.61
    },
    "BTC-USD": {
-    "date": "2026-12-05",
-    "close": 43062.9609
+    "date": "2026-12-06",
+    "close": 46726.9805
    },
    "ETH-USD": {
-    "date": "2026-12-05",
-    "close": 1309.05
+    "date": "2026-12-06",
+    "close": 1447.45
    },
    "GC=F": {
     "date": "2026-12-04",
@@ -53534,7 +54961,7 @@
    },
    "SI=F": {
     "date": "2026-12-04",
-    "close": 45.683
+    "close": 46.123
    },
    "CL=F": {
     "date": "2026-12-04",
@@ -53557,8 +54984,8 @@
     "close": 358.41
    },
    "TWD=X": {
-    "date": "2026-12-04",
-    "close": 32.918
+    "date": "2026-12-06",
+    "close": 33.039
    },
    "^KS11": {
     "date": "2026-12-04",
@@ -53573,8 +55000,8 @@
     "close": 1253000.0
    },
    "KRW=X": {
-    "date": "2026-12-05",
-    "close": 1322.7
+    "date": "2026-12-06",
+    "close": 1318.08
    },
    "AMZN": {
     "date": "2026-12-04",
@@ -54374,5 +55801,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-06T15:13:00Z"
+ "desk_updated": "2026-12-06T17:14:00Z"
 }

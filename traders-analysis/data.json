@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:10:25Z",
+ "generated_at": "2026-12-06T11:06:51Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 9,
  "history_start": "2026-11-28",
@@ -419,7 +419,7 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 48,
+   "posts": 47,
    "mentions": {
     "SPX": 10,
     "NDX": 9,
@@ -1922,9 +1922,9 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 65,
+   "posts": 67,
    "mentions": {
-    "BTC": 16,
+    "BTC": 17,
     "SEMIS": 25,
     "ETH": 3,
     "SIVE": 2,
@@ -1949,7 +1949,7 @@
     "QXO": 1,
     "ZTS": 1,
     "SFM": 1,
-    "SPX": 18,
+    "SPX": 19,
     "MRVL": 1,
     "LITE": 2,
     "COHR": 1,
@@ -1962,6 +1962,7 @@
     "SKHYNIX": 4,
     "KRW": 2,
     "NDX": 8,
+    "HOUSING": 2,
     "RUT": 3,
     "NVDA": 8,
     "MU": 3,
@@ -1997,7 +1998,6 @@
     "RBRK": 1,
     "COIN": 1,
     "CRM": 1,
-    "HOUSING": 1,
     "AMZN": 1,
     "TSLA": 1,
     "SPCX": 1,
@@ -2040,18 +2040,19 @@
      "group": "us_index",
      "bull": 0,
      "bear": 4,
-     "neutral": 2,
+     "neutral": 3,
      "latest": {
-      "stance": "bear",
+      "stance": "neutral",
       "confidence": "low",
-      "created_at": "2026-12-05T17:50:46Z",
-      "id": "2129272280111038916",
-      "url": "https://x.com/dubidubabap/status/2129272280111038916"
+      "created_at": "2026-12-06T09:57:54Z",
+      "id": "2129515668546674946",
+      "url": "https://x.com/dubidubabap/status/2129515668546674946"
      },
      "reasons": [
       "talked about shorting (applied to the broader market in this post)",
       "described a bounce (applied to the broader market in this post)",
       "said crashing (applied to the broader market in this post)",
+      "said bought (applied to the broader market in this post)",
       "called a bear market (applied to the broader market in this post)",
       "mentioned a plunge (applied to the broader market in this post)",
       "pointed to support (applied to the broader market in this post)"
@@ -5771,23 +5772,6 @@
      "match": "bounce"
     }
    ]
-  },
-  {
-   "id": "2126979544011727254",
-   "url": "https://x.com/ZeeContrarian1/status/2126979544011727254",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T10:00:15Z",
-   "text": "Can AI be a bubble? Yes.\n\nDoes the macro picture look bad? Yes.\n\nDoes the interest rate outlook look bad? Yes.\n\nAnd now comes the question that really matters: Is it priced in? Yes, for the most part.\n\nThe question is not whether your bearish views are right, but how much of https://t.co/Z9eaMXU1Ch",
-   "engagement": 297,
-   "mentions": [],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2127877620570190148",
@@ -17758,6 +17742,74 @@
    "cues": []
   },
   {
+   "id": "2129515668546674946",
+   "url": "https://x.com/dubidubabap/status/2129515668546674946",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T09:57:54Z",
+   "text": "I looked back at posts from summer 2025, when the slogan \"jippalbisa\" (sell your house, buy bitcoin) was spreading in Korean bitcoin communities, alongside the bitcoin price at the time.\n\n- July 9: A post urging people to rent their home, lease their car, buy appliances on installment and put all their capital into bitcoin got about 146K views.\n- July 29 ($117,922): Claims appear that you must give up the stability of owning your home, and that one bitcoin will reach 5–10 billion won.\n- Aug 15 (~$117,400): A post about a close friend's successful house-for-bitcoin swap, urging buying in one go whether 100 million or 1 billion won, got about 194K views.\n- Sept 26 ($109,713): A \"jippalbisa mindset\" video appears on YouTube, covering how to overcome the fear and psychological barrier of selling your home.\n- Oct 6: Bitcoin hits its all-time high of $126,198.\n\nThat these claims spread just months before the top is quite interesting from a behavioral finance and psychology perspective.\n\n1. People grow more optimistic as prices rise. Someone too scared of a crash to buy at $20K thinks they must buy at $120K even if it means selling their house. Behavioral finance calls this extrapolation bias: believing recent high returns will continue. The longer a bull market runs, the higher expected returns go and the lower risk awareness falls.\n\n2. Other people's gains feel like your own losses. Your home, bought with hard work and savings, stays flat while you hear of people making hundreds of millions of won from bitcoin in a few years. You haven't lost money, but you feel relatively poorer. When people feel they are losing, they tend to take bigger risks to make it back. This relative deprivation and FOMO drive investment decisions people wouldn't normally make.\n\n3. Social media amplifies this. The stories of 100 winners can get far more exposure than the 900 who failed. Repeated success stories make people overestimate the odds, and like-minded people gather and reinforce each other's conviction — what psychology calls group polarization. Eventually diversification can be seen as a lack of understanding, and not selling your house as a lack of courage. Risk-takers get praised and the cautious get mocked.\n\n4. The bigger the bet, the harder it is to admit you were wrong. If you sold your house, persuaded your family and publicly argued your investment philosophy, changing your mind carries a heavy psychological cost. Rising prices prove you right; falling prices become a chance to buy cheaper. When an investment becomes your identity, objective judgment gets even harder.\n\n5. In the end, investing is about survival. A Bank for International Settlements (BIS) study of crypto trading app data across 95 countries from 2015–2022 found retail investors tend to flow in after prices rise. Based on prices and assumed purchases, researchers estimated 73–81% of retail investors likely lost money on their initial investment.\n\nReturn needed to recover principal on a 500 million won investment after a drop:\n- 50% drop: +100% needed\n- 60% drop: +150% needed\n- 70% drop: +233% needed\n- 80% drop: +400% needed\n\nMeanwhile, living and housing costs keep coming. Even if bitcoin someday regains its previous high, not every investor has the financial capacity to hold on until then.\n\nWhether \"jippalbisa\" is a market-top signal hasn't been proven. But when judging market cycles, you need to watch people's behavior along with price. As a bull market lengthens, expected returns, risk appetite and collective conviction rise along with asset prices. When behavior once seen as reckless starts being praised as courage and insight, suspect psychological overheating. The market will see another cycle, but not every investor will have capital left to take part in it.",
+   "engagement": 15,
+   "mentions": [
+    {
+     "key": "HOUSING",
+     "label": "Homebuilders",
+     "group": "sector",
+     "yahoo": "XHB",
+     "how": "housing"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "bitcoin"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "neutral",
+     "confidence": "low",
+     "reasons": [
+      "said bought (applied to the broader market in this post)",
+      "said crashing (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 2,
+     "bear_score": 1
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    },
+    {
+     "dir": "bear",
+     "reason": "said crashing",
+     "match": "crash"
+    }
+   ]
+  },
+  {
    "id": "2128858325362356303",
    "url": "https://x.com/McClellanOsc/status/2128858325362356303",
    "author": "McClellanOsc",
@@ -18102,6 +18154,29 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129505236112871546",
+   "url": "https://x.com/dubidubabap/status/2129505236112871546",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T09:16:27Z",
+   "text": "Criticism has emerged over Yoo Dong-won's Home Run Lab making repeated leveraged buys and stop-loss sales. The case is a chance to think about the structural problems of the asset management industry and the competitive edge individual investors have.\n\n1. Professional fund managers face career risk. Managers are employees of financial firms. While growing client assets, they must prove their own performance, prevent client outflows and keep their standing in the organization. Even if they correctly analyze an industry's or company's outlook three years out, a few weak quarters can mean smaller mandates and career penalties. A manager's career can end before the investment thesis plays out.\n\n2. This performance pressure distorts investment decisions:\n- In bull markets, chasing to avoid lagging the benchmark\n- In bear markets, stop-losses for risk management and to prevent client outflows\n- In rebounds, re-entry to close the return gap\n- In prolonged underperformance, raising risk exposure to recoup losses\nAdd leverage, and in volatile markets it's easy to fall into a vicious cycle of buying high and selling low.\n\n3. Financial economics explains this as the agency problem and institutional myopia. Clients want to maximize long-term compound returns. Financial firms also weigh AUM growth, fee income, client retention and performance against competing products. Several studies confirm that managers' job security and pay structures affect risk-taking and investment decisions. However, Home Run Lab's specific internal evaluation criteria and trading decision process have not been publicly confirmed.\n\n4. Products that promise high returns are especially vulnerable. When leverage produces high returns in a bull market, client expectations rise too. Even after conditions change, pressure to meet those raised expectations remains. That's why you must separate market returns amplified by leverage from alpha, the manager's true ability to generate excess returns. Skill should be judged not only by cumulative bull-market returns but by maximum drawdown, risk-adjusted returns, market exposure and excess returns after costs.\n\n5. Paradoxically, this is where individual investors have a powerful edge. Individuals are at a disadvantage to institutions in information, capital, analysts and trading infrastructure. But they can use time freely. They don't have to prove quarterly performance, face redemption requests, or beat a benchmark every year. With no good opportunities they can hold cash for a year; if a thesis holds, they can wait years. Of course, excessive leverage or investing money needed to live erases this edge.\n\nThe fundamental paradox of asset management is that the people who must maximize clients' long-term returns constantly have to prove their ability with short-term returns. Individuals can't match institutions' information or trading speed, but they can invest on a time horizon institutions can't bear. Patience and freedom of time are the most underrated competitive edges an individual investor has.",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned a drawdown",
+     "match": "drawdown"
+    }
+   ]
   },
   {
    "id": "2128936661358899428",
@@ -21442,7 +21517,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 47,
+    "posts": 46,
     "category": "media"
    },
    {
@@ -21464,7 +21539,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 62,
+    "posts": 60,
     "category": "media"
    },
    {
@@ -21486,11 +21561,59 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 319,
+    "posts": 320,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2129523747216580771",
+    "url": "https://x.com/Focus_Taiwan/status/2129523747216580771",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-06T10:30:00Z",
+    "text": "Taiwan's Ministry of National Defense said Saturday it plans to train more reservists in 2027 and has no plans to extend its 14-day intensive training program to 20 days. https://t.co/vyW8itiRwe",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129512459643855228",
+    "url": "https://x.com/NikkeiAsia/status/2129512459643855228",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T09:45:09Z",
+    "text": "OPINION: Singapore's neutrality is ignored by both US and China\n\nThe island country's effort to be a bridge between East and West is under threat\nhttps://t.co/fk9nF43sMy",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129505642700321017",
+    "url": "https://x.com/NikkeiAsia/status/2129505642700321017",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T09:18:04Z",
+    "text": "VinFast buys its way into Mexico amid stalled US factory plan\nhttps://t.co/21ucNy728W https://t.co/oFtHjgzEVI",
+    "engagement": 11,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2129501391500804503",
     "url": "https://x.com/Focus_Taiwan/status/2129501391500804503",
@@ -21501,7 +21624,7 @@
     "region": "TW",
     "created_at": "2026-12-06T09:01:10Z",
     "text": "The #TPP has yet to hear from the #KMT on how it wants to collaborate in the 2028 national elections, and has not had any contact with the KMT about upcoming legislative by-elections, TPP Chairman Huang Kuo-chang said Sunday. https://t.co/LfGgbwXkMh",
-    "engagement": 0,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21517,7 +21640,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T08:55:32Z",
     "text": "Israel says it killed a top Hamas militant in Gaza strike https://t.co/oGnKlHd5ly",
-    "engagement": 1,
+    "engagement": 6,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21549,7 +21672,7 @@
     "region": "KR",
     "created_at": "2026-12-06T07:48:17Z",
     "text": "Overseas industry participants warn that South Korea's proposed limits on crypto exchange ownership and its push for a bank-led stablecoin model could create market-entry barriers and complicate compliance. \n\nhttps://t.co/P1TRnvrqZ6 https://t.co/v3VLlN2Mq3",
-    "engagement": 0,
+    "engagement": 2,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21581,7 +21704,7 @@
     "region": "KR",
     "created_at": "2026-12-06T07:46:15Z",
     "text": "Samsung Electronics is close to acquiring US data center cooling equipment maker Modexus Solutions for about $15 billion in what would be its biggest acquisition to date, Bloomberg reported Friday. \n\nhttps://t.co/DSzpTNrV02 https://t.co/LXbB2zRjv2",
-    "engagement": 5,
+    "engagement": 6,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21597,7 +21720,7 @@
     "region": "KR",
     "created_at": "2026-12-06T07:45:41Z",
     "text": "SK hynix is elevating its Japanese operations and expanding research and development in Taiwan as the world's leading supplier of high-bandwidth memory seeks greater involvement in next-generation AI chips. \n\nhttps://t.co/Y1tuRZ8BUH https://t.co/IVK4NshtXA",
-    "engagement": 2,
+    "engagement": 3,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21661,7 +21784,7 @@
     "region": "KR",
     "created_at": "2026-12-06T07:41:41Z",
     "text": "Vietnam has emerged as South Korea’s third-largest semiconductor export market, accounting for more than 14 percent of outbound chip shipments as Korean manufacturers expand their production networks in Southeast Asia, a report showed Sunday. \n\nhttps://t.co/narB0hlVuh https://t.co/t4JhzUvZRo",
-    "engagement": 2,
+    "engagement": 6,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21677,7 +21800,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T07:22:39Z",
     "text": "Ask the chatbot: How AI is taking over China's education\nhttps://t.co/qPEbgTwHMc https://t.co/IfMtp3S3AO",
-    "engagement": 4,
+    "engagement": 5,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21693,7 +21816,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T07:15:05Z",
     "text": "SpaceX challenger Rocket Lab expands beyond launches into satellites\n\nCompany focuses on development and communications, eyes large rocket test next year\nhttps://t.co/f9S9kAnejk",
-    "engagement": 2,
+    "engagement": 4,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -29634,86 +29757,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2126994429328162881",
-    "url": "https://x.com/JoongAngDaily/status/2126994429328162881",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-29T10:59:24Z",
-    "text": "The United States' crackdown on loopholes that have allowed Chinese companies to access Nvidia's advanced AI chips is already disrupting China's AI industry. \n\nhttps://t.co/1dccWhSaS6",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126990805302927615",
-    "url": "https://x.com/Focus_Taiwan/status/2126990805302927615",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-29T10:45:00Z",
-    "text": "Taiwan's business community on Sunday urged the ruling and opposition parties to work together to boost the economy following local elections and the passage of a referendum calling for an end to the central government's \"nuclear-free homeland\" policy. https://t.co/I5Cgi7IwOM",
-    "engagement": 17,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126977903757795367",
-    "url": "https://x.com/JoongAngDaily/status/2126977903757795367",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-29T09:53:44Z",
-    "text": "Signs that North Korean leader Kim Jong-un's visit to China is imminent are mounting, fueling speculation that his meeting with Chinese President Xi Jinping in China could take place early next month.\n\nhttps://t.co/kUM0e36nRe",
-    "engagement": 7,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126975724246458756",
-    "url": "https://x.com/NikkeiAsia/status/2126975724246458756",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-29T09:45:04Z",
-    "text": "Indonesia-EU trade deal sparks 'ambitious' hopes and transition concerns\n\nExporters worried about 'sudden spike' in tariffs pending ratification process\nhttps://t.co/rTVFQvitBj",
-    "engagement": 12,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2126968156921188353",
-    "url": "https://x.com/Focus_Taiwan/status/2126968156921188353",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-29T09:15:00Z",
-    "text": "The ruling #DPP won more city council seats than the #KMT in Taiwan's six special municipalities in the local elections held Saturday, although the KMT remained the largest party in local councils nationwide, according to CEC figures. https://t.co/IX4yC1sm0F",
-    "engagement": 55,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -29725,7 +29768,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 131,
+   "mentions": 132,
    "traders_mentioning": 28,
    "bull": 5,
    "bear": 5,
@@ -30060,7 +30103,7 @@
    "always": false,
    "yahoo": "XHB",
    "proxy_note": null,
-   "mentions": 1,
+   "mentions": 2,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -30146,7 +30189,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 72,
+   "mentions": 73,
    "traders_mentioning": 12,
    "bull": 2,
    "bear": 1,
@@ -33996,14 +34039,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 131,
+   "n": 132,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 72,
+   "n": 73,
    "traders": 12
   },
   {
@@ -34320,6 +34363,13 @@
    "group": "stock",
    "n": 2,
    "traders": 2
+  },
+  {
+   "key": "HOUSING",
+   "label": "Homebuilders",
+   "group": "sector",
+   "n": 2,
+   "traders": 1
   },
   {
    "key": "IBM",
@@ -34801,13 +34851,6 @@
    "key": "HOOD",
    "label": "HOOD",
    "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "HOUSING",
-   "label": "Homebuilders",
-   "group": "sector",
    "n": 1,
    "traders": 1
   },
@@ -40001,12 +40044,12 @@
      },
      {
       "key": "SPX",
-      "n": 18,
+      "n": 19,
       "lean": "bear"
      },
      {
       "key": "BTC",
-      "n": 16,
+      "n": 17,
       "lean": "bear"
      },
      {
@@ -52199,7 +52242,7 @@
      "bear": 5,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 131,
+     "mentions": 132,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52288,7 +52331,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "NVDA": {
@@ -52316,7 +52359,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 72,
+     "mentions": 73,
      "traders": {
       "Chartfest1": "bull",
       "KillaXBT": "bull",
@@ -54603,5 +54646,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-06T09:08:46Z"
+ "desk_updated": "2026-12-06T11:05:52Z"
 }

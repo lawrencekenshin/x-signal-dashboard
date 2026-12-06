@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:06:51Z",
+ "generated_at": "2026-12-06T13:13:54Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 9,
  "history_start": "2026-11-28",
@@ -419,14 +419,14 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 47,
+   "posts": 46,
    "mentions": {
-    "SPX": 10,
     "NDX": 9,
     "VIX": 10,
     "ANT": 1,
     "WGS": 6,
     "VXX": 1,
+    "SPX": 9,
     "SNAP": 4,
     "NVDA": 1,
     "ZIM": 3,
@@ -750,7 +750,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 37,
+   "posts": 36,
    "mentions": {
     "BTC": 3,
     "SPX": 5,
@@ -1807,7 +1807,7 @@
    "usic": false,
    "why": "Award-winning Taipei-based journalist and chip watcher (Culpium).",
    "url": "https://x.com/tculpan",
-   "posts": 4,
+   "posts": 3,
    "mentions": {
     "TSMC": 1
    },
@@ -1922,11 +1922,13 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 67,
+   "posts": 65,
    "mentions": {
-    "BTC": 17,
+    "BTC": 16,
     "SEMIS": 25,
     "ETH": 3,
+    "HOUSING": 2,
+    "SPX": 19,
     "SIVE": 2,
     "PANW": 3,
     "BONDS": 9,
@@ -1949,7 +1951,6 @@
     "QXO": 1,
     "ZTS": 1,
     "SFM": 1,
-    "SPX": 19,
     "MRVL": 1,
     "LITE": 2,
     "COHR": 1,
@@ -1961,8 +1962,7 @@
     "SAMSUNG": 4,
     "SKHYNIX": 4,
     "KRW": 2,
-    "NDX": 8,
-    "HOUSING": 2,
+    "NDX": 7,
     "RUT": 3,
     "NVDA": 8,
     "MU": 3,
@@ -2049,10 +2049,10 @@
       "url": "https://x.com/dubidubabap/status/2129515668546674946"
      },
      "reasons": [
+      "said bought (applied to the broader market in this post)",
+      "said crashing (applied to the broader market in this post)",
       "talked about shorting (applied to the broader market in this post)",
       "described a bounce (applied to the broader market in this post)",
-      "said crashing (applied to the broader market in this post)",
-      "said bought (applied to the broader market in this post)",
       "called a bear market (applied to the broader market in this post)",
       "mentioned a plunge (applied to the broader market in this post)",
       "pointed to support (applied to the broader market in this post)"
@@ -2288,10 +2288,10 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 60,
+   "posts": 58,
    "mentions": {
     "BTC": 38,
-    "SPX": 4
+    "SPX": 3
    },
    "markets": [
     {
@@ -2304,16 +2304,16 @@
      "latest": {
       "stance": "bull",
       "confidence": "high",
-      "created_at": "2026-12-04T19:00:26Z",
-      "id": "2128927424054178236",
-      "url": "https://x.com/KillaXBT/status/2128927424054178236"
+      "created_at": "2026-12-06T12:10:34Z",
+      "id": "2129549055680262623",
+      "url": "https://x.com/KillaXBT/status/2129549055680262623"
      },
      "reasons": [
-      "said bullish",
       "said bought",
       "called a bear market",
       "said bearish",
       "called a bottoming indication",
+      "said bullish",
       "described a bounce"
      ],
      "lean": "bull"
@@ -2539,31 +2539,6 @@
    "text": "So, you thought “private” investing was the way to go in 2026, did ya?\nYTD returns:\nAPO:   -20%\nARES: -20%\nKKR:   -29%\nOWL:   -41%\nWhoopsie!!!",
    "engagement": 2271,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2126997226643738964",
-   "url": "https://x.com/ZeeContrarian1/status/2126997226643738964",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T11:10:31Z",
-   "text": "A lot of people follow accounts on X hoping to find out which stocks to buy. But stock selection is one of the least important things you need to know.\n\nThere is nothing more important than understanding the current sentiment of the market or a specific sector.\n\nLook at Viking",
-   "engagement": 2237,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -3066,61 +3041,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2127003680935211013",
-   "url": "https://x.com/KillaXBT/status/2127003680935211013",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T11:36:10Z",
-   "text": "The short squeeze next year will be glorious. \n\nIf you look at every single midterm since 1978 & what what happens 6-12 months after, the average return is 10.8%-13%. \n\nEither the Fed steps in and starts printing, or the market breaks. More collapses, more downside, everywhere. And if it breaks, it shatters a 50-year record. The S&P 500 has been higher 6 months after every single midterm since 1978. 12 for 12.\n\nSo please, if you are a perma bear, you are simply betting against a dynamic which has been playing out for decades.\n\nThe Fed has no real choice. Print, or the market breaks. Holding back now does far more damage than printing ever would. And if they don't step in, we shatter a 50-year record...\n\nShorts on $BTC are clearly outweighing longs on the mega-TFs. I am bullish on the HTF.",
-   "engagement": 1146,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bullish"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    }
-   ]
   },
   {
    "id": "2127750142648520751",
@@ -4296,6 +4216,61 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129549055680262623",
+   "url": "https://x.com/KillaXBT/status/2129549055680262623",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T12:10:34Z",
+   "text": "Imagine holding for 2,000 days only to be sitting at a loss.\n\nWe’ve just deviated 40% below the previous ATH. At some point, this has to snap. Otherwise, there’s basically no reason to invest in $BTC long term for the average normie.\n\nAssuming you bought the pico top and don’t have a DCA strategy. But honestly, I think it’s quite sad looking at it from this perspective. If a normie wants to invest in crypto and just buys without any knowledge of the markets, there’s a 90% chance they’ll be sitting in losses. Whereas if they buy the S&P 500, there’s a very good chance they’ll be in profit within five years, even after the retracements.\n\nIf we keep deviating significantly below previous ATHs, people are constantly going to round trip years of gains. \n\nThat’s why I lean heavily on the idea that BTC eventually has to decouple and show more strength.\n\nRealistically, if BTC bottoms in the 30-40K region, the next logical target is 160-180K. Following the same four-year cycle retracements and drops, we’d then drop another 50-60%, putting the next bottom around 70-90K. That would mean deviating significantly below the previous cycle ATH yet again, wiping out another four to five years of gains for passive buyers.\n\nIf you’re in crypto, you basically need to be a lot more experienced and buy the drawdowns significantly to outperform. It’s no longer an asset for normies or people with little market knowledge. It’s a game for more advanced investors and traders.\n\nJust my two thoughts.",
+   "engagement": 577,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
   },
   {
    "id": "2127364439028445349",
@@ -10003,23 +9978,6 @@
    "cues": []
   },
   {
-   "id": "2127022356694798550",
-   "url": "https://x.com/JC_ParetsX/status/2127022356694798550",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T12:50:22Z",
-   "text": "Muse just handed me a list of things we do every day that Google's Neon can do better than the models we're already using. The bench just got deeper.",
-   "engagement": 98,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127470311528333414",
    "url": "https://x.com/VolSignals/status/2127470311528333414",
    "author": "VolSignals",
@@ -10297,23 +10255,6 @@
      "how": "$QQQ"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127014876652650994",
-   "url": "https://x.com/dubidubabap/status/2127014876652650994",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T12:20:39Z",
-   "text": "An unusual group has appeared, and it's quite threatening news for the crypto market.\n\nThe existence of CIRG (Cryptography Incident Review Group), with 21 of the world's leading cryptography experts, has been revealed.\n\nNotably, the person who shared the group on X is an Anthropic software engineer and cryptography/security expert https://t.co/BQ3TkK00gt",
-   "engagement": 90,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -10927,6 +10868,23 @@
      "how": "S&P"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129543027962036661",
+   "url": "https://x.com/JC_ParetsX/status/2129543027962036661",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T11:46:37Z",
+   "text": "By the time they're telling your parents all the things we've known for a long time (notice how this only happens after the stock crashed), you're probably not early to the story. You're most likely way too late. https://t.co/yBNMhF40zU",
+   "engagement": 69,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -13750,6 +13708,74 @@
    "cues": []
   },
   {
+   "id": "2129515668546674946",
+   "url": "https://x.com/dubidubabap/status/2129515668546674946",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T09:57:54Z",
+   "text": "I looked back at posts from summer 2025, when the slogan \"jippalbisa\" (sell your house, buy bitcoin) was spreading in Korean bitcoin communities, alongside the bitcoin price at the time.\n\n- July 9: A post urging people to rent their home, lease their car, buy appliances on installment and put all their capital into bitcoin got about 146K views.\n- July 29 ($117,922): Claims appear that you must give up the stability of owning your home, and that one bitcoin will reach 5–10 billion won.\n- Aug 15 (~$117,400): A post about a close friend's successful house-for-bitcoin swap, urging buying in one go whether 100 million or 1 billion won, got about 194K views.\n- Sept 26 ($109,713): A \"jippalbisa mindset\" video appears on YouTube, covering how to overcome the fear and psychological barrier of selling your home.\n- Oct 6: Bitcoin hits its all-time high of $126,198.\n\nThat these claims spread just months before the top is quite interesting from a behavioral finance and psychology perspective.\n\n1. People grow more optimistic as prices rise. Someone too scared of a crash to buy at $20K thinks they must buy at $120K even if it means selling their house. Behavioral finance calls this extrapolation bias: believing recent high returns will continue. The longer a bull market runs, the higher expected returns go and the lower risk awareness falls.\n\n2. Other people's gains feel like your own losses. Your home, bought with hard work and savings, stays flat while you hear of people making hundreds of millions of won from bitcoin in a few years. You haven't lost money, but you feel relatively poorer. When people feel they are losing, they tend to take bigger risks to make it back. This relative deprivation and FOMO drive investment decisions people wouldn't normally make.\n\n3. Social media amplifies this. The stories of 100 winners can get far more exposure than the 900 who failed. Repeated success stories make people overestimate the odds, and like-minded people gather and reinforce each other's conviction — what psychology calls group polarization. Eventually diversification can be seen as a lack of understanding, and not selling your house as a lack of courage. Risk-takers get praised and the cautious get mocked.\n\n4. The bigger the bet, the harder it is to admit you were wrong. If you sold your house, persuaded your family and publicly argued your investment philosophy, changing your mind carries a heavy psychological cost. Rising prices prove you right; falling prices become a chance to buy cheaper. When an investment becomes your identity, objective judgment gets even harder.\n\n5. In the end, investing is about survival. A Bank for International Settlements (BIS) study of crypto trading app data across 95 countries from 2015–2022 found retail investors tend to flow in after prices rise. Based on prices and assumed purchases, researchers estimated 73–81% of retail investors likely lost money on their initial investment.\n\nReturn needed to recover principal on a 500 million won investment after a drop:\n- 50% drop: +100% needed\n- 60% drop: +150% needed\n- 70% drop: +233% needed\n- 80% drop: +400% needed\n\nMeanwhile, living and housing costs keep coming. Even if bitcoin someday regains its previous high, not every investor has the financial capacity to hold on until then.\n\nWhether \"jippalbisa\" is a market-top signal hasn't been proven. But when judging market cycles, you need to watch people's behavior along with price. As a bull market lengthens, expected returns, risk appetite and collective conviction rise along with asset prices. When behavior once seen as reckless starts being praised as courage and insight, suspect psychological overheating. The market will see another cycle, but not every investor will have capital left to take part in it.",
+   "engagement": 37,
+   "mentions": [
+    {
+     "key": "HOUSING",
+     "label": "Homebuilders",
+     "group": "sector",
+     "yahoo": "XHB",
+     "how": "housing"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "bitcoin"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "neutral",
+     "confidence": "low",
+     "reasons": [
+      "said bought (applied to the broader market in this post)",
+      "said crashing (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 2,
+     "bear_score": 1
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    },
+    {
+     "dir": "bear",
+     "reason": "said crashing",
+     "match": "crash"
+    }
+   ]
+  },
+  {
    "id": "2128675797246345247",
    "url": "https://x.com/VolSignals/status/2128675797246345247",
    "author": "VolSignals",
@@ -13874,29 +13900,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2127025993416376634",
-   "url": "https://x.com/JC_ParetsX/status/2127025993416376634",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T13:04:49Z",
-   "text": "Do you think stocks are in a bear market?",
-   "engagement": 37,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    }
-   ]
   },
   {
    "id": "2128584226186707066",
@@ -15141,6 +15144,29 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2129505236112871546",
+   "url": "https://x.com/dubidubabap/status/2129505236112871546",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T09:16:27Z",
+   "text": "Criticism has emerged over Yoo Dong-won's Home Run Lab making repeated leveraged buys and stop-loss sales. The case is a chance to think about the structural problems of the asset management industry and the competitive edge individual investors have.\n\n1. Professional fund managers face career risk. Managers are employees of financial firms. While growing client assets, they must prove their own performance, prevent client outflows and keep their standing in the organization. Even if they correctly analyze an industry's or company's outlook three years out, a few weak quarters can mean smaller mandates and career penalties. A manager's career can end before the investment thesis plays out.\n\n2. This performance pressure distorts investment decisions:\n- In bull markets, chasing to avoid lagging the benchmark\n- In bear markets, stop-losses for risk management and to prevent client outflows\n- In rebounds, re-entry to close the return gap\n- In prolonged underperformance, raising risk exposure to recoup losses\nAdd leverage, and in volatile markets it's easy to fall into a vicious cycle of buying high and selling low.\n\n3. Financial economics explains this as the agency problem and institutional myopia. Clients want to maximize long-term compound returns. Financial firms also weigh AUM growth, fee income, client retention and performance against competing products. Several studies confirm that managers' job security and pay structures affect risk-taking and investment decisions. However, Home Run Lab's specific internal evaluation criteria and trading decision process have not been publicly confirmed.\n\n4. Products that promise high returns are especially vulnerable. When leverage produces high returns in a bull market, client expectations rise too. Even after conditions change, pressure to meet those raised expectations remains. That's why you must separate market returns amplified by leverage from alpha, the manager's true ability to generate excess returns. Skill should be judged not only by cumulative bull-market returns but by maximum drawdown, risk-adjusted returns, market exposure and excess returns after costs.\n\n5. Paradoxically, this is where individual investors have a powerful edge. Individuals are at a disadvantage to institutions in information, capital, analysts and trading infrastructure. But they can use time freely. They don't have to prove quarterly performance, face redemption requests, or beat a benchmark every year. With no good opportunities they can hold cash for a year; if a thesis holds, they can wait years. Of course, excessive leverage or investing money needed to live erases this edge.\n\nThe fundamental paradox of asset management is that the people who must maximize clients' long-term returns constantly have to prove their ability with short-term returns. Individuals can't match institutions' information or trading speed, but they can invest on a time horizon institutions can't bear. Patience and freedom of time are the most underrated competitive edges an individual investor has.",
+   "engagement": 26,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned a drawdown",
+     "match": "drawdown"
+    }
+   ]
   },
   {
    "id": "2128864743226269933",
@@ -17429,23 +17455,6 @@
    "cues": []
   },
   {
-   "id": "2127005448838484002",
-   "url": "https://x.com/KillaXBT/status/2127005448838484002",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T11:43:11Z",
-   "text": "@KoRnLov3r Anddd heres another one... talking about the 1 time I was wrong after 1.5 years of being right. Is that the best you got to counter my arguement?",
-   "engagement": 17,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2125623694458515857",
    "url": "https://x.com/afzal_57/status/2125623694458515857",
    "author": "afzal_57",
@@ -17691,123 +17700,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2127022344380309944",
-   "url": "https://x.com/dubidubabap/status/2127022344380309944",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T12:50:19Z",
-   "text": "Following the launch of the Cryptography Incident Review Group (CIRG) I mentioned earlier, Japanese politicians are moving too.\n\nFormer Japanese digital minister Masaaki Taira urged the government to share related information with all relevant ministries and prepare a response.\n\nStronger cooperation with the US and other allies, major AI developers and the international community https://t.co/JhhxpK19rN",
-   "engagement": 16,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127003935252918759",
-   "url": "https://x.com/dubidubabap/status/2127003935252918759",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T11:37:10Z",
-   "text": "Structural change in Bitcoin's four-year cycle theory: ETFs, AI and the Nasdaq\n\nI once read a post arguing that Bitcoin's financialization could break the old four-year cycle.\n\nI wanted to quote the original but couldn't find it no matter how hard I searched. The idea came back to me, so I looked into the data, and it's a pretty reasonable argument",
-   "engagement": 16,
-   "mentions": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129515668546674946",
-   "url": "https://x.com/dubidubabap/status/2129515668546674946",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T09:57:54Z",
-   "text": "I looked back at posts from summer 2025, when the slogan \"jippalbisa\" (sell your house, buy bitcoin) was spreading in Korean bitcoin communities, alongside the bitcoin price at the time.\n\n- July 9: A post urging people to rent their home, lease their car, buy appliances on installment and put all their capital into bitcoin got about 146K views.\n- July 29 ($117,922): Claims appear that you must give up the stability of owning your home, and that one bitcoin will reach 5–10 billion won.\n- Aug 15 (~$117,400): A post about a close friend's successful house-for-bitcoin swap, urging buying in one go whether 100 million or 1 billion won, got about 194K views.\n- Sept 26 ($109,713): A \"jippalbisa mindset\" video appears on YouTube, covering how to overcome the fear and psychological barrier of selling your home.\n- Oct 6: Bitcoin hits its all-time high of $126,198.\n\nThat these claims spread just months before the top is quite interesting from a behavioral finance and psychology perspective.\n\n1. People grow more optimistic as prices rise. Someone too scared of a crash to buy at $20K thinks they must buy at $120K even if it means selling their house. Behavioral finance calls this extrapolation bias: believing recent high returns will continue. The longer a bull market runs, the higher expected returns go and the lower risk awareness falls.\n\n2. Other people's gains feel like your own losses. Your home, bought with hard work and savings, stays flat while you hear of people making hundreds of millions of won from bitcoin in a few years. You haven't lost money, but you feel relatively poorer. When people feel they are losing, they tend to take bigger risks to make it back. This relative deprivation and FOMO drive investment decisions people wouldn't normally make.\n\n3. Social media amplifies this. The stories of 100 winners can get far more exposure than the 900 who failed. Repeated success stories make people overestimate the odds, and like-minded people gather and reinforce each other's conviction — what psychology calls group polarization. Eventually diversification can be seen as a lack of understanding, and not selling your house as a lack of courage. Risk-takers get praised and the cautious get mocked.\n\n4. The bigger the bet, the harder it is to admit you were wrong. If you sold your house, persuaded your family and publicly argued your investment philosophy, changing your mind carries a heavy psychological cost. Rising prices prove you right; falling prices become a chance to buy cheaper. When an investment becomes your identity, objective judgment gets even harder.\n\n5. In the end, investing is about survival. A Bank for International Settlements (BIS) study of crypto trading app data across 95 countries from 2015–2022 found retail investors tend to flow in after prices rise. Based on prices and assumed purchases, researchers estimated 73–81% of retail investors likely lost money on their initial investment.\n\nReturn needed to recover principal on a 500 million won investment after a drop:\n- 50% drop: +100% needed\n- 60% drop: +150% needed\n- 70% drop: +233% needed\n- 80% drop: +400% needed\n\nMeanwhile, living and housing costs keep coming. Even if bitcoin someday regains its previous high, not every investor has the financial capacity to hold on until then.\n\nWhether \"jippalbisa\" is a market-top signal hasn't been proven. But when judging market cycles, you need to watch people's behavior along with price. As a bull market lengthens, expected returns, risk appetite and collective conviction rise along with asset prices. When behavior once seen as reckless starts being praised as courage and insight, suspect psychological overheating. The market will see another cycle, but not every investor will have capital left to take part in it.",
-   "engagement": 15,
-   "mentions": [
-    {
-     "key": "HOUSING",
-     "label": "Homebuilders",
-     "group": "sector",
-     "yahoo": "XHB",
-     "how": "housing"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "bitcoin"
-    },
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "neutral",
-     "confidence": "low",
-     "reasons": [
-      "said bought (applied to the broader market in this post)",
-      "said crashing (applied to the broader market in this post)"
-     ],
-     "how": [
-      "the market (implied)"
-     ],
-     "bull_score": 2,
-     "bear_score": 1
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    },
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crash"
-    }
-   ]
   },
   {
    "id": "2128858325362356303",
@@ -18154,29 +18046,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2129505236112871546",
-   "url": "https://x.com/dubidubabap/status/2129505236112871546",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T09:16:27Z",
-   "text": "Criticism has emerged over Yoo Dong-won's Home Run Lab making repeated leveraged buys and stop-loss sales. The case is a chance to think about the structural problems of the asset management industry and the competitive edge individual investors have.\n\n1. Professional fund managers face career risk. Managers are employees of financial firms. While growing client assets, they must prove their own performance, prevent client outflows and keep their standing in the organization. Even if they correctly analyze an industry's or company's outlook three years out, a few weak quarters can mean smaller mandates and career penalties. A manager's career can end before the investment thesis plays out.\n\n2. This performance pressure distorts investment decisions:\n- In bull markets, chasing to avoid lagging the benchmark\n- In bear markets, stop-losses for risk management and to prevent client outflows\n- In rebounds, re-entry to close the return gap\n- In prolonged underperformance, raising risk exposure to recoup losses\nAdd leverage, and in volatile markets it's easy to fall into a vicious cycle of buying high and selling low.\n\n3. Financial economics explains this as the agency problem and institutional myopia. Clients want to maximize long-term compound returns. Financial firms also weigh AUM growth, fee income, client retention and performance against competing products. Several studies confirm that managers' job security and pay structures affect risk-taking and investment decisions. However, Home Run Lab's specific internal evaluation criteria and trading decision process have not been publicly confirmed.\n\n4. Products that promise high returns are especially vulnerable. When leverage produces high returns in a bull market, client expectations rise too. Even after conditions change, pressure to meet those raised expectations remains. That's why you must separate market returns amplified by leverage from alpha, the manager's true ability to generate excess returns. Skill should be judged not only by cumulative bull-market returns but by maximum drawdown, risk-adjusted returns, market exposure and excess returns after costs.\n\n5. Paradoxically, this is where individual investors have a powerful edge. Individuals are at a disadvantage to institutions in information, capital, analysts and trading infrastructure. But they can use time freely. They don't have to prove quarterly performance, face redemption requests, or beat a benchmark every year. With no good opportunities they can hold cash for a year; if a thesis holds, they can wait years. Of course, excessive leverage or investing money needed to live erases this edge.\n\nThe fundamental paradox of asset management is that the people who must maximize clients' long-term returns constantly have to prove their ability with short-term returns. Individuals can't match institutions' information or trading speed, but they can invest on a time horizon institutions can't bear. Patience and freedom of time are the most underrated competitive edges an individual investor has.",
-   "engagement": 13,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    }
-   ]
   },
   {
    "id": "2128936661358899428",
@@ -18745,31 +18614,6 @@
      "group": "stock",
      "yahoo": "NVDA",
      "how": "Nvidia"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127023627153657985",
-   "url": "https://x.com/KillaXBT/status/2127023627153657985",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T12:55:25Z",
-   "text": "@Waltonius Letting the market completely collapse does more harm than good. That is why they continue to print despite inflation.",
-   "engagement": 12,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
     }
    ],
    "stances": [],
@@ -20177,23 +20021,6 @@
    ]
   },
   {
-   "id": "2127000543918997817",
-   "url": "https://x.com/tculpan/status/2127000543918997817",
-   "author": "tculpan",
-   "name": "Tim Culpan",
-   "avatar": "https://pbs.twimg.com/profile_images/497556132395638785/MBFB0iEx_bigger.jpeg",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-29T11:23:42Z",
-   "text": "💯this. \nPeople want to ignore Beijing’s agency. https://t.co/pO4OYLNCvl",
-   "engagement": 7,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2123855588497232036",
    "url": "https://x.com/afzal_57/status/2123855588497232036",
    "author": "afzal_57",
@@ -20416,6 +20243,23 @@
      "how": "$MU"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129543173005250594",
+   "url": "https://x.com/dubidubabap/status/2129543173005250594",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-06T11:47:12Z",
+   "text": "Bud Light, the No. 1 beer in the US market for more than 20 years, lost its market dominance after a single marketing controversy.\n\nAfter its 2023 collaboration with a transgender influencer, a boycott spread, and by July 2024 it had fallen to third place by US retail sales.\n\nAccording to a study published in 2026, purchases of the product by households that used to buy Bud Light regularly fell 34–37%.\n\nThere are counterexamples.\n\nIn 2018 Nike made Colin Kaepernick, controversial for his protest against racism, the face of an ad campaign. Despite a boycott, short-term online sales rose.\n\nIn 2020 Goya Foods faced a boycott after its CEO's remarks supporting Trump, but a buy-in campaign by supporters actually raised sales 22%. That effect, however, vanished within three weeks.\n\nWhat matters here is consumers' buying habits.\n\nThe moment a customer who drank Bud Light every week switches to a rival beer, the company loses years of future revenue.\n\nBy contrast, there's no guarantee that someone who backs a company on social media and buys its product once or twice becomes a long-term customer.\n\nLosing existing customers and gaining new ones have asymmetric economic value.\n\nEspecially in markets like beer, with many substitutes and low switching costs, changed consumption habits can persist even after a boycott ends. Companies then have to spend extra on advertising and discounts to win customers back.\n\nTrying to win new customer segments is necessary. But whether to change the existing brand or nurture a separate new brand in the process must be decided on strictly economic grounds.\n\nWhat executives must know is who supports their brand, who actually pays, and who will still be buying the product 10 years from now.\n\nApplause on social media disappears in a day, but loyal customers generate cash flow for decades.",
+   "engagement": 5,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -21561,11 +21405,123 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 320,
+    "posts": 325,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2129559758214406349",
+    "url": "https://x.com/NikkeiAsia/status/2129559758214406349",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T12:53:06Z",
+    "text": "Pakistan's Habib Bank to launch remittance service in Europe\n\nPartnership with Belmoney and RemitONE marks Pakistan's first RaaS offering\n\nhttps://t.co/yHN9QG1eTJ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129554477778608388",
+    "url": "https://x.com/NikkeiAsia/status/2129554477778608388",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T12:32:07Z",
+    "text": "China's Neolix becomes first to test robovan in Europe\n\nBrussels is initial trial site, with startup also making moves in Portugal and Japan\n\nhttps://t.co/BSuv9a6GgC https://t.co/6O2xXFXLwT",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129553973090668833",
+    "url": "https://x.com/NikkeiAsia/status/2129553973090668833",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T12:30:07Z",
+    "text": "India set to expand parliament, reserve 33% of seats for women\n\nCritics say huge electoral reform could help PM Modi's party\n\nIndia will possibly have the most female lawmakers among countries that elect them democratically.\n\nhttps://t.co/xW6q9iPk9f https://t.co/EOsiyCxfk9",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129550205565456891",
+    "url": "https://x.com/NikkeiAsia/status/2129550205565456891",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T12:15:08Z",
+    "text": "'Capitalist' competition drives China's rise in research\n\nUniversity of Tokyo professor says Chinese academia aggressively rewards talent\nhttps://t.co/up7lcpU8tf",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129546416506736768",
+    "url": "https://x.com/NikkeiAsia/status/2129546416506736768",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T12:00:05Z",
+    "text": "More than half of new drugs approved in the U.S. remain unavailable in Japan.\nBut Tokyo is working to make its market more attractive to global drugmakers.\nhttps://t.co/PwUwZ8psKw",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129546404498641237",
+    "url": "https://x.com/Focus_Taiwan/status/2129546404498641237",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-06T12:00:02Z",
+    "text": "Taiwan Semiconductor Manufacturing Co.'s (#TSMC) expansion in Arizona will not reduce U.S. reliance on Taiwan chips before President #DonaldTrump leaves office, a U.S. scholar said Saturday. https://t.co/nhoONujeg0",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129536595434799136",
+    "url": "https://x.com/NikkeiAsia/status/2129536595434799136",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-06T11:21:03Z",
+    "text": "Militants attack Barrick gold mine in Pakistan, take foreign hostages\n\nMore than 950 rescued; three foreigners and five Pakistanis killed\n\nhttps://t.co/3TmygyolWy",
+    "engagement": 12,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2129523747216580771",
     "url": "https://x.com/Focus_Taiwan/status/2129523747216580771",
@@ -21576,7 +21532,7 @@
     "region": "TW",
     "created_at": "2026-12-06T10:30:00Z",
     "text": "Taiwan's Ministry of National Defense said Saturday it plans to train more reservists in 2027 and has no plans to extend its 14-day intensive training program to 20 days. https://t.co/vyW8itiRwe",
-    "engagement": 2,
+    "engagement": 8,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21592,7 +21548,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T09:45:09Z",
     "text": "OPINION: Singapore's neutrality is ignored by both US and China\n\nThe island country's effort to be a bridge between East and West is under threat\nhttps://t.co/fk9nF43sMy",
-    "engagement": 5,
+    "engagement": 6,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21608,7 +21564,7 @@
     "region": "ASIA",
     "created_at": "2026-12-06T09:18:04Z",
     "text": "VinFast buys its way into Mexico amid stalled US factory plan\nhttps://t.co/21ucNy728W https://t.co/oFtHjgzEVI",
-    "engagement": 11,
+    "engagement": 18,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -29725,38 +29681,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127020083725631703",
-    "url": "https://x.com/NikkeiAsia/status/2127020083725631703",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-29T12:41:20Z",
-    "text": "'Plan B' spreads as countries hedge against great-power deals\nhttps://t.co/dnoKnxaMBQ",
-    "engagement": 10,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127002133841240384",
-    "url": "https://x.com/Focus_Taiwan/status/2127002133841240384",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-11-29T11:30:01Z",
-    "text": "Three candidates who narrowly lost Taiwan's Nov. 28 local elections said Sunday they would seek recounts, with two of them stating they had already filed applications with district courts. https://t.co/jR6pR6VbjB",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -29768,7 +29692,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 132,
+   "mentions": 130,
    "traders_mentioning": 28,
    "bull": 5,
    "bear": 5,
@@ -29859,7 +29783,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 44,
+   "mentions": 43,
    "traders_mentioning": 14,
    "bull": 3,
    "bear": 2,
@@ -30189,7 +30113,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 73,
+   "mentions": 72,
    "traders_mentioning": 12,
    "bull": 2,
    "bear": 1,
@@ -34039,14 +33963,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 132,
+   "n": 130,
    "traders": 28
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 73,
+   "n": 72,
    "traders": 12
   },
   {
@@ -34060,7 +33984,7 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 44,
+   "n": 43,
    "traders": 14
   },
   {
@@ -36812,7 +36736,7 @@
      },
      {
       "key": "SPX",
-      "n": 10,
+      "n": 9,
       "lean": "bear"
      },
      {
@@ -40049,7 +39973,7 @@
      },
      {
       "key": "BTC",
-      "n": 17,
+      "n": 16,
       "lean": "bear"
      },
      {
@@ -40059,7 +39983,7 @@
      },
      {
       "key": "NDX",
-      "n": 8,
+      "n": 7,
       "lean": "bear"
      },
      {
@@ -40448,7 +40372,7 @@
      },
      {
       "key": "SPX",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -40544,35 +40468,6 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "Indexes are pulling back right on schedule. Our longs are holding up relatively well - profitable on balance -  so I'm encouraged. Now comes the real test: can the market avoid distribution? Do stock setups and recent breakouts hold up? htt"
-  },
-  {
-   "post_id": "2127003680935211013",
-   "url": "https://x.com/KillaXBT/status/2127003680935211013",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-11-29T11:36:10Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bullish"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-11-29",
-    "close": 59959.4844
-   },
-   "price_now": {
-    "date": "2026-12-05",
-    "close": 43062.9609
-   },
-   "pct": -28.18,
-   "aligned": false,
-   "excerpt": "The short squeeze next year will be glorious. \n\nIf you look at every single midterm since 1978 & what what happens 6-12 months after, the average return is 10.8%-13%. \n\nEither the Fed steps in and starts printing, or the market breaks. More"
   },
   {
    "post_id": "2127195800468164929",
@@ -40831,6 +40726,35 @@
    "pct": -5.06,
    "aligned": false,
    "excerpt": "Bottoming phase $BTC w/ @KillaXBT https://t.co/oKhyq0BasO"
+  },
+  {
+   "post_id": "2129549055680262623",
+   "url": "https://x.com/KillaXBT/status/2129549055680262623",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-06T12:10:34Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-05",
+    "close": 43062.9609
+   },
+   "price_now": {
+    "date": "2026-12-05",
+    "close": 43062.9609
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Imagine holding for 2,000 days only to be sitting at a loss.\n\nWe’ve just deviated 40% below the previous ATH. At some point, this has to snap. Otherwise, there’s basically no reason to invest in $BTC long term for the average normie.\n\nAssum"
   },
   {
    "post_id": "2127714214563168623",
@@ -52242,7 +52166,7 @@
      "bear": 5,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 132,
+     "mentions": 130,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52262,7 +52186,7 @@
      "bear": 2,
      "neutral": 2,
      "score": 0.143,
-     "mentions": 44,
+     "mentions": 43,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
@@ -52359,7 +52283,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 73,
+     "mentions": 72,
      "traders": {
       "Chartfest1": "bull",
       "KillaXBT": "bull",

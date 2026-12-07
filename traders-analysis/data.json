@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:09:13Z",
+ "generated_at": "2026-12-07T23:14:48Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 11,
  "history_start": "2026-11-28",
@@ -97,7 +97,7 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 14,
+   "posts": 13,
    "mentions": {
     "SPX": 6,
     "NDX": 5,
@@ -199,7 +199,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 15,
+   "posts": 13,
    "mentions": {
     "RAL": 1,
     "BTC": 1,
@@ -302,7 +302,7 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 11,
+   "posts": 12,
    "mentions": {
     "OIL": 2,
     "NDX": 2,
@@ -702,14 +702,14 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 28,
+   "posts": 29,
    "mentions": {
     "BTC": 3,
     "SPX": 3,
     "RUT": 1,
     "VIX": 1,
     "ETH": 2,
-    "BONDS": 2,
+    "BONDS": 1,
     "DJI": 1
    },
    "markets": [
@@ -801,18 +801,17 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 67,
+   "posts": 66,
    "mentions": {
-    "VIX": 5,
-    "SPX": 33,
-    "GOLD": 1
+    "VIX": 4,
+    "SPX": 30
    },
    "markets": [
     {
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
-     "bull": 5,
+     "bull": 3,
      "bear": 0,
      "neutral": 0,
      "latest": {
@@ -824,28 +823,8 @@
      },
      "reasons": [
       "described a bounce",
-      "said bullish",
       "said bought (applied to the broader market in this post)",
       "said bought"
-     ],
-     "lean": "bull"
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-11-30T21:15:30Z",
-      "id": "2127511866444251168",
-      "url": "https://x.com/VolSignals/status/2127511866444251168"
-     },
-     "reasons": [
-      "mentioned a breakout"
      ],
      "lean": "bull"
     }
@@ -861,27 +840,26 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 35,
+   "posts": 33,
    "mentions": {
     "TSLA": 3,
     "IREN": 3,
     "CRWV": 3,
     "NBIS": 3,
-    "SPX": 6,
-    "NDX": 4,
-    "SEMIS": 3,
+    "SPX": 5,
+    "NDX": 3,
+    "SEMIS": 4,
     "NVDA": 3,
     "AMD": 3,
     "MU": 2,
     "INTC": 2,
+    "SPCX": 3,
     "BTC": 1,
-    "SPCX": 2,
     "BE": 2,
     "MSTR": 1,
-    "MSFT": 2,
+    "MSFT": 1,
     "AMZN": 1,
     "APP": 2,
-    "OSCR": 1,
     "GOLD": 2,
     "CRWD": 1,
     "NET": 3,
@@ -895,7 +873,7 @@
      "key": "TSLA",
      "label": "TSLA",
      "group": "stock",
-     "bull": 2,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
      "latest": {
@@ -1045,45 +1023,6 @@
      "lean": "bull"
     },
     {
-     "key": "OSCR",
-     "label": "OSCR",
-     "group": "stock",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-11-30T21:38:10Z",
-      "id": "2127517570286989629",
-      "url": "https://x.com/pdicarlotrader/status/2127517570286989629"
-     },
-     "reasons": [
-      "said bullish",
-      "mentioned a breakout"
-     ],
-     "lean": "bull"
-    },
-    {
-     "key": "MSFT",
-     "label": "MSFT",
-     "group": "stock",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "low",
-      "created_at": "2026-11-30T21:39:31Z",
-      "id": "2127517910327505017",
-      "url": "https://x.com/pdicarlotrader/status/2127517910327505017"
-     },
-     "reasons": [
-      "described a bounce"
-     ],
-     "lean": "bull"
-    },
-    {
      "key": "EBAY",
      "label": "EBAY",
      "group": "stock",
@@ -1154,10 +1093,9 @@
    "usic": false,
    "why": "Unknown Market Wizards interviewee; social-arbitrage / consumer-trend trader and founder of Ticker Tags ($20k to eight-figure track record).",
    "url": "https://x.com/ChrisCamillo",
-   "posts": 6,
+   "posts": 5,
    "mentions": {
-    "AMZN": 2,
-    "BE": 1
+    "AMZN": 2
    },
    "markets": []
   },
@@ -1577,7 +1515,7 @@
    "usic": true,
    "why": "Former market maker and CFA/CMT; 4th in the 2020 U.S. Investing Championship at +346%.",
    "url": "https://x.com/Trader_mcaruso",
-   "posts": 4,
+   "posts": 5,
    "mentions": {
     "NVDA": 1,
     "ANT": 1,
@@ -1835,14 +1773,14 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 67,
+   "posts": 68,
    "mentions": {
     "BTC": 19,
-    "SEMIS": 24,
+    "SEMIS": 25,
     "HOUSING": 2,
-    "SPX": 19,
+    "SPX": 20,
     "PANW": 3,
-    "BONDS": 10,
+    "BONDS": 11,
     "AAPL": 1,
     "COST": 1,
     "JPM": 1,
@@ -1869,20 +1807,20 @@
     "AXTI": 1,
     "TAIEX": 1,
     "USD": 1,
-    "KOSPI": 11,
-    "SAMSUNG": 3,
-    "SKHYNIX": 3,
+    "KOSPI": 12,
+    "SAMSUNG": 4,
+    "SKHYNIX": 4,
     "KRW": 2,
     "CORZ": 1,
     "RIOT": 1,
-    "NDX": 8,
-    "RUT": 3,
-    "NVDA": 9,
-    "MU": 3,
+    "NDX": 9,
+    "RUT": 4,
+    "NVDA": 10,
+    "MU": 4,
     "PLTR": 1,
     "NET": 2,
     "IBM": 2,
-    "MSFT": 1,
+    "MSFT": 2,
     "GOOGL": 1,
     "HO": 1,
     "MSTR": 3,
@@ -1907,18 +1845,21 @@
     "SOL": 1,
     "AEHR": 1,
     "BE": 2,
-    "VIX": 4,
+    "VIX": 5,
     "DJI": 2,
     "RBRK": 1,
+    "TSLA": 3,
+    "SNDK": 2,
+    "ANT": 1,
+    "META": 1,
+    "MOD": 1,
     "COIN": 1,
     "CRM": 1,
     "IBIT": 1,
-    "TSLA": 2,
     "SPCX": 2,
     "AMZN": 1,
     "GOLD": 1,
     "AMD": 1,
-    "SNDK": 1,
     "STX": 1,
     "WDC": 1,
     "TTMI": 1,
@@ -2243,9 +2184,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 57,
+   "posts": 58,
    "mentions": {
-    "BTC": 40,
+    "BTC": 41,
     "SPX": 3
    },
    "markets": [
@@ -4284,31 +4225,6 @@
    "cues": []
   },
   {
-   "id": "2127532615548690462",
-   "url": "https://x.com/ChrisCamillo/status/2127532615548690462",
-   "author": "ChrisCamillo",
-   "name": "Chris Camillo",
-   "avatar": "https://pbs.twimg.com/profile_images/2095729595446403072/akEWrK8H_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-30T22:37:57Z",
-   "text": "in less existential news… $BE",
-   "engagement": 481,
-   "mentions": [
-    {
-     "key": "BE",
-     "label": "BE",
-     "group": "stock",
-     "yahoo": "BE",
-     "how": "$BE"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2123637653266640967",
    "url": "https://x.com/JLawStock/status/2123637653266640967",
    "author": "JLawStock",
@@ -4754,54 +4670,6 @@
    ]
   },
   {
-   "id": "2127519068928569419",
-   "url": "https://x.com/pdicarlotrader/status/2127519068928569419",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T21:44:08Z",
-   "text": "This is the BIGGEST week for $TSLA in years\n\nWe are very close to confirming the Weekly Smart Money Back back into a bullish state\n\nThe last time this happened price rallied +60% in a year\n\nThis video will break the setup down simply and how I will trade it 👇 https://t.co/5SMpLj1yoU",
-   "engagement": 388,
-   "mentions": [
-    {
-     "key": "TSLA",
-     "label": "TSLA",
-     "group": "stock",
-     "yahoo": "TSLA",
-     "how": "$TSLA"
-    }
-   ],
-   "stances": [
-    {
-     "key": "TSLA",
-     "label": "TSLA",
-     "group": "stock",
-     "yahoo": "TSLA",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bullish"
-     ],
-     "how": [
-      "$TSLA"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    }
-   ]
-  },
-  {
    "id": "2128466843958673631",
    "url": "https://x.com/Chartfest1/status/2128466843958673631",
    "author": "Chartfest1",
@@ -4839,6 +4707,31 @@
    "created_at": "2026-12-02T19:11:54Z",
    "text": "I hope you like ranges.\n\nThe last 3 $BTC ranges each lasted exactly 63 days before breaking. We’re currently on day 9 of this one.\n\nFor now, it makes sense to ping pong the range. Bid below the mid range and sell or short above it. Of course, keep your invalidation levels clear. https://t.co/ism4AVceDr",
    "engagement": 370,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130066705506275654",
+   "url": "https://x.com/KillaXBT/status/2130066705506275654",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T22:27:31Z",
+   "text": "Starting to feel like sub-30K calls are this cycle’s version of the 10-12K calls last cycle.\n\nOnly time will tell what's in store for $BTC",
+   "engagement": 328,
    "mentions": [
     {
      "key": "BTC",
@@ -5570,23 +5463,6 @@
    "cues": []
   },
   {
-   "id": "2127513587912757524",
-   "url": "https://x.com/PeterLBrandt/status/2127513587912757524",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-30T21:22:21Z",
-   "text": "The ultimate indicator in trading is not MACH D or RSI or anything of the like\n\nThe ultimate indicator is the changes in your account balance",
-   "engagement": 251,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128883591161708648",
    "url": "https://x.com/ZeeContrarian1/status/2128883591161708648",
    "author": "ZeeContrarian1",
@@ -6216,6 +6092,38 @@
    "text": "We’re going into FOMC at 7250 aren’t we?",
    "engagement": 206,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130056598814875941",
+   "url": "https://x.com/pdicarlotrader/status/2130056598814875941",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T21:47:22Z",
+   "text": "$TSLA &amp; $SPCX Merger Negotiations have been terminated ❌\n\nThe special merger committee  has been dissolved and advisers have been released\n\nThe stock is down over 10% today \n\nIn this video we will break down my thoughts including the technicals\n\nDon't miss it 👇 https://t.co/UhevftmxA1",
+   "engagement": 205,
+   "mentions": [
+    {
+     "key": "TSLA",
+     "label": "TSLA",
+     "group": "stock",
+     "yahoo": "TSLA",
+     "how": "$TSLA"
+    },
+    {
+     "key": "SPCX",
+     "label": "SPCX",
+     "group": "stock",
+     "yahoo": "SPCX",
+     "how": "$SPCX"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -7351,6 +7259,37 @@
    "cues": []
   },
   {
+   "id": "2130058119862423957",
+   "url": "https://x.com/pdicarlotrader/status/2130058119862423957",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T21:53:24Z",
+   "text": "$SOXX Semiconductors are sitting in the STRONGEST long-term buy zone in our system\n\nToday we're doing a deep dive on the sector as a whole\n\nI'll cover why I'm extremely bullish for the next 12–24 months and exactly what needs to happen to confirm the bottom\n\nWatch now 👇 https://t.co/iuwzNyDY6N",
+   "engagement": 150,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "$SOXX"
+    }
+   ],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
+  },
+  {
    "id": "2128946722516640242",
    "url": "https://x.com/VolSignals/status/2128946722516640242",
    "author": "VolSignals",
@@ -8011,38 +7950,6 @@
      "match": "bear market"
     }
    ]
-  },
-  {
-   "id": "2127519894053015580",
-   "url": "https://x.com/pdicarlotrader/status/2127519894053015580",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T21:47:24Z",
-   "text": "$SPY $QQQ are both up over +7% since we hit our long term Smart Money Zone\n\nI said we shouldn't panic, and so far I was right\n\nNow, we are moving into a KEY resistance level this week\n\nIf we are going to reject one more time... it's right now\n\nFull video and analysis below. Don't miss it",
-   "engagement": 126,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2127940082510541157",
@@ -9163,54 +9070,6 @@
    "cues": []
   },
   {
-   "id": "2127538310147170693",
-   "url": "https://x.com/VolSignals/status/2127538310147170693",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T23:00:35Z",
-   "text": "an $18 billion bullish bet on the S&amp;P?\n\nthe trade cost about $36 million\n\nthe most it can make is about $6 million\n\nand it's the third one in a week\n\nhere's what actually traded.. and how we know\n\n(thread) https://t.co/Wq87ZMSfWc",
-   "engagement": 95,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bullish"
-     ],
-     "how": [
-      "S&P"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    }
-   ]
-  },
-  {
    "id": "2129908807195115724",
    "url": "https://x.com/trendforce/status/2129908807195115724",
    "author": "trendforce",
@@ -9445,31 +9304,6 @@
    "cues": []
   },
   {
-   "id": "2127524278731931918",
-   "url": "https://x.com/JC_ParetsX/status/2127524278731931918",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T22:04:50Z",
-   "text": "Bonds and Commodities think your inflation theories are hilarious https://t.co/93fDZNiZ1l",
-   "engagement": 86,
-   "mentions": [
-    {
-     "key": "BONDS",
-     "label": "US bonds (TLT)",
-     "group": "bonds",
-     "yahoo": "TLT",
-     "how": "Bonds"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127796545248510124",
    "url": "https://x.com/jackschwager/status/2127796545248510124",
    "author": "jackschwager",
@@ -9575,6 +9409,23 @@
      "how": "NDX"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130060030317596993",
+   "url": "https://x.com/Trader_mcaruso/status/2130060030317596993",
+   "author": "Trader_mcaruso",
+   "name": "Matt Caruso, CFA, CMT",
+   "avatar": "https://pbs.twimg.com/profile_images/1433237863072772102/XN58PHuo_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-07T22:01:00Z",
+   "text": "Bearishness is high going into Wednesday's Fed.\nThat might be exactly why a Santa rally is still on the table.\n\n@Crowded_Mkt_Rpt and I break down the FED, the weak jobs print, new Stock Leaders, and the AI trade.\n\nNew Markets Unscripted 👇\nhttps://t.co/UcZyop4ldg",
+   "engagement": 81,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -10246,61 +10097,6 @@
    "cues": []
   },
   {
-   "id": "2127511866444251168",
-   "url": "https://x.com/VolSignals/status/2127511866444251168",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T21:15:30Z",
-   "text": "today's S&P session drawn on top of the Gamma profile in VS3D\n\ngold = market makers short gamma. blue = long gamma\n\nthe morning was all gold.. about a 60 point range and a breakout after lunch\n\nthen from 2 o'clock the index sat inside the blue for an hour and a half and barely moved 15 points\n\nit poked out the top in the last 15 minutes, got near 7370, and came right back in before the bell\n\nthat blue pocket was on the profile before noon\n\nit's not magic.. it's just mechanics",
-   "engagement": 64,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "how": "gold"
-    }
-   ],
-   "stances": [
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "mentioned a breakout"
-     ],
-     "how": [
-      "gold"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned a breakout",
-     "match": "breakout"
-    }
-   ]
-  },
-  {
    "id": "2130025143376261281",
    "url": "https://x.com/JC_ParetsX/status/2130025143376261281",
    "author": "JC_ParetsX",
@@ -10676,60 +10472,6 @@
    "cues": []
   },
   {
-   "id": "2127517570286989629",
-   "url": "https://x.com/pdicarlotrader/status/2127517570286989629",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T21:38:10Z",
-   "text": "$OSCR ready for +30% breakout over the next 60 days\n\nPrice is pulled back into the Weekly Smart Money Band\n\nThis is a strong discount level within bullish market strucutre\n\n70%+ of the time price will bottom and resume trading back at swing high https://t.co/8UxA7TDP1I",
-   "engagement": 59,
-   "mentions": [
-    {
-     "key": "OSCR",
-     "label": "OSCR",
-     "group": "stock",
-     "yahoo": "OSCR",
-     "how": "$OSCR"
-    }
-   ],
-   "stances": [
-    {
-     "key": "OSCR",
-     "label": "OSCR",
-     "group": "stock",
-     "yahoo": "OSCR",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bullish",
-      "mentioned a breakout"
-     ],
-     "how": [
-      "$OSCR"
-     ],
-     "bull_score": 4,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    },
-    {
-     "dir": "bull",
-     "reason": "mentioned a breakout",
-     "match": "breakout"
-    }
-   ]
-  },
-  {
    "id": "2104769378378223791",
    "url": "https://x.com/dryan310/status/2104769378378223791",
    "author": "dryan310",
@@ -11083,54 +10825,6 @@
    "cues": []
   },
   {
-   "id": "2127517910327505017",
-   "url": "https://x.com/pdicarlotrader/status/2127517910327505017",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T21:39:31Z",
-   "text": "$MSFT ideal buy zone for the next two months 🚀\n\nTesting bottom Weekly Smart Money Band\n\nMost of the time price will bounce here, and rally for the next 60 days\n\nUpside target $550 by end of January https://t.co/hSAO7M9jnr",
-   "engagement": 54,
-   "mentions": [
-    {
-     "key": "MSFT",
-     "label": "MSFT",
-     "group": "stock",
-     "yahoo": "MSFT",
-     "how": "$MSFT"
-    }
-   ],
-   "stances": [
-    {
-     "key": "MSFT",
-     "label": "MSFT",
-     "group": "stock",
-     "yahoo": "MSFT",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "described a bounce"
-     ],
-     "how": [
-      "$MSFT"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "bounce"
-    }
-   ]
-  },
-  {
    "id": "2129992652397682964",
    "url": "https://x.com/JC_ParetsX/status/2129992652397682964",
    "author": "JC_ParetsX",
@@ -11282,8 +10976,8 @@
    "cues": []
   },
   {
-   "id": "2127511847301529995",
-   "url": "https://x.com/VolSignals/status/2127511847301529995",
+   "id": "2130056125600911829",
+   "url": "https://x.com/VolSignals/status/2130056125600911829",
    "author": "VolSignals",
    "name": "VolSignals",
    "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
@@ -11291,9 +10985,9 @@
    "region": "",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-11-30T21:15:26Z",
-   "text": "For two weeks this month, one number decided which S&amp;P you were trading\n\nabove 7500 the dips got bought\n\nbelow 7500 the rallies got sold\n\nwhy would one strike do that?\n\nex market maker here.. it comes down to how one big position gets hedged\n\n(thread) https://t.co/BhJZbbkGAr",
-   "engagement": 52,
+   "created_at": "2026-12-07T21:45:29Z",
+   "text": "How much is the options market pricing for Wednesday's Fed day?\n\nAbout 1.1%.. call it 80 points in the S&amp;P\n\nThat's the MOST of any Fed meeting this year\n\n(thread) https://t.co/CnosEaW3cx",
+   "engagement": 53,
    "mentions": [
     {
      "key": "SPX",
@@ -11303,31 +10997,25 @@
      "how": "S&P"
     }
    ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought"
-     ],
-     "how": [
-      "S&P"
-     ],
-     "bull_score": 3,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130071419715219639",
+   "url": "https://x.com/JC_ParetsX/status/2130071419715219639",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T22:46:15Z",
+   "text": "All day I was thinking: is this the retest? Or is it just about to melt through like butter? https://t.co/jqWaPfDpIx",
+   "engagement": 52,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2129246236255604817",
@@ -11730,38 +11418,6 @@
    "text": "Retail stocks historically do well during bull markets. https://t.co/AeugvUSpps",
    "engagement": 46,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127529632396181882",
-   "url": "https://x.com/VolSignals/status/2127529632396181882",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T22:26:06Z",
-   "text": "VIX has dropped about 12 points in ten days\n\nand that drop alone has had market makers buying S&amp;P futures\n\nthis is today's Vanna profile in VS3D.. it's one color, top to bottom\n\nhere's what that means\n\n(thread) https://t.co/3Wng6wdmUW",
-   "engagement": 46,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -12280,23 +11936,6 @@
    "cues": []
   },
   {
-   "id": "2127512058510131239",
-   "url": "https://x.com/PeterLBrandt/status/2127512058510131239",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-11-30T21:16:16Z",
-   "text": "Druck is referring to the reliability of patterns to predict or forecast prices. That should not be the function of charts. Remember, Stan looks at many many charts each day. That should tell you something https://t.co/mBmyOenLHS",
-   "engagement": 40,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2103592654789644293",
    "url": "https://x.com/DeMarkAnalytics/status/2103592654789644293",
    "author": "DeMarkAnalytics",
@@ -12772,6 +12411,23 @@
    "cues": []
   },
   {
+   "id": "2130062049015455801",
+   "url": "https://x.com/McClellanOsc/status/2130062049015455801",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T22:09:01Z",
+   "text": "If one looks at charts closely enough, one can come to see that the moment of a 50MA-200MA crossing in either direction often marks a meaningful turning point, not necessarily a permanent one, but still meaningful. See https://t.co/K5rm7F5ku3 for more. https://t.co/haXsucUD6Y",
+   "engagement": 37,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129750307223621888",
    "url": "https://x.com/VolSignals/status/2129750307223621888",
    "author": "VolSignals",
@@ -13043,6 +12699,29 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130070493470339362",
+   "url": "https://x.com/VolSignals/status/2130070493470339362",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T22:42:35Z",
+   "text": "The far OTM call spread buyer was back today..\n\n3,800 Feb 26 8250 / 8400 and 2,600 Jan 8 7850 / 8000 call spreads, bought two minutes apart around 3:15 PM ET for about $1.3M.\n\n94,700 spreads and $22.7M paid since Nov 23. Nothing sold.\n\nThe Flow Tracker / Position report for this https://t.co/m08kQqywYH",
+   "engagement": 34,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
   },
   {
    "id": "2129672755415036004",
@@ -13503,23 +13182,6 @@
    "cues": []
   },
   {
-   "id": "2127514628091760921",
-   "url": "https://x.com/alphatrends/status/2127514628091760921",
-   "author": "alphatrends",
-   "name": "Brian Shannon, CMT",
-   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T21:26:29Z",
-   "text": "Unofficial numbers at the end of November,  no adjustments for dividends etc https://t.co/XJ6vX0hBPY",
-   "engagement": 31,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127113224872955985",
    "url": "https://x.com/PradeepBonde/status/2127113224872955985",
    "author": "PradeepBonde",
@@ -13903,6 +13565,31 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130071229310664759",
+   "url": "https://x.com/VolSignals/status/2130071229310664759",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T22:45:30Z",
+   "text": "Over 700 people are registered for tonight\n\nMatt and I go live at 7 PM ET on the S&amp;P position into Wednesday's Fed meeting-\n\nthe dealer position by expiration\nthe largest positions still open\nthe hedge if vol comes in vs if it doesn't\n\nit's free\nhttps://t.co/InxGjsf6JJ https://t.co/lnvnIGXbcI",
+   "engagement": 27,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
     }
    ],
    "stances": [],
@@ -14553,31 +14240,6 @@
      "group": "stock",
      "yahoo": "ZIM",
      "how": "$ZIM"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127529366150144488",
-   "url": "https://x.com/VolSignals/status/2127529366150144488",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T22:25:03Z",
-   "text": "today's S&P straddle was about $56 this morning\n\nthat's the options market pricing a move of roughly three quarters of a percent, either way, by the close\n\nbuying options today? you need MORE than that\n\nselling them? you need less\n\nevery 0DTE trade is a bet against that number.. whether you looked at it or not",
-   "engagement": 25,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
     }
    ],
    "stances": [],
@@ -16980,6 +16642,23 @@
    ]
   },
   {
+   "id": "2130070746936254532",
+   "url": "https://x.com/VolSignals/status/2130070746936254532",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T22:43:35Z",
+   "text": "Before the open on NinjaTrader Live, I framed the downside as the clearer path and the upside as noisy.\n\nThe session moved lower. It also traded below the lower end of the range I discussed before recovering into that range by the close.\n\nThis is not technical analysis.\n\nWe use https://t.co/U1FDfsYi9R",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129272280111038916",
    "url": "https://x.com/dubidubabap/status/2129272280111038916",
    "author": "dubidubabap",
@@ -17916,6 +17595,143 @@
    "text": "@chaosreneee These things come with experience. I can’t tell you how many times I’ve missed it myself. You live, you learn. Acknowledging your mistakes shows far more wisdom than trying to defend a position you know was wrong.",
    "engagement": 10,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130053117404442625",
+   "url": "https://x.com/dubidubabap/status/2130053117404442625",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T21:33:32Z",
+   "text": "Dec 7 US stocks: AI hardware re-rated as capital rotates\n\nThe thing to watch in US stocks today was the extreme divergence in share prices between AI hardware, AI platforms and data-center infrastructure.\n\nThe market has started to seriously distinguish, even within the AI industry, by profitability, financial credibility and capital efficiency.\n\n1. Major indices and stocks at the close\n\n- S&P 500: 7,222.54 (-1.02%)\n- Nasdaq: 23,826.04 (-1.49%)\n- Nasdaq 100: -1.64%\n- Philadelphia Semiconductor: -3.96%\n- Russell 2000: -1.72%\n- VIX: 23.32 (+7.61%)\n- US 10-year Treasury yield: 5.00%\n\nKey stocks\n\n- Nvidia $NVDA -5.72%\n- Tesla $TSLA -10.36%\n- Micron $MU -6.73%\n- SanDisk $SNDK -11.35%\n- Anthropic $ANT -8.19%\n- Meta $META +3.98%\n- Microsoft $MSFT +1.90%\n- Modexus Solutions $MOD +32.59%\n\n2. Nvidia: confidence in its earnings is shaken\n\nNvidia delayed filing its quarterly report, citing a material weakness in internal control over financial reporting and an independent board investigation.\n\nThe company says its existing financial statements are not misstated, but it disclosed that management's and the auditor's past assessments of the effectiveness of internal controls should no longer be relied on.\n\nFor a growth company with a high valuation, both the growth and the reliability of earnings matter.\n\nEven if future earnings estimates hold, greater uncertainty about financial information raises the risk premium investors demand and lowers the P/E applied to the same earnings.\n\nNvidia's problem also affects valuations across the whole semiconductor supply chain.\n\n3. Memory chips: the market is already looking at the next cycle\n\nBernstein expects NAND prices to peak within the next 6 months and DRAM prices within 12 months.\n\nIn particular, it argued Micron's high exposure to commodity DRAM could turn into a relative weakness from 2027.\n\nNotably, it kept positive ratings on Samsung Electronics and SK Hynix.\n\nEven if demand across the memory industry grows, earnings growth differs by company depending on supply growth, product pricing and HBM mix.\n\nThe most dangerous point in a chip cycle is not after earnings deteriorate, but when future earnings growth starts to roll over while record results are still being posted.\n\nChanges in 2027–2028 supply and margin estimates now matter more than current results.\n\n4. Tesla and Anthropic: future expectations and share supply\n\nTesla and SpaceX formally ended merger talks over disagreements including valuation.\n\nThe expectation of combining space and AI businesses that had been priced into Tesla shares is now being reassessed.\n\nAnthropic faces a lock-up expiry of up to 303 million shares on Dec 15, about $35 billion at the current share price.\n\nOf course, not all of the unlocked shares will actually be sold.\n\nBut as big tech IPOs and existing-shareholder lock-up expiries continue, the supply of stock the growth market must absorb rises.\n\nWith AI companies raising huge sums and existing holders cashing out at the same time, how much new investor money exists to absorb it also matters.\n\n5. On a day chips crashed, a cooling company rose 32%\n\nModexus Solutions, formerly Modine Manufacturing, surged on reports that Samsung Electronics is pursuing an acquisition worth about $15 billion.\n\nThe deal is not confirmed yet, but it is industrially significant.\n\nAs AI compute density rises, power supply, liquid cooling, thermal management and power-conversion equipment become more important.\n\nEven as market expectations for GPU prices and chip margins fall, companies that solve data centers' physical bottlenecks can attract strategic acquisition demand.\n\nThat is why we need to keep watching which part of the supply chain AI industry profits shift to.\n\n6. The biggest macro burden is interest rates\n\nThe US 10-year yield is sitting at 5%, and the market is pricing a 25bp rate hike at this FOMC.\n\nAI is an industry that needs massive up-front investment.\n\nIf high rates persist, the following pressures arise:\n\n- Higher data-center construction and project-finance costs\n- Heavier fundraising burden for AI startups\n- Higher return hurdles for hyperscalers\n- Lower growth-stock valuations\n- Funding stress for less profitable AI companies\n\nGoing forward, what will matter is not only how many GPUs a company has secured, but how much cash it actually generates relative to the capital invested.\n\n7. Key support levels and upcoming schedule\n\nSPY\n- Support to watch: 718.92 / $710\n- Resistance to watch: 725.66 / $734.81\n\nQQQ\n- Support to watch: 641.28 / $606.23\n- Resistance to watch: 649 / $659.17\n\nQQQ's put/call open interest ratio is 5.60x on an aggregate basis. Downside hedging demand and position crowding are worth checking.\n\nKey dates (Korea time):\n\n- Dec 10, 4 AM: FOMC rate decision and dot plot\n- Dec 10, 10:30 PM: US CPI\n- Dec 15: Anthropic lock-up expiry\n\n8. Conclusion\n\nThe structural growth of the AI industry and the investment returns on AI-related stocks can move in very different directions.\n\nEven after the dot-com bubble burst, when the internet industry was growing explosively, many companies disappeared, and industry growth did not translate into returns for all shareholders.\n\nEven if AI demand keeps rising, prices can fall on oversupply, and even if revenue grows, cash flow can deteriorate due to rising capital costs and depreciation.\n\nFour things to check going forward:\n\n- AI capex growth\n- Pricing power by supply-chain segment\n- Changes in 2027–2028 earnings estimates\n- Free cash flow relative to invested capital\n\nWe need to separate conviction in the tech revolution from conviction in current share prices.\n\nEven in a good industry you can lose money buying at an expensive price, and when the profit distribution within an industry changes, new market leaders emerge.",
+   "engagement": 10,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPY"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "QQQ"
+    },
+    {
+     "key": "RUT",
+     "label": "Russell 2000",
+     "group": "us_index",
+     "yahoo": "IWM",
+     "how": "Russell 2000"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semiconductor"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "Treasury"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    },
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "Samsung Electronics"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "SK Hynix"
+    },
+    {
+     "key": "TSLA",
+     "label": "TSLA",
+     "group": "stock",
+     "yahoo": "TSLA",
+     "how": "$TSLA"
+    },
+    {
+     "key": "MU",
+     "label": "MU",
+     "group": "stock",
+     "yahoo": "MU",
+     "how": "$MU"
+    },
+    {
+     "key": "SNDK",
+     "label": "SNDK",
+     "group": "stock",
+     "yahoo": "SNDK",
+     "how": "$SNDK"
+    },
+    {
+     "key": "ANT",
+     "label": "ANT",
+     "group": "stock",
+     "yahoo": "ANT",
+     "how": "$ANT"
+    },
+    {
+     "key": "META",
+     "label": "META",
+     "group": "stock",
+     "yahoo": "META",
+     "how": "$META"
+    },
+    {
+     "key": "MSFT",
+     "label": "MSFT",
+     "group": "stock",
+     "yahoo": "MSFT",
+     "how": "$MSFT"
+    },
+    {
+     "key": "MOD",
+     "label": "MOD",
+     "group": "stock",
+     "yahoo": "MOD",
+     "how": "$MOD"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -19728,6 +19544,23 @@
    "cues": []
   },
   {
+   "id": "2130077771028472233",
+   "url": "https://x.com/JC_ParetsX/status/2130077771028472233",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T23:11:30Z",
+   "text": "Permabulls are the worst.",
+   "engagement": 2,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129101412093354170",
    "url": "https://x.com/dubidubabap/status/2129101412093354170",
    "author": "dubidubabap",
@@ -20249,7 +20082,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 60,
+    "posts": 59,
     "category": "media"
    },
    {
@@ -20276,6 +20109,70 @@
    }
   ],
   "posts": [
+   {
+    "id": "2130077612106031365",
+    "url": "https://x.com/NikkeiAsia/status/2130077612106031365",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T23:10:52Z",
+    "text": "Marubeni to source Papua New Guinea LNG for East Asia under 15-year deal\nhttps://t.co/h4NnsZhiYt",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130074150651711538",
+    "url": "https://x.com/NikkeiAsia/status/2130074150651711538",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T22:57:07Z",
+    "text": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan\nhttps://t.co/MWUS8I7Ubc",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130060359796957656",
+    "url": "https://x.com/NikkeiAsia/status/2130060359796957656",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T22:02:19Z",
+    "text": "ICC faces stark choice between principle and survival as US sanctions loom https://t.co/HonK1XYAOZ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130058101910917232",
+    "url": "https://x.com/NikkeiAsia/status/2130058101910917232",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T21:53:20Z",
+    "text": "Toyota brings Lexus luxury touch to helicopter airport service https://t.co/0caXR0o3yE",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2130045676402643029",
     "url": "https://x.com/NikkeiAsia/status/2130045676402643029",
@@ -28419,86 +28316,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127539304922484906",
-    "url": "https://x.com/JoongAngDaily/status/2127539304922484906",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-11-30T23:04:32Z",
-    "text": "HD Hyundai Heavy Industries, Hanwha Ocean and Samsung Heavy Industries focused on diversification with their recent executive reshuffles. \n\nhttps://t.co/HPiH0dihHY",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127538659234664771",
-    "url": "https://x.com/NikkeiAsia/status/2127538659234664771",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T23:01:58Z",
-    "text": "TEPCO, Sekisui Chemical partner on Japan perovskite solar rollout https://t.co/lZNagTZE1U",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127537445889626154",
-    "url": "https://x.com/NikkeiAsia/status/2127537445889626154",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T22:57:09Z",
-    "text": "JR East to provide India with E5 bullet trains, aiming to stay in project\nhttps://t.co/j9hBRkeso4",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127535247768080522",
-    "url": "https://x.com/NikkeiAsia/status/2127535247768080522",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T22:48:25Z",
-    "text": "Trump administration issues new warning to US companies on China risks https://t.co/t1nI4j7RXo",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127532990536278475",
-    "url": "https://x.com/NikkeiAsia/status/2127532990536278475",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T22:39:27Z",
-    "text": "China's Gotion reaches deal with Michigan over failed EV battery plant https://t.co/55rF698d7v",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -28510,7 +28327,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 126,
+   "mentions": 123,
    "traders_mentioning": 26,
    "bull": 5,
    "bear": 4,
@@ -28684,7 +28501,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 5,
    "bull": 1,
    "bear": 0,
@@ -28755,7 +28572,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 47,
+   "mentions": 49,
    "traders_mentioning": 14,
    "bull": 3,
    "bear": 2,
@@ -28860,7 +28677,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 22,
+   "mentions": 23,
    "traders_mentioning": 10,
    "bull": 1,
    "bear": 0,
@@ -28925,7 +28742,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 77,
+   "mentions": 78,
    "traders_mentioning": 14,
    "bull": 2,
    "bear": 1,
@@ -28996,18 +28813,12 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 18,
-   "traders_mentioning": 10,
-   "bull": 2,
+   "mentions": 17,
+   "traders_mentioning": 9,
+   "bull": 1,
    "bear": 1,
    "neutral": 0,
    "bulls": [
-    {
-     "handle": "VolSignals",
-     "name": "VolSignals",
-     "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-     "lean": "bull"
-    },
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
@@ -29024,7 +28835,7 @@
     }
    ],
    "neutrals": [],
-   "score": 0.333,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-07",
@@ -29205,7 +29016,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 12,
+   "mentions": 13,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -29234,7 +29045,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 5,
+   "mentions": 6,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -29256,7 +29067,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -29323,64 +29134,6 @@
    }
   },
   {
-   "key": "BE",
-   "label": "BE",
-   "group": "stock",
-   "always": false,
-   "yahoo": "BE",
-   "proxy_note": null,
-   "mentions": 5,
-   "traders_mentioning": 3,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 196.13
-   }
-  },
-  {
-   "key": "TSLA",
-   "label": "TSLA",
-   "group": "stock",
-   "always": false,
-   "yahoo": "TSLA",
-   "proxy_note": null,
-   "mentions": 8,
-   "traders_mentioning": 3,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 366.96
-   }
-  },
-  {
    "key": "VXX",
    "label": "VXX",
    "group": "stock",
@@ -29400,6 +29153,35 @@
    "price": {
     "date": "2026-12-07",
     "close": 21.47
+   }
+  },
+  {
+   "key": "TSLA",
+   "label": "TSLA",
+   "group": "stock",
+   "always": false,
+   "yahoo": "TSLA",
+   "proxy_note": null,
+   "mentions": 9,
+   "traders_mentioning": 3,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 366.96
    }
   },
   {
@@ -29628,7 +29410,7 @@
    "always": false,
    "yahoo": "MU",
    "proxy_note": null,
-   "mentions": 11,
+   "mentions": 12,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -29685,6 +29467,35 @@
    "price": {
     "date": "2026-12-07",
     "close": 247.54
+   }
+  },
+  {
+   "key": "SPCX",
+   "label": "SPCX",
+   "group": "stock",
+   "always": false,
+   "yahoo": "SPCX",
+   "proxy_note": null,
+   "mentions": 7,
+   "traders_mentioning": 3,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 129.61
    }
   },
   {
@@ -29905,35 +29716,6 @@
    "price": {
     "date": "2026-12-07",
     "close": 211.39
-   }
-  },
-  {
-   "key": "SPCX",
-   "label": "SPCX",
-   "group": "stock",
-   "always": false,
-   "yahoo": "SPCX",
-   "proxy_note": null,
-   "mentions": 6,
-   "traders_mentioning": 3,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 129.61
    }
   },
   {
@@ -30266,8 +30048,8 @@
    "always": false,
    "yahoo": "ANT",
    "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 3,
+   "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30304,6 +30086,35 @@
    }
   },
   {
+   "key": "BE",
+   "label": "BE",
+   "group": "stock",
+   "always": false,
+   "yahoo": "BE",
+   "proxy_note": null,
+   "mentions": 4,
+   "traders_mentioning": 2,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 196.13
+   }
+  },
+  {
    "key": "MSTR",
    "label": "MSTR",
    "group": "stock",
@@ -30334,20 +30145,13 @@
    "proxy_note": null,
    "mentions": 3,
    "traders_mentioning": 2,
-   "bull": 1,
+   "bull": 0,
    "bear": 0,
    "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
+   "bulls": [],
    "bears": [],
    "neutrals": [],
-   "score": 1.0,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-07",
@@ -30478,35 +30282,6 @@
    "price": {
     "date": "2026-12-07",
     "close": 53.955
-   }
-  },
-  {
-   "key": "OSCR",
-   "label": "OSCR",
-   "group": "stock",
-   "always": false,
-   "yahoo": "OSCR",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 25.08
    }
   },
   {
@@ -32021,6 +31796,72 @@
    }
   },
   {
+   "key": "SNDK",
+   "label": "SNDK",
+   "group": "stock",
+   "always": false,
+   "yahoo": "SNDK",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 90.59
+   }
+  },
+  {
+   "key": "META",
+   "label": "META",
+   "group": "stock",
+   "always": false,
+   "yahoo": "META",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 650.6
+   }
+  },
+  {
+   "key": "MOD",
+   "label": "MOD",
+   "group": "stock",
+   "always": false,
+   "yahoo": "MOD",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 189.06
+   }
+  },
+  {
    "key": "COIN",
    "label": "COIN",
    "group": "stock",
@@ -32113,28 +31954,6 @@
    "price": {
     "date": "2026-12-07",
     "close": 185.22
-   }
-  },
-  {
-   "key": "SNDK",
-   "label": "SNDK",
-   "group": "stock",
-   "always": false,
-   "yahoo": "SNDK",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 90.59
    }
   },
   {
@@ -32297,21 +32116,21 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 126,
+   "n": 123,
    "traders": 26
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 77,
+   "n": 78,
    "traders": 14
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 47,
+   "n": 49,
    "traders": 14
   },
   {
@@ -32332,7 +32151,7 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 22,
+   "n": 23,
    "traders": 10
   },
   {
@@ -32346,22 +32165,29 @@
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
-   "n": 18,
-   "traders": 10
+   "n": 17,
+   "traders": 9
   },
   {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 12,
+   "n": 13,
    "traders": 2
   },
   {
    "key": "MU",
    "label": "MU",
    "group": "stock",
-   "n": 11,
+   "n": 12,
    "traders": 4
+  },
+  {
+   "key": "TSLA",
+   "label": "TSLA",
+   "group": "stock",
+   "n": 9,
+   "traders": 3
   },
   {
    "key": "NET",
@@ -32371,11 +32197,11 @@
    "traders": 5
   },
   {
-   "key": "TSLA",
-   "label": "TSLA",
-   "group": "stock",
+   "key": "RUT",
+   "label": "Russell 2000",
+   "group": "us_index",
    "n": 8,
-   "traders": 3
+   "traders": 5
   },
   {
    "key": "OIL",
@@ -32392,11 +32218,18 @@
    "traders": 4
   },
   {
-   "key": "RUT",
-   "label": "Russell 2000",
-   "group": "us_index",
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
    "n": 7,
-   "traders": 5
+   "traders": 4
+  },
+  {
+   "key": "SPCX",
+   "label": "SPCX",
+   "group": "stock",
+   "n": 7,
+   "traders": 3
   },
   {
    "key": "NBIS",
@@ -32406,25 +32239,11 @@
    "traders": 3
   },
   {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
    "group": "korea",
    "n": 6,
-   "traders": 4
-  },
-  {
-   "key": "SPCX",
-   "label": "SPCX",
-   "group": "stock",
-   "n": 6,
-   "traders": 3
-  },
-  {
-   "key": "BE",
-   "label": "BE",
-   "group": "stock",
-   "n": 5,
-   "traders": 3
+   "traders": 2
   },
   {
    "key": "BIOTECH",
@@ -32432,13 +32251,6 @@
    "group": "sector",
    "n": 5,
    "traders": 5
-  },
-  {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
-   "n": 5,
-   "traders": 2
   },
   {
    "key": "TSMC",
@@ -32467,6 +32279,13 @@
    "group": "stock",
    "n": 4,
    "traders": 3
+  },
+  {
+   "key": "BE",
+   "label": "BE",
+   "group": "stock",
+   "n": 4,
+   "traders": 2
   },
   {
    "key": "CRWD",
@@ -32525,6 +32344,13 @@
    "traders": 1
   },
   {
+   "key": "ANT",
+   "label": "ANT",
+   "group": "stock",
+   "n": 3,
+   "traders": 3
+  },
+  {
    "key": "CRWV",
    "label": "CRWV",
    "group": "stock",
@@ -32558,13 +32384,6 @@
    "group": "stock",
    "n": 2,
    "traders": 1
-  },
-  {
-   "key": "ANT",
-   "label": "ANT",
-   "group": "stock",
-   "n": 2,
-   "traders": 2
   },
   {
    "key": "APP",
@@ -32663,6 +32482,13 @@
    "group": "commodity",
    "n": 2,
    "traders": 2
+  },
+  {
+   "key": "SNDK",
+   "label": "SNDK",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
   },
   {
    "key": "TAIEX",
@@ -33071,6 +32897,20 @@
    "traders": 1
   },
   {
+   "key": "META",
+   "label": "META",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "MOD",
+   "label": "MOD",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "MOH",
    "label": "MOH",
    "group": "stock",
@@ -33122,13 +32962,6 @@
   {
    "key": "ORKA",
    "label": "ORKA",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "OSCR",
-   "label": "OSCR",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33234,13 +33067,6 @@
   {
    "key": "SN",
    "label": "SN",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "SNDK",
-   "label": "SNDK",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33455,14 +33281,14 @@
     "group": "stock"
    },
    {
-    "key": "PANW",
-    "label": "Palo Alto",
-    "group": "stock"
-   },
-   {
     "key": "RUT",
     "label": "Russell 2000",
     "group": "us_index"
+   },
+   {
+    "key": "PANW",
+    "label": "Palo Alto",
+    "group": "stock"
    }
   ],
   "rows": [
@@ -33556,12 +33382,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -33657,14 +33483,14 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 2,
-      "lean": "bull"
-     },
-     {
       "key": "RUT",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "PANW",
+      "n": 2,
+      "lean": "bull"
      }
     ]
    },
@@ -33758,12 +33584,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -33859,12 +33685,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -33960,12 +33786,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34061,13 +33887,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "PANW",
+      "n": 0,
       "lean": null
      }
     ]
@@ -34162,12 +33988,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34263,12 +34089,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34364,12 +34190,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34465,12 +34291,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34566,12 +34392,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34667,12 +34493,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34768,12 +34594,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -34869,13 +34695,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "PANW",
+      "n": 0,
       "lean": null
      }
     ]
@@ -34970,13 +34796,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "PANW",
+      "n": 0,
       "lean": null
      }
     ]
@@ -35071,12 +34897,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35172,12 +34998,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35273,12 +35099,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35374,12 +35200,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35451,7 +35277,7 @@
      },
      {
       "key": "BONDS",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -35475,13 +35301,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "PANW",
+      "n": 0,
       "lean": null
      }
     ]
@@ -35576,12 +35402,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35677,12 +35503,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35778,13 +35604,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
+      "key": "PANW",
+      "n": 1,
       "lean": null
      }
     ]
@@ -35825,7 +35651,7 @@
      },
      {
       "key": "SPX",
-      "n": 33,
+      "n": 30,
       "lean": "bull"
      },
      {
@@ -35845,7 +35671,7 @@
      },
      {
       "key": "VIX",
-      "n": 5,
+      "n": 4,
       "lean": null
      },
      {
@@ -35860,8 +35686,8 @@
      },
      {
       "key": "GOLD",
-      "n": 1,
-      "lean": "bull"
+      "n": 0,
+      "lean": null
      },
      {
       "key": "MU",
@@ -35879,12 +35705,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -35926,7 +35752,7 @@
      },
      {
       "key": "SPX",
-      "n": 6,
+      "n": 5,
       "lean": "bull"
      },
      {
@@ -35936,12 +35762,12 @@
      },
      {
       "key": "SEMIS",
-      "n": 3,
+      "n": 4,
       "lean": "neutral"
      },
      {
       "key": "NDX",
-      "n": 4,
+      "n": 3,
       "lean": "bull"
      },
      {
@@ -35980,12 +35806,12 @@
       "lean": "bull"
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36081,12 +35907,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36182,12 +36008,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36283,12 +36109,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36384,12 +36210,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36485,12 +36311,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36586,12 +36412,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36687,12 +36513,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36788,12 +36614,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36889,12 +36715,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -36990,13 +36816,13 @@
       "lean": null
      },
      {
-      "key": "PANW",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
+      "key": "PANW",
+      "n": 1,
       "lean": null
      }
     ]
@@ -37091,12 +36917,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37192,12 +37018,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37293,12 +37119,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37394,12 +37220,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37495,12 +37321,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37596,12 +37422,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37697,12 +37523,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37798,12 +37624,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -37899,12 +37725,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -38000,12 +37826,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -38101,12 +37927,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -38128,7 +37954,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 11,
+      "n": 12,
       "lean": "neutral"
      },
      {
@@ -38138,17 +37964,17 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "SPX",
-      "n": 19,
+      "n": 20,
       "lean": "bear"
      },
      {
@@ -38158,27 +37984,27 @@
      },
      {
       "key": "SEMIS",
-      "n": 24,
+      "n": 25,
       "lean": "bear"
      },
      {
       "key": "NDX",
-      "n": 8,
+      "n": 9,
       "lean": "bear"
      },
      {
       "key": "VIX",
-      "n": 4,
+      "n": 5,
       "lean": "bear"
      },
      {
       "key": "NVDA",
-      "n": 9,
+      "n": 10,
       "lean": null
      },
      {
       "key": "BONDS",
-      "n": 10,
+      "n": 11,
       "lean": null
      },
      {
@@ -38188,12 +38014,12 @@
      },
      {
       "key": "MU",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "TSLA",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -38202,14 +38028,14 @@
       "lean": null
      },
      {
+      "key": "RUT",
+      "n": 4,
+      "lean": "bull"
+     },
+     {
       "key": "PANW",
       "n": 3,
       "lean": "bear"
-     },
-     {
-      "key": "RUT",
-      "n": 3,
-      "lean": "bull"
      }
     ]
    },
@@ -38303,12 +38129,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -38404,12 +38230,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -38505,12 +38331,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -38557,7 +38383,7 @@
      },
      {
       "key": "BTC",
-      "n": 40,
+      "n": 41,
       "lean": "bull"
      },
      {
@@ -38606,12 +38432,12 @@
       "lean": null
      },
      {
-      "key": "PANW",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "PANW",
       "n": 0,
       "lean": null
      }
@@ -39056,35 +38882,6 @@
    "pct": 4.71,
    "aligned": true,
    "excerpt": "Every time net exposure has pushed deeply negative, it’s been around a local $BTC bottom.\n\nTraders are piling into shorts as price falls, often when selling gradually becomes exhausted. If BTC starts reclaiming levels, those shorts will be "
-  },
-  {
-   "post_id": "2127519068928569419",
-   "url": "https://x.com/pdicarlotrader/status/2127519068928569419",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "created_at": "2026-11-30T21:44:08Z",
-   "key": "TSLA",
-   "label": "TSLA",
-   "group": "stock",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bullish"
-   ],
-   "yahoo": "TSLA",
-   "proxy_note": "priced via TSLA",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 413.73
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 366.96
-   },
-   "pct": -11.3,
-   "aligned": false,
-   "excerpt": "This is the BIGGEST week for $TSLA in years\n\nWe are very close to confirming the Weekly Smart Money Back back into a bullish state\n\nThe last time this happened price rallied +60% in a year\n\nThis video will break the setup down simply and ho"
   },
   {
    "post_id": "2128237540683764049",
@@ -39779,35 +39576,6 @@
    "excerpt": "40% bounce off the long term Smart Money Band $BE 🚨\n\nNow moving into short term resistance \n\nWell done to anyone who went long during the fear \n\nComment $BE if you want a video https://t.co/o3bf0lHQLJ https://t.co/OT5MV16YDF"
   },
   {
-   "post_id": "2127538310147170693",
-   "url": "https://x.com/VolSignals/status/2127538310147170693",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "created_at": "2026-11-30T23:00:35Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bullish"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 7344.73
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 7229.6299
-   },
-   "pct": -1.57,
-   "aligned": false,
-   "excerpt": "an $18 billion bullish bet on the S&amp;P?\n\nthe trade cost about $36 million\n\nthe most it can make is about $6 million\n\nand it's the third one in a week\n\nhere's what actually traded.. and how we know\n\n(thread) https://t.co/Wq87ZMSfWc"
-  },
-  {
    "post_id": "2129901815152234574",
    "url": "https://x.com/JC_ParetsX/status/2129901815152234574",
    "author": "JC_ParetsX",
@@ -39895,35 +39663,6 @@
    "excerpt": "Today I am reminded why one should never mention BTC on Twitter.\n\nToo many folks have very strong (bullish) views on it."
   },
   {
-   "post_id": "2127511866444251168",
-   "url": "https://x.com/VolSignals/status/2127511866444251168",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "created_at": "2026-11-30T21:15:30Z",
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "mentioned a breakout"
-   ],
-   "yahoo": "GC=F",
-   "proxy_note": "priced via GC=F",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 3665.8
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 3782.0
-   },
-   "pct": 3.17,
-   "aligned": true,
-   "excerpt": "today's S&P session drawn on top of the Gamma profile in VS3D\n\ngold = market makers short gamma. blue = long gamma\n\nthe morning was all gold.. about a 60 point range and a breakout after lunch\n\nthen from 2 o'clock the index sat inside the b"
-  },
-  {
    "post_id": "2130007900420464851",
    "url": "https://x.com/LeifSoreide/status/2130007900420464851",
    "author": "LeifSoreide",
@@ -40009,94 +39748,6 @@
    "pct": -2.52,
    "aligned": false,
    "excerpt": "My latest Chart In Focus article, \"COT Report - Commercial Traders of Crude Oil Futures Show Bottoming Condition\", is posted at my Home page. Direct link to follow in a reply. https://t.co/QXKAAJhgfz"
-  },
-  {
-   "post_id": "2127517570286989629",
-   "url": "https://x.com/pdicarlotrader/status/2127517570286989629",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "created_at": "2026-11-30T21:38:10Z",
-   "key": "OSCR",
-   "label": "OSCR",
-   "group": "stock",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bullish",
-    "mentioned a breakout"
-   ],
-   "yahoo": "OSCR",
-   "proxy_note": "priced via OSCR",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 27.2
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 25.08
-   },
-   "pct": -7.79,
-   "aligned": false,
-   "excerpt": "$OSCR ready for +30% breakout over the next 60 days\n\nPrice is pulled back into the Weekly Smart Money Band\n\nThis is a strong discount level within bullish market strucutre\n\n70%+ of the time price will bottom and resume trading back at swing"
-  },
-  {
-   "post_id": "2127517910327505017",
-   "url": "https://x.com/pdicarlotrader/status/2127517910327505017",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "created_at": "2026-11-30T21:39:31Z",
-   "key": "MSFT",
-   "label": "MSFT",
-   "group": "stock",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "described a bounce"
-   ],
-   "yahoo": "MSFT",
-   "proxy_note": "priced via MSFT",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 487.2
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 451.8955
-   },
-   "pct": -7.25,
-   "aligned": false,
-   "excerpt": "$MSFT ideal buy zone for the next two months 🚀\n\nTesting bottom Weekly Smart Money Band\n\nMost of the time price will bounce here, and rally for the next 60 days\n\nUpside target $550 by end of January https://t.co/hSAO7M9jnr"
-  },
-  {
-   "post_id": "2127511847301529995",
-   "url": "https://x.com/VolSignals/status/2127511847301529995",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "created_at": "2026-11-30T21:15:26Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 7344.73
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 7229.6299
-   },
-   "pct": -1.57,
-   "aligned": false,
-   "excerpt": "For two weeks this month, one number decided which S&amp;P you were trading\n\nabove 7500 the dips got bought\n\nbelow 7500 the rallies got sold\n\nwhy would one strike do that?\n\nex market maker here.. it comes down to how one big position gets h"
   },
   {
    "post_id": "2128210885512437948",
@@ -53220,7 +52871,7 @@
      "bear": 4,
      "neutral": 1,
      "score": 0.1,
-     "mentions": 126,
+     "mentions": 123,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -53263,7 +52914,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -53285,7 +52936,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.167,
-     "mentions": 47,
+     "mentions": 49,
      "traders": {
       "sentimentrader": "bull",
       "MarkRitchie_II": "bull",
@@ -53316,7 +52967,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 22,
+     "mentions": 23,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -53337,7 +52988,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 77,
+     "mentions": 78,
      "traders": {
       "Chartfest1": "bull",
       "KillaXBT": "bull",
@@ -53355,13 +53006,12 @@
      }
     },
     "GOLD": {
-     "bull": 2,
+     "bull": 1,
      "bear": 1,
      "neutral": 0,
-     "score": 0.333,
-     "mentions": 18,
+     "score": 0.0,
+     "mentions": 17,
      "traders": {
-      "VolSignals": "bull",
       "dubidubabap": "bull",
       "sentimentrader": "bear"
      }
@@ -53430,7 +53080,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 12,
+     "mentions": 13,
      "traders": {
       "dubidubabap": "neutral"
      }
@@ -53440,7 +53090,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 6,
      "traders": {}
     },
     "SKHYNIX": {
@@ -53448,7 +53098,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {}
     },
     "KRW": {
@@ -53469,26 +53119,6 @@
      "mentions": 4,
      "traders": {}
     },
-    "BE": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 5,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
-    },
-    "TSLA": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 8,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
-    },
     "VXX": {
      "bull": 0,
      "bear": 0,
@@ -53496,6 +53126,16 @@
      "score": 0.0,
      "mentions": 1,
      "traders": {}
+    },
+    "TSLA": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 9,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
     },
     "IREN": {
      "bull": 0,
@@ -53580,7 +53220,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 11,
+     "mentions": 12,
      "traders": {}
     },
     "INTC": {
@@ -53598,6 +53238,16 @@
      "score": 0.0,
      "mentions": 4,
      "traders": {}
+    },
+    "SPCX": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 7,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
     },
     "NTSK": {
      "bull": 0,
@@ -53678,16 +53328,6 @@
      "score": 0.0,
      "mentions": 1,
      "traders": {}
-    },
-    "SPCX": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 6,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
     },
     "IBB": {
      "bull": 1,
@@ -53812,7 +53452,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 3,
      "traders": {}
     },
     "RAL": {
@@ -53823,6 +53463,16 @@
      "mentions": 1,
      "traders": {}
     },
+    "BE": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 4,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
     "MSTR": {
      "bull": 0,
      "bear": 0,
@@ -53832,14 +53482,12 @@
      "traders": {}
     },
     "MSFT": {
-     "bull": 1,
+     "bull": 0,
      "bear": 0,
      "neutral": 0,
-     "score": 1.0,
+     "score": 0.0,
      "mentions": 3,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
+     "traders": {}
     },
     "BTCUSD": {
      "bull": 0,
@@ -53888,16 +53536,6 @@
      "score": 0.0,
      "mentions": 1,
      "traders": {}
-    },
-    "OSCR": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 1,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
     },
     "IBIT": {
      "bull": 1,
@@ -54448,6 +54086,30 @@
      "mentions": 1,
      "traders": {}
     },
+    "SNDK": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "META": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MOD": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
     "COIN": {
      "bull": 0,
      "bear": 0,
@@ -54481,14 +54143,6 @@
      "traders": {
       "sentimentrader": "bull"
      }
-    },
-    "SNDK": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
     },
     "STX": {
      "bull": 0,
@@ -54653,17 +54307,13 @@
     "date": "2026-12-07",
     "close": 255.96
    },
-   "BE": {
+   "VXX": {
     "date": "2026-12-07",
-    "close": 196.13
+    "close": 21.47
    },
    "TSLA": {
     "date": "2026-12-07",
     "close": 366.96
-   },
-   "VXX": {
-    "date": "2026-12-07",
-    "close": 21.47
    },
    "IREN": {
     "date": "2026-12-07",
@@ -54713,6 +54363,10 @@
     "date": "2026-12-07",
     "close": 247.54
    },
+   "SPCX": {
+    "date": "2026-12-07",
+    "close": 129.61
+   },
    "NTSK": {
     "date": "2026-12-07",
     "close": 34.96
@@ -54752,10 +54406,6 @@
    "OKTA": {
     "date": "2026-12-07",
     "close": 211.39
-   },
-   "SPCX": {
-    "date": "2026-12-07",
-    "close": 129.61
    },
    "IBB": {
     "date": "2026-12-07",
@@ -54813,6 +54463,10 @@
     "date": "2026-12-07",
     "close": 73.98
    },
+   "BE": {
+    "date": "2026-12-07",
+    "close": 196.13
+   },
    "MSTR": {
     "date": "2026-12-07",
     "close": 63.5
@@ -54836,10 +54490,6 @@
    "TREX": {
     "date": "2026-12-07",
     "close": 53.955
-   },
-   "OSCR": {
-    "date": "2026-12-07",
-    "close": 25.08
    },
    "IBIT": {
     "date": "2026-12-07",
@@ -55093,6 +54743,18 @@
     "date": "2026-12-07",
     "close": 54.86
    },
+   "SNDK": {
+    "date": "2026-12-07",
+    "close": 90.59
+   },
+   "META": {
+    "date": "2026-12-07",
+    "close": 650.6
+   },
+   "MOD": {
+    "date": "2026-12-07",
+    "close": 189.06
+   },
    "COIN": {
     "date": "2026-12-07",
     "close": 97.37
@@ -55108,10 +54770,6 @@
    "BR": {
     "date": "2026-12-07",
     "close": 185.22
-   },
-   "SNDK": {
-    "date": "2026-12-07",
-    "close": 90.59
    },
    "STX": {
     "date": "2026-12-07",
@@ -55182,9 +54840,8 @@
    "000660.KS",
    "KRW=X",
    "AMZN",
-   "BE",
-   "TSLA",
    "VXX",
+   "TSLA",
    "IREN",
    "CRWV",
    "NBIS",
@@ -55197,6 +54854,7 @@
    "MU",
    "INTC",
    "CRWD",
+   "SPCX",
    "NTSK",
    "FFIV",
    "SAIL",
@@ -55207,7 +54865,6 @@
    "FTNT",
    "BAH",
    "OKTA",
-   "SPCX",
    "IBB",
    "LLY",
    "AMRX",
@@ -55222,13 +54879,13 @@
    "WGS",
    "ANT",
    "RAL",
+   "BE",
    "MSTR",
    "MSFT",
    "CDNA",
    "KNSA",
    "APP",
    "TREX",
-   "OSCR",
    "IBIT",
    "MAGS",
    "BTDR",
@@ -55292,11 +54949,13 @@
    "EXPE",
    "AEHR",
    "OXY",
+   "SNDK",
+   "META",
+   "MOD",
    "COIN",
    "CRM",
    "SJM",
    "BR",
-   "SNDK",
    "STX",
    "WDC",
    "TTMI",
@@ -55345,5 +55004,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-07T21:07:00Z"
+ "desk_updated": "2026-12-07T23:12:00Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T17:16:06Z",
+ "generated_at": "2026-12-07T19:11:37Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 11,
  "history_start": "2026-11-28",
@@ -98,9 +98,9 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 14,
+   "posts": 15,
    "mentions": {
-    "SPX": 5,
+    "SPX": 6,
     "NDX": 5,
     "SEMIS": 5,
     "DCTH": 2,
@@ -124,18 +124,19 @@
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
-     "bull": 1,
+     "bull": 2,
      "bear": 0,
      "neutral": 0,
      "latest": {
       "stance": "bull",
       "confidence": "low",
-      "created_at": "2026-12-01T13:37:39Z",
-      "id": "2127759029506347071",
-      "url": "https://x.com/alphatrends/status/2127759029506347071"
+      "created_at": "2026-12-07T19:03:10Z",
+      "id": "2130015275785580676",
+      "url": "https://x.com/alphatrends/status/2130015275785580676"
      },
      "reasons": [
-      "described a bounce"
+      "described a bounce",
+      "said bullish (applied to the broader market in this post)"
      ],
      "lean": "bull"
     },
@@ -395,8 +396,6 @@
    "mentions": {
     "NDX": 8,
     "VIX": 9,
-    "ANT": 1,
-    "WGS": 6,
     "VXX": 1,
     "SPX": 9,
     "SNAP": 4,
@@ -405,6 +404,7 @@
     "GOLD": 2,
     "SILVER": 1,
     "GDXJ": 1,
+    "WGS": 6,
     "VXN": 1,
     "VVIX": 1,
     "BTC": 2,
@@ -691,7 +691,7 @@
    "usic": false,
    "why": "President of Spectra Markets; author of Alpha Trader and am/FX.",
    "url": "https://x.com/donnelly_brent",
-   "posts": 7,
+   "posts": 9,
    "mentions": {
     "USD": 1,
     "BONDS": 1
@@ -722,7 +722,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 26,
+   "posts": 27,
    "mentions": {
     "BTC": 3,
     "SPX": 3,
@@ -821,10 +821,10 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 68,
+   "posts": 67,
    "mentions": {
-    "SPX": 34,
     "VIX": 5,
+    "SPX": 33,
     "GOLD": 1
    },
    "markets": [
@@ -881,7 +881,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 34,
+   "posts": 35,
    "mentions": {
     "TSLA": 3,
     "IREN": 3,
@@ -890,7 +890,7 @@
     "SPX": 6,
     "NDX": 4,
     "SEMIS": 2,
-    "NVDA": 2,
+    "NVDA": 3,
     "AMD": 3,
     "MU": 2,
     "INTC": 2,
@@ -1005,6 +1005,25 @@
      },
      "reasons": [
       "said bullish"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-12-07T18:41:42Z",
+      "id": "2130009876516458710",
+      "url": "https://x.com/pdicarlotrader/status/2130009876516458710"
+     },
+     "reasons": [
+      "described a bounce"
      ],
      "lean": "bull"
     },
@@ -1464,7 +1483,7 @@
    "usic": false,
    "why": "Veteran options/vol PM and former SPX market maker; founder of Kai Wealth / Kai Volatility (formerly Aegea). Dealer-flow, vanna/charm, and market-structure commentary.",
    "url": "https://x.com/jam_croissant",
-   "posts": 7,
+   "posts": 6,
    "mentions": {
     "BONDS": 1,
     "OIL": 1
@@ -1503,8 +1522,8 @@
    "mentions": {
     "PANW": 1,
     "NET": 1,
-    "NDX": 1,
-    "SPX": 4,
+    "NDX": 2,
+    "SPX": 3,
     "CDNA": 1,
     "BIOTECH": 1,
     "NVDA": 1,
@@ -1516,26 +1535,27 @@
      "label": "Nasdaq 100",
      "group": "us_index",
      "bull": 1,
-     "bear": 0,
+     "bear": 1,
      "neutral": 0,
      "latest": {
-      "stance": "bull",
-      "confidence": "low",
-      "created_at": "2026-12-01T16:26:25Z",
-      "id": "2127801503889211564",
-      "url": "https://x.com/LeifSoreide/status/2127801503889211564"
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-07T18:33:51Z",
+      "id": "2130007900420464851",
+      "url": "https://x.com/LeifSoreide/status/2130007900420464851"
      },
      "reasons": [
-      "described a bounce"
+      "described a bounce",
+      "mentioned a next leg down"
      ],
-     "lean": "bull"
+     "lean": "neutral"
     },
     {
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
      "bull": 0,
-     "bear": 1,
+     "bear": 0,
      "neutral": 1,
      "latest": {
       "stance": "neutral",
@@ -1548,7 +1568,7 @@
       "mentioned a breakout (applied to the broader market in this post)",
       "mentioned a drawdown (applied to the broader market in this post)"
      ],
-     "lean": "bear"
+     "lean": "neutral"
     }
    ]
   },
@@ -1836,13 +1856,13 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 68,
+   "posts": 67,
    "mentions": {
     "BTC": 18,
-    "SEMIS": 26,
+    "SEMIS": 25,
     "HOUSING": 2,
     "SPX": 19,
-    "SIVE": 2,
+    "SIVE": 1,
     "PANW": 3,
     "BONDS": 10,
     "AAPL": 1,
@@ -3013,31 +3033,6 @@
    "text": "If mfs call us lucky at 126K, they clearly missed the part where we aged 40 years in the process.",
    "engagement": 1031,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127476521732653329",
-   "url": "https://x.com/KillaXBT/status/2127476521732653329",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T18:55:04Z",
-   "text": "It’s depressing watching SP500 recover while BTC keeps making lows. \n\nIf $BTC had followed SP500, we’d be near 66K by now.\n\nIn an environment like this, you can either look for longs upon sweeps of the internal range lows or shorts above the external range highs.\n\nBut this cycle is definitely testing alot of people's patience. \n\nI have been in my 62.6K long for nearly 4 months now, an its safe to say, its tiresome but is what it is.",
-   "engagement": 1018,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -4801,56 +4796,6 @@
    "cues": []
   },
   {
-   "id": "2127463297112756725",
-   "url": "https://x.com/VolSignals/status/2127463297112756725",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T18:02:31Z",
-   "text": "most people would improve their options trading overnight with one rule\n\nsell the strike you think the market gets TO\n\nbuy the strike you think it goes THROUGH\n\n(thread)",
-   "engagement": 378,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127463923964092464",
-   "url": "https://x.com/VolSignals/status/2127463923964092464",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T18:05:00Z",
-   "text": "this is today's Gamma profile for the S&amp;P in VS3D\n\na few of you asked how to read it.. that's the right thing to ask\n\ntakes about a minute\n\n(thread) https://t.co/vDj5AKuETp",
-   "engagement": 372,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128205535937741020",
    "url": "https://x.com/KillaXBT/status/2128205535937741020",
    "author": "KillaXBT",
@@ -4870,38 +4815,6 @@
      "group": "crypto",
      "yahoo": "BTC-USD",
      "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127467730018157042",
-   "url": "https://x.com/ZeeContrarian1/status/2127467730018157042",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T18:20:07Z",
-   "text": "Wait until $ANT gets its hands on $WGS’s virtually irreplicable genomic dataset, built over more than two decades. You can replicate an AI model, but you cannot easily replicate decades of genetic sequencing, clinical observations and patient data. That is the real moat.\n\nFor https://t.co/APZ0oMP0cB",
-   "engagement": 359,
-   "mentions": [
-    {
-     "key": "ANT",
-     "label": "ANT",
-     "group": "stock",
-     "yahoo": "ANT",
-     "how": "$ANT"
-    },
-    {
-     "key": "WGS",
-     "label": "WGS",
-     "group": "stock",
-     "yahoo": "WGS",
-     "how": "$WGS"
     }
    ],
    "stances": [],
@@ -5580,6 +5493,31 @@
    "text": "As I have always stated,\n\nNever underestimate the HTF. \n\nScalping might be fun to spike the adrenaline levels &amp; compound smaller gains but real wealth is built overtime.\n\nBuffet proved that first hand &amp; that is precisely the strategy I have developed my system around. \n\nLTF is https://t.co/5DtFos0Wyl",
    "engagement": 253,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129994817962959265",
+   "url": "https://x.com/KillaXBT/status/2129994817962959265",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T17:41:52Z",
+   "text": "My 5th pivot marked a major low for $BTC \n\nFollowed by a 3% move against the narrative ✅\n\nDespite all the chop, there’s still money to be made.\n\nFOMC next up ⚡️ https://t.co/Pf0D8Rg4Gh https://t.co/gFJqUJPhv3",
+   "engagement": 253,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -7455,54 +7393,6 @@
    "cues": []
   },
   {
-   "id": "2127462500954505510",
-   "url": "https://x.com/LeifSoreide/status/2127462500954505510",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-11-30T17:59:21Z",
-   "text": "My worst trades usually come right after my best ones.\n\nA lot of people had their best trades earlier this year. Since then, the market has been full of setups that looked promising but lacked follow-through. Enough to keep you trading, and enough to chop you up.\n\nYou rarely know the market has changed until it has already cost you something. A small drawdown is the price of finding out. The mistake is continuing to press once you know.\n\nThe market will firm up again, and I want to be ready when it does. That takes two things: capital and a clear head.",
-   "engagement": 149,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bear",
-     "confidence": "low",
-     "reasons": [
-      "mentioned a drawdown (applied to the broader market in this post)"
-     ],
-     "how": [
-      "the market (implied)"
-     ],
-     "bull_score": 0,
-     "bear_score": 1
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    }
-   ]
-  },
-  {
    "id": "2127919114685472777",
    "url": "https://x.com/VolSignals/status/2127919114685472777",
    "author": "VolSignals",
@@ -7887,6 +7777,54 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130009876516458710",
+   "url": "https://x.com/pdicarlotrader/status/2130009876516458710",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T18:41:42Z",
+   "text": "I’m NOT touching $NVDA right now but I do expect a short term bounce back towards the Daily Smart Money Band soon\n\nAmazing long term buy zone (12-24 months) but we are still down trending on the daily https://t.co/klTqsekuCl",
+   "engagement": 134,
+   "mentions": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    }
+   ],
+   "stances": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "described a bounce"
+     ],
+     "how": [
+      "$NVDA"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "described a bounce",
+     "match": "bounce back"
+    }
+   ]
   },
   {
    "id": "2128187591703068675",
@@ -8778,23 +8716,6 @@
    "cues": []
   },
   {
-   "id": "2127463344764334541",
-   "url": "https://x.com/jam_croissant/status/2127463344764334541",
-   "author": "jam_croissant",
-   "name": "Cem Karsan",
-   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T18:02:42Z",
-   "text": "The first industrial revolution brought massive inequality, and the West answered with the modern welfare state. @Nouriel Roubini thinks we'll get it right again with AI, populism and all.\n\nWatch the full U Got Options episode with him and David Brown here\nhttps://t.co/iEUlmCnmBh",
-   "engagement": 111,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127907500741546295",
    "url": "https://x.com/pdicarlotrader/status/2127907500741546295",
    "author": "pdicarlotrader",
@@ -9173,31 +9094,6 @@
    "text": "NAAIM 48.6. Lowest since it was 35 at the Tariff Tantrum",
    "engagement": 98,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127470311528333414",
-   "url": "https://x.com/VolSignals/status/2127470311528333414",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T18:30:23Z",
-   "text": "I predicted the close at about 2:30 on a day the S&amp;P was down almost 4%\n\nand the market landed within about 10 points of it\n\nit's not magic.. it's just mechanics\n\nex market maker here, and I'll show you where a number like that comes from\n\n(thread) https://t.co/drgvSSaDHu",
-   "engagement": 97,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -9895,6 +9791,31 @@
    ]
   },
   {
+   "id": "2129988926299594877",
+   "url": "https://x.com/ZeeContrarian1/status/2129988926299594877",
+   "author": "ZeeContrarian1",
+   "name": "Z",
+   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T17:18:27Z",
+   "text": "$WGS On Friday, Republican Senator Eric Schmitt said: “As the father of a child with a rare medical condition, I understand firsthand the challenges Missouri families like mine face.” The bipartisan legislation would mandate Medicaid coverage for genomic sequencing for eligible children nationwide. \n\nGiven the human and economic logic behind this bill, I have always viewed its passage as a matter of when, not if, and Friday's announcement suggests renewed momentum. $WGS would arguably be the biggest beneficiary in the entire stock market if this legislation passes.\n\nhttps://t.co/Xsi3Byh9IF",
+   "engagement": 76,
+   "mentions": [
+    {
+     "key": "WGS",
+     "label": "WGS",
+     "group": "stock",
+     "yahoo": "WGS",
+     "how": "$WGS"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128883955965243472",
    "url": "https://x.com/jackschwager/status/2128883955965243472",
    "author": "jackschwager",
@@ -10458,6 +10379,54 @@
      "dir": "bull",
      "reason": "said bought",
      "match": "bought"
+    }
+   ]
+  },
+  {
+   "id": "2130007900420464851",
+   "url": "https://x.com/LeifSoreide/status/2130007900420464851",
+   "author": "LeifSoreide",
+   "name": "Leif Soreide",
+   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-07T18:33:51Z",
+   "text": "Big rips off the lows can stall and roll at resistance just as fast as they came up. How far the next leg down goes, no one knows.\n\n$QQQ just did that. Three tight days above the 21-day, stalled right where the old base floor broke, then rolled over Friday and continued lower https://t.co/NY714Q2KQD https://t.co/WtI5cs2jS5",
+   "engagement": 63,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "$QQQ"
+    }
+   ],
+   "stances": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned a next leg down"
+     ],
+     "how": [
+      "$QQQ"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned a next leg down",
+     "match": "next leg down"
     }
    ]
   },
@@ -11160,6 +11129,23 @@
      "match": "bounce"
     }
    ]
+  },
+  {
+   "id": "2129992652397682964",
+   "url": "https://x.com/JC_ParetsX/status/2129992652397682964",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T17:33:16Z",
+   "text": "Big level for bank stocks https://t.co/tN2u6WIj5y",
+   "engagement": 54,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2129667224910659891",
@@ -12027,6 +12013,54 @@
    "cues": []
   },
   {
+   "id": "2130015275785580676",
+   "url": "https://x.com/alphatrends/status/2130015275785580676",
+   "author": "alphatrends",
+   "name": "Brian Shannon, CMT",
+   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T19:03:10Z",
+   "text": "As much as I’d like to be bullish, I see nothing that supports that stance. \n\nMOst of the big winners of the last couple of weeks are giving back all their gains, exactly what you’d expect with declining 20&50 day SMAs\n\nMost of the new setups that actually look low risk are short setups. \n\nI always give priority to what the market is saying, and right now the message is “cautious at best, and more realistically negative.”\n\nRisk management is job #1",
+   "engagement": 44,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "said bullish (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
+  },
+  {
    "id": "2128169529436164142",
    "url": "https://x.com/ZeeContrarian1/status/2128169529436164142",
    "author": "ZeeContrarian1",
@@ -12886,6 +12920,31 @@
    "cues": []
   },
   {
+   "id": "2130014777292296486",
+   "url": "https://x.com/VolSignals/status/2130014777292296486",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T19:01:11Z",
+   "text": "Goldman says CTAs could have up to $195 billion of stocks to buy into year end.. and that dealers are \"extremely short gamma\" with the strikes packed between 7200 and 7350.\n\nWe track it line by line.\n\nMost of that short gamma is one put.\n\nThe S&P just fell through its strike 🧵 https://t.co/bAdDE3Fnl4",
+   "engagement": 35,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129970979044471020",
    "url": "https://x.com/jackschwager/status/2129970979044471020",
    "author": "jackschwager",
@@ -12987,38 +13046,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P500"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2127451814027239504",
-   "url": "https://x.com/dubidubabap/status/2127451814027239504",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T17:16:53Z",
-   "text": "Sivers Semiconductors Q3 2026 results and business update\n\nSivers Semiconductors ($SIVE) posted quite weak Q3 results.\n\nHowever, its AI optical-communications business confirmed concrete mass-production timelines and an expanding customer base.\n\n1. Q3 results\n\n• Revenue: SEK 30.8 million\n• Adjusted EBITDA: SEK -49.5 million\n• Cash on hand: 600…",
-   "engagement": 34,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "Semiconductors"
-    },
-    {
-     "key": "SIVE",
-     "label": "SIVE",
-     "group": "stock",
-     "yahoo": "SIVE",
-     "how": "$SIVE"
     }
    ],
    "stances": [],
@@ -13329,6 +13356,31 @@
    "text": "This is the way... https://t.co/axzDLbNWYT",
    "engagement": 33,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2129991938803691974",
+   "url": "https://x.com/VolSignals/status/2129991938803691974",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T17:30:26Z",
+   "text": "The S&amp;P fell about 135 points in the last hour of July's Fed day.\n\nThe morning before, I posted a video saying MMs had gone from $16 BILLION of gamma to almost nothing.. and that there was a \"pretty wide trapdoor to the downside\"\n\nHere's the clip\n\n(thread) https://t.co/ZfbE028Wuc",
+   "engagement": 33,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -14669,6 +14721,23 @@
    "cues": []
   },
   {
+   "id": "2130007477102186509",
+   "url": "https://x.com/donnelly_brent/status/2130007477102186509",
+   "author": "donnelly_brent",
+   "name": "Brent Donnelly",
+   "avatar": "https://pbs.twimg.com/profile_images/1674499621949698050/UiRmZt4h_bigger.jpg",
+   "style": "fx",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T18:32:10Z",
+   "text": "this is all you need to watch during FOMC this week https://t.co/9DItl7oGSX",
+   "engagement": 24,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129878742524658070",
    "url": "https://x.com/trendforce/status/2129878742524658070",
    "author": "trendforce",
@@ -15582,6 +15651,23 @@
      "match": "bearish"
     }
    ]
+  },
+  {
+   "id": "2130010239068258420",
+   "url": "https://x.com/donnelly_brent/status/2130010239068258420",
+   "author": "donnelly_brent",
+   "name": "Brent Donnelly",
+   "avatar": "https://pbs.twimg.com/profile_images/1674499621949698050/UiRmZt4h_bigger.jpg",
+   "style": "fx",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-07T18:43:09Z",
+   "text": "we used to do this on the trading desk on first business day of Jan .. it rarely led to an accurate forecast https://t.co/hrmpyBgATi",
+   "engagement": 19,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2129184013138964693",
@@ -20138,6 +20224,54 @@
    }
   ],
   "posts": [
+   {
+    "id": "2130015677016600656",
+    "url": "https://x.com/NikkeiAsia/status/2130015677016600656",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T19:04:45Z",
+    "text": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan https://t.co/U1mkuIv7XH",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129996984945713318",
+    "url": "https://x.com/NikkeiAsia/status/2129996984945713318",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T17:50:29Z",
+    "text": "ICC to form negotiation framework to address US sanctions https://t.co/XcxdGkbfmN",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2129994169296814245",
+    "url": "https://x.com/NikkeiAsia/status/2129994169296814245",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-07T17:39:17Z",
+    "text": "Bitcoin tries to regain footing after sell-off triggered by quantum risks https://t.co/9skTuuZyTG",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2129985667094446163",
     "url": "https://x.com/NikkeiAsia/status/2129985667094446163",
@@ -28297,54 +28431,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127461070176415949",
-    "url": "https://x.com/NikkeiAsia/status/2127461070176415949",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T17:53:40Z",
-    "text": "Scandal-hit Prudential Japan to discipline 25 execs over alleged fraud https://t.co/WrqPTwdKYk",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127457667215962363",
-    "url": "https://x.com/NikkeiAsia/status/2127457667215962363",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T17:40:08Z",
-    "text": "China's Nongfu Spring to sell New Hampshire site, shift to California https://t.co/RVAVvQq0NT",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127454263190208814",
-    "url": "https://x.com/NikkeiAsia/status/2127454263190208814",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-11-30T17:26:37Z",
-    "text": "Japan targets February launch for delayed small-satellite rocket https://t.co/AWkWtUcObl",
-    "engagement": 16,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -28356,11 +28442,11 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 128,
+   "mentions": 127,
    "traders_mentioning": 26,
    "bull": 5,
-   "bear": 5,
-   "neutral": 0,
+   "bear": 4,
+   "neutral": 1,
    "bulls": [
     {
      "handle": "markminervini",
@@ -28413,20 +28499,21 @@
      "lean": "bear"
     },
     {
-     "handle": "LeifSoreide",
-     "name": "Leif Soreide",
-     "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-     "lean": "bear"
-    },
-    {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bear"
     }
    ],
-   "neutrals": [],
-   "score": 0.0,
+   "neutrals": [
+    {
+     "handle": "LeifSoreide",
+     "name": "Leif Soreide",
+     "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+     "lean": "neutral"
+    }
+   ],
+   "score": 0.1,
    "flag": "split",
    "price": {
     "date": "2026-12-07",
@@ -28440,11 +28527,11 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 41,
+   "mentions": 42,
    "traders_mentioning": 15,
-   "bull": 3,
+   "bull": 2,
    "bear": 2,
-   "neutral": 2,
+   "neutral": 3,
    "bulls": [
     {
      "handle": "sentimentrader",
@@ -28456,12 +28543,6 @@
      "handle": "pdicarlotrader",
      "name": "Peter DiCarlo",
      "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "LeifSoreide",
-     "name": "Leif Soreide",
-     "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -28491,9 +28572,15 @@
      "name": "J Law",
      "avatar": "https://pbs.twimg.com/profile_images/1236571065670750209/4LMUBOW9_bigger.jpg",
      "lean": "neutral"
+    },
+    {
+     "handle": "LeifSoreide",
+     "name": "Leif Soreide",
+     "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+     "lean": "neutral"
     }
    ],
-   "score": 0.143,
+   "score": 0.0,
    "flag": "split",
    "price": {
     "date": "2026-12-07",
@@ -28594,7 +28681,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 47,
+   "mentions": 46,
    "traders_mentioning": 14,
    "bull": 3,
    "bear": 2,
@@ -28699,15 +28786,22 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 21,
+   "mentions": 22,
    "traders_mentioning": 10,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-07",
@@ -29210,50 +29304,6 @@
    "price": {
     "date": "2026-12-07",
     "close": 366.96
-   }
-  },
-  {
-   "key": "ANT",
-   "label": "ANT",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ANT",
-   "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 3,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 116.5132
-   }
-  },
-  {
-   "key": "WGS",
-   "label": "WGS",
-   "group": "stock",
-   "always": false,
-   "yahoo": "WGS",
-   "proxy_note": null,
-   "mentions": 6,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-07",
-    "close": 65.4
    }
   },
   {
@@ -30069,6 +30119,28 @@
    }
   },
   {
+   "key": "WGS",
+   "label": "WGS",
+   "group": "stock",
+   "always": false,
+   "yahoo": "WGS",
+   "proxy_note": null,
+   "mentions": 6,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 65.4
+   }
+  },
+  {
    "key": "VXN",
    "label": "VXN",
    "group": "stock",
@@ -30112,6 +30184,28 @@
    "score": -1.0,
    "flag": null,
    "price": null
+  },
+  {
+   "key": "ANT",
+   "label": "ANT",
+   "group": "stock",
+   "always": false,
+   "yahoo": "ANT",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 116.5132
+   }
   },
   {
    "key": "RAL",
@@ -30535,7 +30629,7 @@
    "always": false,
    "yahoo": "SIVE",
    "proxy_note": null,
-   "mentions": 2,
+   "mentions": 1,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -32170,7 +32264,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 128,
+   "n": 127,
    "traders": 26
   },
   {
@@ -32184,14 +32278,14 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 47,
+   "n": 46,
    "traders": 14
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 41,
+   "n": 42,
    "traders": 15
   },
   {
@@ -32205,7 +32299,7 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 21,
+   "n": 22,
    "traders": 10
   },
   {
@@ -32398,13 +32492,6 @@
    "traders": 1
   },
   {
-   "key": "ANT",
-   "label": "ANT",
-   "group": "stock",
-   "n": 3,
-   "traders": 3
-  },
-  {
    "key": "CRWV",
    "label": "CRWV",
    "group": "stock",
@@ -32438,6 +32525,13 @@
    "group": "stock",
    "n": 2,
    "traders": 1
+  },
+  {
+   "key": "ANT",
+   "label": "ANT",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
   },
   {
    "key": "APP",
@@ -32536,13 +32630,6 @@
    "group": "commodity",
    "n": 2,
    "traders": 2
-  },
-  {
-   "key": "SIVE",
-   "label": "SIVE",
-   "group": "stock",
-   "n": 2,
-   "traders": 1
   },
   {
    "key": "TAIEX",
@@ -33098,6 +33185,13 @@
    "traders": 1
   },
   {
+   "key": "SIVE",
+   "label": "SIVE",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "SJM",
    "label": "SJM",
    "group": "stock",
@@ -33591,7 +33685,7 @@
      },
      {
       "key": "SPX",
-      "n": 5,
+      "n": 6,
       "lean": "bull"
      },
      {
@@ -35712,7 +35806,7 @@
      },
      {
       "key": "SPX",
-      "n": 34,
+      "n": 33,
       "lean": "bull"
      },
      {
@@ -35838,8 +35932,8 @@
      },
      {
       "key": "NVDA",
-      "n": 2,
-      "lean": null
+      "n": 3,
+      "lean": "bull"
      },
      {
       "key": "BONDS",
@@ -36823,8 +36917,8 @@
      },
      {
       "key": "SPX",
-      "n": 4,
-      "lean": "bear"
+      "n": 3,
+      "lean": "neutral"
      },
      {
       "key": "BTC",
@@ -36838,8 +36932,8 @@
      },
      {
       "key": "NDX",
-      "n": 1,
-      "lean": "bull"
+      "n": 2,
+      "lean": "neutral"
      },
      {
       "key": "VIX",
@@ -38045,7 +38139,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 26,
+      "n": 25,
       "lean": "bear"
      },
      {
@@ -39382,35 +39476,6 @@
    "excerpt": "BofA says this bounce isn't real until the S&amp;P closes above its 50-day twice. That's 7570.\n\nIn 2018 and 2022 the index did what it's done here.. fell about 12%, bounced, took back the 200-day, and then failed under the 50-day.\n\nThe char"
   },
   {
-   "post_id": "2127462500954505510",
-   "url": "https://x.com/LeifSoreide/status/2127462500954505510",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-   "created_at": "2026-11-30T17:59:21Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "low",
-   "reasons": [
-    "mentioned a drawdown (applied to the broader market in this post)"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 7344.73
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 7229.6299
-   },
-   "pct": -1.57,
-   "aligned": true,
-   "excerpt": "My worst trades usually come right after my best ones.\n\nA lot of people had their best trades earlier this year. Since then, the market has been full of setups that looked promising but lacked follow-through. Enough to keep you trading, and"
-  },
-  {
    "post_id": "2129667678084256004",
    "url": "https://x.com/pdicarlotrader/status/2129667678084256004",
    "author": "pdicarlotrader",
@@ -39496,6 +39561,35 @@
    "pct": -0.92,
    "aligned": false,
    "excerpt": "$SPY still having issues with the Daily Smart Money Band\n\nIf we can't recover into next week I would expect one more 3% - 6% sell off down towards November lows\n \nI am still long term bullish, but we need to take this level out before we ca"
+  },
+  {
+   "post_id": "2130009876516458710",
+   "url": "https://x.com/pdicarlotrader/status/2130009876516458710",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "created_at": "2026-12-07T18:41:42Z",
+   "key": "NVDA",
+   "label": "NVIDIA",
+   "group": "stock",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "described a bounce"
+   ],
+   "yahoo": "NVDA",
+   "proxy_note": "priced via NVDA",
+   "price_then": {
+    "date": "2026-12-07",
+    "close": 130.75
+   },
+   "price_now": {
+    "date": "2026-12-07",
+    "close": 130.75
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "I’m NOT touching $NVDA right now but I do expect a short term bounce back towards the Daily Smart Money Band soon\n\nAmazing long term buy zone (12-24 months) but we are still down trending on the daily https://t.co/klTqsekuCl"
   },
   {
    "post_id": "2127864649052045744",
@@ -39840,6 +39934,35 @@
    "excerpt": "today's S&P session drawn on top of the Gamma profile in VS3D\n\ngold = market makers short gamma. blue = long gamma\n\nthe morning was all gold.. about a 60 point range and a breakout after lunch\n\nthen from 2 o'clock the index sat inside the b"
   },
   {
+   "post_id": "2130007900420464851",
+   "url": "https://x.com/LeifSoreide/status/2130007900420464851",
+   "author": "LeifSoreide",
+   "name": "Leif Soreide",
+   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+   "created_at": "2026-12-07T18:33:51Z",
+   "key": "NDX",
+   "label": "Nasdaq 100",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "mentioned a next leg down"
+   ],
+   "yahoo": "^NDX",
+   "proxy_note": "priced via ^NDX",
+   "price_then": {
+    "date": "2026-12-07",
+    "close": 26482.7988
+   },
+   "price_now": {
+    "date": "2026-12-07",
+    "close": 26482.7988
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Big rips off the lows can stall and roll at resistance just as fast as they came up. How far the next leg down goes, no one knows.\n\n$QQQ just did that. Three tight days above the 21-day, stalled right where the old base floor broke, then ro"
+  },
+  {
    "post_id": "2127922016854372364",
    "url": "https://x.com/pdicarlotrader/status/2127922016854372364",
    "author": "pdicarlotrader",
@@ -40072,6 +40195,35 @@
    "pct": 4.71,
    "aligned": false,
    "excerpt": "Bitcoin breaks below 50K. This drop needs to be viewed a bit differently from past Bitcoin bear markets.\n\nEven before the daily close, Binance perpetual futures volume topped 460,000 BTC, and the daily RSI plunged to 15.16. The drawdown fro"
+  },
+  {
+   "post_id": "2130015275785580676",
+   "url": "https://x.com/alphatrends/status/2130015275785580676",
+   "author": "alphatrends",
+   "name": "Brian Shannon, CMT",
+   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
+   "created_at": "2026-12-07T19:03:10Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "said bullish (applied to the broader market in this post)"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-12-07",
+    "close": 7229.6299
+   },
+   "price_now": {
+    "date": "2026-12-07",
+    "close": 7229.6299
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "As much as I’d like to be bullish, I see nothing that supports that stance. \n\nMOst of the big winners of the last couple of weeks are giving back all their gains, exactly what you’d expect with declining 20&50 day SMAs\n\nMost of the new setu"
   },
   {
    "post_id": "2127784032502939783",
@@ -52988,10 +53140,10 @@
    "markets": {
     "SPX": {
      "bull": 5,
-     "bear": 5,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 128,
+     "bear": 4,
+     "neutral": 1,
+     "score": 0.1,
+     "mentions": 127,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -53001,24 +53153,24 @@
       "ZeeContrarian1": "bear",
       "sentimentrader": "bear",
       "JLawStock": "bear",
-      "LeifSoreide": "bear",
-      "dubidubabap": "bear"
+      "dubidubabap": "bear",
+      "LeifSoreide": "neutral"
      }
     },
     "NDX": {
-     "bull": 3,
+     "bull": 2,
      "bear": 2,
-     "neutral": 2,
-     "score": 0.143,
-     "mentions": 41,
+     "neutral": 3,
+     "score": 0.0,
+     "mentions": 42,
      "traders": {
       "sentimentrader": "bull",
       "pdicarlotrader": "bull",
-      "LeifSoreide": "bull",
       "ZeeContrarian1": "bear",
       "dubidubabap": "bear",
       "MarkRitchie_II": "neutral",
-      "JLawStock": "neutral"
+      "JLawStock": "neutral",
+      "LeifSoreide": "neutral"
      }
     },
     "DJI": {
@@ -53055,7 +53207,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.167,
-     "mentions": 47,
+     "mentions": 46,
      "traders": {
       "sentimentrader": "bull",
       "MarkRitchie_II": "bull",
@@ -53082,12 +53234,14 @@
      "traders": {}
     },
     "NVDA": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 21,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 22,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
     },
     "PANW": {
      "bull": 1,
@@ -53256,22 +53410,6 @@
      "traders": {
       "pdicarlotrader": "bull"
      }
-    },
-    "ANT": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 3,
-     "traders": {}
-    },
-    "WGS": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 6,
-     "traders": {}
     },
     "VXX": {
      "bull": 0,
@@ -53565,6 +53703,14 @@
      "mentions": 1,
      "traders": {}
     },
+    "WGS": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 6,
+     "traders": {}
+    },
     "VXN": {
      "bull": 0,
      "bear": 0,
@@ -53582,6 +53728,14 @@
      "traders": {
       "ZeeContrarian1": "bear"
      }
+    },
+    "ANT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
     },
     "RAL": {
      "bull": 0,
@@ -53740,7 +53894,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "GDDY": {
@@ -54446,14 +54600,6 @@
     "date": "2026-12-07",
     "close": 366.96
    },
-   "ANT": {
-    "date": "2026-12-07",
-    "close": 116.5132
-   },
-   "WGS": {
-    "date": "2026-12-07",
-    "close": 65.4
-   },
    "VXX": {
     "date": "2026-12-07",
     "close": 21.47
@@ -54593,6 +54739,14 @@
    "GDXJ": {
     "date": "2026-12-07",
     "close": 99.11
+   },
+   "WGS": {
+    "date": "2026-12-07",
+    "close": 65.4
+   },
+   "ANT": {
+    "date": "2026-12-07",
+    "close": 116.5132
    },
    "RAL": {
     "date": "2026-12-07",
@@ -54974,8 +55128,6 @@
    "AMZN",
    "BE",
    "TSLA",
-   "ANT",
-   "WGS",
    "VXX",
    "IREN",
    "CRWV",
@@ -55011,6 +55163,8 @@
    "EWTX",
    "ZIM",
    "GDXJ",
+   "WGS",
+   "ANT",
    "RAL",
    "MSTR",
    "MSFT",
@@ -55136,5 +55290,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-07T17:13:00Z"
+ "desk_updated": "2026-12-07T19:08:00Z"
 }

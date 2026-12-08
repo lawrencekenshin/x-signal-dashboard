@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:13:45Z",
+ "generated_at": "2026-12-08T05:15:51Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 11,
  "history_start": "2026-11-28",
@@ -1556,7 +1556,7 @@
    "usic": true,
    "why": "Hong Kong-based portfolio manager at SilverCape; 3rd in the 2025 USIC $1M+ stock division at +140.4%.",
    "url": "https://x.com/Clement_Ang17",
-   "posts": 15,
+   "posts": 16,
    "mentions": {
     "BTCUSD": 1,
     "ETHUSD": 1,
@@ -1719,31 +1719,9 @@
    "url": "https://x.com/sssjeffpu",
    "posts": 3,
    "mentions": {
-    "VIX": 1,
-    "SEMIS": 1,
-    "SKHYNIX": 1
+    "SEMIS": 2
    },
-   "markets": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "low",
-      "created_at": "2026-11-30T01:23:36Z",
-      "id": "2127211912819802576",
-      "url": "https://x.com/sssjeffpu/status/2127211912819802576"
-     },
-     "reasons": [
-      "called the market oversold"
-     ],
-     "lean": "bull"
-    }
-   ]
+   "markets": []
   },
   {
    "handle": "trendforce",
@@ -1755,14 +1733,13 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 18,
+   "posts": 17,
    "mentions": {
     "SEMIS": 3,
     "NVDA": 2,
     "TSMC": 1,
     "SAMSUNG": 2,
-    "SPX": 1,
-    "SKHYNIX": 1
+    "SPX": 1
    },
    "markets": []
   },
@@ -5106,23 +5083,6 @@
    "cues": []
   },
   {
-   "id": "2125880618089402600",
-   "url": "https://x.com/sssjeffpu/status/2125880618089402600",
-   "author": "sssjeffpu",
-   "name": "Jeff Pu",
-   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-26T09:13:30Z",
-   "text": "Memory: Modest DRAM Pricing Downward Revision \n\n•According to @trendforce , the leading memory research firm, DRAM price is likely to moderate into 2027 (link below) \nhttps://t.co/1A76yPD7kY\n\nFor us, ⬇️\n\n•DRAM contract price outlook revised down for 1Q/2Q/3Q/4Q27 → Now https://t.co/WUOMBnOtck",
-   "engagement": 283,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2127925948075188721",
    "url": "https://x.com/ChrisCamillo/status/2127925948075188721",
    "author": "ChrisCamillo",
@@ -6479,68 +6439,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2127211912819802576",
-   "url": "https://x.com/sssjeffpu/status/2127211912819802576",
-   "author": "sssjeffpu",
-   "name": "Jeff Pu",
-   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-11-30T01:23:36Z",
-   "text": "Tech Sector: Likely An Oversold Rebound\n \n•AI stocks sold off hard since SOX double-topped on Oct 6\n•Selloff looks overdone despite longer-term concerns. Positioning now light given recent high volatility\n•Favor selective names  → Attractive risk/reward in overly punished valuation names (also meeting the criteria of 1-yr P/E <20x) within coverage → Broadcom, Hon Hai, Unimicron, EMC, BizLink\n→ Crowded shorts on memories (ex-DDR4): SK Hynix (SKHY Buy) on 3x 2027 P/E or 5x if price falls to LTA\n\n•Catalysts → Anthropic Nov–Jan ARR expected positive (~+10% MoM in Nov from end-Oct $81bn), suggesting quarterly revenue on track for Bloomberg cons. $21.8bn in 4Q26. Jan ARR favorable as trials convert to enterprise revenue\n•Longer term, Remain selective into 2027 → Concerns: SE Asia inventories, DC delays, neocloud scrutiny, capex deceleration, elevated semi capex → Now in late-cycle phase (2025–26 capex step-up similar to 2021–22) \n#AI #semi #avgo #emc #skhy #nvda #honhai #bizlink",
-   "engagement": 174,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "volatility"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "SOX"
-    },
-    {
-     "key": "SKHYNIX",
-     "label": "SK Hynix",
-     "group": "korea",
-     "yahoo": "000660.KS",
-     "how": "SK Hynix"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "called the market oversold"
-     ],
-     "how": [
-      "SOX"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "called the market oversold",
-     "match": "Oversold"
-    }
-   ]
   },
   {
    "id": "2128915666262450653",
@@ -11316,6 +11214,31 @@
    "cues": []
   },
   {
+   "id": "2130159788722168113",
+   "url": "https://x.com/sssjeffpu/status/2130159788722168113",
+   "author": "sssjeffpu",
+   "name": "Jeff Pu",
+   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T04:37:24Z",
+   "text": "SEMI EQUIPMENT: Late-Cycle Amid Uncertainties – Key Points \n\n•Conservative on the SPE sector \n•WFE market size forecast: $164bn / $223bn / $265bn in 2026/27/28 → +55% / +39% / +22% YoY → Below bulls’ expectations of $165/240/280bn\n\n•Late-cycle phase heading into 2027-2028",
+   "engagement": 49,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "SEMI"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128813953316986959",
    "url": "https://x.com/JC_ParetsX/status/2128813953316986959",
    "author": "JC_ParetsX",
@@ -12238,6 +12161,31 @@
    "text": "AI cuts inflation but raises real rates?\n\n@Nouriel Roubini says AI could reduce inflation, as goods and services get cheaper while higher growth and capex push real rates up.\n\nWatch the full U Got Options episode with him and David Brown here\nhttps://t.co/Kt1StMFXJy https://t.co/avxfkkuAfs",
    "engagement": 39,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130162087410479578",
+   "url": "https://x.com/sssjeffpu/status/2130162087410479578",
+   "author": "sssjeffpu",
+   "name": "Jeff Pu",
+   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T04:46:32Z",
+   "text": "Semis: Urgent Cybersecurity Demand – Key Points\n\n•Anthropic crypto papers + NSA call + Cloudflare moving full PQC migration to 2027 are accelerating urgency\n•Cybersecurity  → Expected to contribute low-to-mid single digit to leading AI labs’ Dec ARR → 2026 TAM ~$100bn; 2027",
+   "engagement": 39,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semis"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -13350,6 +13298,23 @@
    "usic": false,
    "created_at": "2026-11-29T18:51:27Z",
    "text": "Automatic https://t.co/DiE7bNEIdk",
+   "engagement": 31,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130151244962676874",
+   "url": "https://x.com/Clement_Ang17/status/2130151244962676874",
+   "author": "Clement_Ang17",
+   "name": "Clement Ang",
+   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
+   "style": "momentum",
+   "region": "ASIA",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-08T04:03:27Z",
+   "text": "Actually there's a third scenario I'm leaning to now which is murderous chop again 😆\n\nSome more digestion would make the next directional move easier to trade 📈📉 https://t.co/RbjfS9yYdy",
    "engagement": 31,
    "mentions": [],
    "stances": [],
@@ -19586,31 +19551,6 @@
    "cues": []
   },
   {
-   "id": "2127612564863598734",
-   "url": "https://x.com/trendforce/status/2127612564863598734",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-01T03:55:39Z",
-   "text": "👀 Beyond DRAM: How far could #SKhynix’s U.S. fab ambitions go? https://t.co/4zfVRj7SDb",
-   "engagement": 4,
-   "mentions": [
-    {
-     "key": "SKHYNIX",
-     "label": "SK Hynix",
-     "group": "korea",
-     "yahoo": "000660.KS",
-     "how": "SKhynix"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2129104725148946552",
    "url": "https://x.com/dubidubabap/status/2129104725148946552",
    "author": "dubidubabap",
@@ -20363,7 +20303,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 44,
+    "posts": 45,
     "category": "media"
    },
    {
@@ -20374,7 +20314,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 78,
+    "posts": 77,
     "category": "media"
    },
    {
@@ -20385,7 +20325,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 59,
+    "posts": 60,
     "category": "media"
    },
    {
@@ -20407,11 +20347,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 320,
+    "posts": 321,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2130169102006210650",
+    "url": "https://x.com/NikkeiAsia/status/2130169102006210650",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T05:14:25Z",
+    "text": "Deadly attack on Reko Diq copper-gold mine in Pakistan: 5 things to know https://t.co/Rl0L8ZEGpk",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130164754438336801",
+    "url": "https://x.com/Focus_Taiwan/status/2130164754438336801",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-08T04:57:08Z",
+    "text": "Though the Republic of China (Taiwan) was excluded from the annual meeting of the International Criminal Police Organization (Interpol) in Hong Kong last week, nine diplomatic allies voiced support for Taiwan's inclusion in the organization.\nhttps://t.co/2mSLBucAWZ",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130159428590559638",
+    "url": "https://x.com/TheKoreaHerald/status/2130159428590559638",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-08T04:35:58Z",
+    "text": "Amid a deepening investigation into alleged fraudulent trading linked to Hybe’s initial public offering, the K-pop giant's shares traded lower early Tuesday. \n\nhttps://t.co/6yTA4PkwKj https://t.co/Vnj14unzYd",
+    "engagement": 6,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130153255577497875",
+    "url": "https://x.com/NikkeiAsia/status/2130153255577497875",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T04:11:27Z",
+    "text": "Attack on Reko Diq copper-gold mine in Pakistan: 5 things to know https://t.co/XXM2KiMsDq",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130150378352071031",
+    "url": "https://x.com/JoongAngDaily/status/2130150378352071031",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-08T04:00:01Z",
+    "text": "As the Kospi and bitcoin slide amid AI fears, Korean investors are moving money into bank deposits offering interest rates above 4 percent. \n\nhttps://t.co/ONXziOubrn",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130140791343321364",
+    "url": "https://x.com/NikkeiAsia/status/2130140791343321364",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T03:21:55Z",
+    "text": "Australia arrests citizen on suspicion of spying for China https://t.co/BjNUSUhqCm",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2130134566883017128",
     "url": "https://x.com/NikkeiAsia/status/2130134566883017128",
@@ -28459,70 +28495,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127631754018103762",
-    "url": "https://x.com/TheKoreaHerald/status/2127631754018103762",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-01T05:11:54Z",
-    "text": "South Korea's annual exports topped $1 trillion for the first time, as strong demand for AI memory chips helped more than double monthly shipments from a year earlier to a record $121.64 billion. \n\nhttps://t.co/8nQg57sBeN https://t.co/tfEONgRokx",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127631601878057034",
-    "url": "https://x.com/TheKoreaHerald/status/2127631601878057034",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-01T05:11:18Z",
-    "text": "Samsung SDI said Tuesday it developed a new coating technology that extends the lifespan of anode-free sodium metal batteries about 18-fold, addressing a major barrier to their commercialization. \n\nhttps://t.co/60RdWVf6sy https://t.co/zhOUkDI5F8",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127611081447088602",
-    "url": "https://x.com/NikkeiAsia/status/2127611081447088602",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-01T03:49:45Z",
-    "text": "Australia pauses Anthropic-backed data center to assess impact https://t.co/EGuZzFBhg9",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127604352571363747",
-    "url": "https://x.com/NikkeiAsia/status/2127604352571363747",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-01T03:23:01Z",
-    "text": "Jensen Huang is back. What now for Nvidia? https://t.co/lkujRU855x",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -28737,8 +28709,8 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 24,
-   "traders_mentioning": 7,
+   "mentions": 23,
+   "traders_mentioning": 6,
    "bull": 1,
    "bear": 2,
    "neutral": 0,
@@ -28779,9 +28751,9 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 50,
+   "mentions": 51,
    "traders_mentioning": 15,
-   "bull": 3,
+   "bull": 2,
    "bear": 2,
    "neutral": 1,
    "bulls": [
@@ -28795,12 +28767,6 @@
      "handle": "MarkRitchie_II",
      "name": "Mark Ritchie II",
      "avatar": "https://pbs.twimg.com/profile_images/1494347996326203395/9oFwd2jR_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "sssjeffpu",
-     "name": "Jeff Pu",
-     "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -28826,7 +28792,7 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.167,
+   "score": 0.0,
    "flag": "split",
    "price": {
     "date": "2026-12-07",
@@ -29274,8 +29240,8 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 7,
-   "traders_mentioning": 4,
+   "mentions": 5,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -32388,7 +32354,7 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 50,
+   "n": 51,
    "traders": 15
   },
   {
@@ -32409,8 +32375,8 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 24,
-   "traders": 7
+   "n": 23,
+   "traders": 6
   },
   {
    "key": "BONDS",
@@ -32476,13 +32442,6 @@
    "traders": 4
   },
   {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
-   "n": 7,
-   "traders": 4
-  },
-  {
    "key": "NBIS",
    "label": "NBIS",
    "group": "stock",
@@ -32516,6 +32475,13 @@
    "group": "sector",
    "n": 5,
    "traders": 5
+  },
+  {
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
+   "n": 5,
+   "traders": 2
   },
   {
    "key": "TSMC",
@@ -37938,7 +37904,7 @@
      },
      {
       "key": "SKHYNIX",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -37953,8 +37919,8 @@
      },
      {
       "key": "SEMIS",
-      "n": 1,
-      "lean": "bull"
+      "n": 2,
+      "lean": null
      },
      {
       "key": "NDX",
@@ -37968,7 +37934,7 @@
      },
      {
       "key": "VIX",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -38039,7 +38005,7 @@
      },
      {
       "key": "SKHYNIX",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -39387,35 +39353,6 @@
    "pct": -3.78,
    "aligned": false,
    "excerpt": "I like how @mwebster1971 put it. In a correction, all follow-through days fail except the last one.\n\nBy my count the Nasdaq Composite gave us one yesterday. Friday's holiday session had the spirit of one on light volume. Monday did it on be"
-  },
-  {
-   "post_id": "2127211912819802576",
-   "url": "https://x.com/sssjeffpu/status/2127211912819802576",
-   "author": "sssjeffpu",
-   "name": "Jeff Pu",
-   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
-   "created_at": "2026-11-30T01:23:36Z",
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "called the market oversold"
-   ],
-   "yahoo": "SMH",
-   "proxy_note": "priced via SMH",
-   "price_then": {
-    "date": "2026-11-30",
-    "close": 449.22
-   },
-   "price_now": {
-    "date": "2026-12-07",
-    "close": 423.845
-   },
-   "pct": -5.65,
-   "aligned": false,
-   "excerpt": "Tech Sector: Likely An Oversold Rebound\n \n•AI stocks sold off hard since SOX double-topped on Oct 6\n•Selloff looks overdone despite longer-term concerns. Positioning now light given recent high volatility\n•Favor selective names  → Attractiv"
   },
   {
    "post_id": "2128875030360572327",
@@ -53225,7 +53162,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -0.333,
-     "mentions": 24,
+     "mentions": 23,
      "traders": {
       "sentimentrader": "bull",
       "ZeeContrarian1": "bear",
@@ -53233,15 +53170,14 @@
      }
     },
     "SEMIS": {
-     "bull": 3,
+     "bull": 2,
      "bear": 2,
      "neutral": 1,
-     "score": 0.167,
-     "mentions": 50,
+     "score": 0.0,
+     "mentions": 51,
      "traders": {
       "sentimentrader": "bull",
       "MarkRitchie_II": "bull",
-      "sssjeffpu": "bull",
       "JLawStock": "bear",
       "dubidubabap": "bear",
       "pdicarlotrader": "neutral"
@@ -53399,7 +53335,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 5,
      "traders": {}
     },
     "KRW": {
@@ -54958,6 +54894,10 @@
     "date": "2026-12-07",
     "close": 75.88
    },
+   "AMP": {
+    "date": "2026-12-07",
+    "close": 492.94
+   },
    "PPLT": {
     "date": "2026-12-07",
     "close": 12.345
@@ -55125,10 +55065,6 @@
    "2330.TW": {
     "date": "2026-12-04",
     "close": 2260.0
-   },
-   "AMP": {
-    "date": "2026-12-07",
-    "close": 492.94
    }
   },
   "failures": [
@@ -55333,5 +55269,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-08T03:12:00Z"
+ "desk_updated": "2026-12-08T05:15:00Z"
 }

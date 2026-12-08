@@ -3300,42 +3300,6 @@
 "U.S. Bitcoin ETFs Shed $423 Million, Extending Outflow Streak to Nine Straight Trading Days\n\nAccording to SoSoValue, U.S. spot Bitcoin ETFs recorded $423 million in net outflows on November 30, marking their ninth consecutive trading day of withdrawals. BlackRock's IBIT led with https://t.co/zByIz9VCPe"
 ],
 [
-"cburniske",
-"2127618126837936521",
-"2026-12-01T04:17:45Z",
-303,
-12,
-22,
-1,
-21,
-12346,
-"Don't get too cocky, but the chase may be on https://t.co/N4tk2rb4iT"
-],
-[
-"WuBlockchain",
-"2127613666992480666",
-"2026-12-01T04:00:02Z",
-15,
-1,
-12,
-0,
-1,
-8515,
-"He Yi: What Are Binance's Token Listing Standards?  \n\nOn November 27, 2026, Binance co-founder Yi He @heyibinance said at BNB Bangkok Demo Night that Binance's listing decisions are not based solely on management's personal preferences, but also take market demand into account. https://t.co/17flIFbZYP"
-],
-[
-"nic_carter",
-"2127601604190773498",
-"2026-12-01T03:12:06Z",
-107,
-9,
-10,
-2,
-13,
-10484,
-"bitcoiners deciding that lattices have been \"broken\" to serve whatever deranged agenda have simply been duped by Anthropic marketing \n\nthe \"attack\" requires more computational operations than there are atoms in the observable universe, by a factor of over 10²²⁰ https://t.co/M9l8OGFQdL"
-],
-[
 "glassnode",
 "2130006839568048182",
 "2026-12-07T18:29:38Z",
@@ -3682,5 +3646,77 @@
 2,
 6520,
 "OKX Founder Star Xu Slams F2Pool Co-Founder Chun Wang's Proposal to Redistribute Satoshi's Bitcoin to Miners as \"Shortsighted and Selfish\"\n\nOKX founder Star Xu criticized a proposal by Chun Wang, co-founder of major Bitcoin mining pool F2Pool, to redistribute dormant Bitcoin as https://t.co/KCzBSmSiUb"
+],
+[
+"VitalikButerin",
+"2130159061694119978",
+"2026-12-08T04:34:31Z",
+410,
+52,
+76,
+15,
+27,
+49807,
+"My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get that on mainnet by June.\n\nA big part of the urgency for me is privacy protocols. The P in CROPS is super important! Given the state of bn254, today there's no good option for doing $100m-scale things privately.\n\nleanPCS allows onchain STARK verification, and so we can get back to having strong privacy protocols, and at the same time we get stronger properties:\n\n* No trusted setup\n* Significantly faster client-side proving\n* Shared cryptography and FV tool chain with the consensus layer\n\nMy understanding is that FV for most of the ingredients in aggregate leanPCS verification is already done. We basically need to put the pieces together, finalize details, make devnets, in parallel build user-facing wallets and protocols that use it, and get it out there.\n\nThe most bare-bones version of this would leave leanSPHINCS out of the aggregation at the beginning, so at first any cryptography risk would be bound to leanPCS users, and not basically everyone who needs to be quantum-safe and did not go the \"SPHINCS-written-in-EVM smart contract wallet\" route. Whether or not to do this depends on how mature the FV situation will be within a few months."
+],
+[
+"DefiLlama",
+"2130157648020681117",
+"2026-12-08T04:28:54Z",
+20,
+1,
+4,
+0,
+3,
+3635,
+"Total DeFi TVL has fallen below $60B, down 64% from its peak last October. https://t.co/Ld7ZC6wQZc"
+],
+[
+"VitalikButerin",
+"2130154239066562998",
+"2026-12-08T04:15:21Z",
+688,
+61,
+157,
+25,
+67,
+84205,
+"AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute.\n\nIt really is feeling like the set of tasks for which local is \"good enough\" is expanding rapidly. https://t.co/Jmij7qwtEw"
+],
+[
+"WuBlockchain",
+"2130150487295164720",
+"2026-12-08T04:00:27Z",
+23,
+2,
+15,
+1,
+6,
+9213,
+"Adam Back Says Bitcoin Could Adopt Quantum-Resistant SHRINCS Signatures and Phase Out Elliptic-Curve Cryptographyin 2028\n\nBlockstream co-founder and CEO Adam Back said Bitcoin could introduce the hash-based, quantum-resistant SHRINCS signature scheme through a Taproot v2 upgrade in 2028 to address potential cryptographic threats from quantum computing and AI. \n\nThe proposal would allow users to gradually phase out elliptic-curve cryptography (ECC) on an opt-in basis. Back cited Bitcoin's previous signature upgrades, including P2SH in 2012, P2WSH in 2017, and Schnorr signatures and Taproot in 2021. He added that SHRINCS research began in the summer of 2025."
+],
+[
+"WuBlockchain",
+"2130150378100658608",
+"2026-12-08T04:00:01Z",
+18,
+1,
+8,
+0,
+0,
+8084,
+"Cathie Wood: Bitcoin's Faster Response to Security Risks Is Good News\n\nARK Invest founder Cathie Wood @CathieDWood said Bitcoin developers had already been addressing quantum risks, while new challenges from AI have helped bring the ecosystem toward consensus. She views the rapid response to security issues across Bitcoin and the broader crypto ecosystem as good news. \n\nJoining the discussion, ARK research director Frank Downing said developers were collaborating and preparing an upgrade proposal faster than he had expected. Wood added that institutions had focused primarily on quantum risks, without anticipating that AI could pose a threat sooner. With a clearer path forward and timeline, she believes institutions should keep an open mind."
+],
+[
+"WuBlockchain",
+"2130143749800132872",
+"2026-12-08T03:33:40Z",
+9,
+0,
+11,
+0,
+1,
+2364,
+"OKX Founder Star Xu Slams F2Pool Co-Founder Chun Wang's Proposal to Redistribute Satoshi's Bitcoin to Miners as \"Shortsighted and Selfish\"\n\nOKX founder Star Xu criticized a proposal by Chun Wang, co-founder of major Bitcoin mining pool F2Pool, to redistribute dormant Bitcoin as mining rewards, calling it \"extremely shortsighted and selfish.\" Xu warned that reallocating Satoshi Nakamoto's BTC would fundamentally undermine nearly two decades of trust in Bitcoin. Citing the 2017 Bitcoin fork wars and the subsequent BCH and BSV disputes, he argued that protecting existing asset ownership is a fundamental principle of Bitcoin. Xu also suggested exploring a hybrid signature scheme combining P-521 and SHRINCS to strengthen Bitcoin's post-quantum security."
 ]
 ]

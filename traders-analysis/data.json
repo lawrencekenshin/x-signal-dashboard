@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:13:44Z",
+ "generated_at": "2026-12-08T03:13:45Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 11,
  "history_start": "2026-11-28",
@@ -200,7 +200,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 13,
+   "posts": 17,
    "mentions": {
     "RAL": 1,
     "BTC": 1,
@@ -303,7 +303,7 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 12,
+   "posts": 14,
    "mentions": {
     "OIL": 2,
     "NDX": 2,
@@ -841,7 +841,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 36,
+   "posts": 38,
    "mentions": {
     "TSLA": 3,
     "IREN": 3,
@@ -856,7 +856,7 @@
     "INTC": 2,
     "SPCX": 4,
     "BTC": 1,
-    "BE": 2,
+    "BE": 3,
     "MSTR": 1,
     "MSFT": 1,
     "AMZN": 1,
@@ -870,7 +870,8 @@
     "GDDY": 1,
     "SNDK": 1,
     "EBAY": 1,
-    "CIFR": 1
+    "CIFR": 1,
+    "AMP": 1
    },
    "markets": [
     {
@@ -1066,6 +1067,25 @@
      "lean": "bull"
     },
     {
+     "key": "AMP",
+     "label": "AMP",
+     "group": "stock",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-08T02:24:41Z",
+      "id": "2130126388933829060",
+      "url": "https://x.com/pdicarlotrader/status/2130126388933829060"
+     },
+     "reasons": [
+      "said bullish"
+     ],
+     "lean": "bull"
+    },
+    {
      "key": "SEMIS",
      "label": "Semiconductors",
      "group": "sector",
@@ -1097,7 +1117,7 @@
    "usic": false,
    "why": "Unknown Market Wizards interviewee; social-arbitrage / consumer-trend trader and founder of Ticker Tags ($20k to eight-figure track record).",
    "url": "https://x.com/ChrisCamillo",
-   "posts": 5,
+   "posts": 4,
    "mentions": {
     "AMZN": 2
    },
@@ -1555,9 +1575,8 @@
    "usic": false,
    "why": "Options-flow research shop behind the DIX dark-pool indicator and related positioning measures.",
    "url": "https://x.com/SqueezeMetrics",
-   "posts": 5,
+   "posts": 4,
    "mentions": {
-    "SPX": 1,
     "BTC": 1
    },
    "markets": []
@@ -1757,10 +1776,13 @@
    "usic": false,
    "why": "Taiwan financial-data platform for macro, industry, and equity charts and indicators.",
    "url": "https://x.com/MacroMicroMe",
-   "posts": 6,
+   "posts": 7,
    "mentions": {
     "BONDS": 1,
     "OIL": 1,
+    "SEMIS": 1,
+    "NVDA": 1,
+    "TAIEX": 1,
     "NDX": 1,
     "BTC": 1
    },
@@ -5373,23 +5395,6 @@
    "cues": []
   },
   {
-   "id": "2127592175512817864",
-   "url": "https://x.com/ChrisCamillo/status/2127592175512817864",
-   "author": "ChrisCamillo",
-   "name": "Chris Camillo",
-   "avatar": "https://pbs.twimg.com/profile_images/2095729595446403072/akEWrK8H_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-12-01T02:34:38Z",
-   "text": "Created efficient capital markets that fuel innovation and funded everything from lifesaving cancer treatments to the technology you're using to ask this question https://t.co/EzJl4UE8bu",
-   "engagement": 255,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2128149886134587835",
    "url": "https://x.com/KillaXBT/status/2128149886134587835",
    "author": "KillaXBT",
@@ -6236,6 +6241,29 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130113298142273683",
+   "url": "https://x.com/PeterLBrandt/status/2130113298142273683",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-08T01:32:40Z",
+   "text": "Whether the smell lasts or not, I have getting some bad odor from U.S. equities, but some positives in Europe\nI like going long UK and short US https://t.co/BHlQIwY4hR",
+   "engagement": 194,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "talked about going/adding long",
+     "match": "going long"
+    }
+   ]
   },
   {
    "id": "2128482098424004718",
@@ -7991,6 +8019,23 @@
    ]
   },
   {
+   "id": "2130121088453775775",
+   "url": "https://x.com/PeterLBrandt/status/2130121088453775775",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-08T02:03:37Z",
+   "text": "About my trading\nI'm compelled to teach, but on X it feels like Matt. 7:6\n\nMy nickname for these are \"price runs\"\nThis generally is the best price discovery for my extensive trading rules\nThis type of price structure typically produces 80-100% of our net trading profits\n\nIf we can catch 70% of 30 trades per year that look anything like this we will have a really good year (est. 45%-plus)",
+   "engagement": 125,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129060889404031055",
    "url": "https://x.com/McClellanOsc/status/2129060889404031055",
    "author": "McClellanOsc",
@@ -8590,31 +8635,6 @@
    "cues": []
   },
   {
-   "id": "2127590178726519171",
-   "url": "https://x.com/SqueezeMetrics/status/2127590178726519171",
-   "author": "SqueezeMetrics",
-   "name": "SqueezeMetrics",
-   "avatar": "https://pbs.twimg.com/profile_images/692915545709154305/KMjJWFk6_bigger.png",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-01T02:26:41Z",
-   "text": "SPY has a strong relationship with AVIE (actively managed ETF basket of perceived inflation beneficiaries) over the past four years.\n\nCurrent AVIE price-action predicts a substantial rally in SPY, because according to the basket, inflation expectations are falling. https://t.co/bkZpn155wa",
-   "engagement": 112,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "SPY"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2129956903136506170",
    "url": "https://x.com/ZeeContrarian1/status/2129956903136506170",
    "author": "ZeeContrarian1",
@@ -8915,6 +8935,23 @@
    "cues": []
   },
   {
+   "id": "2130123553580409344",
+   "url": "https://x.com/PeterLBrandt/status/2130123553580409344",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-08T02:13:25Z",
+   "text": "Advice to the young'uns among you\nTrading success is NOT about rules\n\nThe best of us globally have our trading grafted into our DNA ... it gets to the point I just go on trading auto-pilot it is so routine after five decades",
+   "engagement": 101,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129933610069135548",
    "url": "https://x.com/VolSignals/status/2129933610069135548",
    "author": "VolSignals",
@@ -9178,6 +9215,31 @@
      "match": "breakout"
     }
    ]
+  },
+  {
+   "id": "2130112071111164103",
+   "url": "https://x.com/pdicarlotrader/status/2130112071111164103",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T01:27:47Z",
+   "text": "Remember, when price bounces at the long term Monthly support\n\nNext target is the Weekly Resistance\n\n$BE +50% from the band low\n\n-17% from Weekly Resistance\n\nIf we give up $190, Volume gap will fill and we will move back down to long term support @ $150 https://t.co/2WgeaN8kcF https://t.co/Q8Oiq3WuhX",
+   "engagement": 89,
+   "mentions": [
+    {
+     "key": "BE",
+     "label": "BE",
+     "group": "stock",
+     "yahoo": "BE",
+     "how": "$BE"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2128183051910029410",
@@ -10407,6 +10469,23 @@
    "cues": []
   },
   {
+   "id": "2130121534991929528",
+   "url": "https://x.com/McClellanOsc/status/2130121534991929528",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T02:05:24Z",
+   "text": "If that's not enough yet, zinc prices are also pointing to lower inflation. I wonder if the @federalreserve members know about the reliable messages from these metals. https://t.co/4LMoZ6K8yC https://t.co/nglTAn6Bd3",
+   "engagement": 60,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128129332707049758",
    "url": "https://x.com/LindaRaschke/status/2128129332707049758",
    "author": "LindaRaschke",
@@ -11187,6 +11266,29 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130120929061806104",
+   "url": "https://x.com/McClellanOsc/status/2130120929061806104",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T02:02:59Z",
+   "text": "I wrote on Nov. 19 at https://t.co/RZEvqinzT6 that copper prices are pointing to lower CPI inflation. I followed that up last week noting lead (Pb) prices have a similar message. They are not alone. Aluminum is also making new lows, pointing to lower inflation. https://t.co/v0dzhIXQQ2",
+   "engagement": 50,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned new lows",
+     "match": "new lows"
+    }
+   ]
   },
   {
    "id": "2127523314641916377",
@@ -14894,6 +14996,23 @@
    "cues": []
   },
   {
+   "id": "2130128151632375819",
+   "url": "https://x.com/PeterLBrandt/status/2130128151632375819",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-08T02:31:41Z",
+   "text": "My bias toward a long side in U.S. debut would be in the 30 yr\nJGB I avoid\nCannot get excited about YT chart - nothing there for me anyway\nMy preference is the Bunds from around here to higher https://t.co/l2p7ElEpey",
+   "engagement": 21,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128630593567010842",
    "url": "https://x.com/pdicarlotrader/status/2128630593567010842",
    "author": "pdicarlotrader",
@@ -15328,6 +15447,54 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130126388933829060",
+   "url": "https://x.com/pdicarlotrader/status/2130126388933829060",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T02:24:41Z",
+   "text": "$AMP compressing and ready for an expansion over the next 60 day\n\nWeekly Smart Money Band is green and trading at a discount\n\nWeekly BX still bullish and showing buying pressure https://t.co/LNsBjli6gw",
+   "engagement": 19,
+   "mentions": [
+    {
+     "key": "AMP",
+     "label": "AMP",
+     "group": "stock",
+     "yahoo": "AMP",
+     "how": "$AMP"
+    }
+   ],
+   "stances": [
+    {
+     "key": "AMP",
+     "label": "AMP",
+     "group": "stock",
+     "yahoo": "AMP",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bullish"
+     ],
+     "how": [
+      "$AMP"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
   },
   {
    "id": "2129184013138964693",
@@ -17242,6 +17409,45 @@
      "match": "breakout"
     }
    ]
+  },
+  {
+   "id": "2130128487881265277",
+   "url": "https://x.com/MacroMicroMe/status/2130128487881265277",
+   "author": "MacroMicroMe",
+   "name": "MacroMicro",
+   "avatar": "https://pbs.twimg.com/profile_images/1735511978914033664/PmzKpJam_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-08T02:33:02Z",
+   "text": "Nvidia's compliance review in Taiwan is creating a cash flow squeeze for AI server assemblers, even though upstream orders are holding up.\n\nSince mid-November, US Commerce Department rules restricting cloud compute exports have led to reports that Nvidia asked Dell and Supermicro to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia. Then on December 4, Nvidia disclosed material weaknesses in its internal financial controls, delayed its quarterly filing, and began a compliance review of its Taiwan AI supply chain.\n\nIn its 10-Q, Nvidia said it is re-evaluating shipments of certain restricted products from Taiwan to confirm US compliance. It is not a full halt. Suppliers shipping mainly to the US are mostly unaffected. The impact falls on Tier-2 clients, emerging neoclouds, and orders from the Middle East and Southeast Asia, along with cross-border shipments of restricted hardware. Downstream suppliers and server assemblers take the direct hit, while the ASIC supply chain faces little disruption and could even benefit.\n\nThe operational issue is how export approvals collide with existing component bottlenecks. AI servers already deal with wide lead-time gaps: DRAM takes 18 weeks against an 8-week norm, and ABF substrates take 48 to 56 weeks against a 12-week norm. When bottlenecked parts get stuck in shipping permit reviews, full systems cannot go out even if racks and standard parts are ready. Downstream assemblers end up holding excess inventory of available components, which raises the risk of order deferrals and strains cash flow.\n\nMacroMicro's supply chain data already reflects that strain. In Q3, Days Inventory Outstanding climbed across the infrastructure layer (thermal, power management, networking equipment, and PCBs) after earlier front-loading. Free cash flow has also been negative for three straight quarters for ODM assemblers and the CCL industry, and two straight quarters for PCBs. Manufacturers with positive cash flow have a better cushion here. Fortunately, upstream order cuts haven't shown up yet, and chip-layer inventory days are still low.\n\nFor this to stay a short-term kitting disruption instead of triggering a bullwhip effect that hits upstream orders, Nvidia needs to submit its delayed filing and show its internal controls are sound. Beyond that, the supply chain needs clearer policy direction on AI data center buildouts and US export limits in the first half of next year.",
+   "engagement": 11,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "chip"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "Nvidia"
+    },
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2129923937752473765",
@@ -20157,7 +20363,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 43,
+    "posts": 44,
     "category": "media"
    },
    {
@@ -20168,7 +20374,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 81,
+    "posts": 78,
     "category": "media"
    },
    {
@@ -20179,7 +20385,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 60,
+    "posts": 59,
     "category": "media"
    },
    {
@@ -20201,11 +20407,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 317,
+    "posts": 320,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2130134566883017128",
+    "url": "https://x.com/NikkeiAsia/status/2130134566883017128",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T02:57:11Z",
+    "text": "China nears record trade surplus as exports power through headwinds https://t.co/tXcCADqZIX",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130132851060257086",
+    "url": "https://x.com/NikkeiAsia/status/2130132851060257086",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T02:50:22Z",
+    "text": "Japan's Q3 GDP contraction widens on weak exports, inventories https://t.co/1ac7GNksPf",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130129670226231805",
+    "url": "https://x.com/Focus_Taiwan/status/2130129670226231805",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-08T02:37:43Z",
+    "text": "Taiwan tanks repel enemy beach landing in live-fire drill simulation https://t.co/Zgrbp969bg",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130129455616082165",
+    "url": "https://x.com/NikkeiAsia/status/2130129455616082165",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T02:36:52Z",
+    "text": "Japan's robots don't need to dance https://t.co/UQ7G6bgOfw",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130124378637525487",
+    "url": "https://x.com/NikkeiAsia/status/2130124378637525487",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T02:16:42Z",
+    "text": "China's Neolix becomes first to test robovan in Europe\n\nThe eight-year-old startup already operates in more than 300 Chinese cities including Beijing, Shanghai, Shenzhen, Hangzhou and Suzhou.\n\nBut it sees European environments require modifications.\n\nhttps://t.co/7XltqMMAaA",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130114711257559068",
+    "url": "https://x.com/NikkeiAsia/status/2130114711257559068",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-08T01:38:17Z",
+    "text": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says https://t.co/4K5bpIMHvy",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2130103695069114631",
     "url": "https://x.com/NikkeiAsia/status/2130103695069114631",
@@ -28221,102 +28523,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2127599805530599436",
-    "url": "https://x.com/NikkeiAsia/status/2127599805530599436",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-01T03:04:57Z",
-    "text": "How will Spain's new leaders treat China ties? 4 things to know https://t.co/88ByWhJkRp",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127591890904035817",
-    "url": "https://x.com/NikkeiAsia/status/2127591890904035817",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-01T02:33:30Z",
-    "text": "Vietnam's Geleximco pushes into cars, chips and robots with Chery https://t.co/Xhfusihn7t",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127590025596485860",
-    "url": "https://x.com/JoongAngDaily/status/2127590025596485860",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-01T02:26:05Z",
-    "text": "North Korean leader Kim Jong-un is making his first state visit to China since taking power, against a diplomatic backdrop reminiscent of 2018 and 2019.\n\nhttps://t.co/uUkVlYCjBV",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127589137322496156",
-    "url": "https://x.com/TheKoreaHerald/status/2127589137322496156",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-01T02:22:33Z",
-    "text": "Samsung Display said Tuesday it is supplying quantum dot organic light-emitting diode panels to Japanese monitor-maker Eizo, as it looks to expand its presence in the professional monitor market for film and broadcast production. \n\nhttps://t.co/k5UDfANn9Z https://t.co/wynaudB1cw",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127589068238184779",
-    "url": "https://x.com/TheKoreaHerald/status/2127589068238184779",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-01T02:22:17Z",
-    "text": "A memory crunch fueled by surging demand from AI data centers is forcing smartphone makers worldwide to scale back their 2027 shipment targets, with Chinese manufacturers facing the steepest reductions.\n\nhttps://t.co/p3Ams2Wpbg https://t.co/Fo7RDM7H1C",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2127588651462701500",
-    "url": "https://x.com/TheKoreaHerald/status/2127588651462701500",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-01T02:20:37Z",
-    "text": "Kakao Group has signed a memorandum of understanding with South Korean game developer and publisher Netmarble to explore using won-denominated stablecoins for in-game purchases, the technology group said Tuesday. \n\nhttps://t.co/Hgc9hQou5J https://t.co/1NFUJpnQnh",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -28328,8 +28534,8 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 124,
-   "traders_mentioning": 26,
+   "mentions": 123,
+   "traders_mentioning": 25,
    "bull": 5,
    "bear": 4,
    "neutral": 1,
@@ -28573,8 +28779,8 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 49,
-   "traders_mentioning": 14,
+   "mentions": 50,
+   "traders_mentioning": 15,
    "bull": 3,
    "bear": 2,
    "neutral": 1,
@@ -28678,8 +28884,8 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 25,
-   "traders_mentioning": 10,
+   "mentions": 26,
+   "traders_mentioning": 11,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -28951,8 +29157,8 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 3,
+   "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30093,7 +30299,7 @@
    "always": false,
    "yahoo": "BE",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -31161,6 +31367,35 @@
    }
   },
   {
+   "key": "AMP",
+   "label": "AMP",
+   "group": "stock",
+   "always": false,
+   "yahoo": "AMP",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-07",
+    "close": 492.94
+   }
+  },
+  {
    "key": "PPLT",
    "label": "PPLT",
    "group": "stock",
@@ -32139,8 +32374,8 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 124,
-   "traders": 26
+   "n": 123,
+   "traders": 25
   },
   {
    "key": "BTC",
@@ -32153,8 +32388,8 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 49,
-   "traders": 14
+   "n": 50,
+   "traders": 15
   },
   {
    "key": "NDX",
@@ -32167,8 +32402,8 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 25,
-   "traders": 10
+   "n": 26,
+   "traders": 11
   },
   {
    "key": "VIX",
@@ -32269,6 +32504,13 @@
    "traders": 2
   },
   {
+   "key": "BE",
+   "label": "BE",
+   "group": "stock",
+   "n": 5,
+   "traders": 2
+  },
+  {
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
@@ -32309,13 +32551,6 @@
    "group": "stock",
    "n": 4,
    "traders": 3
-  },
-  {
-   "key": "BE",
-   "label": "BE",
-   "group": "stock",
-   "n": 4,
-   "traders": 2
   },
   {
    "key": "CRWD",
@@ -32407,6 +32642,13 @@
    "group": "stock",
    "n": 3,
    "traders": 2
+  },
+  {
+   "key": "TAIEX",
+   "label": "TAIEX",
+   "group": "taiwan",
+   "n": 3,
+   "traders": 3
   },
   {
    "key": "ADBE",
@@ -32507,13 +32749,6 @@
    "traders": 2
   },
   {
-   "key": "TAIEX",
-   "label": "TAIEX",
-   "group": "taiwan",
-   "n": 2,
-   "traders": 2
-  },
-  {
    "key": "TXN",
    "label": "TXN",
    "group": "stock",
@@ -32558,6 +32793,13 @@
   {
    "key": "AMKR",
    "label": "AMKR",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "AMP",
+   "label": "AMP",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -37196,7 +37438,7 @@
      },
      {
       "key": "SPX",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -37878,7 +38120,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -37913,7 +38155,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -37923,7 +38165,7 @@
      },
      {
       "key": "NVDA",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -40358,6 +40600,35 @@
    "pct": null,
    "aligned": null,
    "excerpt": "$DXCM completed a 13 Sequential Sell Countdown and a D-Wave 5 on August 14, with the D-Wave sequence originating from the November 2025 low. Focus now shifts to the D-Wave A requirements following a bearish price flip. \n\nConfirmation would "
+  },
+  {
+   "post_id": "2130126388933829060",
+   "url": "https://x.com/pdicarlotrader/status/2130126388933829060",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "created_at": "2026-12-08T02:24:41Z",
+   "key": "AMP",
+   "label": "AMP",
+   "group": "stock",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bullish"
+   ],
+   "yahoo": "AMP",
+   "proxy_note": "priced via AMP",
+   "price_then": {
+    "date": "2026-12-07",
+    "close": 492.94
+   },
+   "price_now": {
+    "date": "2026-12-07",
+    "close": 492.94
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "$AMP compressing and ready for an expansion over the next 60 day\n\nWeekly Smart Money Band is green and trading at a discount\n\nWeekly BX still bullish and showing buying pressure https://t.co/LNsBjli6gw"
   },
   {
    "post_id": "2129184013138964693",
@@ -52901,7 +53172,7 @@
      "bear": 4,
      "neutral": 1,
      "score": 0.1,
-     "mentions": 124,
+     "mentions": 123,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52966,7 +53237,7 @@
      "bear": 2,
      "neutral": 1,
      "score": 0.167,
-     "mentions": 49,
+     "mentions": 50,
      "traders": {
       "sentimentrader": "bull",
       "MarkRitchie_II": "bull",
@@ -52997,7 +53268,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 25,
+     "mentions": 26,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -53086,7 +53357,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 3,
      "traders": {}
     },
     "TSMC": {
@@ -53498,7 +53769,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -53880,6 +54151,16 @@
      "mentions": 1,
      "traders": {
       "DeMarkAnalytics": "bear"
+     }
+    },
+    "AMP": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "pdicarlotrader": "bull"
      }
     },
     "PPLT": {
@@ -54669,6 +54950,10 @@
     "date": "2026-12-07",
     "close": 478.97
    },
+   "CIFR": {
+    "date": "2026-12-04",
+    "close": 7.0
+   },
    "DXCM": {
     "date": "2026-12-07",
     "close": 75.88
@@ -54841,9 +55126,9 @@
     "date": "2026-12-04",
     "close": 2260.0
    },
-   "CIFR": {
-    "date": "2026-12-04",
-    "close": 7.0
+   "AMP": {
+    "date": "2026-12-07",
+    "close": 492.94
    }
   },
   "failures": [
@@ -54965,6 +55250,7 @@
    "AMGN",
    "CIFR",
    "DXCM",
+   "AMP",
    "PPLT",
    "DAR",
    "FTI",
@@ -55047,5 +55333,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-08T01:10:00Z"
+ "desk_updated": "2026-12-08T03:12:00Z"
 }

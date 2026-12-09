@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:09:06Z",
+ "generated_at": "2026-12-09T23:08:33Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 13,
  "history_start": "2026-11-28",
@@ -228,7 +228,7 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 23,
+   "posts": 24,
    "mentions": {
     "BTC": 2,
     "SPX": 2,
@@ -299,9 +299,10 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 23,
+   "posts": 24,
    "mentions": {
     "VIX": 2,
+    "NVDA": 1,
     "OIL": 2,
     "NDX": 3,
     "BTC": 1,
@@ -369,12 +370,11 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 17,
+   "posts": 16,
    "mentions": {
-    "VIX": 3,
-    "VXX": 1,
     "SPX": 4,
     "NDX": 2,
+    "VIX": 2,
     "SNAP": 2,
     "ZIM": 3,
     "GOLD": 2,
@@ -385,26 +385,6 @@
     "WGS": 3
    },
    "markets": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "bull": 0,
-     "bear": 2,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "low",
-      "created_at": "2026-12-03T09:05:26Z",
-      "id": "2128415301641609576",
-      "url": "https://x.com/ZeeContrarian1/status/2128415301641609576"
-     },
-     "reasons": [
-      "talked about shorting",
-      "mentioned a drawdown"
-     ],
-     "lean": "bear"
-    },
     {
      "key": "ZIM",
      "label": "ZIM",
@@ -424,6 +404,25 @@
       "mentioned new highs"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-03T09:05:26Z",
+      "id": "2128415301641609576",
+      "url": "https://x.com/ZeeContrarian1/status/2128415301641609576"
+     },
+     "reasons": [
+      "mentioned a drawdown"
+     ],
+     "lean": "bear"
     }
    ]
   },
@@ -588,7 +587,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 29,
+   "posts": 30,
    "mentions": {
     "BTC": 3,
     "SPX": 3,
@@ -708,9 +707,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 77,
+   "posts": 78,
    "mentions": {
-    "SPX": 40,
+    "SPX": 41,
     "VIX": 4
    },
    "markets": [
@@ -1203,7 +1202,9 @@
    "why": "Veteran options/vol PM and former SPX market maker; founder of Kai Wealth / Kai Volatility (formerly Aegea). Dealer-flow, vanna/charm, and market-structure commentary.",
    "url": "https://x.com/jam_croissant",
    "posts": 3,
-   "mentions": {},
+   "mentions": {
+    "SPX": 1
+   },
    "markets": []
   },
   {
@@ -1569,11 +1570,11 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 60,
+   "posts": 61,
    "mentions": {
+    "NVDA": 11,
     "BTC": 21,
     "SEMIS": 18,
-    "NVDA": 10,
     "HOUSING": 2,
     "SPX": 20,
     "NDX": 10,
@@ -4199,6 +4200,31 @@
    "cues": []
   },
   {
+   "id": "2130780778955178483",
+   "url": "https://x.com/jam_croissant/status/2130780778955178483",
+   "author": "jam_croissant",
+   "name": "Cem Karsan",
+   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T21:45:00Z",
+   "text": "ICYMI - I joined CNBC today to explain why this hike is a policy mistake, and the risk I think the Fed is missing underneath the market. https://t.co/oqmSPa6Ta1",
+   "engagement": 345,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130635314087485667",
    "url": "https://x.com/KillaXBT/status/2130635314087485667",
    "author": "KillaXBT",
@@ -4264,61 +4290,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2128237540683764049",
-   "url": "https://x.com/ZeeContrarian1/status/2128237540683764049",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T21:19:05Z",
-   "text": "I said a few days ago that if $UVXY wasn’t down 40% within two years, I would quit X. It took just 10 days to get there.\n\nThat level of confidence comes from 15 years of shorting these instruments, $UVXY and, before that, $VXX.\n\n$UVXY is down 42% as of today, and I closed my https://t.co/HXzZmSnsTF https://t.co/kJJfmFINVC",
-   "engagement": 318,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "$UVXY"
-    },
-    {
-     "key": "VXX",
-     "label": "VXX",
-     "group": "stock",
-     "yahoo": "VXX",
-     "how": "$VXX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "talked about shorting"
-     ],
-     "how": [
-      "$UVXY"
-     ],
-     "bull_score": 0,
-     "bear_score": 3
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "talked about shorting",
-     "match": "shorting"
-    }
-   ]
   },
   {
    "id": "2127665624939958631",
@@ -4599,6 +4570,31 @@
      "match": "Risk-Off"
     }
    ]
+  },
+  {
+   "id": "2130771594998079517",
+   "url": "https://x.com/VolSignals/status/2130771594998079517",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T21:08:30Z",
+   "text": "SPX +0.99 (0.01%) https://t.co/yDy7wIy3he https://t.co/0bzLAlfZZI",
+   "engagement": 272,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2130654487643869298",
@@ -6302,23 +6298,6 @@
    "cues": []
   },
   {
-   "id": "2128008316806730206",
-   "url": "https://x.com/jam_croissant/status/2128008316806730206",
-   "author": "jam_croissant",
-   "name": "Cem Karsan",
-   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T06:08:13.000Z",
-   "text": "The deeper philosophy behind Buffett's wisdom\ndistilled into 5 principles:\n\n1/Never confuse complexity with intelligence.\n2/Never sacrifice what matters for what impresses. \n3/Treat your character as a compounding asset.\n4/Surround yourself with people whose qualities you want to https://t.co/IZVKxOLe6V",
-   "engagement": 153,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130371056036724982",
    "url": "https://x.com/Speculator_io/status/2130371056036724982",
    "author": "Speculator_io",
@@ -7465,6 +7444,23 @@
    ]
   },
   {
+   "id": "2130773082998726800",
+   "url": "https://x.com/Chartfest1/status/2130773082998726800",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T21:14:25Z",
+   "text": "CSCO +25% in December.\n\nIs this 1999?",
+   "engagement": 107,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130661586809262437",
    "url": "https://x.com/LindaRaschke/status/2130661586809262437",
    "author": "LindaRaschke",
@@ -7628,23 +7624,6 @@
      "how": "S&P"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128247511563567273",
-   "url": "https://x.com/VolSignals/status/2128247511563567273",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T21:58:42Z",
-   "text": "This is important to understand even as the index / vol reaction looks to be resetting at lower level targets \n\nI spent years ignoring this lagged knock-in at my own peril\n\nNow it’s always a consideration for my longer term swing trades https://t.co/bML1BCQuGC",
-   "engagement": 101,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7916,6 +7895,31 @@
    "text": "Here is what that looks like graphically, since 2013 just so I don't cram too much data into one chart. The important question to ask the chart is what happens after such a period of growth underperformance. Also notice how year-end often brings a change of behavior (both ways). https://t.co/0MpgqfQskC https://t.co/hhDuyEipe1",
    "engagement": 96,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130791306050105640",
+   "url": "https://x.com/McClellanOsc/status/2130791306050105640",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T22:26:50Z",
+   "text": "The SP500 Index has just done something really interesting from a classic bar chart measuring perspective. There was a double top structure which created a downside measuring objective (purple lines) to about 7210. The Nvidia hoopla took prices well below that to approx. 2x the normal decline objective.\n\nThe stopping point on the Nov. 20 turned out to be 2x the amount of damage at the Nov. 5 bottom (black arrows).\n\nNow prices have bounced back up again, but pulled back find support again at the original (purple) objective, bouncing off of that and rehabilitating that level's reputation. I do not frequently encounter such precision in the SP500.",
+   "engagement": 96,
+   "mentions": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "Nvidia"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -9257,6 +9261,48 @@
    ]
   },
   {
+   "id": "2130785620469637173",
+   "url": "https://x.com/dubidubabap/status/2130785620469637173",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T22:04:14Z",
+   "text": "I analyzed the full 57 pages of Nvidia's ($NVDA) 10-Q dated December 9, which just came out.\n\nThe most notable part of this report is that Nvidia is rapidly transforming from a GPU supplier into a company that supports capital raising and infrastructure buildout across the entire AI industry.\n\nAlong with overwhelming earnings growth, financial, regulatory and governance risks too",
+   "engagement": 63,
+   "mentions": [
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130786586119839983",
+   "url": "https://x.com/VolSignals/status/2130786586119839983",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T22:08:04Z",
+   "text": "\"they're just lines on a chart, it's bound to look like they were important\" https://t.co/hLkdV1q5Kz",
+   "engagement": 63,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128988953995022452",
    "url": "https://x.com/PeterLBrandt/status/2128988953995022452",
    "author": "PeterLBrandt",
@@ -9511,6 +9557,29 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130787397977928109",
+   "url": "https://x.com/JC_ParetsX/status/2130787397977928109",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T22:11:18Z",
+   "text": "Value stocks are working on their 8th consecutive positive quarter and another new all-time high. It's perfectly normal for Value to outperform during bull markets, just like this one. I'll be talking about it on tomorrow's free note. You can get it here: https://t.co/ZeqFRW4CvP https://t.co/PounQ3dMtx",
+   "engagement": 58,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned new highs",
+     "match": "new all-time high"
+    }
+   ]
   },
   {
    "id": "2128603132980785443",
@@ -18586,11 +18655,59 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 319,
+    "posts": 318,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2130785362985333129",
+    "url": "https://x.com/NikkeiAsia/status/2130785362985333129",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-09T22:03:13Z",
+    "text": "US moves to block Chinese automakers from market through 2042 https://t.co/dMUWO2RvkI",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130782539153330320",
+    "url": "https://x.com/NikkeiAsia/status/2130782539153330320",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-09T21:52:00Z",
+    "text": "Toyota and Japan peers risk losing R&amp;D ground to BYD, Tesla https://t.co/ah9qpYvuIw",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130780837310337185",
+    "url": "https://x.com/NikkeiAsia/status/2130780837310337185",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-09T21:45:14Z",
+    "text": "Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion https://t.co/fdcTjVTmHT",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2130766734416097439",
     "url": "https://x.com/NikkeiAsia/status/2130766734416097439",
@@ -27182,70 +27299,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2128261343664824562",
-    "url": "https://x.com/NikkeiAsia/status/2128261343664824562",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-02T22:53:40Z",
-    "text": "Nissan Chemical to make materials in China for local chip production https://t.co/wvxF8HPH1g",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128260779438739468",
-    "url": "https://x.com/NikkeiAsia/status/2128260779438739468",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-02T22:51:25Z",
-    "text": "Japan's Rapidus to postpone mass production of high-end AI chips https://t.co/Sj9Rq0z08y",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128240402637488361",
-    "url": "https://x.com/NikkeiAsia/status/2128240402637488361",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-02T21:30:27Z",
-    "text": "Japan blue chips lost in translation as 10% make English reporting errors https://t.co/LCYSUeP8p2",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128236998255050970",
-    "url": "https://x.com/NikkeiAsia/status/2128236998255050970",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-02T21:16:55Z",
-    "text": "Japan's retail government bond sales soar as market set to widen https://t.co/XTPHgZOhkd",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -27257,8 +27310,8 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 132,
-   "traders_mentioning": 25,
+   "mentions": 134,
+   "traders_mentioning": 26,
    "bull": 5,
    "bear": 3,
    "neutral": 2,
@@ -27435,7 +27488,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 20,
+   "mentions": 19,
    "traders_mentioning": 6,
    "bull": 0,
    "bear": 2,
@@ -27556,8 +27609,8 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 29,
-   "traders_mentioning": 11,
+   "mentions": 31,
+   "traders_mentioning": 12,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -27990,28 +28043,6 @@
    "price": {
     "date": "2026-12-09",
     "close": 258.21
-   }
-  },
-  {
-   "key": "VXX",
-   "label": "VXX",
-   "group": "stock",
-   "always": false,
-   "yahoo": "VXX",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-09",
-    "close": 20.47
    }
   },
   {
@@ -30197,8 +30228,8 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 132,
-   "traders": 25
+   "n": 134,
+   "traders": 26
   },
   {
    "key": "BTC",
@@ -30225,8 +30256,8 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 29,
-   "traders": 11
+   "n": 31,
+   "traders": 12
   },
   {
    "key": "BONDS",
@@ -30239,7 +30270,7 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 20,
+   "n": 19,
    "traders": 6
   },
   {
@@ -30987,13 +31018,6 @@
   {
    "key": "VRTX",
    "label": "VRTX",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "VXX",
-   "label": "VXX",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -32295,7 +32319,7 @@
      },
      {
       "key": "NVDA",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -32608,7 +32632,7 @@
      },
      {
       "key": "VIX",
-      "n": 3,
+      "n": 2,
       "lean": "bear"
      },
      {
@@ -33487,7 +33511,7 @@
      },
      {
       "key": "SPX",
-      "n": 40,
+      "n": 41,
       "lean": "bull"
      },
      {
@@ -34396,7 +34420,7 @@
      },
      {
       "key": "SPX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -35830,7 +35854,7 @@
      },
      {
       "key": "NVDA",
-      "n": 10,
+      "n": 11,
       "lean": null
      },
      {
@@ -36687,35 +36711,6 @@
    "pct": 12.13,
    "aligned": true,
    "excerpt": "Every time net exposure has pushed deeply negative, it’s been around a local $BTC bottom.\n\nTraders are piling into shorts as price falls, often when selling gradually becomes exhausted. If BTC starts reclaiming levels, those shorts will be "
-  },
-  {
-   "post_id": "2128237540683764049",
-   "url": "https://x.com/ZeeContrarian1/status/2128237540683764049",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "created_at": "2026-12-02T21:19:05Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "talked about shorting"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-12-02",
-    "close": 18.38
-   },
-   "price_now": {
-    "date": "2026-12-09",
-    "close": 21.41
-   },
-   "pct": 16.49,
-   "aligned": false,
-   "excerpt": "I said a few days ago that if $UVXY wasn’t down 40% within two years, I would quit X. It took just 10 days to get there.\n\nThat level of confidence comes from 15 years of shorting these instruments, $UVXY and, before that, $VXX.\n\n$UVXY is do"
   },
   {
    "post_id": "2119854467692855660",
@@ -52507,7 +52502,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.2,
-     "mentions": 132,
+     "mentions": 134,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52555,7 +52550,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 20,
+     "mentions": 19,
      "traders": {
       "ZeeContrarian1": "bear",
       "dubidubabap": "bear"
@@ -52594,7 +52589,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 29,
+     "mentions": 31,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -52740,14 +52735,6 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
-     "traders": {}
-    },
-    "VXX": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
      "traders": {}
     },
     "TSLA": {
@@ -53647,10 +53634,6 @@
     "date": "2026-12-09",
     "close": 258.21
    },
-   "VXX": {
-    "date": "2026-12-09",
-    "close": 20.47
-   },
    "TSLA": {
     "date": "2026-12-09",
     "close": 356.11
@@ -53935,42 +53918,6 @@
     "date": "2026-12-09",
     "close": 54.555
    },
-   "META": {
-    "date": "2026-12-09",
-    "close": 646.21
-   },
-   "MOD": {
-    "date": "2026-12-09",
-    "close": 252.04
-   },
-   "COIN": {
-    "date": "2026-12-09",
-    "close": 107.8
-   },
-   "CRM": {
-    "date": "2026-12-09",
-    "close": 177.44
-   },
-   "IBIT": {
-    "date": "2026-12-09",
-    "close": 28.76
-   },
-   "IGV": {
-    "date": "2026-12-09",
-    "close": 101.65
-   },
-   "AAPL": {
-    "date": "2026-12-09",
-    "close": 351.03
-   },
-   "TXN": {
-    "date": "2026-12-09",
-    "close": 281.42
-   },
-   "2330.TW": {
-    "date": "2026-12-08",
-    "close": 2130.0
-   },
    "COST": {
     "date": "2026-12-09",
     "close": 1081.25
@@ -54010,6 +53957,42 @@
    "ETN": {
     "date": "2026-12-09",
     "close": 336.57
+   },
+   "META": {
+    "date": "2026-12-09",
+    "close": 646.21
+   },
+   "MOD": {
+    "date": "2026-12-09",
+    "close": 252.04
+   },
+   "COIN": {
+    "date": "2026-12-09",
+    "close": 107.8
+   },
+   "CRM": {
+    "date": "2026-12-09",
+    "close": 177.44
+   },
+   "IBIT": {
+    "date": "2026-12-09",
+    "close": 28.76
+   },
+   "IGV": {
+    "date": "2026-12-09",
+    "close": 101.65
+   },
+   "AAPL": {
+    "date": "2026-12-09",
+    "close": 351.03
+   },
+   "TXN": {
+    "date": "2026-12-09",
+    "close": 281.42
+   },
+   "2330.TW": {
+    "date": "2026-12-08",
+    "close": 2130.0
    }
   },
   "failures": [
@@ -54046,7 +54029,6 @@
    "000660.KS",
    "KRW=X",
    "AMZN",
-   "VXX",
    "TSLA",
    "SN",
    "PCOR",
@@ -54177,5 +54159,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-09T21:07:00Z"
+ "desk_updated": "2026-12-09T23:07:00Z"
 }

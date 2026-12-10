@@ -2316,42 +2316,6 @@
 "Italy is doing Trump Accounts (imitation is how you know it's a good idea). Looks like dif in two ways tho: 1) will inject a little each year vs all at once  2) instead of investing in dirt cheap SPX ETF, it will be run by state development bank and invested more conservatively. Looks like the bank invests in other funds and projects in which it pays external fees. Comes of a little Yale Model-y. Personally, I'd stick w SPX or a low-fee world index ETF but net net good idea for Italy imo."
 ],
 [
-"VitalikButerin",
-"2128284044098220408",
-"2026-12-03T00:23:52Z",
-1637,
-234,
-151,
-36,
-95,
-88950,
-"I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting we just got the results directly in a proper open-science way.\n\n(and if it's \"too dangerous to publish\", meaning it meets the criteria that if it were a software vuln would merit a responsible disclosure process, or it's a close precursor to such a thing, at least just come out and say which algos are affected and by how much. But so far nothing we've seen has some *anywhere close* to that standard)\n\nThe current approach is turning cryptography into a toxic social game where everyone is trying to suck up and work their way higher up the leak chain."
-],
-[
-"WuBlockchain",
-"2128278048839462954",
-"2026-12-03T00:00:02Z",
-16,
-1,
-6,
-2,
-1,
-8047,
-"FTX's Former COO: SBF's Risk Calculations May Never Have Accounted for the Human Cost\n\nOn November 27, Constance Wang @ConstanceWaing, FTX's former COO and co-founder of Pacifica, recalled on the Unchained podcast @Unchained_pod her last conversation with Sam Bankman-Fried after FTX's collapse. She said she had stayed in the Bahamas at the time, hoping to understand why FTX failed. But when she asked whether he realized the damage the collapse had caused to employees, he gave no clear response. \n\nWang believes SBF tends to base his decisions on mathematical expected value, and may never have factored the harm the failure caused to those around him into his risk calculations. (Constance Wang is a former COO of FTX; she co-founded the perpetuals exchange Pacifica in 2025.)"
-],
-[
-"WuBlockchain",
-"2128267342220345582",
-"2026-12-02T23:17:30Z",
-67,
-11,
-28,
-4,
-7,
-10906,
-"BlackRock: Hyperliquid Generated About 3.6 Times Ethereum’s Revenue, Ranking First Among the Seven Blockchains Compared\n\nHyperliquid generated about $748 million in revenue in the 12 months ended September 2026, the highest among the seven blockchains BlackRock compared in its https://t.co/QQsfC3wqqJ"
-],
-[
 "glassnode",
 "2130006839568048182",
 "2026-12-07T18:29:38Z",
@@ -3718,5 +3682,65 @@
 40,
 9768,
 "What happens after the first cryptographic break? RSA’s security eroded over decades. Some elliptic curves lost almost their entire margin in one breakthrough. I looked at prior history to ask how much time Bitcoin holders might have to move their coins. https://t.co/D1mBBo93Xk"
+],
+[
+"EleanorTerrett",
+"2130803316154040348",
+"2026-12-09T23:14:33Z",
+196,
+27,
+14,
+3,
+11,
+16979,
+"🚨NEW: The House voted 296–126 to pass @RepBryanSteil’s Stop Insider Trading Act, which would bar members of Congress, the president, the vice president and Supreme Court justices from buying individual stocks. The restrictions would also apply to their spouses and dependent https://t.co/iz5US6UPW4"
+],
+[
+"nic_carter",
+"2130809499732922681",
+"2026-12-09T23:39:07Z",
+74,
+5,
+13,
+2,
+20,
+23233,
+"“Hundreds of millions to billions” is dramatically lower than my estimate for the cost for a cube root speedup (85 bit ECC). Would suggest an even more dramatic ECC break. With no prohibitive memory reqs. Not sure what’s going on here. Maybe something garbled in transit. https://t.co/MVHwehmlfq"
+],
+[
+"VitalikButerin",
+"2130830849767829834",
+"2026-12-10T01:03:58Z",
+151,
+15,
+55,
+0,
+11,
+27986,
+"There is recently strong mood for greater than 128 bit security in Ethereum. It's worth following through on the full set of implications of this.\n\nThe primitives that are most important to make unreasonably ultra-secure are the primitives that are hardest to change. Signature schemes are hard to change because, well, signing infrastructure is a sensitive thing. But there is one thing in Ethereum that is even harder to change: the block structure and state tree.\n\nToday, the execution layer uses keccak and a combination of RLP and MPT to hash, the consensus layer uses SHA256 and SSZ, all with hashes 32 bytes wide (ie. 128-bit security against collisions). But we actually really want the blocks, receipts and state to harden and not change for a hundred years. Reasons:\n\n* Ethereum blockchain verifiers enshrined in hardware (eg. for hardware verification type applications)\n* Private account abstraction (requires a STARK hardcoded to a specific state tree design)\n* Cross-blockchain comms (requires chains to have light clients of each other)\n\nFundamentally, if the underlying infra can easily change, it creates too much pressure to add backdoors. We have to do a big round of changes in 2027-2028. I want it to be the last round.\n\nPractically, this probably means that both execution and consensus layer should upgrade to SHA3-384 (ie. the same f1600 permutation underlying keccak, but taking out 384 bits instead of 256), so we get Merkle branches with 48 bytes (or at the very least, 40 bytes), rather than 32.\n\nOther places where we would want to start thinking:\n\n* Storage key hashing \n* EVM\n* Addresses (actually those are fine up to 160 bits if we give up on collision resistance; see https://t.co/2j9pASX3tY for the consequences of that; imo it's manageable but we should explicitly choose the path not sleepwalk into it)"
+],
+[
+"WuBlockchain",
+"2130825435223306603",
+"2026-12-10T00:42:27Z",
+10,
+2,
+12,
+1,
+0,
+6765,
+"Optimism's OP Labs Reportedly Cuts 50% of Staff as ZK Proof Upgrade Faces Delays\n\nOP Labs, the main developer behind Ethereum Layer 2 network Optimism, has laid off approximately half its staff, according to engineer Paul Dowman, who said he was among those affected. Dowman said https://t.co/9hjQ73ZKID"
+],
+[
+"WuBlockchain",
+"2130814762887897380",
+"2026-12-10T00:00:02Z",
+7,
+0,
+9,
+0,
+1,
+7424,
+"Quantus CEO: Why Is the Bitcoin Community's Response to the Quantum Threat So Slow?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that the Bitcoin community's response to the quantum threat has been relatively slow, and that this is tied to the https://t.co/b5Q4Xh3rQy"
 ]
 ]

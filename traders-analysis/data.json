@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:08:33Z",
+ "generated_at": "2026-12-10T01:13:46Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 13,
  "history_start": "2026-11-28",
@@ -95,14 +95,14 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 13,
+   "posts": 14,
    "mentions": {
-    "SPX": 7,
+    "SPX": 8,
     "NDX": 6,
     "SEMIS": 5,
     "BTC": 3,
     "NVDA": 3,
-    "ANT": 1,
+    "ANT": 2,
     "SNDK": 1,
     "TSLA": 4,
     "GOLD": 2,
@@ -196,13 +196,36 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 15,
+   "posts": 17,
    "mentions": {
     "RAL": 1,
+    "GOLD": 1,
+    "OIL": 1,
+    "UNG": 1,
     "BTC": 1,
     "BONDS": 1
    },
-   "markets": []
+   "markets": [
+    {
+     "key": "UNG",
+     "label": "UNG",
+     "group": "stock",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-10T00:20:44Z",
+      "id": "2130819969227301221",
+      "url": "https://x.com/PeterLBrandt/status/2130819969227301221"
+     },
+     "reasons": [
+      "talked about shorting"
+     ],
+     "lean": "bear"
+    }
+   ]
   },
   {
    "handle": "bbands",
@@ -436,7 +459,7 @@
    "usic": false,
    "why": "Jason Shapiro's Crowded Market Report; featured as The Contrarian in Schwager's Unknown Market Wizards.",
    "url": "https://x.com/Crowded_Mkt_Rpt",
-   "posts": 5,
+   "posts": 6,
    "mentions": {
     "BTC": 1
    },
@@ -709,7 +732,7 @@
    "url": "https://x.com/VolSignals",
    "posts": 78,
    "mentions": {
-    "SPX": 41,
+    "SPX": 40,
     "VIX": 4
    },
    "markets": [
@@ -717,7 +740,7 @@
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
-     "bull": 5,
+     "bull": 4,
      "bear": 0,
      "neutral": 0,
      "latest": {
@@ -729,7 +752,6 @@
      },
      "reasons": [
       "described a bounce",
-      "said bought (applied to the broader market in this post)",
       "said bought"
      ],
      "lean": "bull"
@@ -955,7 +977,7 @@
    "usic": false,
    "why": "Unknown Market Wizards interviewee; social-arbitrage / consumer-trend trader and founder of Ticker Tags ($20k to eight-figure track record).",
    "url": "https://x.com/ChrisCamillo",
-   "posts": 4,
+   "posts": 5,
    "mentions": {
     "AMZN": 2
    },
@@ -1548,7 +1570,7 @@
    "usic": false,
    "why": "Taiwan financial-data platform for macro, industry, and equity charts and indicators.",
    "url": "https://x.com/MacroMicroMe",
-   "posts": 9,
+   "posts": 10,
    "mentions": {
     "SPX": 2,
     "KOSPI": 1,
@@ -1570,19 +1592,21 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 61,
+   "posts": 64,
    "mentions": {
     "NVDA": 11,
     "BTC": 21,
     "SEMIS": 18,
     "HOUSING": 2,
-    "SPX": 20,
-    "NDX": 10,
-    "BONDS": 12,
+    "SPX": 21,
+    "NDX": 11,
+    "BONDS": 13,
     "USD": 2,
     "KOSPI": 13,
     "KRW": 3,
     "TAIEX": 1,
+    "DJI": 2,
+    "RUT": 3,
     "CORZ": 1,
     "RIOT": 1,
     "PANW": 2,
@@ -1612,14 +1636,12 @@
     "CRWV": 1,
     "ETN": 1,
     "VIX": 8,
-    "RUT": 2,
     "TSLA": 3,
     "MU": 2,
     "SNDK": 1,
     "ANT": 1,
     "META": 1,
     "MOD": 1,
-    "DJI": 1,
     "COIN": 1,
     "CRM": 1,
     "IBIT": 1,
@@ -5078,6 +5100,23 @@
    "cues": []
   },
   {
+   "id": "2130812673722040620",
+   "url": "https://x.com/ChrisCamillo/status/2130812673722040620",
+   "author": "ChrisCamillo",
+   "name": "Chris Camillo",
+   "avatar": "https://pbs.twimg.com/profile_images/2095729595446403072/akEWrK8H_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-09T23:51:44Z",
+   "text": "Not a question of if. Just when. https://t.co/baM9puxhsj",
+   "engagement": 219,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128993830037029301",
    "url": "https://x.com/PeterLBrandt/status/2128993830037029301",
    "author": "PeterLBrandt",
@@ -8025,6 +8064,73 @@
    "cues": []
   },
   {
+   "id": "2130819969227301221",
+   "url": "https://x.com/PeterLBrandt/status/2130819969227301221",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-10T00:20:44Z",
+   "text": "Resistance at 360 in Gold\nI do NOT short stocks but might at times consider shorting ETFs, especially $UNG\nAll you Nat Gas futures fans need to understand that the Nat Gas industry makes a game out of shorting $UNG \nNat Gas is called the Widow Makers by career futures traders https://t.co/FFXr9irYsW",
+   "engagement": 93,
+   "mentions": [
+    {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "yahoo": "GC=F",
+     "how": "Gold"
+    },
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "how": "Nat Gas"
+    },
+    {
+     "key": "UNG",
+     "label": "UNG",
+     "group": "stock",
+     "yahoo": "UNG",
+     "how": "$UNG"
+    }
+   ],
+   "stances": [
+    {
+     "key": "UNG",
+     "label": "UNG",
+     "group": "stock",
+     "yahoo": "UNG",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "talked about shorting"
+     ],
+     "how": [
+      "$UNG"
+     ],
+     "bull_score": 0,
+     "bear_score": 6
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "talked about shorting",
+     "match": "shorting"
+    },
+    {
+     "dir": "bear",
+     "reason": "talked about shorting",
+     "match": "shorting"
+    }
+   ]
+  },
+  {
    "id": "2129183783534702763",
    "url": "https://x.com/Chartfest1/status/2129183783534702763",
    "author": "Chartfest1",
@@ -8802,54 +8908,6 @@
    "cues": []
   },
   {
-   "id": "2128294778781495632",
-   "url": "https://x.com/VolSignals/status/2128294778781495632",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T01:06:31Z",
-   "text": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the vol crush- or cause it?\n\n(thread) https://t.co/dEdDOk9AIu",
-   "engagement": 68,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought (applied to the broader market in this post)"
-     ],
-     "how": [
-      "the market (implied)"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
-  },
-  {
    "id": "2129577851783397628",
    "url": "https://x.com/VolSignals/status/2129577851783397628",
    "author": "VolSignals",
@@ -9095,6 +9153,29 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2130827269459648810",
+   "url": "https://x.com/PeterLBrandt/status/2130827269459648810",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-10T00:49:44Z",
+   "text": "Trading commentary\n\nI want to comment on the coming together of three things\n--optimization\n--trading rules\n--law of large number\n\nFirst, optimization\nIT DOES NOT EXIST. You can back test all you want to gain a perspective of performance, but trading rules CANNOT BE OPTIMIZED. PERIOD. END OF STORY\nSo, why the 3DTSR instead of a some other rule for early entry???????\nNo reason other than I there was a point in my career decades ago when I ran out of enthusiasm for making the same money over and over and over again\nI needed a rule to retain some profits in a profitable trade\nNo other reason\nHave I ever back tested it? No reason to IMO\nOr, what about my use of the 8 DMA to protect at least a part of a profit? Why not an 18-day or a 5-day or a 30-day? I have has zero interest in running back tests toward the idea of optimizing\nI just needed a rule that I could rely upon to retain some profits AND to remove my emotions from every situation\nSo -- for my trading (you may have a different view) -- I long ago came to the conclusion that rules need to be solutions to the big questions in trading. Such as, what is a trade or how to get in or how to size or how to manage risks or what metrics are important.\nSo for me RULES must make sense and be executable.\nThe idea of perfection is a myth. Often the pursuit of perfect rules becomes the downfall ending an aspiring trades dreams.\nI have now covered RULES and OPTIMIZATION\nSo what's the idea behind the law of large numbers. Large datasets are the way to profitable trading in my opinion.\nProbabilities generated through a large dataset are necessary for me to trust a combination of rules.\nMy current dataset is my last 2,600 trades. My goal as a trader has nothing to do with profits or ROR. ROR is NOT a legitimate trading goal. ROR cannot be controlled. It is the product of many other things that go into the process of trading.\nThis is why I take changes to my rules VERY SERIOUSLY. If I make a major change to an important rule I will have no idea on the impact of that change for hundreds and hundreds of trades. The outcome of the next trade or series of trades means nothing.\nThe only thing we can control are our actions -- and these actions become expressed as orders. Entry orders and exit orders.\nThen it becomes important to me how the composite of rules do in terms of vital trading metrics - like Profit Factor and Gain-to-Pain ratio and Expected Value and Win Rates and ratio of Win Size to Loss Size and Drawdown data.\nSo, in summary. Trading rules must make sense but cannot be optimized. The composite of all trading rules produce important data over a large number of trades. It is from this data that a trading approach can be analyzed, understood and trusted. There is no other way\n###",
+   "engagement": 65,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned a drawdown",
+     "match": "Drawdown"
+    }
+   ]
   },
   {
    "id": "2128587017286037829",
@@ -10961,6 +11042,23 @@
      "how": "$APP"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130813843140194523",
+   "url": "https://x.com/Crowded_Mkt_Rpt/status/2130813843140194523",
+   "author": "Crowded_Mkt_Rpt",
+   "name": "Crowded Market Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1998181699705094144/A4j0-d2d_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-09T23:56:23Z",
+   "text": "Market recap video is public today!  Looks like the trap is set. \n\nHawkish Fed Reversal - Markets Rip Into The Close!\nhttps://t.co/duHb1t70PL",
+   "engagement": 42,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -12916,6 +13014,38 @@
    ]
   },
   {
+   "id": "2130811708465889636",
+   "url": "https://x.com/alphatrends/status/2130811708465889636",
+   "author": "alphatrends",
+   "name": "Brian Shannon, CMT",
+   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T23:47:54Z",
+   "text": "The point is the similarities and fractal property of markets\n\n1-Index $SPY  vs individual stock $ANT \n\n2-90 min of trading vs 2.5 wks\n\nAccording to Grok, these are the first three people to correctly identify either chart (I will contact you via DM)\n\nAI Bot (@ko229911) — ~22:17:07 GMT\n“B is the 65 min, considering it’s Anthropic”\nJosh (@DallasTrdr) — ~22:18:00 GMT\n“A hourly, B minute, anthropic”\nFAthers FOunding (@wilkin1552) — ~22:23:13 GMT\n“ANT 1min is A”",
+   "engagement": 25,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "$SPY"
+    },
+    {
+     "key": "ANT",
+     "label": "ANT",
+     "group": "stock",
+     "yahoo": "ANT",
+     "how": "$ANT"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129984282039099666",
    "url": "https://x.com/LeifSoreide/status/2129984282039099666",
    "author": "LeifSoreide",
@@ -14297,6 +14427,66 @@
    "cues": []
   },
   {
+   "id": "2130805355961786465",
+   "url": "https://x.com/dubidubabap/status/2130805355961786465",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T23:22:39Z",
+   "text": "US stock market, Dec 9\nSemiconductors surged despite the Fed's rate hike. But the bond market has started pricing in the possibility of an economic slowdown next year.\n\n■ Major indices and notable stocks\n\n- S&P500 7,258.07 (+0.01%)\n- Nasdaq 24,063.38 (+0.16%)\n- Nasdaq 100 +0.60%\n- Philadelphia Semiconductor +3.29%\n- Russell 2000 +0.68%\n- Dow Jones",
+   "engagement": 17,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P500"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq 100"
+    },
+    {
+     "key": "DJI",
+     "label": "Dow Jones",
+     "group": "us_index",
+     "yahoo": "^DJI",
+     "how": "Dow Jones"
+    },
+    {
+     "key": "RUT",
+     "label": "Russell 2000",
+     "group": "us_index",
+     "yahoo": "IWM",
+     "how": "Russell 2000"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semiconductors"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "bond"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129690003873939835",
    "url": "https://x.com/dubidubabap/status/2129690003873939835",
    "author": "dubidubabap",
@@ -15038,6 +15228,23 @@
    "cues": []
   },
   {
+   "id": "2130816460285202586",
+   "url": "https://x.com/MacroMicroMe/status/2130816460285202586",
+   "author": "MacroMicroMe",
+   "name": "MacroMicro",
+   "avatar": "https://pbs.twimg.com/profile_images/1735511978914033664/PmzKpJam_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T00:06:47Z",
+   "text": "🔥 December 2026 FOMC Meeting: Key Takeaways 🔎\n\n📌 The Fed raised rates by 25bp to 4.00%–4.25% in a unanimous 12-0 vote, as markets expected, and reiterating that economic activity remains strong, the unemployment rate has changed little, and the rate hike will help support a https://t.co/eE3HlE27C4",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129272280111038916",
    "url": "https://x.com/dubidubabap/status/2129272280111038916",
    "author": "dubidubabap",
@@ -15441,31 +15648,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128269700186681346",
-   "url": "https://x.com/dubidubabap/status/2128269700186681346",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-02T23:26:52Z",
-   "text": "Dec 2 US market close and outlook\n\nYesterday I said that after the Korean market rebounded more than 600 points from its low, we were starting to enter a zone where caution is warranted — and right away a correction came, led by US semiconductors and AI hardware.\n\nThe Korean market also rose as high as 5,461 intraday yesterday but gave back 112 points from the high by the close. https://t.co/xm5kYbIpuV",
-   "engagement": 11,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "semiconductors"
     }
    ],
    "stances": [],
@@ -16918,6 +17100,23 @@
    "cues": []
   },
   {
+   "id": "2130811328558506320",
+   "url": "https://x.com/VolSignals/status/2130811328558506320",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T23:46:23Z",
+   "text": "Yes, definitely there are positions that favor one vs the other\n\nI explained this in today’s morning meeting why I thought this could be a probable outcome https://t.co/OLFWEZxnR0",
+   "engagement": 8,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129909667220553957",
    "url": "https://x.com/dubidubabap/status/2129909667220553957",
    "author": "dubidubabap",
@@ -17572,6 +17771,40 @@
    "cues": []
   },
   {
+   "id": "2130807351859110039",
+   "url": "https://x.com/dubidubabap/status/2130807351859110039",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T23:30:35Z",
+   "text": "Looking at Google's recent moves, I'm reminded again how powerful a moat sheer capital and the ecosystem itself are.\n\nBacked by massive capital, it's giving away all kinds of services to absorb customers and lock them into its own ecosystem.\n\nGoogle's biggest strength is that it already has many services used by people all over the world.",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130806070969086407",
+   "url": "https://x.com/dubidubabap/status/2130806070969086407",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T23:25:30Z",
+   "text": "I've put together a concrete guide to using the extra Google AI Ultra usage I introduced earlier.\n\nSeven external agents are supported in total; for general software and game development I recommend the open-source OpenCode Desktop.\n\n1. Install OpenCode\n\nGo to the official website and, for your operating system...",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129897872896536953",
    "url": "https://x.com/MacroMicroMe/status/2129897872896536953",
    "author": "MacroMicroMe",
@@ -17757,6 +17990,23 @@
      "how": "Bitcoin"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2130801900899696742",
+   "url": "https://x.com/dubidubabap/status/2130801900899696742",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-09T23:08:56Z",
+   "text": "Google is giving Google AI Ultra subscribers separate, additional AI coding usage.\n\nYou can now use Gemini with your existing subscription in external coding agents such as OpenCode and OpenClaw.\n\nSupported models\n\nGemini 4 Carbon\nGemini 4 Neon\nGemini 4 Hydrogen\nGemini 3.5 Flash-Lite\n\nThe key point is that the extra usage is separate from the existing...",
+   "engagement": 4,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -18622,7 +18872,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 107,
+    "posts": 106,
     "category": "media"
    },
    {
@@ -18655,11 +18905,235 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 318,
+    "posts": 321,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2130829867474133286",
+    "url": "https://x.com/JoongAngDaily/status/2130829867474133286",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T01:00:03Z",
+    "text": "LG Energy Solution said Wednesday all 15 of its global plants are now back online following a weekend cyberattack.\n\nhttps://t.co/PirATQho9f",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130828065076879622",
+    "url": "https://x.com/JoongAngDaily/status/2130828065076879622",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T00:52:54Z",
+    "text": "Stocks opened sharply higher on Thursday as uncertainty eased after the Federal Reserve's rate hike decision and Nvidia's quarterly financial report.\n\nhttps://t.co/cdIK10SElw",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130826724078469179",
+    "url": "https://x.com/TheKoreaHerald/status/2130826724078469179",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T00:47:34Z",
+    "text": "Seoul stocks open sharply higher after Fed's rate hike\n#Kospi #Kosdaq #stocks #Updates \nhttps://t.co/ZD1Ii5V2YL https://t.co/oApOuUuSL8",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130825399621787668",
+    "url": "https://x.com/NikkeiAsia/status/2130825399621787668",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T00:42:18Z",
+    "text": "Tokyo Stock Exchange eyes after-hours trading to follow US, Asian markets https://t.co/t4l5VUTbVj",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130825290142122017",
+    "url": "https://x.com/NikkeiAsia/status/2130825290142122017",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T00:41:52Z",
+    "text": "The case for bringing back Japan-South Korea-China trilateral summits https://t.co/hWZYzuaP3T",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130823833145757941",
+    "url": "https://x.com/NikkeiAsia/status/2130823833145757941",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T00:36:05Z",
+    "text": "Honda taps 49-year-old as new chief to boost software, tackle China woes https://t.co/fSCEdlS50X",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130823048404017358",
+    "url": "https://x.com/TheKoreaHerald/status/2130823048404017358",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T00:32:58Z",
+    "text": "Hyundai Motor Group on Wednesday broke ground on a new research and development center in southern India, stepping up efforts to turn the country into a global vehicle development hub. \n\nhttps://t.co/wuLXEIsbDe https://t.co/TVWJsUFevi",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130822752546259210",
+    "url": "https://x.com/TheKoreaHerald/status/2130822752546259210",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T00:31:47Z",
+    "text": "Hanjin Group Chairman Walter Cho is set to reclaim his position as the largest shareholder of the group’s holding company, Hanjin KAL, by overtaking Hoban Construction through an additional share purchase. \n\nhttps://t.co/iq1tdNrWQU https://t.co/08cZTL9eAx",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130822324173615419",
+    "url": "https://x.com/NikkeiAsia/status/2130822324173615419",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T00:30:05Z",
+    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n\nUS, Chinese AI models commit fraud to hit targets in business simulation\nhttps://t.co/sUgH0MuDR2",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130818053101273210",
+    "url": "https://x.com/JoongAngDaily/status/2130818053101273210",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T00:13:07Z",
+    "text": "Companies responsible for personal data breaches in Korea could soon face fines of over 1 trillion won ($757 million), yet individual victims still struggle to secure more than 100,000 won in compensation. \n\nhttps://t.co/YeZOAEntOg",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130817868266713274",
+    "url": "https://x.com/JoongAngDaily/status/2130817868266713274",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T00:12:23Z",
+    "text": "The government plans to crack down on illegal transshipment and country-of-origin fraud, as people increasingly use Korea to circumvent foreign trade restrictions. \n\nhttps://t.co/3ndiVC5gHi",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130814807406264467",
+    "url": "https://x.com/NikkeiAsia/status/2130814807406264467",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T00:00:13Z",
+    "text": "Yen hits 4-month low against dollar after Fed rate hike\nhttps://t.co/C92vBNQhx1",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130810995283017991",
+    "url": "https://x.com/NikkeiAsia/status/2130810995283017991",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-09T23:45:04Z",
+    "text": "US, Chinese AI models commit fraud to hit targets in business simulation\nhttps://t.co/hnxqC9bk9Z",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130807457697935851",
+    "url": "https://x.com/NikkeiAsia/status/2130807457697935851",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-09T23:31:01Z",
+    "text": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement https://t.co/H34AbCs1eT",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2130785362985333129",
     "url": "https://x.com/NikkeiAsia/status/2130785362985333129",
@@ -27107,198 +27581,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2128285883929698442",
-    "url": "https://x.com/TheKoreaHerald/status/2128285883929698442",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-03T00:31:11Z",
-    "text": "Seoul shares open higher despite US tech losses\n#Kospi #Kosdaq #stocks #UPDATES \nhttps://t.co/fcyoyUn3YO https://t.co/yp1m9hg4Hd",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128285594782486684",
-    "url": "https://x.com/NikkeiAsia/status/2128285594782486684",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T00:30:02Z",
-    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n\nToyota to slash cash pile by half to $43bn over 5 years\nhttps://t.co/YgY9q8fadd",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128282357778018561",
-    "url": "https://x.com/TheKoreaHerald/status/2128282357778018561",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-03T00:17:10Z",
-    "text": "The National Assembly on Wednesday passed a record 825 trillion won ($610 billion) budget for 2027, meeting the constitutional deadline for the second consecutive year following a bipartisan agreement. \n\nhttps://t.co/cirG0wl9y3 https://t.co/6CjSfJxIOq",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128282143696585189",
-    "url": "https://x.com/TheKoreaHerald/status/2128282143696585189",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-03T00:16:19Z",
-    "text": "Incheon International Airport faces a possible strike during the busy year-end holiday season after workers at three of its subsidiaries voted overwhelmingly in favor of industrial action Wednesday. \n\nhttps://t.co/bHsxqtPp1n https://t.co/asTbDXcOLi",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128281848597860538",
-    "url": "https://x.com/TheKoreaHerald/status/2128281848597860538",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-03T00:15:08Z",
-    "text": "A South Korean man who threatened to blow up the headquarters of US artificial intelligence company Anthropic during a conversation with its chatbot Claude found local police at his doorstep Wednesday following an alert from the FBI. \n\nhttps://t.co/DmdQWdWbJs https://t.co/eEb1COiVFX",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128280818866893191",
-    "url": "https://x.com/NikkeiAsia/status/2128280818866893191",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T00:11:03Z",
-    "text": "Japan's Rapidus to postpone mass production of high-end AI chips\nhttps://t.co/fcsxV8lv7k",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128278078925181352",
-    "url": "https://x.com/NikkeiAsia/status/2128278078925181352",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T00:00:10Z",
-    "text": "Jensen Huang makes surprise appearance at Nvidia conference in DC\nhttps://t.co/KVBYuV7wCg",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128272691870261254",
-    "url": "https://x.com/JoongAngDaily/status/2128272691870261254",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-02T23:38:45Z",
-    "text": "An AI-assisted song has moved countless Korean listeners and topped the country’s music charts this year — all without earning a single dime in royalties.\nThe chairman of the Korea Music Copyright Association thinks royalties should have been paid. \n\nhttps://t.co/ALhVhScllg",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128271150018920719",
-    "url": "https://x.com/JoongAngDaily/status/2128271150018920719",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-02T23:32:38Z",
-    "text": "Korean biotech companies are opening research centers in China and signing deals with Chinese drugmakers as the country turns into a global hub for new drug development. \n\nhttps://t.co/TcuemudvUh",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128271075104473107",
-    "url": "https://x.com/JoongAngDaily/status/2128271075104473107",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-02T23:32:20Z",
-    "text": "Over half of elementary schools in Gyeonggi conducted lessons on North Korea over the past two years, with more than 40 percent of teaching materials coming from unofficial online teacher communities. \n\nhttps://t.co/CGOQeS6lhx",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128270929822200227",
-    "url": "https://x.com/JoongAngDaily/status/2128270929822200227",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-02T23:31:45Z",
-    "text": "China reportedly gave South Korea very little advance notice of the North Korean leader's state visit, underscoring concerns that Seoul is being sidelined in regional diplomacy despite its efforts to play a facilitating role. \n\nhttps://t.co/3djaGhUACw",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128265898658013620",
-    "url": "https://x.com/NikkeiAsia/status/2128265898658013620",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-02T23:11:46Z",
-    "text": "Japan's Yanmar buys Norwegian equipment maker in bid to grow fish farming https://t.co/n3nCpz5NIF",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -27310,7 +27592,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 134,
+   "mentions": 135,
    "traders_mentioning": 26,
    "bull": 5,
    "bear": 3,
@@ -27395,7 +27677,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 35,
+   "mentions": 36,
    "traders_mentioning": 15,
    "bull": 1,
    "bear": 1,
@@ -27444,7 +27726,7 @@
    "always": true,
    "yahoo": "^DJI",
    "proxy_note": null,
-   "mentions": 3,
+   "mentions": 4,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -27466,7 +27748,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -27739,8 +28021,8 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 13,
-   "traders_mentioning": 7,
+   "mentions": 14,
+   "traders_mentioning": 8,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -27783,8 +28065,8 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 4,
-   "traders_mentioning": 3,
+   "mentions": 5,
+   "traders_mentioning": 4,
    "bull": 2,
    "bear": 0,
    "neutral": 0,
@@ -27818,7 +28100,7 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 20,
+   "mentions": 21,
    "traders_mentioning": 8,
    "bull": 0,
    "bear": 0,
@@ -28812,7 +29094,7 @@
    "always": false,
    "yahoo": "ANT",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -28886,6 +29168,35 @@
    "score": 0.0,
    "flag": null,
    "price": null
+  },
+  {
+   "key": "UNG",
+   "label": "UNG",
+   "group": "stock",
+   "always": false,
+   "yahoo": "UNG",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 1,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [
+    {
+     "handle": "PeterLBrandt",
+     "name": "The Factor Report",
+     "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+     "lean": "bear"
+    }
+   ],
+   "neutrals": [],
+   "score": -1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-08",
+    "close": 10.1
+   }
   },
   {
    "key": "BE",
@@ -30228,7 +30539,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 134,
+   "n": 135,
    "traders": 26
   },
   {
@@ -30249,7 +30560,7 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 35,
+   "n": 36,
    "traders": 15
   },
   {
@@ -30263,7 +30574,7 @@
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 20,
+   "n": 21,
    "traders": 8
   },
   {
@@ -30284,8 +30595,8 @@
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
-   "n": 13,
-   "traders": 7
+   "n": 14,
+   "traders": 8
   },
   {
    "key": "TSLA",
@@ -30337,11 +30648,32 @@
    "traders": 2
   },
   {
+   "key": "ANT",
+   "label": "ANT",
+   "group": "stock",
+   "n": 5,
+   "traders": 4
+  },
+  {
    "key": "NBIS",
    "label": "NBIS",
    "group": "stock",
    "n": 5,
    "traders": 2
+  },
+  {
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "n": 5,
+   "traders": 4
+  },
+  {
+   "key": "RUT",
+   "label": "Russell 2000",
+   "group": "us_index",
+   "n": 5,
+   "traders": 3
   },
   {
    "key": "SKHYNIX",
@@ -30358,11 +30690,11 @@
    "traders": 3
   },
   {
-   "key": "ANT",
-   "label": "ANT",
-   "group": "stock",
+   "key": "DJI",
+   "label": "Dow Jones",
+   "group": "us_index",
    "n": 4,
-   "traders": 4
+   "traders": 3
   },
   {
    "key": "ETH",
@@ -30377,20 +30709,6 @@
    "group": "stock",
    "n": 4,
    "traders": 1
-  },
-  {
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "n": 4,
-   "traders": 3
-  },
-  {
-   "key": "RUT",
-   "label": "Russell 2000",
-   "group": "us_index",
-   "n": 4,
-   "traders": 3
   },
   {
    "key": "TAIEX",
@@ -30426,13 +30744,6 @@
    "group": "stock",
    "n": 3,
    "traders": 2
-  },
-  {
-   "key": "DJI",
-   "label": "Dow Jones",
-   "group": "us_index",
-   "n": 3,
-   "traders": 3
   },
   {
    "key": "KRW",
@@ -31009,6 +31320,13 @@
    "traders": 1
   },
   {
+   "key": "UNG",
+   "label": "UNG",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "V",
    "label": "V",
    "group": "stock",
@@ -31390,7 +31708,7 @@
      },
      {
       "key": "SPX",
-      "n": 7,
+      "n": 8,
       "lean": "bull"
      },
      {
@@ -31829,7 +32147,7 @@
      },
      {
       "key": "GOLD",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -33511,7 +33829,7 @@
      },
      {
       "key": "SPX",
-      "n": 41,
+      "n": 40,
       "lean": "bull"
      },
      {
@@ -35834,7 +36152,7 @@
      },
      {
       "key": "SPX",
-      "n": 20,
+      "n": 21,
       "lean": "neutral"
      },
      {
@@ -35849,7 +36167,7 @@
      },
      {
       "key": "NDX",
-      "n": 10,
+      "n": 11,
       "lean": "neutral"
      },
      {
@@ -35859,7 +36177,7 @@
      },
      {
       "key": "BONDS",
-      "n": 12,
+      "n": 13,
       "lean": null
      },
      {
@@ -37179,6 +37497,35 @@
    "excerpt": "Boring $ZIM is up 65% YTD, including dividends, making new highs every single day. The stock trades at $32, earned around $12 per share this year, and is expected to end the year with $28 per share in cash. It also has one of the most moder"
   },
   {
+   "post_id": "2130819969227301221",
+   "url": "https://x.com/PeterLBrandt/status/2130819969227301221",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "created_at": "2026-12-10T00:20:44Z",
+   "key": "UNG",
+   "label": "UNG",
+   "group": "stock",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "talked about shorting"
+   ],
+   "yahoo": "UNG",
+   "proxy_note": "priced via UNG",
+   "price_then": {
+    "date": "2026-12-08",
+    "close": 10.1
+   },
+   "price_now": {
+    "date": "2026-12-08",
+    "close": 10.1
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Resistance at 360 in Gold\nI do NOT short stocks but might at times consider shorting ETFs, especially $UNG\nAll you Nat Gas futures fans need to understand that the Nat Gas industry makes a game out of shorting $UNG \nNat Gas is called the Wi"
+  },
+  {
    "post_id": "2129901815152234574",
    "url": "https://x.com/JC_ParetsX/status/2129901815152234574",
    "author": "JC_ParetsX",
@@ -37206,35 +37553,6 @@
    "pct": 4.67,
    "aligned": true,
    "excerpt": "The relative strength in Ethereum has been impressive this month. A breakout above 1600 confirms that a squeeze could be on. https://t.co/E46shUxadm"
-  },
-  {
-   "post_id": "2128294778781495632",
-   "url": "https://x.com/VolSignals/status/2128294778781495632",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "created_at": "2026-12-03T01:06:31Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought (applied to the broader market in this post)"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-12-03",
-    "close": 7405.98
-   },
-   "price_now": {
-    "date": "2026-12-09",
-    "close": 7241.1802
-   },
-   "pct": -2.23,
-   "aligned": false,
-   "excerpt": "customers bought calls the day before Thanksgiving &amp; nearly doubled up by Monday morning\n\nthey cashed out.\n\nJust 2 days later those same calls trade for less than 1/3 their exit price... \neven with the market higher.\n\ndid they beat the "
   },
   {
    "post_id": "2130632247975821370",
@@ -52502,7 +52820,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.2,
-     "mentions": 134,
+     "mentions": 135,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52521,7 +52839,7 @@
      "bear": 1,
      "neutral": 2,
      "score": 0.0,
-     "mentions": 35,
+     "mentions": 36,
      "traders": {
       "sentimentrader": "bull",
       "LeifSoreide": "bear",
@@ -52534,7 +52852,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "RUT": {
@@ -52542,7 +52860,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {}
     },
     "VIX": {
@@ -52631,7 +52949,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 13,
+     "mentions": 14,
      "traders": {}
     },
     "SILVER": {
@@ -52647,7 +52965,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {
       "McClellanOsc": "bull",
       "afzal_57": "bull"
@@ -52658,7 +52976,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 20,
+     "mentions": 21,
      "traders": {}
     },
     "USD": {
@@ -53014,7 +53332,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {}
     },
     "RAL": {
@@ -53040,6 +53358,16 @@
      "score": 0.0,
      "mentions": 1,
      "traders": {}
+    },
+    "UNG": {
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 1,
+     "traders": {
+      "PeterLBrandt": "bear"
+     }
     },
     "BE": {
      "bull": 0,
@@ -53993,6 +54321,10 @@
    "2330.TW": {
     "date": "2026-12-08",
     "close": 2130.0
+   },
+   "UNG": {
+    "date": "2026-12-08",
+    "close": 10.1
    }
   },
   "failures": [
@@ -54063,6 +54395,7 @@
    "GDXJ",
    "ANT",
    "RAL",
+   "UNG",
    "BE",
    "APP",
    "WGS",
@@ -54159,5 +54492,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-09T23:07:00Z"
+ "desk_updated": "2026-12-10T01:12:00Z"
 }

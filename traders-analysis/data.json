@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:11:17Z",
+ "generated_at": "2026-12-10T09:08:03Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 13,
  "history_start": "2026-11-28",
@@ -393,11 +393,11 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 15,
+   "posts": 14,
    "mentions": {
-    "SPX": 4,
+    "SPX": 3,
     "NDX": 2,
-    "VIX": 2,
+    "VIX": 1,
     "SNAP": 2,
     "ZIM": 3,
     "GOLD": 2,
@@ -427,25 +427,6 @@
       "mentioned new highs"
      ],
      "lean": "bull"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "low",
-      "created_at": "2026-12-03T09:05:26Z",
-      "id": "2128415301641609576",
-      "url": "https://x.com/ZeeContrarian1/status/2128415301641609576"
-     },
-     "reasons": [
-      "mentioned a drawdown"
-     ],
-     "lean": "bear"
     }
    ]
   },
@@ -1593,7 +1574,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 60,
+   "posts": 58,
    "mentions": {
     "NVDA": 11,
     "BTC": 19,
@@ -1889,9 +1870,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 52,
+   "posts": 50,
    "mentions": {
-    "BTC": 41,
+    "BTC": 39,
     "SPX": 4
    },
    "markets": [
@@ -1900,7 +1881,7 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 4,
-     "bear": 4,
+     "bear": 3,
      "neutral": 1,
      "latest": {
       "stance": "bear",
@@ -1918,7 +1899,7 @@
       "mentioned new highs",
       "described a bounce"
      ],
-     "lean": "neutral"
+     "lean": "bull"
     }
    ]
   }
@@ -2775,54 +2756,6 @@
    ]
   },
   {
-   "id": "2128412843661779178",
-   "url": "https://x.com/KillaXBT/status/2128412843661779178",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T08:55:40Z",
-   "text": "$BTC - swing long.\n\nDespite all the quantum news, the risks and the bearish narratives, I’m still holding my swing long and my spot positions.\n\nWe’re in a very uncomfortable period. This has been the longest bear cycle, which is why I’d argue it feels worse than previous ones, https://t.co/PBnNVSeYBv https://t.co/d9Mo4jglN0",
-   "engagement": 819,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "said bearish"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "said bearish",
-     "match": "bearish"
-    }
-   ]
-  },
-  {
    "id": "2123105560367423882",
    "url": "https://x.com/JLawStock/status/2123105560367423882",
    "author": "JLawStock",
@@ -3045,31 +2978,6 @@
      "match": "bear market"
     }
    ]
-  },
-  {
-   "id": "2128406453174030377",
-   "url": "https://x.com/KillaXBT/status/2128406453174030377",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T08:30:16Z",
-   "text": "I’m convinced this cycle is veteran level difficulty.\n\nTruly got to be a different breed to be holding Bitcoin through all this.",
-   "engagement": 699,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2129274137919013033",
@@ -7235,61 +7143,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2128415301641609576",
-   "url": "https://x.com/ZeeContrarian1/status/2128415301641609576",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T09:05:26Z",
-   "text": "𝗪𝗵𝗮𝘁 𝗮𝗿𝗲 𝘆𝗼𝘂 𝗵𝗲𝗱𝗴𝗶𝗻𝗴 𝗮𝗴𝗮𝗶𝗻𝘀𝘁? – 𝗣𝗮𝗿𝘁 𝗜𝗜\n\nFollowing recent developments in AI and cryptography, there is growing urgency around upgrading existing encryption systems.\n\nIt seems like there’s a lot more beneath the surface than we currently know.\n\nAs I’ve said before, I’m not a big fan of using the $VIX to hedge against a normal market drawdown. For that, I prefer buying puts on the indexes.\n\nThe VIX is a shock hedge. It gives you the most bang for your buck when something unexpected shocks the system.\n\nA major breakthrough in cracking existing encryption systems could be exactly that, resulting in a disproportionately large move in the VIX relative to the decline in the S&P, compared to a normal sell-off.\n\nYou could easily see the S&P down “only” 3% and the VIX back at 28 on a single headline.\n\nI’m considering buying $VIX calls again, specifically December or January expirations.\n\nI think it’s a very interesting trade right here.",
-   "engagement": 118,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "$VIX"
-    }
-   ],
-   "stances": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bear",
-     "confidence": "low",
-     "reasons": [
-      "mentioned a drawdown"
-     ],
-     "how": [
-      "$VIX"
-     ],
-     "bull_score": 0,
-     "bear_score": 1
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
-    }
-   ]
   },
   {
    "id": "2130663333296587088",
@@ -14767,23 +14620,6 @@
    "cues": []
   },
   {
-   "id": "2128396071005258127",
-   "url": "https://x.com/dubidubabap/status/2128396071005258127",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T07:49:01Z",
-   "text": "The NSA has recommended an immediate transition to post-quantum cryptography (PQC) to protect national security systems.\n\nThe cost for the US federal government's priority information systems alone is estimated at about $7.1 billion. National security systems' transition costs are separate, and hardware replacement makes up a large share of the estimate.\n\nAI's https://t.co/VMsX0pEE9I",
-   "engagement": 15,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130305648063545591",
    "url": "https://x.com/sentimentrader/status/2130305648063545591",
    "author": "sentimentrader",
@@ -15112,23 +14948,6 @@
      "how": "$MSTR"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128401240157823225",
-   "url": "https://x.com/dubidubabap/status/2128401240157823225",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T08:09:34Z",
-   "text": "This AI cryptography discovery means even the long-term investment case for the quantum computing industry needs to be re-examined.\n\nSome interpret it as AI having found a way to run quantum algorithms efficiently on classical computers.\n\nPutting together the research published so far and the direction of the quantum computing industry, it is quite…",
-   "engagement": 13,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -16006,38 +15825,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128386663089090968",
-   "url": "https://x.com/dubidubabap/status/2128386663089090968",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T07:11:38Z",
-   "text": "Korean stocks, Dec 3: KOSPI retakes 5,500 on foreign spot and futures buying and a power-infrastructure rally\n\nDespite the Philadelphia Semiconductor Index falling 2.59% overnight, Korean stocks jumped more than 3%. The KOSPI rose for a sixth straight session, recovering 5,500 for the first time in a month.\n\n1. Key market indicators\n\n- KOSPI 5,518.27 (+3.17%)\n- KOSDAQ…",
-   "engagement": 10,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "Semiconductor"
-    },
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "how": "KOSPI"
     }
    ],
    "stances": [],
@@ -17525,6 +17312,38 @@
    "cues": []
   },
   {
+   "id": "2130943813694972006",
+   "url": "https://x.com/dubidubabap/status/2130943813694972006",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T08:32:50Z",
+   "text": "Dec 10 Korean market close\nChip rebound, foreign selling — what matters is after expiry\n\nThe KOSPI rose 1.71%, but foreign investors sold Korean stocks again today. US semiconductor strength combined with mechanical flows from the simultaneous futures/options expiry day; from tomorrow we can check whether the rebound has staying power.\n\n1. Key market indicators\n\n-",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "semiconductor"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "KOSPI"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129978995672310017",
    "url": "https://x.com/sentimentrader/status/2129978995672310017",
    "author": "sentimentrader",
@@ -18851,7 +18670,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 49,
+    "posts": 51,
     "category": "media"
    },
    {
@@ -18862,7 +18681,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 94,
+    "posts": 102,
     "category": "media"
    },
    {
@@ -18873,7 +18692,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 59,
+    "posts": 58,
     "category": "media"
    },
    {
@@ -18900,6 +18719,214 @@
    }
   ],
   "posts": [
+   {
+    "id": "2130945349397217729",
+    "url": "https://x.com/TheKoreaHerald/status/2130945349397217729",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:38:57Z",
+    "text": "South Korean shipbuilders still have a path to building US Navy ships in Korea under the latest House and Senate versions of the fiscal 2027 defense bill, which would leave intact the US president’s authority to approve overseas construction. \n\nhttps://t.co/pn6qEPVFQu https://t.co/UoN04jxQVc",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130945291259978092",
+    "url": "https://x.com/TheKoreaHerald/status/2130945291259978092",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:38:43Z",
+    "text": "South Korea’s auto and steel industries are bracing for tougher trade barriers in Europe as the European Union weighs local-content rules for public contracts and subsidy programs and phases in a carbon levy on imports. \n\nhttps://t.co/nOgBepJ9Qo https://t.co/O0QIioMe67",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130944808596201941",
+    "url": "https://x.com/TheKoreaHerald/status/2130944808596201941",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:36:48Z",
+    "text": "South Korea's economy is expected to maintain growth of around 4 percent in 2027, driven by semiconductor exports and corporate investment, but widening economic disparities and reliance on the AI boom pose significant risks, a senior Finance Ministry official said Thursday. https://t.co/FQrcE2YgB5",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130942586613330169",
+    "url": "https://x.com/TheKoreaHerald/status/2130942586613330169",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:27:58Z",
+    "text": "South Korea and the United States have reaffirmed their commitment to denuclearizing North Korea and strengthening their joint nuclear deterrence posture, amid growing concerns that Pyongyang's denuclearization is losing prominence on the international diplomatic agenda. https://t.co/UoLn24pdDv",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130942478924599769",
+    "url": "https://x.com/TheKoreaHerald/status/2130942478924599769",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:27:32Z",
+    "text": "The Bank of Korea is likely to face mounting pressure to continue its tightening cycle after the US Federal Reserve resumed its interest rate increases Wednesday, widening the gap between the two countries' key rates. \n\nhttps://t.co/BYJhJQqDsw https://t.co/WQIe0HUb5W",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130942228004483096",
+    "url": "https://x.com/TheKoreaHerald/status/2130942228004483096",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:26:32Z",
+    "text": "The ASEAN+3 Macroeconomic Research Office raised its growth forecast for South Korea, citing surging semiconductor exports fueled by global investment in artificial intelligence, but warned that gains have been slow to spread across the economy. \n\nhttps://t.co/e1ybuKsLQt https://t.co/OrknidbWmJ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130941899783413907",
+    "url": "https://x.com/TheKoreaHerald/status/2130941899783413907",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:25:14Z",
+    "text": "South Korea and the Czech Republic said Thursday that the construction permit application for two new reactors at the Czech Republic’s Dukovany nuclear power plant remains on track for April 2027, despite the collapse of talks with the original construction consortium. https://t.co/5MYv09kpBx",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130941180552630443",
+    "url": "https://x.com/TheKoreaHerald/status/2130941180552630443",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:22:23Z",
+    "text": "“Cheokcheogi,” “Deundeuni” or “Muse”?\n\nWhen Meta’s personal AI agent Muse made its South Korean debut Thursday, one of the first things it asked during Korea Herald's test was what it should be called. \n\nhttps://t.co/V1cNRdnhY8 https://t.co/rG0sBJBf8L",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130941008795812095",
+    "url": "https://x.com/TheKoreaHerald/status/2130941008795812095",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-10T08:21:42Z",
+    "text": "A cyberattack on the Korea Development Bank on Dec. 3 involved internet protocol addresses from 17 countries and territories, according to data released Thursday. \n\nhttps://t.co/9bULdzRzZT https://t.co/5sIxJMNF4u",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130936572539261194",
+    "url": "https://x.com/NikkeiAsia/status/2130936572539261194",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T08:04:04Z",
+    "text": "EU-Thai trade deal nears, with tuna, sugar, rice in final discussions\n\nBloc pursues services sector access; European farm groups want protection\n\nhttps://t.co/PF37ZbXsEZ https://t.co/xUqYViDFkQ",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130935553411457216",
+    "url": "https://x.com/Focus_Taiwan/status/2130935553411457216",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-10T08:00:01Z",
+    "text": "TSMC on Thursday reported consolidated revenue of NT$561.907 billion (US$17 billion) for November, up 63.5 percent from a year earlier but down 4.3 percent from the record high of NT$586.89 billion posted in October. https://t.co/jWlHyvahmr",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130931334289707511",
+    "url": "https://x.com/NikkeiAsia/status/2130931334289707511",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T07:43:15Z",
+    "text": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027 https://t.co/IaoTHkoweE",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2130927432656212371",
+    "url": "https://x.com/Focus_Taiwan/status/2130927432656212371",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-10T07:27:45Z",
+    "text": "Gigabyte Technology Chairman Yeh Pei-chen said Thursday that the company strictly follows all export regulations, after Nvidia Corp. warned it could face material fines over deliveries of controlled products to a Taiwanese customer. https://t.co/FmPUpeCUrv",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2130921966165209188",
     "url": "https://x.com/TheKoreaHerald/status/2130921966165209188",
@@ -27285,70 +27312,6 @@
     "original_text": ""
    },
    {
-    "id": "2128404612822516115",
-    "url": "https://x.com/NikkeiAsia/status/2128404612822516115",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T08:22:58Z",
-    "text": "Papua riots disrupt businesses, force Pertamina to evacuate workers https://t.co/70hZstuDHX",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128401482282074167",
-    "url": "https://x.com/TheKoreaHerald/status/2128401482282074167",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-03T08:10:31Z",
-    "text": "Why Koreans love viral AI agent Pickle as Naver and Coupang push back \n\nhttps://t.co/hFfPRvARLt https://t.co/I35qkHJXGL",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128400095469011045",
-    "url": "https://x.com/NikkeiAsia/status/2128400095469011045",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T08:05:01Z",
-    "text": "Pakistan's Habib Bank to launch remittance service in Europe https://t.co/100BJqEZP1",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128394944901451848",
-    "url": "https://x.com/JoongAngDaily/status/2128394944901451848",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-03T07:44:33Z",
-    "text": "Korea is ramping up investment in autonomous driving technology with the goal of commercializing autonomous vehicles by 2028. \n\nBut whether it can catch up with industry leaders that spent years accumulating real-world driving data remains uncertain.\n\nhttps://t.co/fWGOFjFBQZ",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128321658733891759",
     "url": "https://x.com/YonhapNews/status/2128321658733891759",
     "author": "YonhapNews",
@@ -27374,7 +27337,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 135,
+   "mentions": 134,
    "traders_mentioning": 26,
    "bull": 5,
    "bear": 3,
@@ -27552,19 +27515,13 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 19,
+   "mentions": 18,
    "traders_mentioning": 6,
    "bull": 0,
-   "bear": 2,
+   "bear": 1,
    "neutral": 0,
    "bulls": [],
    "bears": [
-    {
-     "handle": "ZeeContrarian1",
-     "name": "Z",
-     "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-     "lean": "bear"
-    },
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
@@ -27731,16 +27688,22 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 80,
+   "mentions": 78,
    "traders_mentioning": 15,
-   "bull": 1,
+   "bull": 2,
    "bear": 1,
-   "neutral": 1,
+   "neutral": 0,
    "bulls": [
     {
      "handle": "Chartfest1",
      "name": "Helene Meisler",
      "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+     "lean": "bull"
+    },
+    {
+     "handle": "KillaXBT",
+     "name": "Killa",
+     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -27752,15 +27715,8 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [
-    {
-     "handle": "KillaXBT",
-     "name": "Killa",
-     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-     "lean": "neutral"
-    }
-   ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": 0.333,
    "flag": null,
    "price": {
     "date": "2026-12-09",
@@ -30280,14 +30236,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 135,
+   "n": 134,
    "traders": 26
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 80,
+   "n": 78,
    "traders": 15
   },
   {
@@ -30322,7 +30278,7 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 19,
+   "n": 18,
    "traders": 6
   },
   {
@@ -32647,7 +32603,7 @@
      },
      {
       "key": "SPX",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -32677,8 +32633,8 @@
      },
      {
       "key": "VIX",
-      "n": 2,
-      "lean": "bear"
+      "n": 1,
+      "lean": null
      },
      {
       "key": "GOLD",
@@ -36288,8 +36244,8 @@
      },
      {
       "key": "BTC",
-      "n": 41,
-      "lean": "neutral"
+      "n": 39,
+      "lean": "bull"
      },
      {
       "key": "SEMIS",
@@ -36463,35 +36419,6 @@
    "pct": null,
    "aligned": null,
    "excerpt": "On bounce days after a distribution day, I was often tempted to go long and found myself mostly on the wrong side of the trade and getting stopped out. Those losing trades guided me to learn and develop the pullback short setup.\n\nThose days"
-  },
-  {
-   "post_id": "2128412843661779178",
-   "url": "https://x.com/KillaXBT/status/2128412843661779178",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-12-03T08:55:40Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "said bearish"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-03",
-    "close": 52760.8906
-   },
-   "price_now": {
-    "date": "2026-12-09",
-    "close": 50861.3398
-   },
-   "pct": -3.6,
-   "aligned": true,
-   "excerpt": "$BTC - swing long.\n\nDespite all the quantum news, the risks and the bearish narratives, I’m still holding my swing long and my spot positions.\n\nWe’re in a very uncomfortable period. This has been the longest bear cycle, which is why I’d arg"
   },
   {
    "post_id": "2128439018400383192",
@@ -37164,35 +37091,6 @@
    "pct": 1.2,
    "aligned": true,
    "excerpt": "I’m NOT touching $NVDA right now but I do expect a short term bounce back towards the Daily Smart Money Band soon\n\nAmazing long term buy zone (12-24 months) but we are still down trending on the daily https://t.co/klTqsekuCl"
-  },
-  {
-   "post_id": "2128415301641609576",
-   "url": "https://x.com/ZeeContrarian1/status/2128415301641609576",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "created_at": "2026-12-03T09:05:26Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "low",
-   "reasons": [
-    "mentioned a drawdown"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-12-03",
-    "close": 18.46
-   },
-   "price_now": {
-    "date": "2026-12-09",
-    "close": 21.41
-   },
-   "pct": 15.98,
-   "aligned": false,
-   "excerpt": "𝗪𝗵𝗮𝘁 𝗮𝗿𝗲 𝘆𝗼𝘂 𝗵𝗲𝗱𝗴𝗶𝗻𝗴 𝗮𝗴𝗮𝗶𝗻𝘀𝘁? – 𝗣𝗮𝗿𝘁 𝗜𝗜\n\nFollowing recent developments in AI and cryptography, there is growing urgency around upgrading existing encryption systems.\n\nIt seems like there’s a lot more beneath the surface than we currently kn"
   },
   {
    "post_id": "2130327547154190837",
@@ -52547,7 +52445,7 @@
      "bear": 3,
      "neutral": 2,
      "score": 0.2,
-     "mentions": 135,
+     "mentions": 134,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -52592,12 +52490,11 @@
     },
     "VIX": {
      "bull": 0,
-     "bear": 2,
+     "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 19,
+     "mentions": 18,
      "traders": {
-      "ZeeContrarian1": "bear",
       "dubidubabap": "bear"
      }
     },
@@ -52650,15 +52547,15 @@
      }
     },
     "BTC": {
-     "bull": 1,
+     "bull": 2,
      "bear": 1,
-     "neutral": 1,
-     "score": 0.0,
-     "mentions": 80,
+     "neutral": 0,
+     "score": 0.333,
+     "mentions": 78,
      "traders": {
       "Chartfest1": "bull",
-      "dubidubabap": "bear",
-      "KillaXBT": "neutral"
+      "KillaXBT": "bull",
+      "dubidubabap": "bear"
      }
     },
     "ETH": {
@@ -54197,5 +54094,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-10T07:10:00Z"
+ "desk_updated": "2026-12-10T09:08:00Z"
 }

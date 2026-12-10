@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:07:57Z",
+ "generated_at": "2026-12-10T23:08:47Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 14,
  "history_start": "2026-11-28",
@@ -344,36 +344,16 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 24,
+   "posts": 23,
    "mentions": {
     "VIX": 2,
     "NVDA": 1,
-    "OIL": 2,
+    "OIL": 1,
     "BTC": 1,
     "NDX": 2,
     "RUT": 1
    },
-   "markets": [
-    {
-     "key": "OIL",
-     "label": "Crude oil",
-     "group": "commodity",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-03T21:53:24Z",
-      "id": "2128608567578316878",
-      "url": "https://x.com/McClellanOsc/status/2128608567578316878"
-     },
-     "reasons": [
-      "called a bottoming indication"
-     ],
-     "lean": "bull"
-    }
-   ]
+   "markets": []
   },
   {
    "handle": "WillieDelwiche",
@@ -591,7 +571,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 32,
+   "posts": 34,
    "mentions": {
     "BTC": 3,
     "RUT": 1,
@@ -732,9 +712,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 87,
+   "posts": 84,
    "mentions": {
-    "SPX": 40,
+    "SPX": 39,
     "VIX": 4
    },
    "markets": [
@@ -770,7 +750,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 34,
+   "posts": 35,
    "mentions": {
     "TSLA": 3,
     "SEMIS": 3,
@@ -780,11 +760,12 @@
     "IREN": 2,
     "SPCX": 4,
     "BTC": 1,
-    "SPX": 5,
+    "SPX": 6,
     "BE": 1,
     "APP": 5,
+    "RKLB": 1,
     "AVGO": 1,
-    "GOLD": 2,
+    "GOLD": 1,
     "CRWD": 1,
     "NET": 3,
     "ADBE": 1,
@@ -1323,7 +1304,7 @@
    "usic": true,
    "why": "USIC podium two years running: 2nd in the 2024 stock division at +433.5%, and 2nd in the 2025 $1M+ stock division at +167.5%.",
    "url": "https://x.com/CFlanders7",
-   "posts": 7,
+   "posts": 8,
    "mentions": {
     "NDX": 2,
     "BTC": 1
@@ -4613,6 +4594,23 @@
    "cues": []
   },
   {
+   "id": "2131140372009213955",
+   "url": "https://x.com/Crowded_Mkt_Rpt/status/2131140372009213955",
+   "author": "Crowded_Mkt_Rpt",
+   "name": "Crowded Market Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1998181699705094144/A4j0-d2d_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-10T21:33:54Z",
+   "text": "Bear markets are hard.  Even when you recognize them.",
+   "engagement": 239,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128952648867221610",
    "url": "https://x.com/PeterLBrandt/status/2128952648867221610",
    "author": "PeterLBrandt",
@@ -4975,29 +4973,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2128471420938461237",
-   "url": "https://x.com/Crowded_Mkt_Rpt/status/2128471420938461237",
-   "author": "Crowded_Mkt_Rpt",
-   "name": "Crowded Market Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1998181699705094144/A4j0-d2d_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-12-03T12:48:26Z",
-   "text": "just want to make sure I have this right....there is a flight to the safety of fiat currency because crypto is crashing?",
-   "engagement": 200,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crashing"
-    }
-   ]
   },
   {
    "id": "2129952576863146178",
@@ -5781,6 +5756,31 @@
    ]
   },
   {
+   "id": "2131134672252101041",
+   "url": "https://x.com/VolSignals/status/2131134672252101041",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T21:11:15Z",
+   "text": "VIX to 16 seems impossible now doesn’t it https://t.co/KIzHFv1yS2",
+   "engagement": 160,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130684661596668236",
    "url": "https://x.com/ZeeContrarian1/status/2130684661596668236",
    "author": "ZeeContrarian1",
@@ -5872,6 +5872,23 @@
      "how": "S&P"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2131134797598605531",
+   "url": "https://x.com/JC_ParetsX/status/2131134797598605531",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T21:11:44Z",
+   "text": "Until the QQQs can reclaim 660, it's going to continue to be a problem for Large-cap growth investors. https://t.co/mEUZlhXFZK",
+   "engagement": 156,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -6461,6 +6478,31 @@
    "cues": []
   },
   {
+   "id": "2131149180467114246",
+   "url": "https://x.com/pdicarlotrader/status/2131149180467114246",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T22:08:54Z",
+   "text": "If you are a short term trader... the trend is your friend $SPY \n\nWill do an update video tomorrow to close the week\n\nExpecting WORST case one more pull back to $680 range\n\nLong term buy zone is sub $700\n\nShould find a bottom soon\n\nJust need to be patient https://t.co/1rH6B9JLRA https://t.co/aPqy2i4hcK",
+   "engagement": 130,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "$SPY"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129725539967721801",
    "url": "https://x.com/JC_ParetsX/status/2129725539967721801",
    "author": "JC_ParetsX",
@@ -6992,8 +7034,8 @@
    "cues": []
   },
   {
-   "id": "2128598666424262761",
-   "url": "https://x.com/VolSignals/status/2128598666424262761",
+   "id": "2131154257743118796",
+   "url": "https://x.com/VolSignals/status/2131154257743118796",
    "author": "VolSignals",
    "name": "VolSignals",
    "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
@@ -7001,18 +7043,10 @@
    "region": "",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-12-03T21:14:04Z",
-   "text": "Two weeks ago someone was sitting on $1.07 BILLION in one S&amp;P put position\n\nat Thursday's close it was worth about $188 million\n\nthey didn't sell on the way up.. and they haven't sold on the way back down\n\nso why does one position matter to everybody else? https://t.co/QXuHsfUlyR",
-   "engagement": 107,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
+   "created_at": "2026-12-10T22:29:04Z",
+   "text": "My only promise is that when I’m wrong I will be the most vocal critic, publicly \n\nWhile I’ve been tactically sharp this whole cycle- I let a fear (I think) of missing the sharp rally bias me away from two things:\n\n1 Monetizing calls at 300-500% / abandoning them to recoup https://t.co/CB4scFxNVZ",
+   "engagement": 108,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7080,6 +7114,39 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2131136582371659781",
+   "url": "https://x.com/JC_ParetsX/status/2131136582371659781",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T21:18:50Z",
+   "text": "If this is a bear market for stocks I would expect to see this line breaking out to new 52-week highs. https://t.co/kWU5qgSpVL",
+   "engagement": 107,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned a breakout",
+     "match": "breaking out"
+    },
+    {
+     "dir": "bull",
+     "reason": "mentioned new highs",
+     "match": "new 52-week highs"
+    },
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
   },
   {
    "id": "2131123056026214416",
@@ -8205,6 +8272,31 @@
    "cues": []
   },
   {
+   "id": "2131155907627421867",
+   "url": "https://x.com/pdicarlotrader/status/2131155907627421867",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-10T22:35:37Z",
+   "text": "$RKLB long-term buy zone is in effect.\n\n75% of the time, price is back near all-time highs within 24 months.\n\nBut the bigger deal is the short term.\n\nIt's testing a reversal. \n\nThe Daily Smart Money Band just flipped green, and the Weekly BX is showing buying pressure.\n\nVery good https://t.co/rBC3NaMq5h",
+   "engagement": 80,
+   "mentions": [
+    {
+     "key": "RKLB",
+     "label": "RKLB",
+     "group": "stock",
+     "yahoo": "RKLB",
+     "how": "$RKLB"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130425322059202757",
    "url": "https://x.com/VolSignals/status/2130425322059202757",
    "author": "VolSignals",
@@ -8982,23 +9074,6 @@
    "cues": []
   },
   {
-   "id": "2128603751690944669",
-   "url": "https://x.com/VolSignals/status/2128603751690944669",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T21:34:16Z",
-   "text": "STRANGE MARKET HEADING INTO FOMC https://t.co/kHm2JjPm8f",
-   "engagement": 63,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2122599296398741713",
    "url": "https://x.com/afzal_57/status/2122599296398741713",
    "author": "afzal_57",
@@ -9289,54 +9364,6 @@
    "cues": []
   },
   {
-   "id": "2128608567578316878",
-   "url": "https://x.com/McClellanOsc/status/2128608567578316878",
-   "author": "McClellanOsc",
-   "name": "Tom McClellan",
-   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
-   "style": "breadth",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T21:53:24Z",
-   "text": "My latest Chart In Focus article, \"COT Report - Commercial Traders of Crude Oil Futures Show Bottoming Condition\", is posted at my Home page. Direct link to follow in a reply. https://t.co/QXKAAJhgfz",
-   "engagement": 60,
-   "mentions": [
-    {
-     "key": "OIL",
-     "label": "Crude oil",
-     "group": "commodity",
-     "yahoo": "CL=F",
-     "how": "Crude"
-    }
-   ],
-   "stances": [
-    {
-     "key": "OIL",
-     "label": "Crude oil",
-     "group": "commodity",
-     "yahoo": "CL=F",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "called a bottoming indication"
-     ],
-     "how": [
-      "Oil"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "called a bottoming indication",
-     "match": "Bottoming"
-    }
-   ]
-  },
-  {
    "id": "2130121534991929528",
    "url": "https://x.com/McClellanOsc/status/2130121534991929528",
    "author": "McClellanOsc",
@@ -9476,23 +9503,6 @@
      "match": "new all-time high"
     }
    ]
-  },
-  {
-   "id": "2128603132980785443",
-   "url": "https://x.com/VolSignals/status/2128603132980785443",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T21:31:49Z",
-   "text": "every now and then I start to think everything we talk about here at VolSignals is common knowledge\n\nand then I get an email from Cboe and Lightspeed asking me to join a webinar to learn what an index option is",
-   "engagement": 57,
-   "mentions": [],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2130430432923574478",
@@ -10079,23 +10089,6 @@
    "usic": false,
    "created_at": "2026-12-03T23:35:06Z",
    "text": "Everyone - \nyou'll never guess what tomorrow's KEY BALANCE LEVEL is?",
-   "engagement": 50,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128605877271757073",
-   "url": "https://x.com/VolSignals/status/2128605877271757073",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T21:42:43Z",
-   "text": "This is not how it works\n\nand this mental habit is DANGEROUS\n\nyou cede all control to an omniscient & all powerful entity that never lets you win\n\nbreak free, the mechanics are there for the learning",
    "engagement": 50,
    "mentions": [],
    "stances": [],
@@ -11754,31 +11747,6 @@
    "cues": []
   },
   {
-   "id": "2128599940679053538",
-   "url": "https://x.com/VolSignals/status/2128599940679053538",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T21:19:07Z",
-   "text": "Great chart, and Goldman's desk had the other half of it this week..\n\nthe last month was the largest covering of VIX futures they have on record\n\nasset managers went from the shortest they've ever been to the longest in years, in about four weeks\n\nand the VIX has dropped 17 points since\n\nso what happens to all that new length? https://t.co/gcizRvoHtF",
-   "engagement": 37,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130062049015455801",
    "url": "https://x.com/McClellanOsc/status/2130062049015455801",
    "author": "McClellanOsc",
@@ -12613,31 +12581,6 @@
      "group": "sector",
      "yahoo": "SMH",
      "how": "$SMH"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128620370681065819",
-   "url": "https://x.com/pdicarlotrader/status/2128620370681065819",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-03T22:40:18Z",
-   "text": "Perfection $GLD 🎯\n\nNext stop, $365 https://t.co/35JzZ0EZeT",
-   "engagement": 28,
-   "mentions": [
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "how": "$GLD"
     }
    ],
    "stances": [],
@@ -13681,6 +13624,23 @@
    "usic": false,
    "created_at": "2026-12-09T16:07:47Z",
    "text": "I maintain something called the playbook. The playbook is compiled by writing up a summary of the best trade each day. I also maintain an anti-playbook, which records the worst trade each day. -Kenny Sharkness @smbcapital 183/n https://t.co/b9PLYapuJD",
+   "engagement": 20,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2131161418938437855",
+   "url": "https://x.com/CFlanders7/status/2131161418938437855",
+   "author": "CFlanders7",
+   "name": "Christian Flanders",
+   "avatar": "https://pbs.twimg.com/profile_images/2018155035184541696/zrOJJYbc_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-10T22:57:31Z",
+   "text": "That initial leg down to the November 20th low didn't spike the sentiment measures I look at very much. Neither did the March 2026 low. Every other one going back to 2018 did.",
    "engagement": 20,
    "mentions": [],
    "stances": [],
@@ -18775,11 +18735,75 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 331,
+    "posts": 330,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2131163553872658569",
+    "url": "https://x.com/NikkeiAsia/status/2131163553872658569",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T23:06:01Z",
+    "text": "Japan eyes new EV tax starting at around $25 a year https://t.co/rzduIv619Z",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131151643018223905",
+    "url": "https://x.com/NikkeiAsia/status/2131151643018223905",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T22:18:41Z",
+    "text": "US stocks tumble 3% as AI fears jolt tech, more rate hikes seen https://t.co/psIXrGJD6M",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131141448573587871",
+    "url": "https://x.com/NikkeiAsia/status/2131141448573587871",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T21:38:10Z",
+    "text": "Japan's online marketplace Mercari rides global anime boom https://t.co/VdlkjsnNBU",
+    "engagement": 14,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131139189626339479",
+    "url": "https://x.com/NikkeiAsia/status/2131139189626339479",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-10T21:29:12Z",
+    "text": "Eisenkot wins vote for Israel's prime minister, unseating Netanyahu https://t.co/qPHLv6I5h3",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2131133521406152779",
     "url": "https://x.com/NikkeiAsia/status/2131133521406152779",
@@ -27453,86 +27477,6 @@
     "original_text": ""
    },
    {
-    "id": "2128620801540669945",
-    "url": "https://x.com/NikkeiAsia/status/2128620801540669945",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T22:42:01Z",
-    "text": "Japan hotel rates reach new high as visitors explore country https://t.co/f6yjlXmm2Z",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128618527053513006",
-    "url": "https://x.com/NikkeiAsia/status/2128618527053513006",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T22:32:59Z",
-    "text": "China's warm welcome of Kim Jong Un masks power plays over Russia https://t.co/aK9YSJcdWv",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128611758277316884",
-    "url": "https://x.com/NikkeiAsia/status/2128611758277316884",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T22:06:05Z",
-    "text": "US security agency, Big Tech sound alarm over AI threat to encryption https://t.co/vHB8OUb9KP",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128602685855183174",
-    "url": "https://x.com/NikkeiAsia/status/2128602685855183174",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T21:30:02Z",
-    "text": "Japan eyes higher bar for shareholder proposals as corporate burden grows https://t.co/eUWdRfSnbs",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128601556916338931",
-    "url": "https://x.com/NikkeiAsia/status/2128601556916338931",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-03T21:25:33Z",
-    "text": "Jefferies' Japan venture targets $620mn in revenue: SMBC Nikko head https://t.co/TjMkhNJSXF",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128321658733891759",
     "url": "https://x.com/YonhapNews/status/2128321658733891759",
     "author": "YonhapNews",
@@ -27985,7 +27929,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 13,
+   "mentions": 12,
    "traders_mentioning": 8,
    "bull": 0,
    "bear": 0,
@@ -28029,18 +27973,12 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 4,
+   "mentions": 3,
    "traders_mentioning": 3,
-   "bull": 2,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
    "bulls": [
-    {
-     "handle": "McClellanOsc",
-     "name": "Tom McClellan",
-     "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
-     "lean": "bull"
-    },
     {
      "handle": "afzal_57",
      "name": "Afzal Lokhandwala",
@@ -29196,6 +29134,28 @@
    "price": {
     "date": "2026-12-10",
     "close": 123.89
+   }
+  },
+  {
+   "key": "RKLB",
+   "label": "RKLB",
+   "group": "stock",
+   "always": false,
+   "yahoo": "RKLB",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-10",
+    "close": 56.67
    }
   },
   {
@@ -30508,18 +30468,18 @@
    "traders": 7
   },
   {
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "n": 13,
-   "traders": 8
-  },
-  {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
    "n": 13,
    "traders": 3
+  },
+  {
+   "key": "GOLD",
+   "label": "Gold",
+   "group": "commodity",
+   "n": 12,
+   "traders": 8
   },
   {
    "key": "TSLA",
@@ -30606,13 +30566,6 @@
    "traders": 3
   },
   {
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "n": 4,
-   "traders": 3
-  },
-  {
    "key": "PANW",
    "label": "Palo Alto",
    "group": "stock",
@@ -30674,6 +30627,13 @@
    "group": "stock",
    "n": 3,
    "traders": 1
+  },
+  {
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "n": 3,
+   "traders": 3
   },
   {
    "key": "SNDK",
@@ -31147,6 +31107,13 @@
   {
    "key": "RIOT",
    "label": "RIOT",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "RKLB",
+   "label": "RKLB",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33731,7 +33698,7 @@
      },
      {
       "key": "SPX",
-      "n": 40,
+      "n": 39,
       "lean": "bull"
      },
      {
@@ -33832,7 +33799,7 @@
      },
      {
       "key": "SPX",
-      "n": 5,
+      "n": 6,
       "lean": "bull"
      },
      {
@@ -33867,7 +33834,7 @@
      },
      {
       "key": "GOLD",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -37600,35 +37567,6 @@
    "pct": -0.71,
    "aligned": true,
    "excerpt": "Big rips off the lows can stall and roll at resistance just as fast as they came up. How far the next leg down goes, no one knows.\n\n$QQQ just did that. Three tight days above the 21-day, stalled right where the old base floor broke, then ro"
-  },
-  {
-   "post_id": "2128608567578316878",
-   "url": "https://x.com/McClellanOsc/status/2128608567578316878",
-   "author": "McClellanOsc",
-   "name": "Tom McClellan",
-   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
-   "created_at": "2026-12-03T21:53:24Z",
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "called a bottoming indication"
-   ],
-   "yahoo": "CL=F",
-   "proxy_note": "priced via CL=F",
-   "price_then": {
-    "date": "2026-12-03",
-    "close": 84.36
-   },
-   "price_now": {
-    "date": "2026-12-10",
-    "close": 82.13
-   },
-   "pct": -2.64,
-   "aligned": false,
-   "excerpt": "My latest Chart In Focus article, \"COT Report - Commercial Traders of Crude Oil Futures Show Bottoming Condition\", is posted at my Home page. Direct link to follow in a reply. https://t.co/QXKAAJhgfz"
   },
   {
    "post_id": "2128984432786710988",
@@ -53775,7 +53713,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 13,
+     "mentions": 12,
      "traders": {}
     },
     "SILVER": {
@@ -53787,13 +53725,12 @@
      "traders": {}
     },
     "OIL": {
-     "bull": 2,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 3,
      "traders": {
-      "McClellanOsc": "bull",
       "afzal_57": "bull"
      }
     },
@@ -54200,6 +54137,14 @@
      }
     },
     "WMT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "RKLB": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -55131,6 +55076,10 @@
    "2330.TW": {
     "date": "2026-12-09",
     "close": 2113.0
+   },
+   "RKLB": {
+    "date": "2026-12-10",
+    "close": 56.67
    }
   },
   "failures": [
@@ -55202,6 +55151,7 @@
    "BE",
    "APP",
    "WMT",
+   "RKLB",
    "WGS",
    "SNDK",
    "AVGO",
@@ -55296,5 +55246,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-10T21:07:00Z"
+ "desk_updated": "2026-12-10T23:08:00Z"
 }

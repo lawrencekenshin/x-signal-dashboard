@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:08:26Z",
+ "generated_at": "2026-12-11T03:13:53Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 14,
  "history_start": "2026-11-28",
@@ -15,9 +15,12 @@
    "usic": true,
    "why": "Two-time U.S. Investing Championship winner; author of Trade Like a Stock Market Wizard; Stock Market Wizards interviewee.",
    "url": "https://x.com/markminervini",
-   "posts": 10,
+   "posts": 11,
    "mentions": {
-    "SPX": 5
+    "SPX": 6,
+    "TGTX": 1,
+    "NATL": 1,
+    "ABNB": 1
    },
    "markets": [
     {
@@ -95,13 +98,13 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 17,
+   "posts": 16,
    "mentions": {
-    "NDX": 6,
+    "NDX": 5,
     "VIX": 1,
     "NVDA": 4,
-    "SPX": 9,
-    "SEMIS": 4,
+    "SPX": 8,
+    "SEMIS": 3,
     "BTC": 3,
     "ANT": 2,
     "SNDK": 1,
@@ -202,7 +205,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 17,
+   "posts": 16,
    "mentions": {
     "GOLD": 1,
     "OIL": 1,
@@ -712,10 +715,10 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 83,
+   "posts": 84,
    "mentions": {
     "SPX": 38,
-    "VIX": 4
+    "VIX": 5
    },
    "markets": [
     {
@@ -1201,11 +1204,11 @@
    "usic": false,
    "why": "DoubleLine founder; long public fixed-income fund record. Concise macro and rates commentary; posts infrequently.",
    "url": "https://x.com/TruthGundlach",
-   "posts": 8,
+   "posts": 9,
    "mentions": {
     "NDX": 1,
     "BONDS": 1,
-    "SPX": 1
+    "SPX": 2
    },
    "markets": []
   },
@@ -1570,13 +1573,13 @@
     "HOUSING": 2,
     "SPX": 19,
     "NDX": 9,
-    "BONDS": 12,
+    "BONDS": 13,
     "USD": 2,
     "KOSPI": 11,
     "KRW": 3,
     "TAIEX": 1,
-    "DJI": 1,
-    "RUT": 3,
+    "DJI": 2,
+    "RUT": 4,
     "CORZ": 1,
     "RIOT": 1,
     "MSTR": 2,
@@ -1600,7 +1603,7 @@
     "PLUG": 1,
     "CRWV": 1,
     "ETN": 1,
-    "VIX": 7,
+    "VIX": 8,
     "TSLA": 2,
     "MU": 2,
     "SNDK": 1,
@@ -1610,7 +1613,9 @@
     "IBIT": 1,
     "SPCX": 1,
     "IGV": 1,
-    "AAPL": 1
+    "AAPL": 1,
+    "AVGO": 1,
+    "CIEN": 1
    },
    "markets": [
     {
@@ -1641,14 +1646,14 @@
      "label": "S&P 500",
      "group": "us_index",
      "bull": 2,
-     "bear": 1,
+     "bear": 2,
      "neutral": 3,
      "latest": {
-      "stance": "neutral",
-      "confidence": "low",
-      "created_at": "2026-12-09T10:34:13Z",
-      "id": "2130611971263468030",
-      "url": "https://x.com/dubidubabap/status/2130611971263468030"
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-11T02:51:41Z",
+      "id": "2131220347500523701",
+      "url": "https://x.com/dubidubabap/status/2131220347500523701"
      },
      "reasons": [
       "said bought (applied to the broader market in this post)",
@@ -1657,10 +1662,31 @@
       "called a bear market (applied to the broader market in this post)",
       "pointed to support (applied to the broader market in this post)",
       "mentioned a plunge (applied to the broader market in this post)",
+      "mentioned new lows",
       "mentioned a drawdown (applied to the broader market in this post)",
       "said bearish"
      ],
-     "lean": "bull"
+     "lean": "neutral"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "bull": 1,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-11T02:51:41Z",
+      "id": "2131220347500523701",
+      "url": "https://x.com/dubidubabap/status/2131220347500523701"
+     },
+     "reasons": [
+      "mentioned a plunge (applied to the broader market in this post)",
+      "described a bounce (applied to the broader market in this post)"
+     ],
+     "lean": "neutral"
     },
     {
      "key": "IBIT",
@@ -1773,25 +1799,6 @@
      },
      "reasons": [
       "described a bounce"
-     ],
-     "lean": "bull"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-08T17:08:53Z",
-      "id": "2130348903996572015",
-      "url": "https://x.com/dubidubabap/status/2130348903996572015"
-     },
-     "reasons": [
-      "described a bounce (applied to the broader market in this post)"
      ],
      "lean": "bull"
     }
@@ -2196,6 +2203,52 @@
      "group": "us_index",
      "yahoo": "^NDX",
      "how": "QQQ"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2131199825546809782",
+   "url": "https://x.com/markminervini/status/2131199825546809782",
+   "author": "markminervini",
+   "name": "Mark Minervini",
+   "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": true,
+   "usic": true,
+   "created_at": "2026-12-11T01:30:08Z",
+   "text": "As the market rallied off the lows, we added light exposure in some of the stronger names. We advised clients to keep overall exposure at roughly 25%—a toe in the water. \nA few of our positions remain profitable even after today's decline, including $TGTX, $NATL and $ABNB. But https://t.co/TU2MZ607JY",
+   "engagement": 1571,
+   "mentions": [
+    {
+     "key": "TGTX",
+     "label": "TGTX",
+     "group": "stock",
+     "yahoo": "TGTX",
+     "how": "$TGTX"
+    },
+    {
+     "key": "NATL",
+     "label": "NATL",
+     "group": "stock",
+     "yahoo": "NATL",
+     "how": "$NATL"
+    },
+    {
+     "key": "ABNB",
+     "label": "ABNB",
+     "group": "stock",
+     "yahoo": "ABNB",
+     "how": "$ABNB"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
     }
    ],
    "stances": [],
@@ -4110,6 +4163,31 @@
    ]
   },
   {
+   "id": "2131219518911590831",
+   "url": "https://x.com/TruthGundlach/status/2131219518911590831",
+   "author": "TruthGundlach",
+   "name": "Jeffrey Gundlach",
+   "avatar": "https://pbs.twimg.com/profile_images/863151735015063552/nwp07U4B_bigger.jpg",
+   "style": "macro",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-11T02:48:24Z",
+   "text": "As of this moment the S&P 500 is down in price YTD.\n\nWhat a roller coaster year.",
+   "engagement": 293,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130843827543892169",
    "url": "https://x.com/KillaXBT/status/2130843827543892169",
    "author": "KillaXBT",
@@ -5944,23 +6022,6 @@
      "how": "the market (implied)"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128677840589877345",
-   "url": "https://x.com/PeterLBrandt/status/2128677840589877345",
-   "author": "PeterLBrandt",
-   "name": "The Factor Report",
-   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": true,
-   "usic": false,
-   "created_at": "2026-12-04T02:28:40Z",
-   "text": "Do classical chart patterns work anymore?\n\nThere's been lots of back and forth on this and the world is big enough for many opinions\n\nHere is mine\n\nI have made a living for five decades because of chart patterns -- that should tell you a lot about my opinion\n\nStan Druckenmiller stated that charts do now work like they used to. This is absolutely true -- but it is nuanced\n\nThere was a day many decades ago that charts were incredibly reliable for predicting trend direction and magnitude\n\nCharts today are far less reliable for these two features\n\nCharts tell me several things:\n-Where a market has been\n-Where a market is now\n-What is the likely path of least resistance\n-Is there an asymmetrical risk/reward trade\n\nI am pleased that charts answer these four questions. That is enough for me",
-   "engagement": 151,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7821,6 +7882,31 @@
      "match": "shorting"
     }
    ]
+  },
+  {
+   "id": "2131200185451655505",
+   "url": "https://x.com/VolSignals/status/2131200185451655505",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-11T01:31:34Z",
+   "text": "1) that thesis was in better shape BEFORE a 290bps selloff\n\n2) positions in VIX options pointed to settling into 16 upon losing VIX 19 level\n\nlosing VIX 19 would have been very plausible if the trend day today was UP instead of DOWN\n\nplease don't take this as a hero call or https://t.co/92SfcGVPNC",
+   "engagement": 93,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2129183783534702763",
@@ -11624,6 +11710,23 @@
    "cues": []
   },
   {
+   "id": "2131199319625924768",
+   "url": "https://x.com/VolSignals/status/2131199319625924768",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-11T01:28:08Z",
+   "text": "when you need accountability and integrity,\na computer will give you none. https://t.co/KayPrvr0rA",
+   "engagement": 38,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129968245507526981",
    "url": "https://x.com/VolSignals/status/2129968245507526981",
    "author": "VolSignals",
@@ -11722,23 +11825,6 @@
      "match": "crash"
     }
    ]
-  },
-  {
-   "id": "2128675797246345247",
-   "url": "https://x.com/VolSignals/status/2128675797246345247",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-04T02:20:33Z",
-   "text": "FOMC ON DECK\n\nhttps://t.co/n74ErDGeMF",
-   "engagement": 37,
-   "mentions": [],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2130062049015455801",
@@ -12486,45 +12572,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "the market (implied)"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2128671761160155514",
-   "url": "https://x.com/alphatrends/status/2128671761160155514",
-   "author": "alphatrends",
-   "name": "Brian Shannon, CMT",
-   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-04T02:04:31Z",
-   "text": "23/5 Stock Trading of US Equities Comes Sunday 12/6/26\n\nI will provide subscribers a guide of what to expect, how to analyze, etc.  this weekend.\n\nSign up for this and stay for the daily unbiased market analysis, its just $10/month\n\n$SPY $QQQ $SMH \n\nhttps://t.co/lQ049B0BnR https://t.co/sneHT7GXmo",
-   "engagement": 28,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "$SMH"
     }
    ],
    "stances": [],
@@ -16097,52 +16144,6 @@
    "cues": []
   },
   {
-   "id": "2128660635269652620",
-   "url": "https://x.com/dubidubabap/status/2128660635269652620",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-04T01:20:18Z",
-   "text": "Dec 3 US market close – profits shifting within the AI industry\n\nWhile Nvidia fell, the Philadelphia Semiconductor Index rose about 4%. Memory and rival AI chipmakers were strong, and cybersecurity and quantum-computing stocks surged too.\n\n1. Major indices and market conditions\n\n- S&P 500: 7,405.98 (+0.06%)\n- Nasdaq:",
-   "engagement": 9,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "Semiconductor"
-    },
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "Nvidia"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130210985130832214",
    "url": "https://x.com/dubidubabap/status/2130210985130832214",
    "author": "dubidubabap",
@@ -17441,6 +17442,141 @@
    "cues": []
   },
   {
+   "id": "2131220347500523701",
+   "url": "https://x.com/dubidubabap/status/2131220347500523701",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-11T02:51:41Z",
+   "text": "[Dec 10 US stocks] AI infrastructure's new bottleneck: capital raising\n\nUS stocks plunged across the board. The most important thing in this drop is the ability to raise capital, which sets the growth pace of the AI infrastructure industry.\n\n■ Key indices and macro\n- S&P500: 7,046.57 (-2.91%)\n- Nasdaq: 23,334.34 (-3.03%)\n- Nasdaq 100: -3.25%\n- Philadelphia Semiconductor: -4.69%\n- Dow Jones: -3.13%\n- Russell 2000: -2.99%\n- VIX: around 26\n- US 10-year yield: 4.93%\n- Fed funds rate: 4.00–4.25%\n\n1. The AI infrastructure bottleneck is spreading to capital.\nNvidia-backed neocloud Nscale halted construction of a West Virginia data center meant to supply compute to Anthropic because of financing problems. Building AI data centers needs huge upfront spending on land, power, GPUs, cooling and networking, with a long lag before cash flow arrives. Higher rates raise financing costs and lower expected returns; even with enough AI demand and customers, failure to raise money can delay construction. That affects revenue timing across the whole supply chain: GPUs, HBM, optical, power, cooling and construction equipment.\n\n2. Financial risk Nvidia is carrying\nNvidia ($NVDA) fell 5.46%. Its latest 10-Q shows maximum total guarantee exposure of $118B:\n- SB Energy-related guarantees: $105B\n- Power and systems guarantees: $9.5B\n- Neocloud land/power/building guarantees: $3.5B\nNo payments have been made yet; the risk materializes depending on project completion, contract terms and customer defaults. Nvidia has grown its GPU ecosystem by helping customers finance; if customers' finances weaken, it carries financial risk along with GPU sales growth. Valuing Nvidia now means looking at guarantees, customer credit, receivables and cash flow, not just revenue growth and margins.\n\n3. Differentiation inside semis has begun.\nWhile the SOX fell 4.69%, Broadcom ($AVGO) rose 1.99%. Its quarterly AI chip revenue was $22.3B (+245% YoY); next-quarter AI chip guidance is $26B and total revenue guidance $38.7B. Hyperscalers building their own accelerators usually have the cash to fund capex; the gap between suppliers serving them and those serving externally financed customers matters more as rates rise. Still, hyperscalers can also cut capex if AI returns worsen. In 2027, customers' capital strength and investment staying power will be key to company results.\n\n4. Optical: a gap between orders and profits.\nCiena ($CIEN) fell 11.61% despite a record backlog and a $5B buyback, as inventory write-downs on older gear cut quarterly gross margin by about 3.4pp. AI infrastructure changes fast; margins swing with inventory value, yields and qualification delays. Check shipments, inventory turns, gross margin and free cash flow alongside backlog growth. High industry growth doesn't guarantee high returns for each company.\n\n5. How Fed hikes affect the AI investment cycle\nNovember CPI rose 3.7% YoY, core 2.9%. Headline fell 0.1% MoM, largely due to an 8.6% drop in gasoline. The Fed has already hiked 25bp and left the door open to more in 2027. Prolonged high rates hit AI companies two ways: ① lower valuations from a higher discount rate; ② customers cutting or delaying capex on higher financing costs. E.g., if a $10B borrowed project's rate goes from 5% to 7%, annual interest rises by $200M, rippling into profitability, new investment and equipment orders.\n\n6. Hard to confirm the end of the selling yet.\nNasdaq had only 28 52-week highs vs 272 new lows; all 11 S&P sectors fell. But total US volume was 18.9B shares, below the 20-day average of 19.58B. Selling pressure was strong but there's no extreme volume capitulation yet — VIX at 26 alone doesn't call a bottom.\n\n7. Key indicators to watch\n- Whether neoclouds succeed in raising money\n- Changes in AI data center start/completion schedules\n- Big Tech 2027 capex guidance\n- Order cancellations and delivery delays at semis/optical firms\n- IG and high-yield credit spreads\n- Whether the US 10-year breaks 5%\n- Changes in 2027 EPS estimates for major tech\nEPS estimates matter most: if price falls 30% and expected earnings fall 30%, the P/E is unchanged — a big drop alone doesn't make a stock cheap.\n\nAI's long-term growth direction is still intact, but in 2027 results will diverge sharply by tech competitiveness, customer capital strength, balance sheets and real cash generation. The AI infrastructure cycle is expanding from a contest of technology and supply capacity into a contest of capital efficiency.",
+   "engagement": 6,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P500"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq 100"
+    },
+    {
+     "key": "DJI",
+     "label": "Dow Jones",
+     "group": "us_index",
+     "yahoo": "^DJI",
+     "how": "Dow Jones"
+    },
+    {
+     "key": "RUT",
+     "label": "Russell 2000",
+     "group": "us_index",
+     "yahoo": "IWM",
+     "how": "Russell 2000"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "SOX"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "yield"
+    },
+    {
+     "key": "AVGO",
+     "label": "AVGO",
+     "group": "stock",
+     "yahoo": "AVGO",
+     "how": "$AVGO"
+    },
+    {
+     "key": "CIEN",
+     "label": "CIEN",
+     "group": "stock",
+     "yahoo": "CIEN",
+     "how": "$CIEN"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned new lows",
+      "mentioned a plunge (applied to the broader market in this post)"
+     ],
+     "how": [
+      "S&P",
+      "S&P500"
+     ],
+     "bull_score": 0,
+     "bear_score": 4
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned a plunge (applied to the broader market in this post)"
+     ],
+     "how": [
+      "Nasdaq 100",
+      "Nasdaq"
+     ],
+     "bull_score": 0,
+     "bear_score": 3
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned new lows",
+     "match": "new lows"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a plunge",
+     "match": "plunged"
+    }
+   ]
+  },
+  {
    "id": "2129897872896536953",
    "url": "https://x.com/MacroMicroMe/status/2129897872896536953",
    "author": "MacroMicroMe",
@@ -18609,7 +18745,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 66,
+    "posts": 65,
     "category": "media"
    },
    {
@@ -18636,6 +18772,70 @@
    }
   ],
   "posts": [
+   {
+    "id": "2131223030579761619",
+    "url": "https://x.com/NikkeiAsia/status/2131223030579761619",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-11T03:02:21Z",
+    "text": "25 years on, China's WTO accession fuels debate as its trade surplus swells https://t.co/PDqxJKEjh3",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131212802186498309",
+    "url": "https://x.com/NikkeiAsia/status/2131212802186498309",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-11T02:21:42Z",
+    "text": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns https://t.co/OedDji4pK1",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131209969160577353",
+    "url": "https://x.com/NikkeiAsia/status/2131209969160577353",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-11T02:10:27Z",
+    "text": "China's Li Auto goes to Europe to take on Audi, BMW and Mercedes-Benz https://t.co/f93H7kHaz3",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131200943655977366",
+    "url": "https://x.com/NikkeiAsia/status/2131200943655977366",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-11T01:34:35Z",
+    "text": "Japan food price hikes move forward ahead of consumption tax cut https://t.co/IBCgDpcjQU",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2131191256021651761",
     "url": "https://x.com/NikkeiAsia/status/2131191256021651761",
@@ -27309,86 +27509,6 @@
     "original_text": ""
    },
    {
-    "id": "2128688022157734344",
-    "url": "https://x.com/NikkeiAsia/status/2128688022157734344",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-04T03:09:08Z",
-    "text": "Much of Asia is racing to build more solar farms. But Japan is moving away from megasolar projects in favor of rooftops and newer technologies. Can going small on solar help Japan meet its clean energy goals?\n\nhttps://t.co/bF1YChwNEk https://t.co/RTblm2lUJ0",
-    "engagement": 14,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128681944325972313",
-    "url": "https://x.com/NikkeiAsia/status/2128681944325972313",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-04T02:44:59Z",
-    "text": "China's carbide cutting tool exports to Japan double amid tungsten curbs https://t.co/OvF35iUrXI",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128675888782807116",
-    "url": "https://x.com/JoongAngDaily/status/2128675888782807116",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-04T02:20:55Z",
-    "text": "Nvidia CEO Jensen Huang testified that his extramarital affair with Alice Huang, a former executive at Megaspeed suspected of being a Chinese spy, lasted from the second half of 2024 to early this year. \n\nhttps://t.co/lRbQdg61W9",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128672327298638284",
-    "url": "https://x.com/NikkeiAsia/status/2128672327298638284",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-04T02:06:46Z",
-    "text": "China's Neolix becomes first to test robovan in Europe https://t.co/9mrJGyGydn",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2128662703409402285",
-    "url": "https://x.com/NikkeiAsia/status/2128662703409402285",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-04T01:28:31Z",
-    "text": "Vietnam's first foreign-backed hyperscale data center breaks ground https://t.co/M8KSX2FPIu",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128321658733891759",
     "url": "https://x.com/YonhapNews/status/2128321658733891759",
     "author": "YonhapNews",
@@ -27414,11 +27534,11 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 134,
+   "mentions": 135,
    "traders_mentioning": 27,
-   "bull": 6,
+   "bull": 5,
    "bear": 4,
-   "neutral": 0,
+   "neutral": 1,
    "bulls": [
     {
      "handle": "markminervini",
@@ -27449,12 +27569,6 @@
      "name": "Martin Luk",
      "avatar": "https://pbs.twimg.com/profile_images/1884931481434492928/PY3NKXhR_bigger.jpg",
      "lean": "bull"
-    },
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "bull"
     }
    ],
    "bears": [
@@ -27483,8 +27597,15 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [],
-   "score": 0.2,
+   "neutrals": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "neutral"
+    }
+   ],
+   "score": 0.1,
    "flag": "split",
    "price": {
     "date": "2026-12-10",
@@ -27498,22 +27619,16 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 31,
+   "mentions": 30,
    "traders_mentioning": 14,
-   "bull": 2,
+   "bull": 1,
    "bear": 2,
-   "neutral": 1,
+   "neutral": 2,
    "bulls": [
     {
      "handle": "sentimentrader",
      "name": "SentimenTrader",
      "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -27537,9 +27652,15 @@
      "name": "J Law",
      "avatar": "https://pbs.twimg.com/profile_images/1236571065670750209/4LMUBOW9_bigger.jpg",
      "lean": "neutral"
+    },
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "neutral"
     }
    ],
-   "score": 0.0,
+   "score": -0.2,
    "flag": "split",
    "price": {
     "date": "2026-12-10",
@@ -27553,7 +27674,7 @@
    "always": true,
    "yahoo": "^DJI",
    "proxy_note": null,
-   "mentions": 3,
+   "mentions": 4,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -27575,7 +27696,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 5,
+   "mentions": 6,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -27597,7 +27718,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 19,
+   "mentions": 21,
    "traders_mentioning": 7,
    "bull": 0,
    "bear": 1,
@@ -27626,7 +27747,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 43,
+   "mentions": 42,
    "traders_mentioning": 13,
    "bull": 2,
    "bear": 1,
@@ -27914,7 +28035,7 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 19,
+   "mentions": 20,
    "traders_mentioning": 8,
    "bull": 0,
    "bear": 0,
@@ -28117,6 +28238,72 @@
    "price": {
     "date": "2026-12-10",
     "close": 1327.88
+   }
+  },
+  {
+   "key": "TGTX",
+   "label": "TGTX",
+   "group": "stock",
+   "always": false,
+   "yahoo": "TGTX",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-10",
+    "close": 68.275
+   }
+  },
+  {
+   "key": "NATL",
+   "label": "NATL",
+   "group": "stock",
+   "always": false,
+   "yahoo": "NATL",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-10",
+    "close": 49.32
+   }
+  },
+  {
+   "key": "ABNB",
+   "label": "ABNB",
+   "group": "stock",
+   "always": false,
+   "yahoo": "ABNB",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-10",
+    "close": 184.07
    }
   },
   {
@@ -28771,28 +28958,6 @@
    }
   },
   {
-   "key": "TGTX",
-   "label": "TGTX",
-   "group": "stock",
-   "always": false,
-   "yahoo": "TGTX",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-10",
-    "close": 68.275
-   }
-  },
-  {
    "key": "SYRE",
    "label": "SYRE",
    "group": "stock",
@@ -29114,8 +29279,8 @@
    "always": false,
    "yahoo": "AVGO",
    "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 2,
+   "mentions": 4,
+   "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -30320,6 +30485,28 @@
     "date": "2026-12-10",
     "close": 271.72
    }
+  },
+  {
+   "key": "CIEN",
+   "label": "CIEN",
+   "group": "stock",
+   "always": false,
+   "yahoo": "CIEN",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-10",
+    "close": 233.57
+   }
   }
  ],
  "mentions": [
@@ -30327,7 +30514,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 134,
+   "n": 135,
    "traders": 27
   },
   {
@@ -30341,7 +30528,7 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 43,
+   "n": 42,
    "traders": 13
   },
   {
@@ -30355,22 +30542,22 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 31,
+   "n": 30,
    "traders": 14
-  },
-  {
-   "key": "BONDS",
-   "label": "US bonds (TLT)",
-   "group": "bonds",
-   "n": 19,
-   "traders": 8
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 19,
+   "n": 21,
    "traders": 7
+  },
+  {
+   "key": "BONDS",
+   "label": "US bonds (TLT)",
+   "group": "bonds",
+   "n": 20,
+   "traders": 8
   },
   {
    "key": "KOSPI",
@@ -30422,6 +30609,13 @@
    "traders": 2
   },
   {
+   "key": "RUT",
+   "label": "Russell 2000",
+   "group": "us_index",
+   "n": 6,
+   "traders": 3
+  },
+  {
    "key": "SKHYNIX",
    "label": "SK Hynix",
    "group": "korea",
@@ -30434,13 +30628,6 @@
    "group": "stock",
    "n": 5,
    "traders": 2
-  },
-  {
-   "key": "RUT",
-   "label": "Russell 2000",
-   "group": "us_index",
-   "n": 5,
-   "traders": 3
   },
   {
    "key": "SAMSUNG",
@@ -30464,6 +30651,20 @@
    "traders": 3
   },
   {
+   "key": "AVGO",
+   "label": "AVGO",
+   "group": "stock",
+   "n": 4,
+   "traders": 3
+  },
+  {
+   "key": "DJI",
+   "label": "Dow Jones",
+   "group": "us_index",
+   "n": 4,
+   "traders": 3
+  },
+  {
    "key": "NET",
    "label": "NET",
    "group": "stock",
@@ -30476,13 +30677,6 @@
    "group": "stock",
    "n": 4,
    "traders": 3
-  },
-  {
-   "key": "AVGO",
-   "label": "AVGO",
-   "group": "stock",
-   "n": 3,
-   "traders": 2
   },
   {
    "key": "BIOTECH",
@@ -30504,13 +30698,6 @@
    "group": "stock",
    "n": 3,
    "traders": 2
-  },
-  {
-   "key": "DJI",
-   "label": "Dow Jones",
-   "group": "us_index",
-   "n": 3,
-   "traders": 3
   },
   {
    "key": "ETH",
@@ -30646,6 +30833,13 @@
    "traders": 1
   },
   {
+   "key": "TGTX",
+   "label": "TGTX",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "TRMB",
    "label": "TRMB",
    "group": "stock",
@@ -30662,6 +30856,13 @@
   {
    "key": "AAPL",
    "label": "AAPL",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "ABNB",
+   "label": "ABNB",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -30739,6 +30940,13 @@
   {
    "key": "BTCUSD",
    "label": "BTCUSD",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "CIEN",
+   "label": "CIEN",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -30919,6 +31127,13 @@
    "traders": 1
   },
   {
+   "key": "NATL",
+   "label": "NATL",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "NEE",
    "label": "NEE",
    "group": "stock",
@@ -31073,13 +31288,6 @@
    "traders": 1
   },
   {
-   "key": "TGTX",
-   "label": "TGTX",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "TXN",
    "label": "TXN",
    "group": "stock",
@@ -31203,14 +31411,14 @@
     "group": "us_index"
    },
    {
-    "key": "BONDS",
-    "label": "US bonds (TLT)",
-    "group": "bonds"
-   },
-   {
     "key": "VIX",
     "label": "VIX / vol",
     "group": "us_index"
+   },
+   {
+    "key": "BONDS",
+    "label": "US bonds (TLT)",
+    "group": "bonds"
    },
    {
     "key": "GOLD",
@@ -31233,13 +31441,13 @@
     "group": "stock"
    },
    {
-    "key": "ANT",
-    "label": "ANT",
-    "group": "stock"
+    "key": "RUT",
+    "label": "Russell 2000",
+    "group": "us_index"
    },
    {
-    "key": "APP",
-    "label": "APP",
+    "key": "ANT",
+    "label": "ANT",
     "group": "stock"
    }
   ],
@@ -31280,7 +31488,7 @@
      },
      {
       "key": "SPX",
-      "n": 5,
+      "n": 6,
       "lean": "bull"
      },
      {
@@ -31304,12 +31512,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -31334,12 +31542,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -31405,12 +31613,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -31435,12 +31643,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -31482,7 +31690,7 @@
      },
      {
       "key": "SPX",
-      "n": 9,
+      "n": 8,
       "lean": "bull"
      },
      {
@@ -31492,7 +31700,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -31502,17 +31710,17 @@
      },
      {
       "key": "NDX",
-      "n": 6,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 0,
+      "n": 5,
       "lean": null
      },
      {
       "key": "VIX",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -31536,13 +31744,13 @@
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 2,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
-      "n": 1,
+      "key": "ANT",
+      "n": 2,
       "lean": null
      }
     ]
@@ -31607,12 +31815,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -31637,12 +31845,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -31708,12 +31916,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -31738,12 +31946,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -31809,12 +32017,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -31839,12 +32047,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -31910,13 +32118,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -31940,12 +32148,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32011,12 +32219,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32041,12 +32249,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32112,12 +32320,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32142,12 +32350,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32213,12 +32421,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32243,12 +32451,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32314,12 +32522,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32344,12 +32552,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32415,13 +32623,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "VIX",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -32445,12 +32653,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32516,12 +32724,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32546,12 +32754,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32617,12 +32825,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32647,12 +32855,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32718,12 +32926,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32748,12 +32956,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32819,12 +33027,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -32849,12 +33057,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -32920,13 +33128,13 @@
       "lean": "bull"
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "VIX",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 2,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -32950,12 +33158,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33021,13 +33229,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -33051,12 +33259,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33122,12 +33330,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33152,12 +33360,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33223,13 +33431,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -33253,14 +33461,14 @@
       "lean": null
      },
      {
+      "key": "RUT",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 1,
       "lean": "neutral"
-     },
-     {
-      "key": "APP",
-      "n": 0,
-      "lean": null
      }
     ]
    },
@@ -33324,12 +33532,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33354,12 +33562,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33425,12 +33633,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33455,12 +33663,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33526,12 +33734,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33556,12 +33764,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33627,13 +33835,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "VIX",
+      "n": 5,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 4,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -33657,12 +33865,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33728,12 +33936,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33758,14 +33966,14 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
-      "n": 5,
-      "lean": "bear"
+      "key": "ANT",
+      "n": 0,
+      "lean": null
      }
     ]
    },
@@ -33829,12 +34037,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33859,12 +34067,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -33930,12 +34138,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -33960,12 +34168,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34031,12 +34239,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34061,12 +34269,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34132,12 +34340,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34162,12 +34370,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34233,12 +34441,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34263,12 +34471,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34334,12 +34542,12 @@
       "lean": "neutral"
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34364,12 +34572,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34435,12 +34643,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34465,12 +34673,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34536,12 +34744,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34566,12 +34774,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34613,7 +34821,7 @@
      },
      {
       "key": "SPX",
-      "n": 1,
+      "n": 2,
       "lean": null
      },
      {
@@ -34637,13 +34845,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -34667,12 +34875,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34738,12 +34946,12 @@
       "lean": "bear"
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34768,13 +34976,13 @@
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
-      "n": 0,
+      "key": "ANT",
+      "n": 1,
       "lean": null
      }
     ]
@@ -34839,12 +35047,12 @@
       "lean": "bear"
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34869,12 +35077,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -34940,12 +35148,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -34970,13 +35178,13 @@
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 1,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
-      "n": 0,
+      "key": "ANT",
+      "n": 1,
       "lean": null
      }
     ]
@@ -35041,12 +35249,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35071,12 +35279,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35142,13 +35350,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
+      "key": "VIX",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 2,
+      "key": "BONDS",
+      "n": 0,
       "lean": null
      },
      {
@@ -35172,12 +35380,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35243,12 +35451,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
@@ -35273,12 +35481,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35344,12 +35552,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35374,12 +35582,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35445,12 +35653,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35475,12 +35683,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35546,13 +35754,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
+      "key": "VIX",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "BONDS",
+      "n": 1,
       "lean": null
      },
      {
@@ -35576,12 +35784,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35647,12 +35855,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35677,12 +35885,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35748,12 +35956,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35778,12 +35986,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35849,12 +36057,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -35879,12 +36087,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -35927,7 +36135,7 @@
      {
       "key": "SPX",
       "n": 19,
-      "lean": "bull"
+      "lean": "neutral"
      },
      {
       "key": "BTC",
@@ -35947,17 +36155,17 @@
      {
       "key": "NDX",
       "n": 9,
-      "lean": "bull"
-     },
-     {
-      "key": "BONDS",
-      "n": 12,
-      "lean": null
+      "lean": "neutral"
      },
      {
       "key": "VIX",
-      "n": 7,
+      "n": 8,
       "lean": "bear"
+     },
+     {
+      "key": "BONDS",
+      "n": 13,
+      "lean": null
      },
      {
       "key": "GOLD",
@@ -35980,13 +36188,13 @@
       "lean": "bull"
      },
      {
-      "key": "ANT",
-      "n": 1,
+      "key": "RUT",
+      "n": 4,
       "lean": null
      },
      {
-      "key": "APP",
-      "n": 0,
+      "key": "ANT",
+      "n": 1,
       "lean": null
      }
     ]
@@ -36051,12 +36259,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36081,12 +36289,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -36152,12 +36360,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36182,12 +36390,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -36253,12 +36461,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36283,12 +36491,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -36354,12 +36562,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -36384,12 +36592,12 @@
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "APP",
+      "key": "ANT",
       "n": 0,
       "lean": null
      }
@@ -38083,6 +38291,65 @@
    "pct": 2.4,
    "aligned": false,
    "excerpt": "With Bitcoin crashing, there are now even claims that Elon Musk should acquire Strategy ($MSTR).\n\nHow desperate must people be, grasping at straws, to call on Musk as a relief pitcher?\n\nUntil recently the dominant logic was that if institut"
+  },
+  {
+   "post_id": "2131220347500523701",
+   "url": "https://x.com/dubidubabap/status/2131220347500523701",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-11T02:51:41Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "mentioned new lows",
+    "mentioned a plunge (applied to the broader market in this post)"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-12-10",
+    "close": 7108.7402
+   },
+   "price_now": {
+    "date": "2026-12-10",
+    "close": 7108.7402
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 10 US stocks] AI infrastructure's new bottleneck: capital raising\n\nUS stocks plunged across the board. The most important thing in this drop is the ability to raise capital, which sets the growth pace of the AI infrastructure industry."
+  },
+  {
+   "post_id": "2131220347500523701",
+   "url": "https://x.com/dubidubabap/status/2131220347500523701",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-11T02:51:41Z",
+   "key": "NDX",
+   "label": "Nasdaq 100",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "mentioned a plunge (applied to the broader market in this post)"
+   ],
+   "yahoo": "^NDX",
+   "proxy_note": "priced via ^NDX",
+   "price_then": {
+    "date": "2026-12-10",
+    "close": 26266.8711
+   },
+   "price_now": {
+    "date": "2026-12-10",
+    "close": 26266.8711
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 10 US stocks] AI infrastructure's new bottleneck: capital raising\n\nUS stocks plunged across the board. The most important thing in this drop is the ability to raise capital, which sets the growth pace of the AI infrastructure industry."
   },
   {
    "post_id": "2129104725148946552",
@@ -53456,36 +53723,36 @@
    "date": "2026-12-11",
    "markets": {
     "SPX": {
-     "bull": 6,
+     "bull": 5,
      "bear": 4,
-     "neutral": 0,
-     "score": 0.2,
-     "mentions": 134,
+     "neutral": 1,
+     "score": 0.1,
+     "mentions": 135,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
       "VolSignals": "bull",
       "pdicarlotrader": "bull",
       "martinlukkt": "bull",
-      "dubidubabap": "bull",
       "Chartfest1": "bear",
       "AndrewThrasher": "bear",
       "JC_ParetsX": "bear",
-      "JLawStock": "bear"
+      "JLawStock": "bear",
+      "dubidubabap": "neutral"
      }
     },
     "NDX": {
-     "bull": 2,
+     "bull": 1,
      "bear": 2,
-     "neutral": 1,
-     "score": 0.0,
-     "mentions": 31,
+     "neutral": 2,
+     "score": -0.2,
+     "mentions": 30,
      "traders": {
       "sentimentrader": "bull",
-      "dubidubabap": "bull",
       "LeifSoreide": "bear",
       "CFlanders7": "bear",
-      "JLawStock": "neutral"
+      "JLawStock": "neutral",
+      "dubidubabap": "neutral"
      }
     },
     "DJI": {
@@ -53493,7 +53760,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "RUT": {
@@ -53501,7 +53768,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 6,
      "traders": {}
     },
     "VIX": {
@@ -53509,7 +53776,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 19,
+     "mentions": 21,
      "traders": {
       "dubidubabap": "bear"
      }
@@ -53519,7 +53786,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.333,
-     "mentions": 43,
+     "mentions": 42,
      "traders": {
       "sentimentrader": "bull",
       "dubidubabap": "bull",
@@ -53615,7 +53882,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 19,
+     "mentions": 20,
      "traders": {}
     },
     "USD": {
@@ -53685,6 +53952,30 @@
      "traders": {
       "dubidubabap": "bull"
      }
+    },
+    "TGTX": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
+    "NATL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "ABNB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     },
     "AMZN": {
      "bull": 0,
@@ -53920,14 +54211,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "TGTX": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
     "SYRE": {
      "bull": 0,
      "bear": 0,
@@ -54047,7 +54330,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "AFRM": {
@@ -54483,6 +54766,14 @@
      "score": 0.0,
      "mentions": 1,
      "traders": {}
+    },
+    "CIEN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     }
    }
   }
@@ -54586,6 +54877,10 @@
    "KRW=X": {
     "date": "2026-12-10",
     "close": 1327.88
+   },
+   "TGTX": {
+    "date": "2026-12-10",
+    "close": 68.275
    },
    "AMZN": {
     "date": "2026-12-10",
@@ -54698,10 +54993,6 @@
    "ORKA": {
     "date": "2026-12-10",
     "close": 95.2
-   },
-   "TGTX": {
-    "date": "2026-12-10",
-    "close": 68.275
    },
    "SYRE": {
     "date": "2026-12-10",
@@ -54954,6 +55245,18 @@
    "2330.TW": {
     "date": "2026-12-09",
     "close": 2113.0
+   },
+   "NATL": {
+    "date": "2026-12-10",
+    "close": 49.32
+   },
+   "ABNB": {
+    "date": "2026-12-10",
+    "close": 184.07
+   },
+   "CIEN": {
+    "date": "2026-12-10",
+    "close": 233.57
    }
   },
   "failures": [
@@ -54988,6 +55291,9 @@
    "005930.KS",
    "000660.KS",
    "KRW=X",
+   "TGTX",
+   "NATL",
+   "ABNB",
    "AMZN",
    "TSLA",
    "SN",
@@ -55016,7 +55322,6 @@
    "ETON",
    "KOD",
    "ORKA",
-   "TGTX",
    "SYRE",
    "EWTX",
    "ZIM",
@@ -55079,6 +55384,7 @@
    "IGV",
    "AAPL",
    "TXN",
+   "CIEN",
    "2330.TW"
   ]
  },
@@ -55120,5 +55426,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-11T01:07:00Z"
+ "desk_updated": "2026-12-11T03:12:00Z"
 }

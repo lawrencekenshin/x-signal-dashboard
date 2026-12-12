@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:14:49Z",
+ "generated_at": "2026-12-12T07:06:44Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 15,
  "history_start": "2026-11-28",
@@ -450,9 +450,9 @@
    "usic": false,
    "why": "Jason Shapiro's Crowded Market Report; featured as The Contrarian in Schwager's Unknown Market Wizards.",
    "url": "https://x.com/Crowded_Mkt_Rpt",
-   "posts": 6,
+   "posts": 7,
    "mentions": {
-    "BTC": 2
+    "BTC": 3
    },
    "markets": []
   },
@@ -1575,20 +1575,20 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 45,
+   "posts": 44,
    "mentions": {
     "NVDA": 10,
     "SEMIS": 12,
-    "BTC": 11,
+    "BTC": 10,
     "HOUSING": 2,
     "SPX": 15,
     "NDX": 8,
-    "BONDS": 10,
+    "BONDS": 11,
     "USD": 2,
     "KOSPI": 10,
     "KRW": 2,
-    "DJI": 2,
-    "RUT": 4,
+    "DJI": 3,
+    "RUT": 5,
     "CORZ": 1,
     "RIOT": 1,
     "ETH": 1,
@@ -1611,20 +1611,26 @@
     "PLUG": 1,
     "CRWV": 1,
     "ETN": 1,
-    "VIX": 6,
+    "VIX": 7,
     "TSLA": 2,
-    "MU": 2,
+    "MU": 3,
     "SNDK": 1,
     "ANT": 1,
-    "META": 1,
+    "META": 2,
     "MOD": 1,
     "IBIT": 1,
     "SPCX": 1,
     "IGV": 1,
     "AAPL": 1,
     "MSTR": 1,
-    "AVGO": 1,
-    "CIEN": 1
+    "AVGO": 2,
+    "CIEN": 1,
+    "OIL": 1,
+    "DELL": 1,
+    "XLE": 1,
+    "XLU": 1,
+    "UAL": 1,
+    "AAL": 1
    },
    "markets": [
     {
@@ -1632,14 +1638,14 @@
      "label": "S&P 500",
      "group": "us_index",
      "bull": 2,
-     "bear": 2,
+     "bear": 3,
      "neutral": 2,
      "latest": {
       "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-11T02:51:41Z",
-      "id": "2131220347500523701",
-      "url": "https://x.com/dubidubabap/status/2131220347500523701"
+      "confidence": "low",
+      "created_at": "2026-12-12T06:03:59Z",
+      "id": "2131631129522245862",
+      "url": "https://x.com/dubidubabap/status/2131631129522245862"
      },
      "reasons": [
       "said bought (applied to the broader market in this post)",
@@ -1648,17 +1654,38 @@
       "called a bear market (applied to the broader market in this post)",
       "mentioned new lows",
       "mentioned a plunge (applied to the broader market in this post)",
+      "described a bounce",
       "mentioned a drawdown (applied to the broader market in this post)",
       "said bearish"
      ],
-     "lean": "neutral"
+     "lean": "bear"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "bull": 1,
+     "bear": 2,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-12T06:03:59Z",
+      "id": "2131631129522245862",
+      "url": "https://x.com/dubidubabap/status/2131631129522245862"
+     },
+     "reasons": [
+      "mentioned a plunge (applied to the broader market in this post)",
+      "described a bounce (applied to the broader market in this post)"
+     ],
+     "lean": "bear"
     },
     {
      "key": "BTC",
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 0,
-     "bear": 3,
+     "bear": 2,
      "neutral": 0,
      "latest": {
       "stance": "bear",
@@ -1669,30 +1696,9 @@
      },
      "reasons": [
       "said crashing",
-      "called a bear market",
-      "mentioned a drawdown"
+      "called a bear market"
      ],
      "lean": "bear"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-11T02:51:41Z",
-      "id": "2131220347500523701",
-      "url": "https://x.com/dubidubabap/status/2131220347500523701"
-     },
-     "reasons": [
-      "mentioned a plunge (applied to the broader market in this post)",
-      "described a bounce (applied to the broader market in this post)"
-     ],
-     "lean": "neutral"
     },
     {
      "key": "KOSPI",
@@ -1769,6 +1775,44 @@
       "described a bounce"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-12-12T06:03:59Z",
+      "id": "2131631129522245862",
+      "url": "https://x.com/dubidubabap/status/2131631129522245862"
+     },
+     "reasons": [
+      "described a bounce"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-12T06:03:59Z",
+      "id": "2131631129522245862",
+      "url": "https://x.com/dubidubabap/status/2131631129522245862"
+     },
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "lean": "bear"
     },
     {
      "key": "SEMIS",
@@ -14753,6 +14797,31 @@
    "cues": []
   },
   {
+   "id": "2131643171155394670",
+   "url": "https://x.com/Crowded_Mkt_Rpt/status/2131643171155394670",
+   "author": "Crowded_Mkt_Rpt",
+   "name": "Crowded Market Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1998181699705094144/A4j0-d2d_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-12T06:51:50Z",
+   "text": "Maybe we should not follow large specs in Bitcoin? https://t.co/elzuwo1h6H",
+   "engagement": 16,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "Bitcoin"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129952521661616569",
    "url": "https://x.com/CFlanders7/status/2129952521661616569",
    "author": "CFlanders7",
@@ -17630,8 +17699,8 @@
    "cues": []
   },
   {
-   "id": "2129104725148946552",
-   "url": "https://x.com/dubidubabap/status/2129104725148946552",
+   "id": "2131631129522245862",
+   "url": "https://x.com/dubidubabap/status/2131631129522245862",
    "author": "dubidubabap",
    "name": "ByungJun Ahn",
    "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
@@ -17639,41 +17708,222 @@
    "region": "KR",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-12-05T06:44:57Z",
-   "text": "I re-applied the Bitcoin halving-cycle analysis I wrote last July to the current market.\n\nThe interesting point: the time from halving to the cycle top was quite similar across the three cycles, but this drawdown is lasting longer than in the past.\n\nHalving to top:\n\n2016: 526 days\n2020: 548 days\n2024: 534 days https://t.co/rD0lTHSime",
-   "engagement": 3,
+   "created_at": "2026-12-12T06:03:59Z",
+   "text": "[Dec 11 US market close] Chips rebound sharply, but financial risk in the AI industry is growing.\n\nSemiconductors rebounded sharply after Broadcom raised its AI revenue outlook. But on the same day Dell plunged more than 8%, and small/mid caps also fell. What matters most now is profitability and the funding structure inside the AI industry.\n\n1. US close: S&P 500 +0.28%, Nasdaq +1.09%, Nasdaq-100 +1.28%, Philly Semis +4.24%, Dow -0.31%, Russell 2000 -0.26%, VIX 23.41 (-10.75%), US 10Y 4.88%. Movers: $AVGO +8.72%, $MU +6.62%, $META +5.85%, $NVDA +1.56%, $DELL -8.85%. Despite Friday's bounce, for the week the S&P 500 fell 3.2%, Nasdaq 2.5%, Russell 2000 4.6%. Hard to say risk appetite has recovered.\n\n2. Broadcom FY2026 Q4 was very strong: revenue $35.44B (+97% YoY), AI chip revenue $22.3B (+245%), non-GAAP operating margin 66.4%, FCF $13.34B, FY2027 AI revenue outlook raised from $115B to $125B, $20B buyback. AI chips are ~63% of revenue; custom ASICs and AI networking are expanding fast. But the share that replaces Nvidia GPUs should be separated from overall AI market growth.\n\n3. The $50B to watch: Broadcom's residual-value guarantee exposure on AI infrastructure — $1.5B on Nov 1, 2026, expected ~$50B by end of FY2027, vs ~$45.3B FY2026 FCF. Financiers buy AI gear and lease it to customers while Broadcom bears part of the residual-value risk. Not all a liability or expected loss, and management sees low odds of payout, but if customers' finances and used AI-gear values fall, losses could spread to chip suppliers. Watch customer financing, guarantees, receivables and cash flow, not just sales.\n\n4. Why did Dell plunge despite strong AI demand? Nscale halted construction of its West Virginia data center over funding; it expects to resume in Q1 2027 once financing closes. The project is tied to a $44.6B cloud deal with Anthropic. If data-center funding isn't secured, server orders and chip shipments are affected. Rising memory prices add pressure: memory makers gain pricing power while server makers' margins get squeezed.\n\n5. Oil plunge: Brent -6% to $84.77. $XLE -4.81%, $XLU -2.50%, $UAL +10.81%, $AAL +9.31%. Driven by hopes of easing Middle East tensions plus inventory builds and slowdown worries. Need to tell whether it's supply normalization or demand weakness.\n\n6. The Fed hiked to 4.00–4.25% on Dec 9 and the 10Y is 4.88%. Under high rates, big techs funding data centers from operating cash flow are advantaged; firms reliant on debt and project finance face higher interest costs, funding delays and smaller investment. Shorter useful lives of GPUs/ASICs make payback harder.\n\n7. Next week: whether the chip rebound lasts, breadth in small/mid caps, whether the 10Y nears 5%, credit spreads of AI-infrastructure companies, data-center financing and construction restarts, Dec 18 quad witching, Dec 23 PCE and final GDP. Watch the corporate bond market more than stocks: if AI-infra credit spreads keep widening even as stocks bounce, funding conditions are still worsening. AI growth continuing and AI shareholders earning high returns are different questions.",
+   "engagement": 4,
    "mentions": [
     {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq"
+    },
+    {
+     "key": "DJI",
+     "label": "Dow Jones",
+     "group": "us_index",
+     "yahoo": "^DJI",
+     "how": "Dow"
+    },
+    {
+     "key": "RUT",
+     "label": "Russell 2000",
+     "group": "us_index",
+     "yahoo": "IWM",
+     "how": "Russell 2000"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semis"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "how": "Oil"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "bond"
+    },
+    {
+     "key": "AVGO",
+     "label": "AVGO",
+     "group": "stock",
+     "yahoo": "AVGO",
+     "how": "$AVGO"
+    },
+    {
+     "key": "MU",
+     "label": "MU",
+     "group": "stock",
+     "yahoo": "MU",
+     "how": "$MU"
+    },
+    {
+     "key": "META",
+     "label": "META",
+     "group": "stock",
+     "yahoo": "META",
+     "how": "$META"
+    },
+    {
+     "key": "DELL",
+     "label": "DELL",
+     "group": "stock",
+     "yahoo": "DELL",
+     "how": "$DELL"
+    },
+    {
+     "key": "XLE",
+     "label": "XLE",
+     "group": "stock",
+     "yahoo": "XLE",
+     "how": "$XLE"
+    },
+    {
+     "key": "XLU",
+     "label": "XLU",
+     "group": "stock",
+     "yahoo": "XLU",
+     "how": "$XLU"
+    },
+    {
+     "key": "UAL",
+     "label": "UAL",
+     "group": "stock",
+     "yahoo": "UAL",
+     "how": "$UAL"
+    },
+    {
+     "key": "AAL",
+     "label": "AAL",
+     "group": "stock",
+     "yahoo": "AAL",
+     "how": "$AAL"
     }
    ],
    "stances": [
     {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
      "stance": "bear",
      "confidence": "low",
      "reasons": [
-      "mentioned a drawdown"
+      "described a bounce",
+      "mentioned a plunge (applied to the broader market in this post)"
      ],
      "how": [
-      "Bitcoin"
+      "S&P 500"
+     ],
+     "bull_score": 1,
+     "bear_score": 4
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "described a bounce"
+     ],
+     "how": [
+      "bond"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    },
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "stance": "bear",
+     "confidence": "low",
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "how": [
+      "Oil"
      ],
      "bull_score": 0,
      "bear_score": 1
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "mentioned a plunge (applied to the broader market in this post)"
+     ],
+     "how": [
+      "Nasdaq"
+     ],
+     "bull_score": 0,
+     "bear_score": 6
     }
    ],
    "cues": [
     {
+     "dir": "bull",
+     "reason": "described a bounce",
+     "match": "bounce"
+    },
+    {
+     "dir": "bull",
+     "reason": "described a bounce",
+     "match": "bounce"
+    },
+    {
      "dir": "bear",
-     "reason": "mentioned a drawdown",
-     "match": "drawdown"
+     "reason": "mentioned a plunge",
+     "match": "plunged"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a plunge",
+     "match": "plunge"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a plunge",
+     "match": "plunge"
     }
    ]
   },
@@ -17953,52 +18203,6 @@
    "text": "Permabulls are the worst.",
    "engagement": 2,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129101412093354170",
-   "url": "https://x.com/dubidubabap/status/2129101412093354170",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-05T06:31:48Z",
-   "text": "Dec 4 US market close and next-week outlook\n\nThe failure of semiconductors to recover their trend, which I flagged in the intraday briefing, materialized. No meaningful rebound came through the late session, and Nvidia officially disclosed after the close that it is delaying its quarterly report filing.\n\n1. Major index closes\n\n- S&P 500: 7,297.07 (-1.47%)\n- Nasdaq: https://t.co/euoxNZa7KV",
-   "engagement": 1,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "semiconductors"
-    },
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "Nvidia"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -18430,7 +18634,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 50,
+    "posts": 49,
     "category": "media"
    },
    {
@@ -18452,7 +18656,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 66,
+    "posts": 69,
     "category": "media"
    },
    {
@@ -18474,11 +18678,139 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 329,
+    "posts": 328,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2131646512589418860",
+    "url": "https://x.com/NikkeiAsia/status/2131646512589418860",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-12T07:05:07Z",
+    "text": "Auto suppliers flock to India as last hope after souring on Chinese market\n\n'No more China' sentiment gains traction among suppliers squeezed by country's EVs\nhttps://t.co/kRLfkbRoFQ https://t.co/XrFTkcVyEk",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131645291908448374",
+    "url": "https://x.com/NikkeiAsia/status/2131645291908448374",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-12T07:00:16Z",
+    "text": "Nearly two-thirds of college students in China use AI to help with their assignments.\nAs chatbots reshape classrooms, educators are struggling to rethink how students learn.\nhttps://t.co/NKwFrChBmX",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131636999077450210",
+    "url": "https://x.com/NikkeiAsia/status/2131636999077450210",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-12T06:27:19Z",
+    "text": "Another failing Indian airline? SpiceJet struggles with no savior in sight\n\n\"I would call the Jet Airways or Kingfisher episodes as collapse of an airline.\"\n\n\"But in SpiceJet's case, I would say the airline got phased out.\"\n\nhttps://t.co/Kglz9L0TjO https://t.co/kreca8PRpu",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131636358053523482",
+    "url": "https://x.com/JoongAngDaily/status/2131636358053523482",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-12T06:24:46Z",
+    "text": "Student groups at Korea University and Yonsei University have condemned the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de, calling for an independent review of the case by the Constitutional Court. https://t.co/P3lnc8xisU",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131635707961643025",
+    "url": "https://x.com/JoongAngDaily/status/2131635707961643025",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-12T06:22:11Z",
+    "text": "National pension contributions will rise from 9.5 percent of monthly income to 10 percent starting January, according to the Ministry of Health and Welfare and the National Pension Service (NPS) on Friday. https://t.co/3CRIBAiMgK",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131631761322873154",
+    "url": "https://x.com/NikkeiAsia/status/2131631761322873154",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-12T06:06:30Z",
+    "text": "BYD's Racco struggles to break into Japan's EV market https://t.co/lHPhAlg1nR",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131626362070761697",
+    "url": "https://x.com/NikkeiAsia/status/2131626362070761697",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-12T05:45:03Z",
+    "text": "Poland draws Shein and other Asian logistics investors seeking EU access\n\nLow costs, prime location also draw South Korea's LX Pantos to expand network\nhttps://t.co/cEopHeZBaI https://t.co/9YiteEZQes",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131620887350714625",
+    "url": "https://x.com/JoongAngDaily/status/2131620887350714625",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-12T05:23:17Z",
+    "text": "North Korean leader Kim Jong-un touted his regime’s achievements in regional development and expressed confidence in building self-reliant local economies on Friday, during his first public appearance since his recent state visit to China. https://t.co/ADp4TWro5R",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2131616553221132685",
     "url": "https://x.com/JoongAngDaily/status/2131616553221132685",
@@ -27104,118 +27436,6 @@
     "original_text": ""
    },
    {
-    "id": "2129109089519317157",
-    "url": "https://x.com/Focus_Taiwan/status/2129109089519317157",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-05T07:02:18Z",
-    "text": "As countries race to develop robots, U.S.-based Taiwanese entrepreneur Sun Fan-yun, a longtime researcher in robotics and AI, sees an opportunity for Taiwan to help shape the industry's future. https://t.co/vG6Ugy5lwz",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129108537670353244",
-    "url": "https://x.com/NikkeiAsia/status/2129108537670353244",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-05T07:00:06Z",
-    "text": "Japan’s maglev promises speed. Can it also revive regional economies?\nhttps://t.co/Vc8Q1bYwIu https://t.co/vWLKxYslRs",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129100988636098846",
-    "url": "https://x.com/NikkeiAsia/status/2129100988636098846",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-05T06:30:07Z",
-    "text": "QR codes are king in Southeast Asia. How much further can the region take cross-border payments?\nhttps://t.co/aiV8l3khit https://t.co/oQcfBiW2Gw",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129089659959439522",
-    "url": "https://x.com/NikkeiAsia/status/2129089659959439522",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-05T05:45:06Z",
-    "text": "SpaceX challenger Rocket Lab expands beyond launches into satellites\n\nCompany focuses on development and communications, eyes large rocket test next year\nhttps://t.co/0pK7n1sReM https://t.co/RAkcKpG5Wh",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129088143529800003",
-    "url": "https://x.com/NikkeiAsia/status/2129088143529800003",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-05T05:39:04Z",
-    "text": "Will rising interest rates accelerate mergers among Japan’s regional banks?\nhttps://t.co/l5B7O7H6Ci https://t.co/iuhdrLgmQL",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129086099704197369",
-    "url": "https://x.com/NikkeiAsia/status/2129086099704197369",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-05T05:30:57Z",
-    "text": "Trump tabs UN Ambassador Michael Waltz as White House press secretary https://t.co/DeZa7o3DKf",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129083262144291282",
-    "url": "https://x.com/NikkeiAsia/status/2129083262144291282",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-05T05:19:40Z",
-    "text": "South Korea's public-private push brings 'resting' youth back to work https://t.co/r3WlJfJEIH",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128800536455778471",
     "url": "https://x.com/YonhapNews/status/2128800536455778471",
     "author": "YonhapNews",
@@ -27276,8 +27496,8 @@
    "mentions": 140,
    "traders_mentioning": 28,
    "bull": 4,
-   "bear": 5,
-   "neutral": 1,
+   "bear": 6,
+   "neutral": 0,
    "bulls": [
     {
      "handle": "markminervini",
@@ -27334,17 +27554,16 @@
      "name": "J Law",
      "avatar": "https://pbs.twimg.com/profile_images/1236571065670750209/4LMUBOW9_bigger.jpg",
      "lean": "bear"
-    }
-   ],
-   "neutrals": [
+    },
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
+     "lean": "bear"
     }
    ],
-   "score": -0.1,
+   "neutrals": [],
+   "score": -0.2,
    "flag": "split",
    "price": {
     "date": "2026-12-11",
@@ -27361,8 +27580,8 @@
    "mentions": 30,
    "traders_mentioning": 15,
    "bull": 1,
-   "bear": 2,
-   "neutral": 2,
+   "bear": 3,
+   "neutral": 1,
    "bulls": [
     {
      "handle": "sentimentrader",
@@ -27383,6 +27602,12 @@
      "name": "Christian Flanders",
      "avatar": "https://pbs.twimg.com/profile_images/2018155035184541696/zrOJJYbc_bigger.jpg",
      "lean": "bear"
+    },
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bear"
     }
    ],
    "neutrals": [
@@ -27391,16 +27616,10 @@
      "name": "J Law",
      "avatar": "https://pbs.twimg.com/profile_images/1236571065670750209/4LMUBOW9_bigger.jpg",
      "lean": "neutral"
-    },
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
     }
    ],
-   "score": -0.2,
-   "flag": "split",
+   "score": -0.4,
+   "flag": null,
    "price": {
     "date": "2026-12-11",
     "close": 26312.8457
@@ -27413,7 +27632,7 @@
    "always": true,
    "yahoo": "^DJI",
    "proxy_note": null,
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -27435,7 +27654,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -27457,7 +27676,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 26,
+   "mentions": 27,
    "traders_mentioning": 10,
    "bull": 0,
    "bear": 2,
@@ -27745,10 +27964,10 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 7,
-   "traders_mentioning": 7,
+   "mentions": 8,
+   "traders_mentioning": 8,
    "bull": 1,
-   "bear": 0,
+   "bear": 1,
    "neutral": 0,
    "bulls": [
     {
@@ -27758,9 +27977,16 @@
      "lean": "bull"
     }
    ],
-   "bears": [],
+   "bears": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bear"
+    }
+   ],
    "neutrals": [],
-   "score": 1.0,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-11",
@@ -27774,15 +28000,22 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 16,
+   "mentions": 17,
    "traders_mentioning": 7,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-11",
@@ -28769,7 +29002,7 @@
    "always": false,
    "yahoo": "AVGO",
    "proxy_note": null,
-   "mentions": 5,
+   "mentions": 6,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -29392,7 +29625,7 @@
    "always": false,
    "yahoo": "MU",
    "proxy_note": null,
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
@@ -30042,7 +30275,7 @@
    "always": false,
    "yahoo": "META",
    "proxy_note": null,
-   "mentions": 1,
+   "mentions": 2,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -30217,6 +30450,116 @@
     "date": "2026-12-11",
     "close": 243.01
    }
+  },
+  {
+   "key": "DELL",
+   "label": "DELL",
+   "group": "stock",
+   "always": false,
+   "yahoo": "DELL",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 300.8
+   }
+  },
+  {
+   "key": "XLE",
+   "label": "XLE",
+   "group": "stock",
+   "always": false,
+   "yahoo": "XLE",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 58.82
+   }
+  },
+  {
+   "key": "XLU",
+   "label": "XLU",
+   "group": "stock",
+   "always": false,
+   "yahoo": "XLU",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 41.81
+   }
+  },
+  {
+   "key": "UAL",
+   "label": "UAL",
+   "group": "stock",
+   "always": false,
+   "yahoo": "UAL",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 113.19
+   }
+  },
+  {
+   "key": "AAL",
+   "label": "AAL",
+   "group": "stock",
+   "always": false,
+   "yahoo": "AAL",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 12.92
+   }
   }
  ],
  "mentions": [
@@ -30259,14 +30602,14 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 26,
+   "n": 27,
    "traders": 10
   },
   {
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 16,
+   "n": 17,
    "traders": 7
   },
   {
@@ -30287,15 +30630,29 @@
    "key": "MU",
    "label": "MU",
    "group": "stock",
-   "n": 7,
+   "n": 8,
    "traders": 3
   },
   {
    "key": "OIL",
    "label": "Crude oil",
    "group": "commodity",
+   "n": 8,
+   "traders": 8
+  },
+  {
+   "key": "DJI",
+   "label": "Dow Jones",
+   "group": "us_index",
    "n": 7,
-   "traders": 7
+   "traders": 4
+  },
+  {
+   "key": "RUT",
+   "label": "Russell 2000",
+   "group": "us_index",
+   "n": 7,
+   "traders": 3
   },
   {
    "key": "TSLA",
@@ -30312,16 +30669,9 @@
    "traders": 5
   },
   {
-   "key": "DJI",
-   "label": "Dow Jones",
-   "group": "us_index",
-   "n": 6,
-   "traders": 4
-  },
-  {
-   "key": "RUT",
-   "label": "Russell 2000",
-   "group": "us_index",
+   "key": "AVGO",
+   "label": "AVGO",
+   "group": "stock",
    "n": 6,
    "traders": 3
   },
@@ -30338,13 +30688,6 @@
    "group": "stock",
    "n": 5,
    "traders": 2
-  },
-  {
-   "key": "AVGO",
-   "label": "AVGO",
-   "group": "stock",
-   "n": 5,
-   "traders": 3
   },
   {
    "key": "SKHYNIX",
@@ -30494,6 +30837,13 @@
    "traders": 2
   },
   {
+   "key": "META",
+   "label": "META",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
+  },
+  {
    "key": "REGN",
    "label": "REGN",
    "group": "stock",
@@ -30533,6 +30883,13 @@
    "label": "WIX",
    "group": "stock",
    "n": 2,
+   "traders": 1
+  },
+  {
+   "key": "AAL",
+   "label": "AAL",
+   "group": "stock",
+   "n": 1,
    "traders": 1
   },
   {
@@ -30664,6 +31021,13 @@
   {
    "key": "DAR",
    "label": "DAR",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "DELL",
+   "label": "DELL",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -30818,13 +31182,6 @@
   {
    "key": "MAGS",
    "label": "MAGS",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "META",
-   "label": "META",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -31012,6 +31369,13 @@
    "traders": 1
   },
   {
+   "key": "UAL",
+   "label": "UAL",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "UNG",
    "label": "UNG",
    "group": "stock",
@@ -31047,8 +31411,22 @@
    "traders": 1
   },
   {
+   "key": "XLE",
+   "label": "XLE",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "XLF",
    "label": "XLF",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "XLU",
+   "label": "XLU",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -31141,11 +31519,6 @@
     "group": "commodity"
    },
    {
-    "key": "TSLA",
-    "label": "TSLA",
-    "group": "stock"
-   },
-   {
     "key": "MU",
     "label": "MU",
     "group": "stock"
@@ -31156,9 +31529,14 @@
     "group": "us_index"
    },
    {
-    "key": "SPCX",
-    "label": "SPCX",
+    "key": "TSLA",
+    "label": "TSLA",
     "group": "stock"
+   },
+   {
+    "key": "RUT",
+    "label": "Russell 2000",
+    "group": "us_index"
    }
   ],
   "rows": [
@@ -31242,11 +31620,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31257,7 +31630,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -31343,11 +31721,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31358,7 +31731,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -31444,11 +31822,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 3,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 1,
       "lean": null
@@ -31459,8 +31832,13 @@
       "lean": null
      },
      {
-      "key": "SPCX",
-      "n": 2,
+      "key": "TSLA",
+      "n": 3,
+      "lean": null
+     },
+     {
+      "key": "RUT",
+      "n": 1,
       "lean": null
      }
     ]
@@ -31545,11 +31923,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31560,7 +31933,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -31646,11 +32024,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31661,7 +32034,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -31747,11 +32125,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31762,7 +32135,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -31848,11 +32226,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31863,7 +32236,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -31949,11 +32327,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -31964,7 +32337,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32050,11 +32428,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32065,7 +32438,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32151,11 +32529,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32166,7 +32539,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32252,11 +32630,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32267,7 +32640,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32353,11 +32731,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32368,8 +32741,13 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
+      "n": 1,
       "lean": null
      }
     ]
@@ -32454,11 +32832,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32469,7 +32842,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32555,11 +32933,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32570,7 +32943,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32656,11 +33034,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32671,7 +33044,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32718,7 +33096,7 @@
      },
      {
       "key": "BTC",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -32757,11 +33135,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32772,7 +33145,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32858,11 +33236,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32873,7 +33246,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -32959,11 +33337,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -32974,7 +33347,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33060,11 +33438,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33075,7 +33448,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33161,11 +33539,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33176,7 +33549,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33262,11 +33640,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33277,7 +33650,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33363,11 +33741,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33378,7 +33751,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33464,11 +33842,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33479,7 +33852,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33565,11 +33943,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33580,7 +33953,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33666,11 +34044,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33681,9 +34054,14 @@
       "lean": null
      },
      {
-      "key": "SPCX",
-      "n": 3,
-      "lean": "bull"
+      "key": "TSLA",
+      "n": 2,
+      "lean": null
+     },
+     {
+      "key": "RUT",
+      "n": 0,
+      "lean": null
      }
     ]
    },
@@ -33767,11 +34145,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33782,7 +34155,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33868,11 +34246,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33883,7 +34256,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -33969,11 +34347,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -33984,7 +34357,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34070,11 +34448,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34085,7 +34458,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34171,11 +34549,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34186,7 +34559,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34272,11 +34650,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34287,7 +34660,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34373,11 +34751,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34388,7 +34761,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34474,11 +34852,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34489,7 +34862,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34575,11 +34953,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34590,7 +34963,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34676,11 +35054,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34691,7 +35064,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34777,11 +35155,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34792,7 +35165,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34878,11 +35256,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34893,7 +35266,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -34979,11 +35357,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -34994,7 +35367,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35080,11 +35458,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35095,7 +35468,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35181,11 +35559,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35196,7 +35569,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35282,11 +35660,6 @@
       "lean": "bull"
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 4,
       "lean": null
@@ -35297,7 +35670,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35383,11 +35761,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35398,7 +35771,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35484,11 +35862,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35499,7 +35872,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35585,11 +35963,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35600,7 +35973,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35686,11 +36064,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35701,7 +36074,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35787,11 +36165,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -35802,7 +36175,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -35845,11 +36223,11 @@
      {
       "key": "SPX",
       "n": 15,
-      "lean": "neutral"
+      "lean": "bear"
      },
      {
       "key": "BTC",
-      "n": 11,
+      "n": 10,
       "lean": "bear"
      },
      {
@@ -35865,17 +36243,17 @@
      {
       "key": "NDX",
       "n": 8,
-      "lean": "neutral"
+      "lean": "bear"
      },
      {
       "key": "VIX",
-      "n": 6,
+      "n": 7,
       "lean": "bear"
      },
      {
       "key": "BONDS",
-      "n": 10,
-      "lean": null
+      "n": 11,
+      "lean": "bull"
      },
      {
       "key": "GOLD",
@@ -35884,7 +36262,17 @@
      },
      {
       "key": "OIL",
-      "n": 0,
+      "n": 1,
+      "lean": "bear"
+     },
+     {
+      "key": "MU",
+      "n": 3,
+      "lean": "bull"
+     },
+     {
+      "key": "DJI",
+      "n": 3,
       "lean": null
      },
      {
@@ -35893,18 +36281,8 @@
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 2,
-      "lean": "bull"
-     },
-     {
-      "key": "DJI",
-      "n": 2,
-      "lean": null
-     },
-     {
-      "key": "SPCX",
-      "n": 1,
+      "key": "RUT",
+      "n": 5,
       "lean": null
      }
     ]
@@ -35989,11 +36367,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -36004,7 +36377,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -36090,11 +36468,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -36105,7 +36478,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -36191,11 +36569,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -36206,7 +36579,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -36292,11 +36670,6 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -36307,7 +36680,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "RUT",
       "n": 0,
       "lean": null
      }
@@ -37915,33 +38293,121 @@
    "excerpt": "[Dec 10 US stocks] AI infrastructure's new bottleneck: capital raising\n\nUS stocks plunged across the board. The most important thing in this drop is the ability to raise capital, which sets the growth pace of the AI infrastructure industry."
   },
   {
-   "post_id": "2129104725148946552",
-   "url": "https://x.com/dubidubabap/status/2129104725148946552",
+   "post_id": "2131631129522245862",
+   "url": "https://x.com/dubidubabap/status/2131631129522245862",
    "author": "dubidubabap",
    "name": "ByungJun Ahn",
    "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-05T06:44:57Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
+   "created_at": "2026-12-12T06:03:59Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
    "stance": "bear",
    "confidence": "low",
    "reasons": [
-    "mentioned a drawdown"
+    "described a bounce",
+    "mentioned a plunge (applied to the broader market in this post)"
    ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
    "price_then": {
-    "date": "2026-12-05",
-    "close": 43018.3359
+    "date": "2026-12-11",
+    "close": 7066.1699
    },
    "price_now": {
     "date": "2026-12-11",
-    "close": 46830.7109
+    "close": 7066.1699
    },
-   "pct": 8.86,
-   "aligned": false,
-   "excerpt": "I re-applied the Bitcoin halving-cycle analysis I wrote last July to the current market.\n\nThe interesting point: the time from halving to the cycle top was quite similar across the three cycles, but this drawdown is lasting longer than in t"
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 11 US market close] Chips rebound sharply, but financial risk in the AI industry is growing.\n\nSemiconductors rebounded sharply after Broadcom raised its AI revenue outlook. But on the same day Dell plunged more than 8%, and small/mid c"
+  },
+  {
+   "post_id": "2131631129522245862",
+   "url": "https://x.com/dubidubabap/status/2131631129522245862",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-12T06:03:59Z",
+   "key": "BONDS",
+   "label": "US bonds (TLT)",
+   "group": "bonds",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "described a bounce"
+   ],
+   "yahoo": "TLT",
+   "proxy_note": "priced via TLT",
+   "price_then": {
+    "date": "2026-12-11",
+    "close": 81.78
+   },
+   "price_now": {
+    "date": "2026-12-11",
+    "close": 81.78
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 11 US market close] Chips rebound sharply, but financial risk in the AI industry is growing.\n\nSemiconductors rebounded sharply after Broadcom raised its AI revenue outlook. But on the same day Dell plunged more than 8%, and small/mid c"
+  },
+  {
+   "post_id": "2131631129522245862",
+   "url": "https://x.com/dubidubabap/status/2131631129522245862",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-12T06:03:59Z",
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "stance": "bear",
+   "confidence": "low",
+   "reasons": [
+    "mentioned a plunge"
+   ],
+   "yahoo": "CL=F",
+   "proxy_note": "priced via CL=F",
+   "price_then": {
+    "date": "2026-12-11",
+    "close": 76.95
+   },
+   "price_now": {
+    "date": "2026-12-11",
+    "close": 76.95
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 11 US market close] Chips rebound sharply, but financial risk in the AI industry is growing.\n\nSemiconductors rebounded sharply after Broadcom raised its AI revenue outlook. But on the same day Dell plunged more than 8%, and small/mid c"
+  },
+  {
+   "post_id": "2131631129522245862",
+   "url": "https://x.com/dubidubabap/status/2131631129522245862",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-12T06:03:59Z",
+   "key": "NDX",
+   "label": "Nasdaq 100",
+   "group": "us_index",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "mentioned a plunge (applied to the broader market in this post)"
+   ],
+   "yahoo": "^NDX",
+   "proxy_note": "priced via ^NDX",
+   "price_then": {
+    "date": "2026-12-11",
+    "close": 26312.8457
+   },
+   "price_now": {
+    "date": "2026-12-11",
+    "close": 26312.8457
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 11 US market close] Chips rebound sharply, but financial risk in the AI industry is growing.\n\nSemiconductors rebounded sharply after Broadcom raised its AI revenue outlook. But on the same day Dell plunged more than 8%, and small/mid c"
   },
   {
    "post_id": "2130348903996572015",
@@ -54316,9 +54782,9 @@
    "markets": {
     "SPX": {
      "bull": 4,
-     "bear": 5,
-     "neutral": 1,
-     "score": -0.1,
+     "bear": 6,
+     "neutral": 0,
+     "score": -0.2,
      "mentions": 140,
      "traders": {
       "markminervini": "bull",
@@ -54330,21 +54796,21 @@
       "JC_ParetsX": "bear",
       "pdicarlotrader": "bear",
       "JLawStock": "bear",
-      "dubidubabap": "neutral"
+      "dubidubabap": "bear"
      }
     },
     "NDX": {
      "bull": 1,
-     "bear": 2,
-     "neutral": 2,
-     "score": -0.2,
+     "bear": 3,
+     "neutral": 1,
+     "score": -0.4,
      "mentions": 30,
      "traders": {
       "sentimentrader": "bull",
       "LeifSoreide": "bear",
       "CFlanders7": "bear",
-      "JLawStock": "neutral",
-      "dubidubabap": "neutral"
+      "dubidubabap": "bear",
+      "JLawStock": "neutral"
      }
     },
     "DJI": {
@@ -54352,7 +54818,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {}
     },
     "RUT": {
@@ -54360,7 +54826,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {}
     },
     "VIX": {
@@ -54368,7 +54834,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 26,
+     "mentions": 27,
      "traders": {
       "SqueezeMetrics": "bear",
       "dubidubabap": "bear"
@@ -54462,21 +54928,24 @@
     },
     "OIL": {
      "bull": 1,
-     "bear": 0,
+     "bear": 1,
      "neutral": 0,
-     "score": 1.0,
-     "mentions": 7,
+     "score": 0.0,
+     "mentions": 8,
      "traders": {
-      "afzal_57": "bull"
+      "afzal_57": "bull",
+      "dubidubabap": "bear"
      }
     },
     "BONDS": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 16,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 17,
+     "traders": {
+      "dubidubabap": "bull"
+     }
     },
     "USD": {
      "bull": 0,
@@ -54833,7 +55302,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 6,
      "traders": {
       "pdicarlotrader": "neutral"
      }
@@ -55059,7 +55528,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -55297,7 +55766,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "MOD": {
@@ -55351,6 +55820,46 @@
      "traders": {}
     },
     "CIEN": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "DELL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "XLE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "XLU": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "UAL": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "AAL": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -55836,6 +56345,26 @@
    "2330.TW": {
     "date": "2026-12-11",
     "close": 2010.0
+   },
+   "DELL": {
+    "date": "2026-12-11",
+    "close": 300.8
+   },
+   "XLE": {
+    "date": "2026-12-11",
+    "close": 58.82
+   },
+   "XLU": {
+    "date": "2026-12-11",
+    "close": 41.81
+   },
+   "UAL": {
+    "date": "2026-12-11",
+    "close": 113.19
+   },
+   "AAL": {
+    "date": "2026-12-11",
+    "close": 12.92
    }
   },
   "failures": [
@@ -55963,6 +56492,11 @@
    "TXN",
    "MSTR",
    "CIEN",
+   "DELL",
+   "XLE",
+   "XLU",
+   "UAL",
+   "AAL",
    "2330.TW"
   ]
  },
@@ -56004,5 +56538,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-12T05:12:00Z"
+ "desk_updated": "2026-12-12T07:05:00Z"
 }

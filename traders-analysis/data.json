@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:14:32Z",
+ "generated_at": "2026-12-12T13:11:22Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 15,
  "history_start": "2026-11-28",
@@ -469,10 +469,10 @@
    "posts": 22,
    "mentions": {
     "NDX": 3,
-    "SPX": 11,
+    "SPX": 10,
     "SEMIS": 2,
-    "GOLD": 3,
     "VIX": 2,
+    "GOLD": 2,
     "BONDS": 1,
     "BTC": 2,
     "LULU": 1,
@@ -483,7 +483,7 @@
      "key": "NDX",
      "label": "Nasdaq 100",
      "group": "us_index",
-     "bull": 2,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
      "latest": {
@@ -494,8 +494,7 @@
       "url": "https://x.com/sentimentrader/status/2131395579611959608"
      },
      "reasons": [
-      "said bullish",
-      "cited a buy signal"
+      "said bullish"
      ],
      "lean": "bull"
     }
@@ -708,7 +707,7 @@
    "posts": 93,
    "mentions": {
     "SPX": 43,
-    "VIX": 7
+    "VIX": 8
    },
    "markets": [
     {
@@ -1213,9 +1212,8 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 10,
+   "posts": 9,
    "mentions": {
-    "SPX": 1,
     "ANT": 1,
     "SEMIS": 1,
     "NVDA": 1,
@@ -1329,11 +1327,9 @@
    "usic": true,
    "why": "Hong Kong-based portfolio manager at SilverCape; 3rd in the 2025 USIC $1M+ stock division at +140.4%.",
    "url": "https://x.com/Clement_Ang17",
-   "posts": 16,
+   "posts": 15,
    "mentions": {
     "SPX": 1,
-    "BTCUSD": 1,
-    "ETHUSD": 1,
     "NDX": 1,
     "SEMIS": 1
    },
@@ -1890,9 +1886,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 36,
+   "posts": 37,
    "mentions": {
-    "BTC": 32,
+    "BTC": 33,
     "SPX": 5
    },
    "markets": [
@@ -1900,15 +1896,15 @@
      "key": "BTC",
      "label": "Bitcoin",
      "group": "crypto",
-     "bull": 3,
+     "bull": 4,
      "bear": 4,
      "neutral": 1,
      "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-11T22:57:31Z",
-      "id": "2131523803771506966",
-      "url": "https://x.com/KillaXBT/status/2131523803771506966"
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-12-12T12:45:28Z",
+      "id": "2131732165658583290",
+      "url": "https://x.com/KillaXBT/status/2131732165658583290"
      },
      "reasons": [
       "said bought",
@@ -1916,9 +1912,10 @@
       "mentioned new lows",
       "mentioned new highs",
       "called a bottoming indication",
-      "talked about shorting"
+      "talked about shorting",
+      "described a bounce"
      ],
-     "lean": "bear"
+     "lean": "neutral"
     }
    ]
   }
@@ -6489,29 +6486,52 @@
    "cues": []
   },
   {
-   "id": "2129190365844443618",
-   "url": "https://x.com/LeifSoreide/status/2129190365844443618",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
-   "style": "momentum",
+   "id": "2131732165658583290",
+   "url": "https://x.com/KillaXBT/status/2131732165658583290",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
    "region": "",
    "wizard": false,
-   "usic": true,
-   "created_at": "2026-12-05T12:25:16Z",
-   "text": "Enjoying the sunrise while the market still sleeps. Starting tomorrow night stocks trade 23 hours a day, so now I can get stopped out in my sleep too 🌴😆 https://t.co/V91N954UMm",
-   "engagement": 144,
+   "usic": false,
+   "created_at": "2026-12-12T12:45:28Z",
+   "text": "$BTC 4% Bounce since ✅\n\n\"Majority of the time when we sweep leverage clusters we see some-what of a strong reaction.\" https://t.co/twE59Azrli",
+   "engagement": 145,
    "mentions": [
     {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
     }
    ],
-   "stances": [],
-   "cues": []
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "described a bounce"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "described a bounce",
+     "match": "Bounce"
+    }
+   ]
   },
   {
    "id": "2129213844211782102",
@@ -6567,23 +6587,6 @@
      "how": "VIX"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129199504817529140",
-   "url": "https://x.com/VolSignals/status/2129199504817529140",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-05T13:01:35Z",
-   "text": "Increasingly sure of this one https://t.co/g0zbQStTrZ",
-   "engagement": 142,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -7533,38 +7536,6 @@
    "cues": []
   },
   {
-   "id": "2129192159727505852",
-   "url": "https://x.com/Clement_Ang17/status/2129192159727505852",
-   "author": "Clement_Ang17",
-   "name": "Clement Ang",
-   "avatar": "https://pbs.twimg.com/profile_images/1888919150564986880/rGJx0uxo_bigger.jpg",
-   "style": "momentum",
-   "region": "ASIA",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-12-05T12:32:24Z",
-   "text": "Who is ready to see $BTCUSD &lt; $40k and $ETHUSD &lt; $1k this weekend? 😮 https://t.co/CiNZWZiIyd",
-   "engagement": 102,
-   "mentions": [
-    {
-     "key": "BTCUSD",
-     "label": "BTCUSD",
-     "group": "stock",
-     "yahoo": "BTCUSD",
-     "how": "$BTCUSD"
-    },
-    {
-     "key": "ETHUSD",
-     "label": "ETHUSD",
-     "group": "stock",
-     "yahoo": "ETHUSD",
-     "how": "$ETHUSD"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130328042719379544",
    "url": "https://x.com/MarkRitchie_II/status/2130328042719379544",
    "author": "MarkRitchie_II",
@@ -8150,31 +8121,6 @@
      "match": "breakdown"
     }
    ]
-  },
-  {
-   "id": "2129183783534702763",
-   "url": "https://x.com/Chartfest1/status/2129183783534702763",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-05T11:59:06Z",
-   "text": "Saturday Poll\n\nThe next 100 points for the S&amp;P?",
-   "engagement": 92,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2131390465530310763",
@@ -9182,6 +9128,31 @@
    "text": "From today's am/FX\n\nPerson of the Year is a word of warning for ANT, not a \"GO SHORT RIGHT NOW.\" The bullishness usually carries forward, and the real time to sell has been around the end of Q1. https://t.co/Izge7a9oAl",
    "engagement": 69,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2131721440437121319",
+   "url": "https://x.com/VolSignals/status/2131721440437121319",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-12T12:02:51Z",
+   "text": "Someone paid 14 cents for VIX 160 calls on Friday..\n\nthis trade is actually very common.. we've seen it more than 60 times in the last two years\n\n@OJRenick's piece on the \"Armageddon\" calls is a good one, and Brent's read (a margin hedge) fits everything in the record\n\nhere's the https://t.co/A9BmoKCmmY https://t.co/CqdwU3BbyQ",
+   "engagement": 69,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -12395,6 +12366,31 @@
    "cues": []
   },
   {
+   "id": "2131720691263348851",
+   "url": "https://x.com/Chartfest1/status/2131720691263348851",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-12T11:59:52Z",
+   "text": "Saturday Poll.\n\nThe next 100 points for the S&amp;P?",
+   "engagement": 34,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129672755415036004",
    "url": "https://x.com/VolSignals/status/2129672755415036004",
    "author": "VolSignals",
@@ -12726,6 +12722,31 @@
    "text": "Same bro. Same. https://t.co/HNYrzkRcxf",
    "engagement": 30,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2131722987816505367",
+   "url": "https://x.com/sentimentrader/status/2131722987816505367",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-12T12:09:00Z",
+   "text": "Since 1987, the Nasdaq 100 has finished higher from January through July in all 10 years preceding a presidential election, averaging a gain of 26.2%. 2027 is the next such year, but the case stays conditional on the Nasdaq 100 finding its footing.\n\nEuropean breadth surged across https://t.co/OPlqMMViT9",
+   "engagement": 30,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq 100"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -14036,68 +14057,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2129184013138964693",
-   "url": "https://x.com/sentimentrader/status/2129184013138964693",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-05T12:00:01Z",
-   "text": "The VXN cycled from the top of its 84 day range to below 33%, triggering a buy signal for the Nasdaq 100. After similar signals, the index was higher a year later 82% of the time, with a median gain of 19.7%.\n\nHealth care hit a one year high against the S&P 500 on Nov 24, up 27% over six months. One year after similar signals, XLV was higher 75% of the time, with a median gain of 8.0%, but beat the S&P 500 in only 45% of cases.\n\nGold miners gained about 14% in five sessions as panic eased. 97% are above their 10 day averages, but only 18% are above their 50 day averages.\n\nSix reports across five asset groups this week.\n\nNasdaq 100 • Health Care • Gold Miners • Platinum • India\n\nThe full studies behind these signals are on SentimenTrader: https://t.co/b4bYfxwjQW",
-   "engagement": 18,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq 100"
-    },
-    {
-     "key": "GOLD",
-     "label": "Gold",
-     "group": "commodity",
-     "yahoo": "GC=F",
-     "how": "Gold"
-    }
-   ],
-   "stances": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "cited a buy signal"
-     ],
-     "how": [
-      "Nasdaq 100"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "cited a buy signal",
-     "match": "buy signal"
-    }
-   ]
   },
   {
    "id": "2122397930669912261",
@@ -18575,7 +18534,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 49,
+    "posts": 50,
     "category": "media"
    },
    {
@@ -18619,11 +18578,43 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 330,
+    "posts": 331,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2131720737841086615",
+    "url": "https://x.com/Focus_Taiwan/status/2131720737841086615",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-12T12:00:04Z",
+    "text": "Taiwan Semiconductor Manufacturing Co. (TSMC) expanded its share of the global foundry market to a record 74 percent in the third quarter, further widening its lead over rivals, according to Taipei-based market research firm TrendForce Corp. https://t.co/turYuDNhd4",
+    "engagement": 10,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2131714444828787046",
+    "url": "https://x.com/NikkeiAsia/status/2131714444828787046",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-12T11:35:03Z",
+    "text": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says\n\nFrench decacorn sees shortened car development time as pressure mounts on automakers\nhttps://t.co/bsJZlttszE",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2131708320729764021",
     "url": "https://x.com/NikkeiAsia/status/2131708320729764021",
@@ -27450,8 +27441,8 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 140,
-   "traders_mentioning": 28,
+   "mentions": 138,
+   "traders_mentioning": 27,
    "bull": 4,
    "bear": 6,
    "neutral": 0,
@@ -27633,7 +27624,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 27,
+   "mentions": 28,
    "traders_mentioning": 10,
    "bull": 0,
    "bear": 2,
@@ -27806,11 +27797,11 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 56,
+   "mentions": 57,
    "traders_mentioning": 11,
    "bull": 0,
-   "bear": 2,
-   "neutral": 0,
+   "bear": 1,
+   "neutral": 1,
    "bulls": [],
    "bears": [
     {
@@ -27818,16 +27809,17 @@
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bear"
-    },
+    }
+   ],
+   "neutrals": [
     {
      "handle": "KillaXBT",
      "name": "Killa",
      "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-     "lean": "bear"
+     "lean": "neutral"
     }
    ],
-   "neutrals": [],
-   "score": -1.0,
+   "score": -0.5,
    "flag": null,
    "price": {
     "date": "2026-12-11",
@@ -27870,7 +27862,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 10,
+   "mentions": 9,
    "traders_mentioning": 6,
    "bull": 0,
    "bear": 1,
@@ -29009,44 +29001,6 @@
     "date": "2026-12-11",
     "close": 121.64
    }
-  },
-  {
-   "key": "BTCUSD",
-   "label": "BTCUSD",
-   "group": "stock",
-   "always": false,
-   "yahoo": "BTCUSD",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": null
-  },
-  {
-   "key": "ETHUSD",
-   "label": "ETHUSD",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ETHUSD",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": null
   },
   {
    "key": "UNG",
@@ -30524,14 +30478,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 140,
-   "traders": 28
+   "n": 138,
+   "traders": 27
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 56,
+   "n": 57,
    "traders": 11
   },
   {
@@ -30559,7 +30513,7 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 27,
+   "n": 28,
    "traders": 10
   },
   {
@@ -30580,7 +30534,7 @@
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
-   "n": 10,
+   "n": 9,
    "traders": 6
   },
   {
@@ -30941,13 +30895,6 @@
    "traders": 1
   },
   {
-   "key": "BTCUSD",
-   "label": "BTCUSD",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "CIEN",
    "label": "CIEN",
    "group": "stock",
@@ -31006,13 +30953,6 @@
   {
    "key": "ELV",
    "label": "ELV",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "ETHUSD",
-   "label": "ETHUSD",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -33149,7 +33089,7 @@
      },
      {
       "key": "SPX",
-      "n": 11,
+      "n": 10,
       "lean": null
      },
      {
@@ -33184,7 +33124,7 @@
      },
      {
       "key": "GOLD",
-      "n": 3,
+      "n": 2,
       "lean": null
      },
      {
@@ -33881,7 +33821,7 @@
      },
      {
       "key": "VIX",
-      "n": 7,
+      "n": 8,
       "lean": null
      },
      {
@@ -34967,7 +34907,7 @@
      },
      {
       "key": "SPX",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -36588,8 +36528,8 @@
      },
      {
       "key": "BTC",
-      "n": 32,
-      "lean": "bear"
+      "n": 33,
+      "lean": "neutral"
      },
      {
       "key": "SEMIS",
@@ -37407,6 +37347,35 @@
    "excerpt": "Neoclouds are sitting in a long-term buy zone for the next 12–18 months.\n\nBut they NEED to break this downtrend first.\n\nToday I'm breaking down $CRWV $IREN $NBIS and the exact levels they have to clear to flip bullish and call November the "
   },
   {
+   "post_id": "2131732165658583290",
+   "url": "https://x.com/KillaXBT/status/2131732165658583290",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-12T12:45:28Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "described a bounce"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-11",
+    "close": 46830.7109
+   },
+   "price_now": {
+    "date": "2026-12-11",
+    "close": 46830.7109
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "$BTC 4% Bounce since ✅\n\n\"Majority of the time when we sweep leverage clusters we see some-what of a strong reaction.\" https://t.co/twE59Azrli"
+  },
+  {
    "post_id": "2130009876516458710",
    "url": "https://x.com/pdicarlotrader/status/2130009876516458710",
    "author": "pdicarlotrader",
@@ -37896,35 +37865,6 @@
    "pct": -5.65,
    "aligned": false,
    "excerpt": "$AMP compressing and ready for an expansion over the next 60 day\n\nWeekly Smart Money Band is green and trading at a discount\n\nWeekly BX still bullish and showing buying pressure https://t.co/LNsBjli6gw"
-  },
-  {
-   "post_id": "2129184013138964693",
-   "url": "https://x.com/sentimentrader/status/2129184013138964693",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "created_at": "2026-12-05T12:00:01Z",
-   "key": "NDX",
-   "label": "Nasdaq 100",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "cited a buy signal"
-   ],
-   "yahoo": "^NDX",
-   "proxy_note": "priced via ^NDX",
-   "price_then": {
-    "date": "2026-12-04",
-    "close": 26895.3906
-   },
-   "price_now": {
-    "date": "2026-12-11",
-    "close": 26312.8457
-   },
-   "pct": -2.17,
-   "aligned": false,
-   "excerpt": "The VXN cycled from the top of its 84 day range to below 33%, triggering a buy signal for the Nasdaq 100. After similar signals, the index was higher a year later 82% of the time, with a median gain of 19.7%.\n\nHealth care hit a one year hig"
   },
   {
    "post_id": "2129272280111038916",
@@ -54742,7 +54682,7 @@
      "bear": 6,
      "neutral": 0,
      "score": -0.2,
-     "mentions": 140,
+     "mentions": 138,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -54791,7 +54731,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 27,
+     "mentions": 28,
      "traders": {
       "SqueezeMetrics": "bear",
       "dubidubabap": "bear"
@@ -54846,13 +54786,13 @@
     },
     "BTC": {
      "bull": 0,
-     "bear": 2,
-     "neutral": 0,
-     "score": -1.0,
-     "mentions": 56,
+     "bear": 1,
+     "neutral": 1,
+     "score": -0.5,
+     "mentions": 57,
      "traders": {
       "dubidubabap": "bear",
-      "KillaXBT": "bear"
+      "KillaXBT": "neutral"
      }
     },
     "ETH": {
@@ -54870,7 +54810,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 10,
+     "mentions": 9,
      "traders": {
       "JC_ParetsX": "bear"
      }
@@ -55273,22 +55213,6 @@
      "traders": {
       "JC_ParetsX": "neutral"
      }
-    },
-    "BTCUSD": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "ETHUSD": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
     },
     "UNG": {
      "bull": 0,
@@ -56325,8 +56249,6 @@
    }
   },
   "failures": [
-   "BTCUSD",
-   "ETHUSD",
    "AND",
    "BNB",
    "SOL"
@@ -56495,5 +56417,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-12T11:12:00Z"
+ "desk_updated": "2026-12-12T13:10:00Z"
 }

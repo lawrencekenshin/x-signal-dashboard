@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:14:32Z",
+ "generated_at": "2026-12-13T23:11:23Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 17,
  "history_start": "2026-11-28",
@@ -101,18 +101,18 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 16,
+   "posts": 17,
    "mentions": {
-    "NDX": 5,
+    "NDX": 6,
     "VIX": 1,
-    "NVDA": 4,
-    "SPX": 8,
-    "SEMIS": 3,
+    "NVDA": 5,
+    "SPX": 9,
+    "SEMIS": 4,
     "BTC": 2,
-    "RUT": 1,
-    "BIOTECH": 1,
-    "GOLD": 2,
-    "ANT": 2,
+    "RUT": 2,
+    "BIOTECH": 2,
+    "GOLD": 3,
+    "ANT": 3,
     "SNDK": 1,
     "TSLA": 3,
     "AFRM": 1,
@@ -132,7 +132,8 @@
     "MAGS": 1,
     "MU": 1,
     "NBIS": 1,
-    "AND": 1
+    "AND": 1,
+    "MSFT": 1
    },
    "markets": [
     {
@@ -215,12 +216,13 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 11,
+   "posts": 14,
    "mentions": {
     "SILVER": 2,
     "GOLD": 1,
     "OIL": 1,
-    "UNG": 1
+    "UNG": 1,
+    "USD": 2
    },
    "markets": [
     {
@@ -763,7 +765,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 30,
+   "posts": 31,
    "mentions": {
     "GOOGL": 1,
     "TSLA": 2,
@@ -778,6 +780,7 @@
     "BE": 1,
     "APP": 4,
     "RKLB": 1,
+    "SHOP": 1,
     "OSCR": 1,
     "SNDK": 1,
     "NET": 1,
@@ -843,6 +846,25 @@
       "said bearish"
      ],
      "lean": "bear"
+    },
+    {
+     "key": "SHOP",
+     "label": "SHOP",
+     "group": "stock",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-13T21:35:00Z",
+      "id": "2132227813440680350",
+      "url": "https://x.com/pdicarlotrader/status/2132227813440680350"
+     },
+     "reasons": [
+      "mentioned a breakout"
+     ],
+     "lean": "bull"
     },
     {
      "key": "APP",
@@ -1572,21 +1594,19 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 42,
+   "posts": 41,
    "mentions": {
     "NVDA": 12,
-    "BTC": 6,
+    "BTC": 4,
     "SPX": 12,
     "NDX": 7,
-    "BONDS": 12,
+    "BONDS": 11,
     "USD": 2,
     "KOSPI": 10,
     "KRW": 3,
     "DJI": 3,
     "RUT": 5,
     "SEMIS": 13,
-    "CORZ": 1,
-    "RIOT": 1,
     "SAMSUNG": 4,
     "SKHYNIX": 3,
     "BIOTECH": 1,
@@ -1614,7 +1634,6 @@
     "SPCX": 1,
     "IGV": 1,
     "AAPL": 2,
-    "MSTR": 1,
     "AVGO": 2,
     "CIEN": 1,
     "OIL": 1,
@@ -1675,26 +1694,6 @@
      "lean": "bear"
     },
     {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "bull": 0,
-     "bear": 2,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-07T20:20:11Z",
-      "id": "2130034661049106857",
-      "url": "https://x.com/dubidubabap/status/2130034661049106857"
-     },
-     "reasons": [
-      "said crashing",
-      "called a bear market"
-     ],
-     "lean": "bear"
-    },
-    {
      "key": "KOSPI",
      "label": "KOSPI",
      "group": "korea",
@@ -1731,6 +1730,25 @@
       "said bought"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-07T20:20:11Z",
+      "id": "2130034661049106857",
+      "url": "https://x.com/dubidubabap/status/2130034661049106857"
+     },
+     "reasons": [
+      "said crashing"
+     ],
+     "lean": "bear"
     },
     {
      "key": "VIX",
@@ -7948,6 +7966,31 @@
    "cues": []
   },
   {
+   "id": "2132236901705015366",
+   "url": "https://x.com/PeterLBrandt/status/2132236901705015366",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-13T22:11:07Z",
+   "text": "I am so glad I do not have to enter each trading day as a brand new day. I cannot think of a bigger burden\nI have already entered all my GTC orders and alerts for the week\nWe still carry a long USD position but we are especially interested in three new possible trades - and my",
+   "engagement": 92,
+   "mentions": [
+    {
+     "key": "USD",
+     "label": "US dollar",
+     "group": "fx",
+     "yahoo": "DX-Y.NYB",
+     "how": "USD"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2131594945500946764",
    "url": "https://x.com/PeterLBrandt/status/2131594945500946764",
    "author": "PeterLBrandt",
@@ -9409,6 +9452,31 @@
      "match": "new lows"
     }
    ]
+  },
+  {
+   "id": "2132239519705629133",
+   "url": "https://x.com/PeterLBrandt/status/2132239519705629133",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-13T22:21:31Z",
+   "text": "Is your primary goal as an investor/trader to earn your money from changes in price?\n\nThen guess what?\n\nYour a pure gambler and nothing else. Forget about the company's story or competitive advantages or Fed interest rates or USD or global macro garbage\n\nIf you primarily gain",
+   "engagement": 64,
+   "mentions": [
+    {
+     "key": "USD",
+     "label": "US dollar",
+     "group": "fx",
+     "yahoo": "DX-Y.NYB",
+     "how": "USD"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2122599296398741713",
@@ -11091,6 +11159,54 @@
    "cues": []
   },
   {
+   "id": "2132227813440680350",
+   "url": "https://x.com/pdicarlotrader/status/2132227813440680350",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-13T21:35:00Z",
+   "text": "$SHOP Update 📈\n\nNow up about +17% since our initial post\n\nWe should see price continue to breakout over the next month until we hit our swing high target https://t.co/R54lZG3llc https://t.co/v5Lmatihbs",
+   "engagement": 42,
+   "mentions": [
+    {
+     "key": "SHOP",
+     "label": "SHOP",
+     "group": "stock",
+     "yahoo": "SHOP",
+     "how": "$SHOP"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SHOP",
+     "label": "SHOP",
+     "group": "stock",
+     "yahoo": "SHOP",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "mentioned a breakout"
+     ],
+     "how": [
+      "$SHOP"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned a breakout",
+     "match": "breakout"
+    }
+   ]
+  },
+  {
    "id": "2116467073450660328",
    "url": "https://x.com/JLawStock/status/2116467073450660328",
    "author": "JLawStock",
@@ -11962,6 +12078,23 @@
      "match": "bear market"
     }
    ]
+  },
+  {
+   "id": "2132240902236315906",
+   "url": "https://x.com/PeterLBrandt/status/2132240902236315906",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-13T22:27:00Z",
+   "text": "Lack of capital has not been my issue as a trader since the 1980s\nBecause I trade on margin and am so utterly compulsive about risk, I seldom am anymore than 15% to 20% margin to capital basis. Most of my account sits directly with T-Direct earning interest. If needed I could https://t.co/bmZY6V3gtg",
+   "engagement": 35,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2129970979044471020",
@@ -13981,6 +14114,87 @@
    "cues": []
   },
   {
+   "id": "2132245602394419521",
+   "url": "https://x.com/alphatrends/status/2132245602394419521",
+   "author": "alphatrends",
+   "name": "Brian Shannon, CMT",
+   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-13T22:45:41Z",
+   "text": "Notes for the End of Week Video below\n\nStock Market, Crypto, Gold Analysis for Week Ending 12/11/26\n\n$SPY $QQQ $SMH $IWM $XBI $NVDA $MSFT $ANT etc https://t.co/m3h0I6wEHR https://t.co/HzcFdMVBl1",
+   "engagement": 18,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "$SPY"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "$QQQ"
+    },
+    {
+     "key": "RUT",
+     "label": "Russell 2000",
+     "group": "us_index",
+     "yahoo": "IWM",
+     "how": "$IWM"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "$SMH"
+    },
+    {
+     "key": "BIOTECH",
+     "label": "Biotech",
+     "group": "sector",
+     "yahoo": "XBI",
+     "how": "$XBI"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "yahoo": "GC=F",
+     "how": "Gold"
+    },
+    {
+     "key": "MSFT",
+     "label": "MSFT",
+     "group": "stock",
+     "yahoo": "MSFT",
+     "how": "$MSFT"
+    },
+    {
+     "key": "ANT",
+     "label": "ANT",
+     "group": "stock",
+     "yahoo": "ANT",
+     "how": "$ANT"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2125623694458515857",
    "url": "https://x.com/afzal_57/status/2125623694458515857",
    "author": "afzal_57",
@@ -14275,52 +14489,6 @@
      "group": "us_index",
      "yahoo": "^VIX",
      "how": "VIX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2129690003873939835",
-   "url": "https://x.com/dubidubabap/status/2129690003873939835",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T21:30:39Z",
-   "text": "Bitcoin miners are selling bitcoin to build AI data centers.\n\nRiot, a major miner, sold 20,264 BTC for about $1.5B in Jan–Sep 2026, in large part to fund data center development.\n\n1. Mining profitability is deteriorating. In Q3 2026 the production-weighted cash operating cost per BTC at five major listed miners was about $62,200 (excluding depreciation and interest). BTC is in the mid-$40Ks and hashprice is below $20, a record low. A 1MW fleet of efficient S21 XP rigs at $0.05/kWh makes ~$534K/yr in revenue vs ~$438K/yr in power, leaving ~$96K before cooling, labor, depreciation and financing. If BTC falls to $30K at current difficulty, even efficient rigs can't cover power.\n\n2. Per 1MW of IT capacity, annual revenue: BTC mining ~$530K; Core Scientific AI data center ~$1.44M; Riot AI data center ~$2.36M — about 2.7–4.4x mining. Core Scientific ($CORZ) has a 12-year CoreWeave contract with 80–85% expected operating margin, customer pays power. Riot's ($RIOT) Corsicana deal: 15 years, $28B total, ~$5.5B capex, ~$1.8B expected annual NOI, ~33% NOI yield on cost (company projections).\n\n3. AI data centers offer long-term contracts and predictable cash flow, easier to finance; miners' power, land, substations and grid interconnects are now valued by the AI industry.\n\n4. The problem is the network's security budget. If capital leaves mining and prices fall: lower price → worse profitability → rigs shut off → hashrate falls → slower confirmations and weaker security → lower confidence → further price falls. Difficulty adjusts only every 2,016 blocks: a 50% hashrate drop right after an adjustment means ~28 days to the next, 75% means ~56 days (as in China's 2021 crackdown).\n\n5. Halvings: daily issuance falls 900 BTC (2020) → 450 (2024) → 225 (2028) → 112.5 (2032) → 56.25 (2036) → 28.125 (2040). From $46,000, keeping the same dollar reward needs $92K (2028), $184K (2032), $368K (2036), $736K (2040) — ~19%/yr. Cambridge CCAF found fees were just 0.67% of miner revenue in the 90 days to Oct 4, 2026.\n\n6. Conclusion: not all miners will convert; cheap-surplus-power miners stay competitive. But difficulty adjustment restores block times, not security. AI is raising the opportunity cost of power while Bitcoin's subsidy halves every four years. The fundamental question for Bitcoin in the AI era is who will pay for its security, and with what incentive.",
-   "engagement": 16,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    },
-    {
-     "key": "BONDS",
-     "label": "US bonds (TLT)",
-     "group": "bonds",
-     "yahoo": "TLT",
-     "how": "yield"
-    },
-    {
-     "key": "CORZ",
-     "label": "CORZ",
-     "group": "stock",
-     "yahoo": "CORZ",
-     "how": "$CORZ"
-    },
-    {
-     "key": "RIOT",
-     "label": "RIOT",
-     "group": "stock",
-     "yahoo": "RIOT",
-     "how": "$RIOT"
     }
    ],
    "stances": [],
@@ -16072,6 +16240,23 @@
    "cues": []
   },
   {
+   "id": "2132225766066933995",
+   "url": "https://x.com/dubidubabap/status/2132225766066933995",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-13T21:26:52Z",
+   "text": "Will the AI skills we're working so hard to learn now still be needed a few years from now?\n\nI think today's way of using AI is also just a temporary transition stage in the technology's development.\n\nOnly a few years ago, prompt engineer was hyped as a promising job, and knowing how to ask AI questions was itself treated as a specialist skill.\n\nNow the model https://t.co/xA8uZshsXF",
+   "engagement": 9,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2129954094718579179",
    "url": "https://x.com/sentimentrader/status/2129954094718579179",
    "author": "sentimentrader",
@@ -16672,67 +16857,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2129699448473387018",
-   "url": "https://x.com/dubidubabap/status/2129699448473387018",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-06T22:08:11Z",
-   "text": "With Bitcoin crashing, there are now even claims that Elon Musk should acquire Strategy ($MSTR).\n\nHow desperate must people be, grasping at straws, to call on Musk as a relief pitcher?\n\nUntil recently the dominant logic was that if institutions buy, companies buy, and nations stockpile it as a strategic asset, Bitcoin would rise forever.\n\nNow even the flagship company that was buying Bitcoin is hoping a bigger capitalist will take it over.\n\nEven if Musk did acquire Strategy, ownership of existing bitcoin would only transfer indirectly; it would not by itself create large spot buying demand.\n\nIt's an interesting phenomenon in behavioral finance: as losses grow, investors tend to look for a new narrative to recover their losses rather than re-examine their original decision.\n\nIt's also quite ironic that investors in a decentralized asset meant to escape central bank and government control are pinning hopes on the capital of the world's richest man.\n\nIn the bull market they said Bitcoin would save the existing financial system; in the bear market they hope a capitalist of the existing financial system will save Bitcoin.\n\nIt's only some investors' claim, but it offers a glimpse of current market sentiment.",
-   "engagement": 6,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    },
-    {
-     "key": "MSTR",
-     "label": "MSTR",
-     "group": "stock",
-     "yahoo": "MSTR",
-     "how": "$MSTR"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "called a bear market",
-      "said crashing"
-     ],
-     "how": [
-      "Bitcoin"
-     ],
-     "bull_score": 0,
-     "bear_score": 4
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    },
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crashing"
-    }
-   ]
   },
   {
    "id": "2127429189708263469",
@@ -18331,7 +18455,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 71,
+    "posts": 73,
     "category": "media"
    },
    {
@@ -18358,6 +18482,70 @@
    }
   ],
   "posts": [
+   {
+    "id": "2132250356037861675",
+    "url": "https://x.com/JoongAngDaily/status/2132250356037861675",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-13T23:04:34Z",
+    "text": "Korea entered uncharted constitutional territory on Friday as impeachment proceedings against the chief justice of the Supreme Court began. The next move now rests with the Constitutional Court.\n\nhttps://t.co/Haikws4WkU",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132249864029311149",
+    "url": "https://x.com/JoongAngDaily/status/2132249864029311149",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-13T23:02:37Z",
+    "text": "Korea's semiconductor boom is driving overall national income higher, but households and domestic businesses are struggling to stay afloat. \n\nhttps://t.co/jwEl8gDUTa",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132246641532952949",
+    "url": "https://x.com/NikkeiAsia/status/2132246641532952949",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-13T22:49:49Z",
+    "text": "US, China each have an Achilles' heel in the race to dominate AI\nhttps://t.co/mfdJhNZAtv",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132241200690106868",
+    "url": "https://x.com/NikkeiAsia/status/2132241200690106868",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-13T22:28:12Z",
+    "text": "Takaichi seeks to win over Trump on Japan's defense spending at G20\nhttps://t.co/H2MUAvEBn2",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2132220263055909044",
     "url": "https://x.com/NikkeiAsia/status/2132220263055909044",
@@ -27015,38 +27203,6 @@
     "original_text": ""
    },
    {
-    "id": "2129712338219553102",
-    "url": "https://x.com/NikkeiAsia/status/2129712338219553102",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-06T22:59:24Z",
-    "text": "Israel's Eisenkot announces new government, set to unseat Netanyahu https://t.co/Q9RJUaby6L",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2129690841790714106",
-    "url": "https://x.com/NikkeiAsia/status/2129690841790714106",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-06T21:33:59Z",
-    "text": "Nikon's new chipmaking tools to feature patterning tech from US company https://t.co/tonypMzk5p",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128800536455778471",
     "url": "https://x.com/YonhapNews/status/2128800536455778471",
     "author": "YonhapNews",
@@ -27104,7 +27260,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 130,
+   "mentions": 131,
    "traders_mentioning": 27,
    "bull": 4,
    "bear": 5,
@@ -27189,7 +27345,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 30,
+   "mentions": 31,
    "traders_mentioning": 16,
    "bull": 1,
    "bear": 3,
@@ -27266,7 +27422,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -27323,7 +27479,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 38,
+   "mentions": 39,
    "traders_mentioning": 14,
    "bull": 1,
    "bear": 1,
@@ -27359,7 +27515,7 @@
    "always": false,
    "yahoo": "XBI",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -27403,7 +27559,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 36,
+   "mentions": 37,
    "traders_mentioning": 14,
    "bull": 1,
    "bear": 0,
@@ -27461,7 +27617,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 50,
+   "mentions": 48,
    "traders_mentioning": 10,
    "bull": 0,
    "bear": 2,
@@ -27525,7 +27681,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 9,
+   "mentions": 10,
    "traders_mentioning": 6,
    "bull": 0,
    "bear": 1,
@@ -27618,7 +27774,7 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 19,
+   "mentions": 18,
    "traders_mentioning": 8,
    "bull": 1,
    "bear": 0,
@@ -27647,8 +27803,8 @@
    "always": true,
    "yahoo": "DX-Y.NYB",
    "proxy_note": "priced via DXY",
-   "mentions": 4,
-   "traders_mentioning": 3,
+   "mentions": 6,
+   "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -28591,7 +28747,7 @@
    "always": false,
    "yahoo": "ANT",
    "proxy_note": null,
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 0,
@@ -28980,6 +29136,35 @@
    }
   },
   {
+   "key": "SHOP",
+   "label": "SHOP",
+   "group": "stock",
+   "always": false,
+   "yahoo": "SHOP",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 161.28
+   }
+  },
+  {
    "key": "LULU",
    "label": "LULU",
    "group": "stock",
@@ -29342,6 +29527,28 @@
    }
   },
   {
+   "key": "MSFT",
+   "label": "MSFT",
+   "group": "stock",
+   "always": false,
+   "yahoo": "MSFT",
+   "proxy_note": null,
+   "mentions": 4,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-11",
+    "close": 439.91
+   }
+  },
+  {
    "key": "GH",
    "label": "GH",
    "group": "stock",
@@ -29361,50 +29568,6 @@
    "price": {
     "date": "2026-12-11",
     "close": 162.03
-   }
-  },
-  {
-   "key": "CORZ",
-   "label": "CORZ",
-   "group": "stock",
-   "always": false,
-   "yahoo": "CORZ",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-11",
-    "close": 10.79
-   }
-  },
-  {
-   "key": "RIOT",
-   "label": "RIOT",
-   "group": "stock",
-   "always": false,
-   "yahoo": "RIOT",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-11",
-    "close": 16.47
    }
   },
   {
@@ -29603,28 +29766,6 @@
    "price": {
     "date": "2026-12-11",
     "close": 429.4
-   }
-  },
-  {
-   "key": "MSFT",
-   "label": "MSFT",
-   "group": "stock",
-   "always": false,
-   "yahoo": "MSFT",
-   "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-11",
-    "close": 439.91
    }
   },
   {
@@ -29899,28 +30040,6 @@
    }
   },
   {
-   "key": "MSTR",
-   "label": "MSTR",
-   "group": "stock",
-   "always": false,
-   "yahoo": "MSTR",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-11",
-    "close": 60.16
-   }
-  },
-  {
    "key": "CIEN",
    "label": "CIEN",
    "group": "stock",
@@ -30080,35 +30199,35 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 130,
+   "n": 131,
    "traders": 27
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 50,
+   "n": 48,
    "traders": 10
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 38,
+   "n": 39,
    "traders": 14
   },
   {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 36,
+   "n": 37,
    "traders": 14
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 30,
+   "n": 31,
    "traders": 16
   },
   {
@@ -30122,7 +30241,7 @@
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 19,
+   "n": 18,
    "traders": 8
   },
   {
@@ -30131,6 +30250,13 @@
    "group": "korea",
    "n": 12,
    "traders": 3
+  },
+  {
+   "key": "GOLD",
+   "label": "Gold",
+   "group": "commodity",
+   "n": 10,
+   "traders": 6
   },
   {
    "key": "OIL",
@@ -30147,13 +30273,6 @@
    "traders": 6
   },
   {
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "n": 9,
-   "traders": 6
-  },
-  {
    "key": "MU",
    "label": "MU",
    "group": "stock",
@@ -30164,8 +30283,15 @@
    "key": "RUT",
    "label": "Russell 2000",
    "group": "us_index",
-   "n": 7,
+   "n": 8,
    "traders": 3
+  },
+  {
+   "key": "ANT",
+   "label": "ANT",
+   "group": "stock",
+   "n": 7,
+   "traders": 5
   },
   {
    "key": "TSLA",
@@ -30173,13 +30299,6 @@
    "group": "stock",
    "n": 7,
    "traders": 3
-  },
-  {
-   "key": "ANT",
-   "label": "ANT",
-   "group": "stock",
-   "n": 6,
-   "traders": 5
   },
   {
    "key": "AVGO",
@@ -30196,11 +30315,25 @@
    "traders": 3
   },
   {
+   "key": "USD",
+   "label": "US dollar",
+   "group": "fx",
+   "n": 6,
+   "traders": 4
+  },
+  {
    "key": "APP",
    "label": "APP",
    "group": "stock",
    "n": 5,
    "traders": 2
+  },
+  {
+   "key": "BIOTECH",
+   "label": "Biotech",
+   "group": "sector",
+   "n": 5,
+   "traders": 4
   },
   {
    "key": "SAMSUNG",
@@ -30217,11 +30350,11 @@
    "traders": 3
   },
   {
-   "key": "BIOTECH",
-   "label": "Biotech",
-   "group": "sector",
+   "key": "MSFT",
+   "label": "MSFT",
+   "group": "stock",
    "n": 4,
-   "traders": 4
+   "traders": 2
   },
   {
    "key": "TAIEX",
@@ -30231,23 +30364,9 @@
    "traders": 4
   },
   {
-   "key": "USD",
-   "label": "US dollar",
-   "group": "fx",
-   "n": 4,
-   "traders": 3
-  },
-  {
    "key": "KRW",
    "label": "Korean won",
    "group": "korea",
-   "n": 3,
-   "traders": 1
-  },
-  {
-   "key": "MSFT",
-   "label": "MSFT",
-   "group": "stock",
    "n": 3,
    "traders": 1
   },
@@ -30490,13 +30609,6 @@
    "traders": 1
   },
   {
-   "key": "CORZ",
-   "label": "CORZ",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "COST",
    "label": "COST",
    "group": "stock",
@@ -30679,13 +30791,6 @@
    "traders": 1
   },
   {
-   "key": "MSTR",
-   "label": "MSTR",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "NATL",
    "label": "NATL",
    "group": "stock",
@@ -30784,13 +30889,6 @@
    "traders": 1
   },
   {
-   "key": "RIOT",
-   "label": "RIOT",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "RKLB",
    "label": "RKLB",
    "group": "stock",
@@ -30807,6 +30905,13 @@
   {
    "key": "SG",
    "label": "SG",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "SHOP",
+   "label": "SHOP",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -30992,14 +31097,14 @@
     "group": "commodity"
    },
    {
-    "key": "DJI",
-    "label": "Dow Jones",
-    "group": "us_index"
-   },
-   {
     "key": "GOLD",
     "label": "Gold",
     "group": "commodity"
+   },
+   {
+    "key": "DJI",
+    "label": "Dow Jones",
+    "group": "us_index"
    },
    {
     "key": "MU",
@@ -31007,14 +31112,14 @@
     "group": "stock"
    },
    {
-    "key": "TSLA",
-    "label": "TSLA",
-    "group": "stock"
-   },
-   {
     "key": "RUT",
     "label": "Russell 2000",
     "group": "us_index"
+   },
+   {
+    "key": "TSLA",
+    "label": "TSLA",
+    "group": "stock"
    }
   ],
   "rows": [
@@ -31093,13 +31198,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "DJI",
+      "n": 1,
       "lean": null
      },
      {
@@ -31108,12 +31213,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31194,12 +31299,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -31209,12 +31314,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31256,7 +31361,7 @@
      },
      {
       "key": "SPX",
-      "n": 8,
+      "n": 9,
       "lean": "bull"
      },
      {
@@ -31266,17 +31371,17 @@
      },
      {
       "key": "SEMIS",
-      "n": 3,
-      "lean": null
-     },
-     {
-      "key": "NVDA",
       "n": 4,
       "lean": null
      },
      {
-      "key": "NDX",
+      "key": "NVDA",
       "n": 5,
+      "lean": null
+     },
+     {
+      "key": "NDX",
+      "n": 6,
       "lean": null
      },
      {
@@ -31295,13 +31400,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 0,
+      "key": "GOLD",
+      "n": 3,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
+      "key": "DJI",
+      "n": 0,
       "lean": null
      },
      {
@@ -31310,13 +31415,13 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 3,
+      "key": "RUT",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "TSLA",
+      "n": 3,
       "lean": null
      }
     ]
@@ -31396,12 +31501,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -31411,12 +31516,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31497,12 +31602,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -31512,12 +31617,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31598,13 +31703,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 2,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "DJI",
+      "n": 2,
       "lean": null
      },
      {
@@ -31613,12 +31718,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31699,13 +31804,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "DJI",
+      "n": 0,
       "lean": null
      },
      {
@@ -31714,12 +31819,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31800,12 +31905,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -31815,12 +31920,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -31901,12 +32006,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -31916,12 +32021,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32002,12 +32107,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32017,12 +32122,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32103,12 +32208,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32118,12 +32223,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32204,12 +32309,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32219,13 +32324,13 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 0,
+      "key": "RUT",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 1,
+      "key": "TSLA",
+      "n": 0,
       "lean": null
      }
     ]
@@ -32305,12 +32410,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32320,12 +32425,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32406,12 +32511,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32421,12 +32526,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32507,12 +32612,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32522,12 +32627,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32608,12 +32713,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32623,12 +32728,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32709,13 +32814,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 0,
+      "key": "GOLD",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 2,
+      "key": "DJI",
+      "n": 0,
       "lean": null
      },
      {
@@ -32724,12 +32829,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32810,12 +32915,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32825,12 +32930,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -32911,12 +33016,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -32926,12 +33031,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33012,14 +33117,14 @@
       "lean": "bear"
      },
      {
-      "key": "DJI",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 2,
       "lean": "bear"
+     },
+     {
+      "key": "DJI",
+      "n": 1,
+      "lean": null
      },
      {
       "key": "MU",
@@ -33027,12 +33132,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33113,12 +33218,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33128,12 +33233,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33214,12 +33319,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33229,12 +33334,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33315,12 +33420,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33330,12 +33435,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33416,12 +33521,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33431,12 +33536,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33517,13 +33622,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "DJI",
+      "n": 1,
       "lean": null
      },
      {
@@ -33532,13 +33637,13 @@
       "lean": null
      },
      {
-      "key": "TSLA",
-      "n": 2,
+      "key": "RUT",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 0,
+      "key": "TSLA",
+      "n": 2,
       "lean": null
      }
     ]
@@ -33618,12 +33723,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33633,12 +33738,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33719,12 +33824,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33734,12 +33839,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33820,12 +33925,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33835,12 +33940,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -33921,12 +34026,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -33936,12 +34041,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34022,12 +34127,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34037,12 +34142,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34123,13 +34228,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 1,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "DJI",
+      "n": 1,
       "lean": null
      },
      {
@@ -34138,12 +34243,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34224,12 +34329,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34239,12 +34344,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34325,12 +34430,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34340,12 +34445,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34426,12 +34531,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34441,12 +34546,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34527,12 +34632,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34542,12 +34647,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34628,12 +34733,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34643,12 +34748,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34729,12 +34834,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34744,12 +34849,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34830,12 +34935,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34845,12 +34950,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -34931,12 +35036,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -34946,12 +35051,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35032,13 +35137,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "DJI",
+      "n": 0,
       "lean": null
      },
      {
@@ -35047,12 +35152,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35133,13 +35238,13 @@
       "lean": "bull"
      },
      {
-      "key": "DJI",
-      "n": 0,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "DJI",
+      "n": 0,
       "lean": null
      },
      {
@@ -35148,12 +35253,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35234,12 +35339,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35249,12 +35354,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35335,12 +35440,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35350,12 +35455,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35436,12 +35541,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35451,12 +35556,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35537,12 +35642,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35552,12 +35657,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35638,12 +35743,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35653,12 +35758,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35705,7 +35810,7 @@
      },
      {
       "key": "BTC",
-      "n": 6,
+      "n": 4,
       "lean": "bear"
      },
      {
@@ -35730,7 +35835,7 @@
      },
      {
       "key": "BONDS",
-      "n": 12,
+      "n": 11,
       "lean": "bull"
      },
      {
@@ -35739,13 +35844,13 @@
       "lean": "bear"
      },
      {
-      "key": "DJI",
-      "n": 3,
+      "key": "GOLD",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 0,
+      "key": "DJI",
+      "n": 3,
       "lean": null
      },
      {
@@ -35754,13 +35859,13 @@
       "lean": "bull"
      },
      {
-      "key": "TSLA",
-      "n": 2,
+      "key": "RUT",
+      "n": 5,
       "lean": null
      },
      {
-      "key": "RUT",
-      "n": 5,
+      "key": "TSLA",
+      "n": 2,
       "lean": null
      }
     ]
@@ -35840,12 +35945,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35855,12 +35960,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -35941,12 +36046,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -35956,12 +36061,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -36042,12 +36147,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -36057,12 +36162,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -36143,12 +36248,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "DJI",
       "n": 0,
       "lean": null
      },
@@ -36158,12 +36263,12 @@
       "lean": null
      },
      {
-      "key": "TSLA",
+      "key": "RUT",
       "n": 0,
       "lean": null
      },
      {
-      "key": "RUT",
+      "key": "TSLA",
       "n": 0,
       "lean": null
      }
@@ -37247,6 +37352,35 @@
    "excerpt": "As much as I’d like to be bullish, I see nothing that supports that stance. \n\nMOst of the big winners of the last couple of weeks are giving back all their gains, exactly what you’d expect with declining 20&50 day SMAs\n\nMost of the new setu"
   },
   {
+   "post_id": "2132227813440680350",
+   "url": "https://x.com/pdicarlotrader/status/2132227813440680350",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "created_at": "2026-12-13T21:35:00Z",
+   "key": "SHOP",
+   "label": "SHOP",
+   "group": "stock",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "mentioned a breakout"
+   ],
+   "yahoo": "SHOP",
+   "proxy_note": "priced via SHOP",
+   "price_then": {
+    "date": "2026-12-11",
+    "close": 161.28
+   },
+   "price_now": {
+    "date": "2026-12-11",
+    "close": 161.28
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "$SHOP Update 📈\n\nNow up about +17% since our initial post\n\nWe should see price continue to breakout over the next month until we hit our swing high target https://t.co/R54lZG3llc https://t.co/v5Lmatihbs"
+  },
+  {
    "post_id": "2130743799995576734",
    "url": "https://x.com/pdicarlotrader/status/2130743799995576734",
    "author": "pdicarlotrader",
@@ -37620,36 +37754,6 @@
    "pct": 13.77,
    "aligned": true,
    "excerpt": "Dec 8 US market close | Leadership of the rebound is shifting\n\nThe key point at the close: semiconductors failed to regain leadership of the rebound despite consecutive sharp drops. The Nasdaq rose 0.84% but the Philadelphia Semiconductor I"
-  },
-  {
-   "post_id": "2129699448473387018",
-   "url": "https://x.com/dubidubabap/status/2129699448473387018",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-06T22:08:11Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "called a bear market",
-    "said crashing"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-06",
-    "close": 46408.9492
-   },
-   "price_now": {
-    "date": "2026-12-13",
-    "close": 47636.6602
-   },
-   "pct": 2.65,
-   "aligned": false,
-   "excerpt": "With Bitcoin crashing, there are now even claims that Elon Musk should acquire Strategy ($MSTR).\n\nHow desperate must people be, grasping at straws, to call on Musk as a relief pitcher?\n\nUntil recently the dominant logic was that if institut"
   },
   {
    "post_id": "2131220347500523701",
@@ -56333,7 +56437,7 @@
      "bear": 5,
      "neutral": 1,
      "score": -0.1,
-     "mentions": 130,
+     "mentions": 131,
      "traders": {
       "markminervini": "bull",
       "alphatrends": "bull",
@@ -56352,7 +56456,7 @@
      "bear": 3,
      "neutral": 1,
      "score": -0.4,
-     "mentions": 30,
+     "mentions": 31,
      "traders": {
       "sentimentrader": "bull",
       "LeifSoreide": "bear",
@@ -56374,7 +56478,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "VIX": {
@@ -56393,7 +56497,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 38,
+     "mentions": 39,
      "traders": {
       "dubidubabap": "bull",
       "JLawStock": "bear"
@@ -56404,7 +56508,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {}
     },
     "HOUSING": {
@@ -56420,7 +56524,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 36,
+     "mentions": 37,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -56440,7 +56544,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 50,
+     "mentions": 48,
      "traders": {
       "dubidubabap": "bear",
       "KillaXBT": "bear"
@@ -56461,7 +56565,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 9,
+     "mentions": 10,
      "traders": {
       "JC_ParetsX": "bear"
      }
@@ -56491,7 +56595,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 19,
+     "mentions": 18,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -56501,7 +56605,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 6,
      "traders": {}
     },
     "TAIEX": {
@@ -56841,7 +56945,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {
       "JC_ParetsX": "neutral"
      }
@@ -56978,6 +57082,16 @@
      "mentions": 2,
      "traders": {}
     },
+    "SHOP": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 1,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
+    },
     "LULU": {
      "bull": 0,
      "bear": 0,
@@ -57108,28 +57222,20 @@
      "mentions": 1,
      "traders": {}
     },
+    "MSFT": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
+     "traders": {}
+    },
     "GH": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
-     "traders": {}
-    },
-    "CORZ": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "RIOT": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
      "traders": {}
     },
     "HUM": {
@@ -57202,14 +57308,6 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 1,
-     "traders": {}
-    },
-    "MSFT": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 3,
      "traders": {}
     },
     "NTLA": {
@@ -57303,14 +57401,6 @@
      "traders": {}
     },
     "TXN": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "MSTR": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -57697,6 +57787,10 @@
     "date": "2026-12-11",
     "close": 1041.1
    },
+   "OSCR": {
+    "date": "2026-12-11",
+    "close": 23.98
+   },
    "MAGS": {
     "date": "2026-12-11",
     "close": 62.9
@@ -57729,17 +57823,13 @@
     "date": "2026-12-11",
     "close": 58.0
    },
+   "MSFT": {
+    "date": "2026-12-11",
+    "close": 439.91
+   },
    "GH": {
     "date": "2026-12-11",
     "close": 162.03
-   },
-   "CORZ": {
-    "date": "2026-12-11",
-    "close": 10.79
-   },
-   "RIOT": {
-    "date": "2026-12-11",
-    "close": 16.47
    },
    "HUM": {
     "date": "2026-12-11",
@@ -57776,10 +57866,6 @@
    "V": {
     "date": "2026-12-11",
     "close": 429.4
-   },
-   "MSFT": {
-    "date": "2026-12-11",
-    "close": 439.91
    },
    "NTLA": {
     "date": "2026-12-11",
@@ -57829,10 +57915,6 @@
     "date": "2026-12-11",
     "close": 275.85
    },
-   "MSTR": {
-    "date": "2026-12-11",
-    "close": 60.16
-   },
    "CIEN": {
     "date": "2026-12-11",
     "close": 243.01
@@ -57865,9 +57947,9 @@
     "date": "2026-12-11",
     "close": 2010.0
    },
-   "OSCR": {
+   "SHOP": {
     "date": "2026-12-11",
-    "close": 23.98
+    "close": 161.28
    }
   },
   "failures": [
@@ -57948,6 +58030,7 @@
    "TRMB",
    "VOYG",
    "WIX",
+   "SHOP",
    "LULU",
    "GS",
    "XLF",
@@ -57962,9 +58045,8 @@
    "AMP",
    "DAR",
    "FTI",
+   "MSFT",
    "GH",
-   "CORZ",
-   "RIOT",
    "HUM",
    "ELV",
    "FLY",
@@ -57974,7 +58056,6 @@
    "VRTX",
    "JNJ",
    "V",
-   "MSFT",
    "NTLA",
    "DLR",
    "NEE",
@@ -57987,7 +58068,6 @@
    "IGV",
    "AAPL",
    "TXN",
-   "MSTR",
    "CIEN",
    "DELL",
    "XLE",
@@ -58036,5 +58116,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-13T21:12:00Z"
+ "desk_updated": "2026-12-13T23:10:00Z"
 }

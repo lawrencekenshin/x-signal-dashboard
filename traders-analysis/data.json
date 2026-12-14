@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:13:52Z",
+ "generated_at": "2026-12-14T21:16:30Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 18,
  "history_start": "2026-11-28",
@@ -248,11 +248,10 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 24,
+   "posts": 23,
    "mentions": {
     "OIL": 1,
-    "SPX": 3,
-    "SEMIS": 1
+    "SPX": 3
    },
    "markets": [
     {
@@ -522,7 +521,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 44,
+   "posts": 43,
    "mentions": {
     "GOLD": 2,
     "SILVER": 1,
@@ -721,10 +720,10 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 36,
+   "posts": 35,
    "mentions": {
     "GOOGL": 1,
-    "SEMIS": 4,
+    "SEMIS": 3,
     "NVDA": 2,
     "NBIS": 1,
     "MU": 1,
@@ -1594,10 +1593,10 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 43,
+   "posts": 44,
    "mentions": {
     "NVDA": 11,
-    "BTC": 4,
+    "BTC": 3,
     "SPX": 12,
     "NDX": 8,
     "BONDS": 12,
@@ -1623,14 +1622,13 @@
     "PLUG": 1,
     "CRWV": 1,
     "ETN": 1,
-    "VIX": 8,
+    "VIX": 7,
     "TSLA": 2,
     "MU": 5,
     "SNDK": 1,
     "ANT": 1,
     "META": 2,
     "MOD": 1,
-    "IBIT": 1,
     "IGV": 1,
     "AAPL": 2,
     "ORCL": 2,
@@ -1693,26 +1691,6 @@
      "lean": "bear"
     },
     {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "low",
-      "created_at": "2026-12-14T15:24:38Z",
-      "id": "2132496997940883468",
-      "url": "https://x.com/dubidubabap/status/2132496997940883468"
-     },
-     "reasons": [
-      "said crashing",
-      "described a bounce"
-     ],
-     "lean": "neutral"
-    },
-    {
      "key": "KOSPI",
      "label": "KOSPI",
      "group": "korea",
@@ -1732,44 +1710,6 @@
      "lean": "bear"
     },
     {
-     "key": "IBIT",
-     "label": "IBIT",
-     "group": "stock",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-07T20:20:11Z",
-      "id": "2130034661049106857",
-      "url": "https://x.com/dubidubabap/status/2130034661049106857"
-     },
-     "reasons": [
-      "said bought"
-     ],
-     "lean": "bull"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "bull": 0,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-07T20:20:11Z",
-      "id": "2130034661049106857",
-      "url": "https://x.com/dubidubabap/status/2130034661049106857"
-     },
-     "reasons": [
-      "said crashing"
-     ],
-     "lean": "bear"
-    },
-    {
      "key": "MU",
      "label": "MU",
      "group": "stock",
@@ -1782,6 +1722,25 @@
       "created_at": "2026-12-08T21:33:08Z",
       "id": "2130415406309646521",
       "url": "https://x.com/dubidubabap/status/2130415406309646521"
+     },
+     "reasons": [
+      "described a bounce"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-12-14T15:24:38Z",
+      "id": "2132496997940883468",
+      "url": "https://x.com/dubidubabap/status/2132496997940883468"
      },
      "reasons": [
       "described a bounce"
@@ -1902,10 +1861,10 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 34,
+   "posts": 33,
    "mentions": {
     "SPX": 4,
-    "BTC": 33,
+    "BTC": 32,
     "USD": 1
    },
    "markets": [
@@ -1915,7 +1874,7 @@
      "group": "crypto",
      "bull": 2,
      "bear": 5,
-     "neutral": 1,
+     "neutral": 0,
      "latest": {
       "stance": "bear",
       "confidence": "high",
@@ -1927,7 +1886,6 @@
       "said bought",
       "mentioned new lows",
       "called a bear market",
-      "mentioned new highs",
       "mentioned a plunge",
       "talked about shorting",
       "described a bounce"
@@ -3297,60 +3255,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2130022007878435242",
-   "url": "https://x.com/KillaXBT/status/2130022007878435242",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-07T19:29:55Z",
-   "text": "$BTC will either break 126K in 487 days or in 731 days.\n\nForming a new low in Q4 has clearly shifted the timeline for making a new high. If we’re being realistic, that puts it around April 2028 if we follow the 2022 pattern, or November 2028.\n\nIt could still be a while, so have your bags packed and stay patient. There will likely be plenty of ranges to trade and compound through. \n\nIn the meantime, I’ll start sharing more range based scalps myself to acquire extra USDT to rotate into spot.\n\nTimeline wise, this seems plausible unless we v-shape recover and form a new ATH pre-halving again.",
-   "engagement": 441,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "neutral",
-     "confidence": "low",
-     "reasons": [
-      "mentioned new highs",
-      "mentioned new lows"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 2,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned new highs",
-     "match": "new high"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned new lows",
-     "match": "new low"
-    }
-   ]
   },
   {
    "id": "2130717507103154263",
@@ -9357,31 +9261,6 @@
    "cues": []
   },
   {
-   "id": "2130038771940765740",
-   "url": "https://x.com/Chartfest1/status/2130038771940765740",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-07T20:36:32Z",
-   "text": "Where is all the Death Cross chatter on the SOX?\n\nI am so disappointed in you guys. Surely ZH has sent out a tweet or two on it?",
-   "engagement": 66,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "SOX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130632247975821370",
    "url": "https://x.com/VolSignals/status/2130632247975821370",
    "author": "VolSignals",
@@ -9574,23 +9453,6 @@
    "created_at": "2026-12-11T17:43:46Z",
    "text": "TRV weekly: How quickly a stock goes from RS leader to rug pull!  Money management name of the game... https://t.co/lmVfAmhluL",
    "engagement": 65,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2130025143376261281",
-   "url": "https://x.com/JC_ParetsX/status/2130025143376261281",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-07T19:42:22Z",
-   "text": "They keep buying India https://t.co/vuTpXDqUsJ",
-   "engagement": 64,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -10433,31 +10295,6 @@
    "text": "BE: potential..... https://t.co/fe6OJZP1QN",
    "engagement": 54,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2130037173311451432",
-   "url": "https://x.com/pdicarlotrader/status/2130037173311451432",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-07T20:30:10Z",
-   "text": "$SOXX Long Term Support is still in play\n\nWeekly Smart Money Zone ✅\nMonthly Smart Money Band ✅\n\nIdeal time to enter for 12 - 18 month position\n\nShort term is still down trending, but historically an amazing place for those who are patient https://t.co/4zh6BhSFgC",
-   "engagement": 53,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "$SOXX"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -16374,115 +16211,6 @@
    "cues": []
   },
   {
-   "id": "2130034661049106857",
-   "url": "https://x.com/dubidubabap/status/2130034661049106857",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-07T20:20:11Z",
-   "text": "A trade has been spotted in the bitcoin options market that appears to be an investor who profited from a large bet on a decline locking in gains while positioning for a retest of the low near $40,000.\n\n1. On Dec 7, three large options trades hit BlackRock's spot bitcoin ETF ($IBIT) in the same minute.\n\n- Sold 150,000 $27 puts: $40.2M\n- Bought 200,000 $25 puts: $37.8M\n- Traded 50,000 $23 puts: $6.4M\n- Expiry: Jan 15, 2027\n\n2. Tracing back to earlier trades reveals an interesting structure.\n\nOn Nov 30, someone put $5.25M into building 150,000 contracts of a $27/$23 put spread.\n\nThe $27 put was bought at $0.62 then and sold this time at $2.68, a return of about 332% on that option.\n\nIf this was the same investor adjusting the position and the $23 puts were also sold, they recovered a total of $8.8M in cash.\n\nThat fully recoups the initial $5.25M, leaves $3.55M in cash, and secures an options structure that can pay up to an additional $40M on a decline.\n\n3. Converting the IBIT strikes into bitcoin spot prices:\n\n- $27: $47,724\n- $25: $44,189\n- $23: $40,654\n\nThe expiry breakeven for buying the $25 put alone is about $40,849.\n\nInterestingly, bitcoin's low last weekend was $40,953, just 0.73% from the lower strike of the new put spread.\n\n4. Contract count rose 33%, but the maximum payout at expiry falls from $60M to $40M.\n\nAs a $25/$23 put spread, it starts paying at expiry once bitcoin drops below about $44,200 and reaches its maximum near $40,650.\n\nA crash below that doesn't increase the payout.\n\nIt can be read as an efficient restructuring that locks in existing gains and prepares for a retest of the recent low.\n\n5. Downside caution is also visible across the options market.\n\n- IBIT 30-day implied volatility: 90.1% → 76.7%\n- Put-call implied volatility gap: 16.1 pts\n- 1-year average gap: 4.5 pts\n\nThe panic from last week's crash has eased, but the relative premium for downside protection is about 3.6x normal.\n\n6. More worrying over the medium term are outflows from spot ETFs.\n\nOn Dec 3–4, US spot bitcoin ETFs saw about $1.251B in net outflows, about $949M of it from BlackRock's ETF.\n\nTotal bitcoin ETF net outflows over the past month come to about $7B.\n\nIt's worth noting that large downside hedges are being maintained while spot demand hasn't recovered.\n\nBitcoin price levels to watch: $44,200 and $40,650.\n\nThe options expire Jan 15, 2027.\n\nWhether these were the same investor's trades and the final position are not yet confirmed; this needs further verification through the next open-interest update and spot ETF flows.",
-   "engagement": 8,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "volatility"
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "bitcoin"
-    },
-    {
-     "key": "IBIT",
-     "label": "IBIT",
-     "group": "stock",
-     "yahoo": "IBIT",
-     "how": "$IBIT"
-    }
-   ],
-   "stances": [
-    {
-     "key": "IBIT",
-     "label": "IBIT",
-     "group": "stock",
-     "yahoo": "IBIT",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought"
-     ],
-     "how": [
-      "$IBIT"
-     ],
-     "bull_score": 3,
-     "bear_score": 0
-    },
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "said crashing"
-     ],
-     "how": [
-      "bitcoin"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "said crashing"
-     ],
-     "how": [
-      "volatility"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "Bought"
-    },
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    },
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crash"
-    },
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crash"
-    }
-   ]
-  },
-  {
    "id": "2130087459115733492",
    "url": "https://x.com/tculpan/status/2130087459115733492",
    "author": "tculpan",
@@ -17421,6 +17149,23 @@
    "usic": false,
    "created_at": "2026-12-14T17:23:38Z",
    "text": "Here's how to actually build the combined commercial-AI + local-AI work setup I introduced earlier. No special computer or programming knowledge needed — let an AI agent handle everything from finding the right model for your machine to installing, connecting and tuning it.\n\n1. Overall setup\n- ORCA: manage multiple AI agents in one environment\n- Claude Code, Codex, Gemini: commercial AI agents\n- Basalt, Ollama, LM Studio, llama.cpp, etc.: local AI runtimes\n- OpenCode: use local AI as a task-executing agent\n- Qwen, DeepSeek, etc.: models to run locally\nPick programs and models to suit your hardware and goals.\n\n2. Find the local AI that fits your computer\nCPU, GPU, VRAM, RAM and storage differ, so the best model and runtime differ. Ask Claude Code or Codex to analyze your machine and research compatible runtimes, the latest runnable models, suitable quantization, inference speed and memory use, coding/agent ability, and licenses. Don't just pick the biggest model that runs — weigh real speed, accuracy and stability; for agent use, instruction-following and tool-calling matter.\n\n3. Install and connect\nInstall the chosen runtime and model, start a local API server, connect it to OpenCode or a compatible agent. Once connected, local AI can read files, edit code, run terminal commands and tests. Finally enable the local agent in ORCA.\n\n4. Split the work\nCommercial AI: architecture, complex reasoning and decisions, hard problems, task plans and acceptance criteria, final verification.\nLocal AI: repetitive code implementation/edits, document sorting, data preprocessing, running tests and log analysis, file cleanup, routine tasks.\nCommercial AI plans and sets criteria, local AI executes, then automated tests and commercial AI verify. Keep specs, progress and shared rules in files so agents can hand off; route anything local AI can't solve back to commercial AI.\n\n5. Don't know how to install?\nCopy the prompt below to an agent like Claude Code or Codex that can edit files and run the terminal on your machine.\n[Prompt, summarized] Build a multi-agent environment using commercial and local AI to save commercial usage limits and inference cost while maximizing productivity: (1) inspect my hardware and dev environment; (2) research the latest local models and runtimes without limiting to specific ones; (3) compare reasoning, speed, memory, coding, tool-calling, license, compatibility; (4) pick and install from official sources and verify file integrity; (5) optimize GPU/CPU allocation, quantization, context length, memory; (6) set up a local API server and connect OpenCode or a compatible agent; (7) configure ORCA to use Claude Code, Codex, Gemini and local AI together, finding workarounds for incompatibilities; (8) benchmark real file edits, coding, commands, tests and debugging and pick the best combo from measurements; (9) route work by difficulty; (10) set up automated tests, review, rework and escalation to commercial AI; (11) create shared rules, task specs and handoff docs; (12) write startup scripts and a manual that survive reboots; (13) actually install, configure, optimize, test and fix — verify it works, don't just explain; (14) back up the existing setup, don't expose the local API to the internet, and ask before payments, admin-permission changes or deleting important files. Base everything on current official docs, source code and real benchmarks.\n\nAfter setup, keep adjusting the split based on your own work. You don't need a perfect automation system from day one — hand one repetitive task to local AI, check accuracy and speed, and expand gradually. Having AI build your AI work environment is itself a very useful way to use AI.",
+   "engagement": 5,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2132573745202311335",
+   "url": "https://x.com/dubidubabap/status/2132573745202311335",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-14T20:29:36Z",
+   "text": "OpenAI has unveiled 'Skydive', an AI agent that operates your computer in real time by voice and text. It's macOS-only for now, with Windows support planned.\n\n1. Key features\n- Real-time screen recognition and mouse/keyboard control\n- Works across multiple programs\n- Draws and annotates directly on screen\n- Starts working before you finish your voice instruction\n- You can correct and intervene mid-task\n\n2. Performance and availability\n- 17x faster response than the previous Computer Use\n- Up to 26x faster in Fastest mode\n- OSWorld 2.1 task time cut from about 11 minutes to 2\n- For ChatGPT Pro and Business Premium\n\n3. What changes\nI said recently that today's way of using AI is just a transition and that people will end up simply talking to AI. The change is coming much faster than expected. People dislike hassle, and technology has evolved to reduce effort. We'll spend less time learning complex software or prompt writing; you'll describe the result and AI will pick the program and do the work. Software competitiveness will depend on how efficiently AI can access and use it. The era of natural language as the universal computer interface is arriving faster than expected.",
    "engagement": 5,
    "mentions": [],
    "stances": [],
@@ -18590,6 +18335,23 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2132582981823033474",
+   "url": "https://x.com/dubidubabap/status/2132582981823033474",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-14T21:06:18Z",
+   "text": "At the G20 summit, leaders of major countries agreed on the need for AI regulation. I think regulation of high-performance open-source AI is now almost inevitable. Note in particular that the UK prime minister directly mentioned China's open AI models. Lately you can run high-performance AI models on an ordinary home PC and strip out the safeguards; once a model is released, even governments can't fully recall or control it. So I expect regulation to start at the release and distribution stage. Paradoxically, the biggest winners may be the large commercial AI companies. Open-source AI is a strong competitor that keeps commercial AI prices in check; if releasing high-performance models is restricted and safety-verification costs rise, developers without deep pockets will be pushed out. Right now individuals can use high-performance AI cheaply. Whether that lasts depends as much on the direction of regulation as on technology.",
+   "engagement": 0,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   }
  ],
  "media": {
@@ -18646,11 +18408,43 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 330,
+    "posts": 325,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2132573339205939503",
+    "url": "https://x.com/NikkeiAsia/status/2132573339205939503",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-14T20:28:00Z",
+    "text": "Japan nuclear fuel recycling plant goal likely to be pushed back 2 years https://t.co/ApwPXnaUll",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132568222633230414",
+    "url": "https://x.com/NikkeiAsia/status/2132568222633230414",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-14T20:07:40Z",
+    "text": "Predictability, wealth and tech suppliers: Europe offers Asia AI hedge https://t.co/uFRIGUnDVA",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2132552372471628034",
     "url": "https://x.com/NikkeiAsia/status/2132552372471628034",
@@ -27036,118 +26830,6 @@
     "original_text": ""
    },
    {
-    "id": "2130045676402643029",
-    "url": "https://x.com/NikkeiAsia/status/2130045676402643029",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T21:03:58Z",
-    "text": "Top Glove founder gets a grip on lessons from pandemic boom https://t.co/IM364YgPQ8",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130044563112800605",
-    "url": "https://x.com/NikkeiAsia/status/2130044563112800605",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T20:59:32Z",
-    "text": "Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe https://t.co/DfTHa5FwQO",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130034910647779343",
-    "url": "https://x.com/NikkeiAsia/status/2130034910647779343",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T20:21:11Z",
-    "text": "Toyota Tsusho backs German startup that makes 'green' iron with hydrogen in Africa https://t.co/u0CYNLLrd0",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130033806681702837",
-    "url": "https://x.com/NikkeiAsia/status/2130033806681702837",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T20:16:48Z",
-    "text": "Japan to require domestic rockets for launching state-funded satellites https://t.co/kKWreW3kBx",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130032088036339807",
-    "url": "https://x.com/NikkeiAsia/status/2130032088036339807",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T20:09:58Z",
-    "text": "Hong Kong developers make contrarian bet on mainland China property market https://t.co/cv1HCcfYwi",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130031523701068169",
-    "url": "https://x.com/NikkeiAsia/status/2130031523701068169",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T20:07:43Z",
-    "text": "A joint Japan-South Korea Arctic plan is overdue https://t.co/MzRmryMlaK",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130025288545243471",
-    "url": "https://x.com/NikkeiAsia/status/2130025288545243471",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-07T19:42:57Z",
-    "text": "Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger https://t.co/sfcPLs8q5p",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128800536455778471",
     "url": "https://x.com/YonhapNews/status/2128800536455778471",
     "author": "YonhapNews",
@@ -27376,12 +27058,19 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 29,
+   "mentions": 28,
    "traders_mentioning": 10,
-   "bull": 0,
+   "bull": 1,
    "bear": 1,
-   "neutral": 1,
-   "bulls": [],
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [
     {
      "handle": "SqueezeMetrics",
@@ -27390,15 +27079,8 @@
      "lean": "bear"
     }
    ],
-   "neutrals": [
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
-    }
-   ],
-   "score": -0.5,
+   "neutrals": [],
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-14",
@@ -27412,8 +27094,8 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 40,
-   "traders_mentioning": 15,
+   "mentions": 38,
+   "traders_mentioning": 14,
    "bull": 1,
    "bear": 1,
    "neutral": 0,
@@ -27543,19 +27225,13 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 47,
+   "mentions": 45,
    "traders_mentioning": 9,
    "bull": 0,
-   "bear": 2,
+   "bear": 1,
    "neutral": 0,
    "bulls": [],
    "bears": [
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "bear"
-    },
     {
      "handle": "KillaXBT",
      "name": "Killa",
@@ -30027,35 +29703,6 @@
    }
   },
   {
-   "key": "IBIT",
-   "label": "IBIT",
-   "group": "stock",
-   "always": false,
-   "yahoo": "IBIT",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-14",
-    "close": 26.405
-   }
-  },
-  {
    "key": "XLE",
    "label": "XLE",
    "group": "stock",
@@ -30266,15 +29913,15 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 47,
+   "n": 45,
    "traders": 9
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 40,
-   "traders": 15
+   "n": 38,
+   "traders": 14
   },
   {
    "key": "NVDA",
@@ -30294,7 +29941,7 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 29,
+   "n": 28,
    "traders": 10
   },
   {
@@ -30825,13 +30472,6 @@
   {
    "key": "IBB",
    "label": "IBB",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "IBIT",
-   "label": "IBIT",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -32065,7 +31705,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -33681,7 +33321,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -35898,8 +35538,8 @@
      },
      {
       "key": "BTC",
-      "n": 4,
-      "lean": "bear"
+      "n": 3,
+      "lean": null
      },
      {
       "key": "SEMIS",
@@ -35918,8 +35558,8 @@
      },
      {
       "key": "VIX",
-      "n": 8,
-      "lean": "neutral"
+      "n": 7,
+      "lean": "bull"
      },
      {
       "key": "BONDS",
@@ -36302,7 +35942,7 @@
      },
      {
       "key": "BTC",
-      "n": 33,
+      "n": 32,
       "lean": "bear"
      },
      {
@@ -37756,93 +37396,6 @@
    "pct": -2.99,
    "aligned": false,
    "excerpt": "Dec 8 Korean stocks\nForeigners sold 1 trillion won, yet the Kospi rose 2%.\n\nWhat to watch in today's market is the size of the rebound and where the money moved.\n\n1. Kospi and Kosdaq rebound sharply\n- Kospi 5,328.41 (+2.00%)\n- Kosdaq 729.53"
-  },
-  {
-   "post_id": "2130034661049106857",
-   "url": "https://x.com/dubidubabap/status/2130034661049106857",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-07T20:20:11Z",
-   "key": "IBIT",
-   "label": "IBIT",
-   "group": "stock",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought"
-   ],
-   "yahoo": "IBIT",
-   "proxy_note": "priced via IBIT",
-   "price_then": {
-    "date": "2026-12-07",
-    "close": 26.96
-   },
-   "price_now": {
-    "date": "2026-12-14",
-    "close": 26.405
-   },
-   "pct": -2.06,
-   "aligned": false,
-   "excerpt": "A trade has been spotted in the bitcoin options market that appears to be an investor who profited from a large bet on a decline locking in gains while positioning for a retest of the low near $40,000.\n\n1. On Dec 7, three large options trad"
-  },
-  {
-   "post_id": "2130034661049106857",
-   "url": "https://x.com/dubidubabap/status/2130034661049106857",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-07T20:20:11Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "said crashing"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-07",
-    "close": 47403.4336
-   },
-   "price_now": {
-    "date": "2026-12-14",
-    "close": 46663.1602
-   },
-   "pct": -1.56,
-   "aligned": true,
-   "excerpt": "A trade has been spotted in the bitcoin options market that appears to be an investor who profited from a large bet on a decline locking in gains while positioning for a retest of the low near $40,000.\n\n1. On Dec 7, three large options trad"
-  },
-  {
-   "post_id": "2130034661049106857",
-   "url": "https://x.com/dubidubabap/status/2130034661049106857",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-07T20:20:11Z",
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "said crashing"
-   ],
-   "yahoo": "^VIX",
-   "proxy_note": "priced via ^VIX",
-   "price_then": {
-    "date": "2026-12-07",
-    "close": 23.26
-   },
-   "price_now": {
-    "date": "2026-12-14",
-    "close": 23.68
-   },
-   "pct": 1.81,
-   "aligned": false,
-   "excerpt": "A trade has been spotted in the bitcoin options market that appears to be an investor who profited from a large bet on a decline locking in gains while positioning for a retest of the low near $40,000.\n\n1. On Dec 7, three large options trad"
   },
   {
    "post_id": "2130415406309646521",
@@ -57727,14 +57280,14 @@
      "traders": {}
     },
     "VIX": {
-     "bull": 0,
+     "bull": 1,
      "bear": 1,
-     "neutral": 1,
-     "score": -0.5,
-     "mentions": 29,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 28,
      "traders": {
-      "SqueezeMetrics": "bear",
-      "dubidubabap": "neutral"
+      "dubidubabap": "bull",
+      "SqueezeMetrics": "bear"
      }
     },
     "SEMIS": {
@@ -57742,7 +57295,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 40,
+     "mentions": 38,
      "traders": {
       "dubidubabap": "bull",
       "JLawStock": "bear"
@@ -57784,12 +57337,11 @@
     },
     "BTC": {
      "bull": 0,
-     "bear": 2,
+     "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 47,
+     "mentions": 45,
      "traders": {
-      "dubidubabap": "bear",
       "KillaXBT": "bear"
      }
     },
@@ -58670,16 +58222,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "IBIT": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 1,
-     "traders": {
-      "dubidubabap": "bull"
-     }
-    },
     "XLE": {
      "bull": 0,
      "bear": 0,
@@ -59219,10 +58761,6 @@
     "date": "2026-12-14",
     "close": 253.77
    },
-   "IBIT": {
-    "date": "2026-12-14",
-    "close": 26.405
-   },
    "XLE": {
     "date": "2026-12-14",
     "close": 58.415
@@ -59381,7 +58919,6 @@
    "ETN",
    "META",
    "MOD",
-   "IBIT",
    "XLE",
    "IGV",
    "AAPL",
@@ -59432,5 +58969,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-14T19:13:03Z"
+ "desk_updated": "2026-12-14T21:15:37Z"
 }

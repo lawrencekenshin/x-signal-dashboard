@@ -84,78 +84,6 @@
 "Crypto's always been the fastest horse: to the downside, to the upside, and to PQAI.\n\nThe antagonist will become the protagonist; AI will lift the importance of blockchains to new heights. \n\nThose who capitulated never believed to begin with."
 ],
 [
-"VitalikButerin",
-"2130159061694119978",
-"2026-12-08T04:34:31Z",
-410,
-52,
-76,
-15,
-27,
-49807,
-"My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get that on mainnet by June.\n\nA big part of the urgency for me is privacy protocols. The P in CROPS is super important! Given the state of bn254, today there's no good option for doing $100m-scale things privately.\n\nleanPCS allows onchain STARK verification, and so we can get back to having strong privacy protocols, and at the same time we get stronger properties:\n\n* No trusted setup\n* Significantly faster client-side proving\n* Shared cryptography and FV tool chain with the consensus layer\n\nMy understanding is that FV for most of the ingredients in aggregate leanPCS verification is already done. We basically need to put the pieces together, finalize details, make devnets, in parallel build user-facing wallets and protocols that use it, and get it out there.\n\nThe most bare-bones version of this would leave leanSPHINCS out of the aggregation at the beginning, so at first any cryptography risk would be bound to leanPCS users, and not basically everyone who needs to be quantum-safe and did not go the \"SPHINCS-written-in-EVM smart contract wallet\" route. Whether or not to do this depends on how mature the FV situation will be within a few months."
-],
-[
-"DefiLlama",
-"2130157648020681117",
-"2026-12-08T04:28:54Z",
-20,
-1,
-4,
-0,
-3,
-3635,
-"Total DeFi TVL has fallen below $60B, down 64% from its peak last October. https://t.co/Ld7ZC6wQZc"
-],
-[
-"VitalikButerin",
-"2130154239066562998",
-"2026-12-08T04:15:21Z",
-688,
-61,
-157,
-25,
-67,
-84205,
-"AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute.\n\nIt really is feeling like the set of tasks for which local is \"good enough\" is expanding rapidly. https://t.co/Jmij7qwtEw"
-],
-[
-"WuBlockchain",
-"2130150487295164720",
-"2026-12-08T04:00:27Z",
-23,
-2,
-15,
-1,
-6,
-9213,
-"Adam Back Says Bitcoin Could Adopt Quantum-Resistant SHRINCS Signatures and Phase Out Elliptic-Curve Cryptographyin 2028\n\nBlockstream co-founder and CEO Adam Back said Bitcoin could introduce the hash-based, quantum-resistant SHRINCS signature scheme through a Taproot v2 upgrade in 2028 to address potential cryptographic threats from quantum computing and AI. \n\nThe proposal would allow users to gradually phase out elliptic-curve cryptography (ECC) on an opt-in basis. Back cited Bitcoin's previous signature upgrades, including P2SH in 2012, P2WSH in 2017, and Schnorr signatures and Taproot in 2021. He added that SHRINCS research began in the summer of 2025."
-],
-[
-"WuBlockchain",
-"2130150378100658608",
-"2026-12-08T04:00:01Z",
-18,
-1,
-8,
-0,
-0,
-8084,
-"Cathie Wood: Bitcoin's Faster Response to Security Risks Is Good News\n\nARK Invest founder Cathie Wood @CathieDWood said Bitcoin developers had already been addressing quantum risks, while new challenges from AI have helped bring the ecosystem toward consensus. She views the rapid response to security issues across Bitcoin and the broader crypto ecosystem as good news. \n\nJoining the discussion, ARK research director Frank Downing said developers were collaborating and preparing an upgrade proposal faster than he had expected. Wood added that institutions had focused primarily on quantum risks, without anticipating that AI could pose a threat sooner. With a clearer path forward and timeline, she believes institutions should keep an open mind."
-],
-[
-"WuBlockchain",
-"2130143749800132872",
-"2026-12-08T03:33:40Z",
-9,
-0,
-11,
-0,
-1,
-2364,
-"OKX Founder Star Xu Slams F2Pool Co-Founder Chun Wang's Proposal to Redistribute Satoshi's Bitcoin to Miners as \"Shortsighted and Selfish\"\n\nOKX founder Star Xu criticized a proposal by Chun Wang, co-founder of major Bitcoin mining pool F2Pool, to redistribute dormant Bitcoin as mining rewards, calling it \"extremely shortsighted and selfish.\" Xu warned that reallocating Satoshi Nakamoto's BTC would fundamentally undermine nearly two decades of trust in Bitcoin. Citing the 2017 Bitcoin fork wars and the subsequent BCH and BSV disputes, he argued that protecting existing asset ownership is a fundamental principle of Bitcoin. Xu also suggested exploring a hybrid signature scheme combining P-521 and SHRINCS to strengthen Bitcoin's post-quantum security."
-],
-[
 "WuBlockchain",
 "2130184260124627190",
 "2026-12-08T06:14:39Z",
@@ -3058,5 +2986,29 @@
 0,
 7249,
 "South Korea's Largest Crypto Exchange Upbit to List BNB, BANK and ZEST; Bithumb Adds MEME and QNT\n\nUpbit, South Korea's largest cryptocurrency exchange by trading volume, announced it will list BNB, Lorenzo Protocol (BANK) and Zest Protocol (ZEST) on December 15. BNB will be available in KRW, BTC and USDT markets, while BANK and ZEST will trade against BTC and USDT. Trading is scheduled to begin at 04:00 UTC for BNB and 04:30 UTC for BANK and ZEST. Separately, Bithumb, South Korea's second-largest crypto exchange, announced plans to list Memecoin (MEME) and Quant (QNT) in its KRW market, with trading times and supported networks to be announced later."
+],
+[
+"WuBlockchain",
+"2132683795769987368",
+"2026-12-15T03:46:54Z",
+17,
+2,
+13,
+0,
+2,
+10087,
+"Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys\n\nSecurity researcher Juliano Rizzo highlighted a recent study in which researchers analyzed approximately 10.7 billion digital signatures across Bitcoin, Ethereum, Solana, Cardano and internet security protocols, recovering 410,566 private keys due to flaws in nonce generation and reuse. Most were one-off Cardano keys with zero balances. The recovered blockchain keys controlled approximately $6.6 million in assets as of the respective data cutoffs, with just 678 Bitcoin Taproot keys controlling nearly 103 BTC and accounting for 98% of the total exposed asset value.\n\nThe researchers reported vulnerabilities affecting two wallet addresses associated with a major crypto exchange, but both reports were closed as duplicates, and the affected funds remained in vulnerable wallets at the time of writing. Some vulnerable software implementations remain unidentified, and the amount of funds still at risk is unknown. Rizzo warned that fixing nonce generation does not restore the security of previously compromised private keys."
+],
+[
+"VitalikButerin",
+"2132693883742249316",
+"2026-12-15T04:27:00Z",
+515,
+63,
+100,
+19,
+75,
+72125,
+"Have been slowly improving lunarproxy lately (local AI proxy that does various privacy stuff incl zkapi so you can use remote models without revealing who the request came from)\n\nhttps://t.co/f7P6KyFHQN\n\nThis is what it looks like to use. Still very alpha software! https://t.co/0GrpB38bfU"
 ]
 ]

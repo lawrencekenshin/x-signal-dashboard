@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:12:31Z",
+ "generated_at": "2026-12-16T01:14:38Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 19,
  "history_start": "2026-11-28",
@@ -225,15 +225,36 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 11,
+   "posts": 14,
    "mentions": {
-    "SILVER": 2,
+    "SILVER": 3,
     "GOLD": 1,
     "OIL": 1,
     "UNG": 1,
-    "USD": 2
+    "USD": 3,
+    "DJTA": 1,
+    "EUR": 1
    },
    "markets": [
+    {
+     "key": "SILVER",
+     "label": "Silver",
+     "group": "commodity",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-15T23:27:07Z",
+      "id": "2132980805828006118",
+      "url": "https://x.com/PeterLBrandt/status/2132980805828006118"
+     },
+     "reasons": [
+      "said bought"
+     ],
+     "lean": "bull"
+    },
     {
      "key": "UNG",
      "label": "UNG",
@@ -347,7 +368,7 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 11,
+   "posts": 12,
    "mentions": {
     "NVDA": 1,
     "RUT": 1
@@ -569,7 +590,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 50,
+   "posts": 52,
    "mentions": {
     "GOLD": 2,
     "SILVER": 1,
@@ -730,9 +751,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 83,
+   "posts": 85,
    "mentions": {
-    "SPX": 34,
+    "SPX": 35,
     "VIX": 11
    },
    "markets": [
@@ -1599,7 +1620,7 @@
    "usic": false,
    "why": "Tech equity analyst with 20 years in research and industry, posting from Hong Kong.",
    "url": "https://x.com/sssjeffpu",
-   "posts": 3,
+   "posts": 4,
    "mentions": {
     "SEMIS": 2,
     "NVDA": 1,
@@ -1617,12 +1638,12 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 23,
+   "posts": 22,
    "mentions": {
     "SPX": 2,
     "SAMSUNG": 1,
     "SKHYNIX": 2,
-    "NVDA": 6,
+    "NVDA": 5,
     "SEMIS": 5,
     "TSMC": 1,
     "TAIEX": 1
@@ -1660,7 +1681,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 43,
+   "posts": 44,
    "mentions": {
     "NVDA": 8,
     "SPX": 12,
@@ -3956,6 +3977,54 @@
      "dir": "bull",
      "reason": "called the chart constructive",
      "match": "nice chart"
+    }
+   ]
+  },
+  {
+   "id": "2132980805828006118",
+   "url": "https://x.com/PeterLBrandt/status/2132980805828006118",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-15T23:27:07Z",
+   "text": "Comment on Silver\nThe bottom in Silver will take place when all the retail traders who bought above $90 puke out their position and swear they will never trade Silver again https://t.co/6e6bHsAd8Y",
+   "engagement": 302,
+   "mentions": [
+    {
+     "key": "SILVER",
+     "label": "Silver",
+     "group": "commodity",
+     "yahoo": "SI=F",
+     "how": "Silver"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SILVER",
+     "label": "Silver",
+     "group": "commodity",
+     "yahoo": "SI=F",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "Silver"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
     }
    ]
   },
@@ -6526,6 +6595,23 @@
    "cues": []
   },
   {
+   "id": "2132977774453264448",
+   "url": "https://x.com/JC_ParetsX/status/2132977774453264448",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-15T23:15:04Z",
+   "text": "If you think stocks are going to collapse and a recession is coming, I don't see anything wrong with aggressively positioning your portfolio to profit from that outcome and rooting for terrible things to happen to those stocks, companies and shareholders. What's wrong with that?",
+   "engagement": 127,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130743722929455302",
    "url": "https://x.com/pdicarlotrader/status/2130743722929455302",
    "author": "pdicarlotrader",
@@ -8584,6 +8670,31 @@
    "cues": []
   },
   {
+   "id": "2132982909493801192",
+   "url": "https://x.com/PeterLBrandt/status/2132982909493801192",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-15T23:35:29Z",
+   "text": "Under 19,000 $DJTA is cooked goose https://t.co/QO6jR4QxTG",
+   "engagement": 78,
+   "mentions": [
+    {
+     "key": "DJTA",
+     "label": "DJTA",
+     "group": "stock",
+     "yahoo": "DJTA",
+     "how": "$DJTA"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130701004773503407",
    "url": "https://x.com/VolSignals/status/2130701004773503407",
    "author": "VolSignals",
@@ -8764,6 +8875,23 @@
    "usic": false,
    "created_at": "2026-12-15T11:42:22Z",
    "text": "Yesterday's put/call ratio was 1.01 yesterday. Two days ago it was .83.\n\nMy original pinned tweet works just fine",
+   "engagement": 77,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2132977926895259667",
+   "url": "https://x.com/VolSignals/status/2132977926895259667",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-15T23:15:41Z",
+   "text": "Tops or bottoms- whether lasting or temporary- often happen with the options cycle\n\nCase in point- November 20th https://t.co/CmAgrFKpnf",
    "engagement": 77,
    "mentions": [],
    "stances": [],
@@ -9206,6 +9334,38 @@
      "group": "taiwan",
      "yahoo": "TSM",
      "how": "TSMC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2132990032390816064",
+   "url": "https://x.com/PeterLBrandt/status/2132990032390816064",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-16T00:03:47Z",
+   "text": "The forex pair $EUR.USD has made its annual low or high more than 70% of the past 50 years (using weighted European currencies prior to creation of Euro). \nWe are looking to 2027 as another January high, then down again https://t.co/lUK97XlsSX",
+   "engagement": 68,
+   "mentions": [
+    {
+     "key": "USD",
+     "label": "US dollar",
+     "group": "fx",
+     "yahoo": "DX-Y.NYB",
+     "how": "USD"
+    },
+    {
+     "key": "EUR",
+     "label": "EUR",
+     "group": "stock",
+     "yahoo": "EUR",
+     "how": "$EUR"
     }
    ],
    "stances": [],
@@ -9964,6 +10124,31 @@
    "usic": false,
    "created_at": "2026-12-15T15:30:26Z",
    "text": "Who sells puts into a 3.2% down week?\n\nLast week somebody sold about 59,000 S&amp;P put spreads in one afternoon.\n\nThen about 24,000 more on Friday.\n\nThese are the same accounts every week.. and last week was no different 🧵 https://t.co/q2JXGyuaE9",
+   "engagement": 61,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2132996724641681866",
+   "url": "https://x.com/VolSignals/status/2132996724641681866",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-16T00:30:22Z",
+   "text": "S&amp;P options are priced for a calmer market than the one we just had.\n\nCboe has 1 month implied vol at about 21 against 29 realized.. the 6th percentile of the last year\n\nSo who's usually right, the options or the tape?\n\nI went back to 1990 🧵 https://t.co/Ll3Tk6J5pl",
    "engagement": 61,
    "mentions": [
     {
@@ -12346,6 +12531,23 @@
    "cues": []
   },
   {
+   "id": "2132995821818064928",
+   "url": "https://x.com/McClellanOsc/status/2132995821818064928",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-16T00:26:47Z",
+   "text": "When these metrics inevitably revert to the mean, get ready for news reports of how things have gotten XYZ% worse than 2026. https://t.co/1JoH2ouNjR",
+   "engagement": 32,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130691222071046276",
    "url": "https://x.com/VolSignals/status/2130691222071046276",
    "author": "VolSignals",
@@ -14151,6 +14353,23 @@
    "cues": []
   },
   {
+   "id": "2132988627588428002",
+   "url": "https://x.com/JC_ParetsX/status/2132988627588428002",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-15T23:58:12Z",
+   "text": "Contrary to popular belief, you do not need a chart to do technical analysis on financial markets. https://t.co/GcteNbTUGQ",
+   "engagement": 17,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2127901633396777381",
    "url": "https://x.com/Speculator_io/status/2127901633396777381",
    "author": "Speculator_io",
@@ -15757,6 +15976,23 @@
    ]
   },
   {
+   "id": "2133003642336850095",
+   "url": "https://x.com/sssjeffpu/status/2133003642336850095",
+   "author": "sssjeffpu",
+   "name": "Jeff Pu",
+   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-16T00:57:52Z",
+   "text": "Interesting post; recap our earlier view : \n\nOn Nov 30 → Anthropic Nov–Jan ARR positive (~+10% MoM in Nov from end-Oct $81bn), suggesting $89bn by end-Nov. We expect Jan to be strong too, despite the expert call’s view of demand pull-in from Jan to Dec. https://t.co/h4SGMfVn9n https://t.co/1ArMoHxvY8",
+   "engagement": 10,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130446896074568050",
    "url": "https://x.com/basso_tom/status/2130446896074568050",
    "author": "basso_tom",
@@ -16603,6 +16839,23 @@
    "usic": false,
    "created_at": "2026-12-15T13:00:03Z",
    "text": "Smart Money / Dumb Money Confidence (2026-12-14)\n\n• Smart Money 0.65 | Very Optimistic\n• Dumb Money 0.41 | Neutral\n\nSee whether investor confidence supports the latest market move: https://t.co/1ECXtRPlEo https://t.co/nBCJq6d2yV",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2132990831246328061",
+   "url": "https://x.com/dubidubabap/status/2132990831246328061",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-16T00:06:57Z",
+   "text": "I recently got a Costco membership and went, and it made me think again about what makes a company succeed over the long term.\n\nI had only used the Traders store near my home, but visited out of curiosity — overall the product quality was quite good and prices were low for the quality.\n\nEspecially with food, I [could pick up] things that looked tasty without much hesitation…",
    "engagement": 6,
    "mentions": [],
    "stances": [],
@@ -17713,31 +17966,6 @@
    "cues": []
   },
   {
-   "id": "2130465160334827659",
-   "url": "https://x.com/trendforce/status/2130465160334827659",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-09T00:50:51Z",
-   "text": "From #Huawei’s Ascend to in-house silicon: How China’s cloud giants are reducing #NVIDIA reliance. https://t.co/E9MrEJQCu9",
-   "engagement": 0,
-   "mentions": [
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "NVIDIA"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2130582878715281733",
    "url": "https://x.com/dubidubabap/status/2130582878715281733",
    "author": "dubidubabap",
@@ -18012,7 +18240,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 85,
+    "posts": 88,
     "category": "media"
    },
    {
@@ -18023,7 +18251,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 65,
+    "posts": 63,
     "category": "media"
    },
    {
@@ -18050,6 +18278,198 @@
    }
   ],
   "posts": [
+   {
+    "id": "2133000980564242928",
+    "url": "https://x.com/NikkeiAsia/status/2133000980564242928",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-16T00:47:17Z",
+    "text": "South Korea can't shake shadow of 2024 martial law decree https://t.co/zowEXxczEm",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2133000930140332123",
+    "url": "https://x.com/NikkeiAsia/status/2133000930140332123",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-16T00:47:05Z",
+    "text": "Japan's Terumo builds nearly $4bn M&amp;A war chest to chase rivals Medtronic, J&amp;J\nhttps://t.co/S2kZJr2VLU",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132999392512864564",
+    "url": "https://x.com/TheKoreaHerald/status/2132999392512864564",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-16T00:40:59Z",
+    "text": "Seoul shares open sharply lower amid renewed AI, inflation woes\n#Kospi #Kosdaq #stocks #updates \nhttps://t.co/rOll2aER6X https://t.co/sjzwcgvB9F",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132997621820145870",
+    "url": "https://x.com/JoongAngDaily/status/2132997621820145870",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-16T00:33:56Z",
+    "text": "Korea's economy continues to grow. So why is consumption in a funk? \nhttps://t.co/w0VhiFZhFP",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132997354550685702",
+    "url": "https://x.com/JoongAngDaily/status/2132997354550685702",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-16T00:32:53Z",
+    "text": "President Lee Jae Myung urged Chinese President Xi Jinping to sustain \"constructive efforts\" toward peace on the Korean Peninsula when the two leaders convened on the sidelines of the Group of 20 (G20) summit on Tuesday. https://t.co/izXVERQfVL",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132996683361403133",
+    "url": "https://x.com/NikkeiAsia/status/2132996683361403133",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-16T00:30:13Z",
+    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n\nJapan bond yields fall as foreign investors reassess fiscal risks\nhttps://t.co/9J3yL9x1j4 https://t.co/EHSZY7PAMv",
+    "engagement": 10,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132993624354722282",
+    "url": "https://x.com/NikkeiAsia/status/2132993624354722282",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-16T00:18:03Z",
+    "text": "South Korea's HD Hyundai Electric bets $85mn on US AI power boom\nhttps://t.co/HeZkKUcojE",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132991584287293480",
+    "url": "https://x.com/TheKoreaHerald/status/2132991584287293480",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-16T00:09:57Z",
+    "text": "South Korea and India on Tuesday discussed plans to install satellite navigation equipment in each other’s countries at the first meeting of their joint space working group in Bengaluru, India. \n\nhttps://t.co/lQdArYu5wI https://t.co/Mq3dXk4uZv",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132991402426421465",
+    "url": "https://x.com/TheKoreaHerald/status/2132991402426421465",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-16T00:09:14Z",
+    "text": "LG Innotek will invest 3 trillion won ($2.24 billion) in chip substrate production in South Korea and Vietnam through 2030, as the Korean electronic components-maker seeks to diversify beyond its core iPhone camera module business and tap growing demand for artificial https://t.co/M0ztxTXgp9",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132991234754924982",
+    "url": "https://x.com/TheKoreaHerald/status/2132991234754924982",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-16T00:08:34Z",
+    "text": "HD Hyundai Electric plans to invest 591.9 billion won ($441.7 million) to expand production in South Korea and the US, as the global rollout of artificial intelligence data centers and upgrades to aging power grids drive demand for electrical equipment. \n\nhttps://t.co/4VDcILaFPQ https://t.co/6AZtx0aUuI",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132990785716896020",
+    "url": "https://x.com/NikkeiAsia/status/2132990785716896020",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-16T00:06:47Z",
+    "text": "Japan records trade deficit for 7th month in a row in November https://t.co/IuGjfvDE42",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2132985434443518018",
+    "url": "https://x.com/NikkeiAsia/status/2132985434443518018",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-15T23:45:31Z",
+    "text": "Japan's Sumitomo teams with UK fund on Namibia copper mine project\nhttps://t.co/pW1drOCbcR",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2132976555676602398",
     "url": "https://x.com/JoongAngDaily/status/2132976555676602398",
@@ -26243,182 +26663,6 @@
     "original_text": ""
    },
    {
-    "id": "2130468414162456866",
-    "url": "https://x.com/JoongAngDaily/status/2130468414162456866",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-09T01:03:46Z",
-    "text": "A senior National Intelligence Service (NIS) counterintelligence official who was working to free a Korean chip engineer jailed in China has died, multiple sources confirmed. \n\nhttps://t.co/RIJFg86n0y",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130466986308129185",
-    "url": "https://x.com/NikkeiAsia/status/2130466986308129185",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-09T00:58:06Z",
-    "text": "Hyundai looks to jump-start Japan sales with EV van amid home struggles\nhttps://t.co/KDwLKpKfCT",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130463488833134811",
-    "url": "https://x.com/NikkeiAsia/status/2130463488833134811",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-09T00:44:12Z",
-    "text": "ADB revises up growth forecasts for Vietnam, Thailand, Indonesia https://t.co/8ORPCdEDNi",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130462359537758227",
-    "url": "https://x.com/NikkeiAsia/status/2130462359537758227",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-09T00:39:43Z",
-    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n \nJapan plans 80% tax deferral on business divestments to spur restructuring\nhttps://t.co/PdIY6hy3IZ",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130461143131156807",
-    "url": "https://x.com/TheKoreaHerald/status/2130461143131156807",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-09T00:34:53Z",
-    "text": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision\n#Kospi #Kosdaq #stocks #updates\nhttps://t.co/UeVMDNWuO0 https://t.co/vVlSZWTriC",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130459082871996856",
-    "url": "https://x.com/JoongAngDaily/status/2130459082871996856",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-09T00:26:42Z",
-    "text": "A government recommendation program lets eligible SME hires bypass some E-7-1 visa requirements in 27 designated occupations.\nhttps://t.co/Uchf3jxscS",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130458838394445865",
-    "url": "https://x.com/JoongAngDaily/status/2130458838394445865",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-09T00:25:43Z",
-    "text": "Russia's embassy in Seoul rebuked British Ambassador Colin Crooks for commenting on South Korea's ties with Moscow, saying the two countries can manage their relationship without \"unsolicited instructions.”\n\nhttps://t.co/cV3iaMYnpH",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130458313716277720",
-    "url": "https://x.com/NikkeiAsia/status/2130458313716277720",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-09T00:23:38Z",
-    "text": "Kawasaki Heavy to restart LNG tanker building with dormant dock\nhttps://t.co/7JAaGhBc0U",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130457767026511951",
-    "url": "https://x.com/NikkeiAsia/status/2130457767026511951",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-09T00:21:28Z",
-    "text": "Samsung Electronics to buy US Modexus Solutions for $14.5 billion https://t.co/u00BBxUPOL",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130457734470308315",
-    "url": "https://x.com/JoongAngDaily/status/2130457734470308315",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-09T00:21:20Z",
-    "text": "Samsung Electronics is set to acquire U.S. data center cooling company Modexus Solutions for approximately $14.5 billion — the largest overseas acquisition ever by a Korean company — as it moves to cash in on soaring demand for cooling AI data centers.\n\nhttps://t.co/QxnHWUg61n",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130453250847449417",
-    "url": "https://x.com/NikkeiAsia/status/2130453250847449417",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-09T00:03:31Z",
-    "text": "South Korea calls Trump's chip policy 'contradictory' https://t.co/8DWQnavWfU",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128800536455778471",
     "url": "https://x.com/YonhapNews/status/2128800536455778471",
     "author": "YonhapNews",
@@ -26476,7 +26720,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 130,
+   "mentions": 131,
    "traders_mentioning": 26,
    "bull": 2,
    "bear": 7,
@@ -26770,7 +27014,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 34,
+   "mentions": 33,
    "traders_mentioning": 14,
    "bull": 0,
    "bear": 2,
@@ -26921,15 +27165,22 @@
    "always": true,
    "yahoo": "SI=F",
    "proxy_note": "priced via SI=F",
-   "mentions": 3,
+   "mentions": 4,
    "traders_mentioning": 2,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "PeterLBrandt",
+     "name": "The Factor Report",
+     "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-15",
@@ -27014,7 +27265,7 @@
    "always": true,
    "yahoo": "DX-Y.NYB",
    "proxy_note": "priced via DXY",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -28280,6 +28531,44 @@
    }
   },
   {
+   "key": "DJTA",
+   "label": "DJTA",
+   "group": "stock",
+   "always": false,
+   "yahoo": "DJTA",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
+  },
+  {
+   "key": "EUR",
+   "label": "EUR",
+   "group": "stock",
+   "always": false,
+   "yahoo": "EUR",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
+  },
+  {
    "key": "XLF",
    "label": "XLF",
    "group": "stock",
@@ -29507,7 +29796,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 130,
+   "n": 131,
    "traders": 26
   },
   {
@@ -29518,18 +29807,18 @@
    "traders": 7
   },
   {
-   "key": "NVDA",
-   "label": "NVIDIA",
-   "group": "stock",
-   "n": 34,
-   "traders": 14
-  },
-  {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
    "n": 34,
    "traders": 13
+  },
+  {
+   "key": "NVDA",
+   "label": "NVIDIA",
+   "group": "stock",
+   "n": 33,
+   "traders": 14
   },
   {
    "key": "NDX",
@@ -29598,7 +29887,7 @@
    "key": "USD",
    "label": "US dollar",
    "group": "fx",
-   "n": 6,
+   "n": 7,
    "traders": 4
   },
   {
@@ -29658,6 +29947,13 @@
    "traders": 2
   },
   {
+   "key": "SILVER",
+   "label": "Silver",
+   "group": "commodity",
+   "n": 4,
+   "traders": 2
+  },
+  {
    "key": "TAIEX",
    "label": "TAIEX",
    "group": "taiwan",
@@ -29703,13 +29999,6 @@
    "key": "MSFT",
    "label": "MSFT",
    "group": "stock",
-   "n": 3,
-   "traders": 2
-  },
-  {
-   "key": "SILVER",
-   "label": "Silver",
-   "group": "commodity",
    "n": 3,
    "traders": 2
   },
@@ -29910,6 +30199,13 @@
    "traders": 1
   },
   {
+   "key": "DJTA",
+   "label": "DJTA",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "DLR",
    "label": "DLR",
    "group": "stock",
@@ -29954,6 +30250,13 @@
   {
    "key": "ETSY",
    "label": "ETSY",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "EUR",
+   "label": "EUR",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -30389,14 +30692,14 @@
     "group": "crypto"
    },
    {
-    "key": "NVDA",
-    "label": "NVIDIA",
-    "group": "stock"
-   },
-   {
     "key": "SEMIS",
     "label": "Semiconductors",
     "group": "sector"
+   },
+   {
+    "key": "NVDA",
+    "label": "NVIDIA",
+    "group": "stock"
    },
    {
     "key": "NDX",
@@ -30490,12 +30793,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -30591,12 +30894,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -30692,13 +30995,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 3,
+      "key": "SEMIS",
+      "n": 5,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 5,
+      "key": "NVDA",
+      "n": 3,
       "lean": null
      },
      {
@@ -30793,12 +31096,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -30894,12 +31197,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -30995,13 +31298,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -31096,12 +31399,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31147,7 +31450,7 @@
      },
      {
       "key": "USD",
-      "n": 2,
+      "n": 3,
       "lean": null
      }
     ]
@@ -31197,12 +31500,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31298,12 +31601,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31399,12 +31702,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31500,12 +31803,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31601,13 +31904,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -31702,12 +32005,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31803,12 +32106,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -31904,13 +32207,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 2,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NVDA",
+      "n": 2,
       "lean": null
      },
      {
@@ -32005,12 +32308,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32106,13 +32409,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 2,
+      "key": "NVDA",
+      "n": 0,
       "lean": null
      },
      {
@@ -32207,12 +32510,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32308,12 +32611,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32409,13 +32712,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -32510,12 +32813,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32611,12 +32914,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32712,12 +33015,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32804,7 +33107,7 @@
      },
      {
       "key": "SPX",
-      "n": 34,
+      "n": 35,
       "lean": "bull"
      },
      {
@@ -32813,12 +33116,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -32914,12 +33217,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 2,
       "lean": null
      },
@@ -33015,12 +33318,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33116,12 +33419,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33217,12 +33520,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33318,12 +33621,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33419,12 +33722,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33520,14 +33823,14 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 1,
       "lean": "bear"
+     },
+     {
+      "key": "NVDA",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "NDX",
@@ -33621,12 +33924,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33722,12 +34025,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33823,12 +34126,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -33924,13 +34227,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 2,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NVDA",
+      "n": 2,
       "lean": null
      },
      {
@@ -34025,12 +34328,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -34126,13 +34429,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -34227,12 +34530,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -34328,12 +34631,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -34429,12 +34732,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -34530,14 +34833,14 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 3,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 2,
       "lean": null
+     },
+     {
+      "key": "NVDA",
+      "n": 3,
+      "lean": "bear"
      },
      {
       "key": "NDX",
@@ -34631,12 +34934,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 1,
       "lean": null
      },
@@ -34732,12 +35035,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 1,
       "lean": null
      },
@@ -34833,13 +35136,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 2,
+      "key": "NVDA",
+      "n": 1,
       "lean": null
      },
      {
@@ -34934,12 +35237,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 6,
+      "key": "SEMIS",
+      "n": 5,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 5,
       "lean": null
      },
@@ -35035,13 +35338,13 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 2,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "NVDA",
+      "n": 2,
       "lean": null
      },
      {
@@ -35136,14 +35439,14 @@
       "lean": null
      },
      {
-      "key": "NVDA",
-      "n": 8,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 10,
       "lean": "bull"
+     },
+     {
+      "key": "NVDA",
+      "n": 8,
+      "lean": "bear"
      },
      {
       "key": "NDX",
@@ -35237,12 +35540,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -35338,12 +35641,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -35439,12 +35742,12 @@
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -35540,12 +35843,12 @@
       "lean": "bear"
      },
      {
-      "key": "NVDA",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "NVDA",
       "n": 0,
       "lean": null
      },
@@ -35917,6 +36220,35 @@
    "pct": -6.75,
    "aligned": false,
    "excerpt": "Nasdaq futures bounced strongly today from the weekly M.E.T.A. I highlighted last week, reaching 28,000 tonight.\n\nJudging how long a move can last is harder than spotting the turning point. But for short-term trading, catching that turn can"
+  },
+  {
+   "post_id": "2132980805828006118",
+   "url": "https://x.com/PeterLBrandt/status/2132980805828006118",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "created_at": "2026-12-15T23:27:07Z",
+   "key": "SILVER",
+   "label": "Silver",
+   "group": "commodity",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "SI=F",
+   "proxy_note": "priced via SI=F",
+   "price_then": {
+    "date": "2026-12-15",
+    "close": 43.145
+   },
+   "price_now": {
+    "date": "2026-12-15",
+    "close": 43.145
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Comment on Silver\nThe bottom in Silver will take place when all the retail traders who bought above $90 puke out their position and swear they will never trade Silver again https://t.co/6e6bHsAd8Y"
   },
   {
    "post_id": "2116467062176399822",
@@ -57940,7 +58272,7 @@
      "bear": 7,
      "neutral": 1,
      "score": -0.5,
-     "mentions": 130,
+     "mentions": 131,
      "traders": {
       "VolSignals": "bull",
       "martinlukkt": "bull",
@@ -58026,7 +58358,7 @@
      "bear": 2,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 34,
+     "mentions": 33,
      "traders": {
       "afzal_57": "bear",
       "dubidubabap": "bear"
@@ -58072,12 +58404,14 @@
      }
     },
     "SILVER": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 3,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 4,
+     "traders": {
+      "PeterLBrandt": "bull"
+     }
     },
     "OIL": {
      "bull": 1,
@@ -58106,7 +58440,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {}
     },
     "TAIEX": {
@@ -58555,6 +58889,22 @@
      "traders": {
       "alphatrends": "bull"
      }
+    },
+    "DJTA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "EUR": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     },
     "XLF": {
      "bull": 0,
@@ -59500,7 +59850,10 @@
     "close": 2050.0
    }
   },
-  "failures": [],
+  "failures": [
+   "DJTA",
+   "EUR"
+  ],
   "ok": [
    "^GSPC",
    "^NDX",
@@ -59666,5 +60019,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-15T23:11:39Z"
+ "desk_updated": "2026-12-16T01:14:00Z"
 }

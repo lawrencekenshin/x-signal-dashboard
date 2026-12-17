@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:15:33Z",
+ "generated_at": "2026-12-17T13:06:47Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 20,
  "history_start": "2026-11-28",
@@ -193,7 +193,7 @@
    "usic": false,
    "why": "Runs the long-standing Stockbee blog on momentum-burst swing trading.",
    "url": "https://x.com/PradeepBonde",
-   "posts": 4,
+   "posts": 6,
    "mentions": {},
    "markets": []
   },
@@ -496,7 +496,7 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 19,
+   "posts": 20,
    "mentions": {
     "NDX": 2,
     "SPX": 7,
@@ -541,9 +541,31 @@
    "usic": false,
    "why": "President of Spectra Markets; author of Alpha Trader and am/FX.",
    "url": "https://x.com/donnelly_brent",
-   "posts": 7,
-   "mentions": {},
-   "markets": []
+   "posts": 8,
+   "mentions": {
+    "BONDS": 1
+   },
+   "markets": [
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-17T12:29:21Z",
+      "id": "2133540049153118353",
+      "url": "https://x.com/donnelly_brent/status/2133540049153118353"
+     },
+     "reasons": [
+      "said bullish"
+     ],
+     "lean": "bull"
+    }
+   ]
   },
   {
    "handle": "Qullamaggie",
@@ -569,7 +591,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 57,
+   "posts": 56,
    "mentions": {
     "GOLD": 1,
     "SILVER": 1,
@@ -580,8 +602,7 @@
     "NVDA": 2,
     "ANT": 1,
     "SEMIS": 1,
-    "VIX": 1,
-    "BTC": 1
+    "VIX": 1
    },
    "markets": [
     {
@@ -692,7 +713,7 @@
    "usic": false,
    "why": "Author of Following the Trend and Stocks on the Move; CIO and partner at ACIES in Zurich.",
    "url": "https://x.com/clenow",
-   "posts": 1,
+   "posts": 2,
    "mentions": {},
    "markets": []
   },
@@ -749,7 +770,7 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 70,
+   "posts": 71,
    "mentions": {
     "SPX": 32,
     "VIX": 10
@@ -1614,7 +1635,7 @@
    "usic": false,
    "why": "Award-winning Taipei-based journalist and chip watcher (Culpium).",
    "url": "https://x.com/tculpan",
-   "posts": 5,
+   "posts": 6,
    "mentions": {
     "SEMIS": 1,
     "TSMC": 1
@@ -1667,12 +1688,12 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 23,
+   "posts": 24,
    "mentions": {
     "SEMIS": 5,
     "TSMC": 4,
-    "SAMSUNG": 2,
-    "SKHYNIX": 2,
+    "SAMSUNG": 3,
+    "SKHYNIX": 1,
     "NVDA": 3
    },
    "markets": []
@@ -1995,22 +2016,22 @@
      "key": "BTC",
      "label": "Bitcoin",
      "group": "crypto",
-     "bull": 2,
+     "bull": 3,
      "bear": 4,
      "neutral": 0,
      "latest": {
-      "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-14T14:59:00Z",
-      "id": "2132490544966504878",
-      "url": "https://x.com/KillaXBT/status/2132490544966504878"
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-12-17T12:13:46Z",
+      "id": "2133536125306236950",
+      "url": "https://x.com/KillaXBT/status/2133536125306236950"
      },
      "reasons": [
       "said bought",
       "called a bear market",
       "mentioned a plunge",
-      "talked about shorting",
-      "described a bounce"
+      "described a bounce",
+      "talked about shorting"
      ],
      "lean": "bear"
     }
@@ -3898,6 +3919,54 @@
    "cues": []
   },
   {
+   "id": "2133536125306236950",
+   "url": "https://x.com/KillaXBT/status/2133536125306236950",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:13:46Z",
+   "text": "So far, a decent reaction.\n\nWe swept sub 43K and saw a relatively strong bounce, front running the 40.8K low for now.\n\nSomething which I mentioned as a strong possibility. \n\nIdeally, I want to see $BTC reclaim the 45.7K region (previous weekly low) on the LTF to validate a push https://t.co/xK752kxw1H https://t.co/jvQMYDUhKJ",
+   "engagement": 320,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "described a bounce"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "described a bounce",
+     "match": "bounce"
+    }
+   ]
+  },
+  {
    "id": "2127665624939958631",
    "url": "https://x.com/martinlukkt/status/2127665624939958631",
    "author": "martinlukkt",
@@ -4298,31 +4367,6 @@
      "match": "crashing"
     }
    ]
-  },
-  {
-   "id": "2131003368315175384",
-   "url": "https://x.com/KillaXBT/status/2131003368315175384",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-10T12:29:29Z",
-   "text": "Bang 💥\n\nJust like that, we saw a -5% drop from my $BTC pivot. \n\n1st  ✅\n5th ✅\nFOMC ✅\n\nMy pivots are still working exceptional. Good thing I keep the main ones private. https://t.co/ZrDDMoUTKa https://t.co/pARliYNDlj",
-   "engagement": 277,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2131106450919354818",
@@ -6950,6 +6994,29 @@
    "cues": []
   },
   {
+   "id": "2133526131173150726",
+   "url": "https://x.com/JC_ParetsX/status/2133526131173150726",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T11:34:03Z",
+   "text": "It's wild how many people think the U.S. stock market can enter into a bear market without the prices of stocks falling. The list of new lows on the NYSE peaked on November 20th, at just a couple of hundred names. And then stopped rising after that.",
+   "engagement": 118,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
+  },
+  {
    "id": "2131080975824171434",
    "url": "https://x.com/LindaRaschke/status/2131080975824171434",
    "author": "LindaRaschke",
@@ -6988,6 +7055,31 @@
      "match": "crashing"
     }
    ]
+  },
+  {
+   "id": "2133532776045392217",
+   "url": "https://x.com/VolSignals/status/2133532776045392217",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:00:27Z",
+   "text": "Goldman's early estimate has pensions buying $63 billion of US stocks in the rebalance\n\nSecond largest number in their data\n\nIf this market goes up, they're not the only ones who have to buy-\n\nMarket makers closed Wednesday short about $7.6 billion of gamma per 1% move. That's https://t.co/kSYoxHX6Jz",
+   "engagement": 117,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2131128039954121162",
@@ -9814,31 +9906,6 @@
    ]
   },
   {
-   "id": "2131001569373982994",
-   "url": "https://x.com/VolSignals/status/2131001569373982994",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-10T12:22:20Z",
-   "text": "CPI is out at 8:30.\n\nEveryone is guessing the number.\n\nWe're looking at something else.. how market makers are positioned in SPX options, and what that position has them doing in futures once the number is out.\n\nSometimes that makes an event more predictable than anything else can.",
-   "engagement": 63,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "SPX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2131365073549672633",
    "url": "https://x.com/JC_ParetsX/status/2131365073549672633",
    "author": "JC_ParetsX",
@@ -10398,6 +10465,23 @@
    "cues": []
   },
   {
+   "id": "2133521615975600182",
+   "url": "https://x.com/VolSignals/status/2133521615975600182",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T11:16:06Z",
+   "text": "7050 / 7100 🎯 https://t.co/kAE5myby0z",
+   "engagement": 58,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2132634279972642826",
    "url": "https://x.com/VolSignals/status/2132634279972642826",
    "author": "VolSignals",
@@ -10421,6 +10505,54 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2133540049153118353",
+   "url": "https://x.com/donnelly_brent/status/2133540049153118353",
+   "author": "donnelly_brent",
+   "name": "Brent Donnelly",
+   "avatar": "https://pbs.twimg.com/profile_images/1674499621949698050/UiRmZt4h_bigger.jpg",
+   "style": "fx",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:29:21Z",
+   "text": "2027 outlook survey results are here. Link in reply (free, no paywall).\n\nPeople are absurdly bullish bonds. https://t.co/30Sbo09iQi",
+   "engagement": 56,
+   "mentions": [
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "bonds"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bullish"
+     ],
+     "how": [
+      "bonds"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
   },
   {
    "id": "2124137596960071928",
@@ -10562,23 +10694,6 @@
      "match": "breaking down"
     }
    ]
-  },
-  {
-   "id": "2130993574959632862",
-   "url": "https://x.com/JC_ParetsX/status/2130993574959632862",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-10T11:50:34Z",
-   "text": "Which type of stocks have you been in this year? https://t.co/wm6abptp6U",
-   "engagement": 53,
-   "mentions": [],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2131132263178113511",
@@ -10782,23 +10897,6 @@
      "how": "the market (implied)"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2130991918935101857",
-   "url": "https://x.com/Chartfest1/status/2130991918935101857",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-10T11:44:00Z",
-   "text": "AAII folks pretty much no change. However, this is the first consecutive readings over 40 for the bulls since late January. Wild.\n\nBulls 41.5%\nBears 35.8% https://t.co/z6gizJFklp",
-   "engagement": 50,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -13085,6 +13183,23 @@
    "cues": []
   },
   {
+   "id": "2133530400089657513",
+   "url": "https://x.com/clenow/status/2133530400089657513",
+   "author": "clenow",
+   "name": "Andreas Clenow",
+   "avatar": "https://pbs.twimg.com/profile_images/1464217646895968263/fDsbJOBL_bigger.jpg",
+   "style": "macro",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T11:51:01Z",
+   "text": "It's been quite a ride for equity momentum lately. Strategies based on momentum can at times be boring for years. And then suddenly you see intense action.\n\nThe images below are from our new quant research platform, https://t.co/gXqavZp7kC and the model shown is part of our https://t.co/Yn3Cl8oT96",
+   "engagement": 26,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2128439820980818362",
    "url": "https://x.com/afzal_57/status/2128439820980818362",
    "author": "afzal_57",
@@ -13269,6 +13384,23 @@
      "how": "$ETSY"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2133529428215087303",
+   "url": "https://x.com/Chartfest1/status/2133529428215087303",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T11:47:09Z",
+   "text": "AAII Folks are in equilibrium.\n\nBulls 39.2%\nBears 40.2% https://t.co/GqHdIOKcS5",
+   "engagement": 24,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -13669,31 +13801,6 @@
      "match": "bearish"
     }
    ]
-  },
-  {
-   "id": "2131010362782974052",
-   "url": "https://x.com/JC_ParetsX/status/2131010362782974052",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-10T12:57:17Z",
-   "text": "Good chart showing this baby correction, compared to other deeper drawdowns Bitcoin has seen in the past https://t.co/ibaVTIOcuI",
-   "engagement": 19,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "Bitcoin"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2132888387996537150",
@@ -14736,6 +14843,23 @@
    "cues": []
   },
   {
+   "id": "2133544131259482521",
+   "url": "https://x.com/PradeepBonde/status/2133544131259482521",
+   "author": "PradeepBonde",
+   "name": "stockbee",
+   "avatar": "https://pbs.twimg.com/profile_images/935930519551852544/5Bb2iHaF_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:45:34Z",
+   "text": "Think 3 days ahead https://t.co/0N3s1pQCqy",
+   "engagement": 13,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2123442491689156808",
    "url": "https://x.com/afzal_57/status/2123442491689156808",
    "author": "afzal_57",
@@ -14787,31 +14911,6 @@
      "group": "commodity",
      "yahoo": "GC=F",
      "how": "Gold"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2130996151293718554",
-   "url": "https://x.com/trendforce/status/2130996151293718554",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-10T12:00:49Z",
-   "text": "#SKhynix reportedly eyes a major memory back-end hub in Malaysia for 2028 as its #DRAM capacity could nearly double to 1M wafers per month by 2030. The hub would be its first overseas back-end base outside the U.S. and China.💡More: https://t.co/XsUReDUCOU 🔗",
-   "engagement": 12,
-   "mentions": [
-    {
-     "key": "SKHYNIX",
-     "label": "SK Hynix",
-     "group": "korea",
-     "yahoo": "000660.KS",
-     "how": "SKhynix"
     }
    ],
    "stances": [],
@@ -15635,6 +15734,31 @@
    "cues": []
   },
   {
+   "id": "2133532879724413301",
+   "url": "https://x.com/trendforce/status/2133532879724413301",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:00:52Z",
+   "text": "Could AI servers outpace smartphones in adopting #LPDDR6? #Samsung expects GPU and CPU suppliers to adopt LPDDR6-based SOCAMMs in 2027, but high costs could delay widespread smartphone adoption until late 2028 or 2029. 💡More: https://t.co/WGEJ4i73o4 🔗",
+   "engagement": 10,
+   "mentions": [
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "Samsung"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2130446896074568050",
    "url": "https://x.com/basso_tom/status/2130446896074568050",
    "author": "basso_tom",
@@ -15763,6 +15887,23 @@
    "usic": false,
    "created_at": "2026-12-14T11:31:41Z",
    "text": "I despise the crypto conmen peddling fantasies and scams. There's zero real world use case.\n\nBut here's how to look at it: Where else do you find that deep and that stupid money to trade against?\n\nTrading it is fine. Just don't believe the crazy.",
+   "engagement": 9,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2133547773547176105",
+   "url": "https://x.com/sentimentrader/status/2133547773547176105",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T13:00:03Z",
+   "text": "Smart Money / Dumb Money Confidence (2026-12-16)\n\n• Smart Money 0.65 | Very Optimistic\n• Dumb Money 0.35 | Pessimistic\n\nSee whether investor confidence supports the latest market move:\nhttps://t.co/AaR7k9b72b https://t.co/wbXFD8USyS",
    "engagement": 9,
    "mentions": [],
    "stances": [],
@@ -16130,6 +16271,23 @@
      "how": "crude"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2133540215243346208",
+   "url": "https://x.com/trendforce/status/2133540215243346208",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:30:01Z",
+   "text": "The revised FY2027 NDAA has stalled three times in the House, but its MATCH Act provisions could be reintroduced in 2027. \nIf enacted, the controls could constrain China’s fab expansion in the near term. Over time, TrendForce sees potential for faster development of China’s",
+   "engagement": 7,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -17254,6 +17412,23 @@
    "cues": []
   },
   {
+   "id": "2133526881144389779",
+   "url": "https://x.com/tculpan/status/2133526881144389779",
+   "author": "tculpan",
+   "name": "Tim Culpan",
+   "avatar": "https://pbs.twimg.com/profile_images/497556132395638785/MBFB0iEx_bigger.jpeg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T11:37:02Z",
+   "text": "How US Cloud Providers Service Sanctioned Chinese Entities\n\nThey boast about their relationships with the very companies the US has flagged as being a risk to national security.\n\nhttps://t.co/KotqSUQp3m",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2079706244152258872",
    "url": "https://x.com/ChengTingFang/status/2079706244152258872",
    "author": "ChengTingFang",
@@ -17386,6 +17561,23 @@
    "usic": false,
    "created_at": "2026-12-16T04:41:19Z",
    "text": "🇺🇸 5-year breakevens hit 2.07% this week, their lowest since September 2024, tracking retail gas down to $3.39, about 25% off its May peak.\n\nFor core inflation, the issue is diesel and jet fuel, which more than doubled from January to September. Even 23% off its peak, retail diesel at $5.02 is still 44% above January. A Dec. 11 Fed staff note estimates that jump already added 40 bps to core PCE through September, with the rest feeding through over roughly 18 months.\n\nWith headline CPI at 3.7%, falling breakevens give the Fed a less straightforward signal while diesel costs are still working into core inflation.",
+   "engagement": 1,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2133543908374102217",
+   "url": "https://x.com/PradeepBonde/status/2133543908374102217",
+   "author": "PradeepBonde",
+   "name": "stockbee",
+   "avatar": "https://pbs.twimg.com/profile_images/935930519551852544/5Bb2iHaF_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-17T12:44:41Z",
+   "text": "Yes in from yesterday afternoon. https://t.co/19mprDINRH",
    "engagement": 1,
    "mentions": [],
    "stances": [],
@@ -17730,7 +17922,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 54,
+    "posts": 52,
     "category": "media"
    },
    {
@@ -17752,7 +17944,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 60,
+    "posts": 59,
     "category": "media"
    },
    {
@@ -17779,6 +17971,70 @@
    }
   ],
   "posts": [
+   {
+    "id": "2133547805494980844",
+    "url": "https://x.com/NikkeiAsia/status/2133547805494980844",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-17T13:00:10Z",
+    "text": "Good morning, America. This was our most read story while you were sleeping.\n\nPhilippines hikes interest rates even as economy keeps slowing\nhttps://t.co/X28DVCKFY2",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2133540248193835177",
+    "url": "https://x.com/NikkeiAsia/status/2133540248193835177",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-17T12:30:09Z",
+    "text": "Vietnam moves up chip value chain with advanced packaging lab\n\nNew facility in Danang aims to reduce reliance on overseas prototyping services\nhttps://t.co/vp6Nc3mrh8 https://t.co/LmbJVYgEoF",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2133525421920550927",
+    "url": "https://x.com/NikkeiAsia/status/2133525421920550927",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-17T11:31:14Z",
+    "text": "TikTok fined $2bn by EU over allegedly harmful and addictive designs https://t.co/vRwLpjOHvt",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2133525156001714511",
+    "url": "https://x.com/NikkeiAsia/status/2133525156001714511",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-17T11:30:10Z",
+    "text": "Trend Micro struggles to cash in on blitz of Japan cyberattacks\n\nCybersecurity firm records falling profits due to US competition, limited demand\nhttps://t.co/1CeWilOJ7h https://t.co/1tn5QN1rDA",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2133517587950776783",
     "url": "https://x.com/Focus_Taiwan/status/2133517587950776783",
@@ -25956,118 +26212,6 @@
     "original_text": ""
    },
    {
-    "id": "2131011068218544521",
-    "url": "https://x.com/NikkeiAsia/status/2131011068218544521",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-10T13:00:05Z",
-    "text": "Good morning, America. This was our most read story while you were sleeping.\n\nBOJ to raise policy rate to 1.5%, poised to continue hikes in 2027\nhttps://t.co/CiJYOtlBMI",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131011051856748829",
-    "url": "https://x.com/Focus_Taiwan/status/2131011051856748829",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-10T13:00:01Z",
-    "text": "The Supreme Court on Thursday finalized a 5-month prison sentence for retired navy Rear Admiral Hsia Fu-hsiang, rejecting his final appeal over attempts to recruit retired military officers for a China-linked organization. https://t.co/bFr0HwBMpi",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131003501924778445",
-    "url": "https://x.com/Focus_Taiwan/status/2131003501924778445",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-10T12:30:01Z",
-    "text": "Taiwan's MAC said Thursday that around 100 members of a Shanghai delegation had been granted permission to enter Taiwan for the upcoming Taipei-Shanghai Twin-City Forum, but declined to disclose how many applicants had been denied entry. https://t.co/NE7rw7IaWl",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131003262442565657",
-    "url": "https://x.com/NikkeiAsia/status/2131003262442565657",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-10T12:29:04Z",
-    "text": "China says domestic demand, employment are top 2027 priorities https://t.co/u9oheezguX",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131001407222304947",
-    "url": "https://x.com/NikkeiAsia/status/2131001407222304947",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-10T12:21:42Z",
-    "text": "US-India energy ties tighten as New Delhi snaps up Venezuelan oil\n\nAmerican LPG purchases also up as trade deal looms in background\n\nhttps://t.co/b9vM1H7M5c https://t.co/hTVyh5p7nG",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130995998327480366",
-    "url": "https://x.com/NikkeiAsia/status/2130995998327480366",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-10T12:00:12Z",
-    "text": "EU-Thai trade deal nears, with tuna, sugar, rice in final discussions\n\nBloc pursues services sector access; European farm groups want protection\nhttps://t.co/T2jCJM1tEv https://t.co/Tg70SKuewl",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2130994834190094383",
-    "url": "https://x.com/JoongAngDaily/status/2130994834190094383",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-10T11:55:35Z",
-    "text": "Hours after becoming the first chief justice in Korea's history to be impeached, Supreme Court Chief Justice Jo Hee-de apologized to the public on Thursday but said he would contest the grounds for his impeachment at the Constitutional Court.\n\nhttps://t.co/NeLOJCrj07",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2128800536455778471",
     "url": "https://x.com/YonhapNews/status/2128800536455778471",
     "author": "YonhapNews",
@@ -26512,8 +26656,8 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 41,
-   "traders_mentioning": 7,
+   "mentions": 40,
+   "traders_mentioning": 6,
    "bull": 0,
    "bear": 1,
    "neutral": 0,
@@ -26670,12 +26814,18 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 15,
-   "traders_mentioning": 8,
-   "bull": 1,
+   "mentions": 16,
+   "traders_mentioning": 9,
+   "bull": 2,
    "bear": 0,
    "neutral": 0,
    "bulls": [
+    {
+     "handle": "donnelly_brent",
+     "name": "Brent Donnelly",
+     "avatar": "https://pbs.twimg.com/profile_images/1674499621949698050/UiRmZt4h_bigger.jpg",
+     "lean": "bull"
+    },
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
@@ -26816,7 +26966,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -26838,7 +26988,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 5,
+   "mentions": 4,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -29099,8 +29249,8 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 41,
-   "traders": 7
+   "n": 40,
+   "traders": 6
   },
   {
    "key": "SEMIS",
@@ -29134,8 +29284,8 @@
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 15,
-   "traders": 8
+   "n": 16,
+   "traders": 9
   },
   {
    "key": "DJI",
@@ -29180,6 +29330,13 @@
    "traders": 6
   },
   {
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
+   "group": "korea",
+   "n": 7,
+   "traders": 3
+  },
+  {
    "key": "TSMC",
    "label": "TSMC",
    "group": "taiwan",
@@ -29191,13 +29348,6 @@
    "label": "US dollar",
    "group": "fx",
    "n": 7,
-   "traders": 3
-  },
-  {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
-   "n": 6,
    "traders": 3
   },
   {
@@ -29243,13 +29393,6 @@
    "traders": 3
   },
   {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
-   "n": 5,
-   "traders": 3
-  },
-  {
    "key": "GOOGL",
    "label": "GOOGL",
    "group": "stock",
@@ -29267,6 +29410,13 @@
    "key": "PANW",
    "label": "Palo Alto",
    "group": "stock",
+   "n": 4,
+   "traders": 3
+  },
+  {
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
    "n": 4,
    "traders": 3
   },
@@ -31792,8 +31942,8 @@
      },
      {
       "key": "BONDS",
-      "n": 0,
-      "lean": null
+      "n": 1,
+      "lean": "bull"
      },
      {
       "key": "DJI",
@@ -31969,7 +32119,7 @@
      },
      {
       "key": "BTC",
-      "n": 1,
+      "n": 0,
       "lean": null
      },
      {
@@ -34479,12 +34629,12 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -35425,6 +35575,35 @@
    "excerpt": "We’ve already seen monstrous buying on Binance throughout this entire drop from the 60Ks.\n\nNow, a major buy wall has formed below us. \n\nThat gives us two possibilities... the bottom comes with a sweep of 40K, or these bids are acting as plu"
   },
   {
+   "post_id": "2133536125306236950",
+   "url": "https://x.com/KillaXBT/status/2133536125306236950",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-17T12:13:46Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "described a bounce"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-16",
+    "close": 42908.8281
+   },
+   "price_now": {
+    "date": "2026-12-16",
+    "close": 42908.8281
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "So far, a decent reaction.\n\nWe swept sub 43K and saw a relatively strong bounce, front running the 40.8K low for now.\n\nSomething which I mentioned as a strong possibility. \n\nIdeally, I want to see $BTC reclaim the 45.7K region (previous wee"
+  },
+  {
    "post_id": "2119854467692855660",
    "url": "https://x.com/JLawStock/status/2119854467692855660",
    "author": "JLawStock",
@@ -36151,6 +36330,35 @@
    "pct": -1.81,
    "aligned": true,
    "excerpt": "What a bad week this was for stocks. 3% of S&amp;P500 companies hit new 52-week lows. 2% of Nasdaq100 stocks hit new lows."
+  },
+  {
+   "post_id": "2133540049153118353",
+   "url": "https://x.com/donnelly_brent/status/2133540049153118353",
+   "author": "donnelly_brent",
+   "name": "Brent Donnelly",
+   "avatar": "https://pbs.twimg.com/profile_images/1674499621949698050/UiRmZt4h_bigger.jpg",
+   "created_at": "2026-12-17T12:29:21Z",
+   "key": "BONDS",
+   "label": "US bonds (TLT)",
+   "group": "bonds",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bullish"
+   ],
+   "yahoo": "TLT",
+   "proxy_note": "priced via TLT",
+   "price_then": {
+    "date": "2026-12-16",
+    "close": 81.495
+   },
+   "price_now": {
+    "date": "2026-12-16",
+    "close": 81.495
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "2027 outlook survey results are here. Link in reply (free, no paywall).\n\nPeople are absurdly bullish bonds. https://t.co/30Sbo09iQi"
   },
   {
    "post_id": "2132908248239902953",
@@ -58715,7 +58923,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 41,
+     "mentions": 40,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -58762,12 +58970,13 @@
      }
     },
     "BONDS": {
-     "bull": 1,
+     "bull": 2,
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 15,
+     "mentions": 16,
      "traders": {
+      "donnelly_brent": "bull",
       "dubidubabap": "bull"
      }
     },
@@ -58818,7 +59027,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {}
     },
     "SKHYNIX": {
@@ -58826,7 +59035,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 4,
      "traders": {}
     },
     "KRW": {
@@ -60282,5 +60491,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-17T11:14:14Z"
+ "desk_updated": "2026-12-17T13:06:02Z"
 }

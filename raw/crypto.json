@@ -84,66 +84,6 @@
 "Crypto's always been the fastest horse: to the downside, to the upside, and to PQAI.\n\nThe antagonist will become the protagonist; AI will lift the importance of blockchains to new heights. \n\nThose who capitulated never believed to begin with."
 ],
 [
-"EleanorTerrett",
-"2130803316154040348",
-"2026-12-09T23:14:33Z",
-196,
-27,
-14,
-3,
-11,
-16979,
-"🚨NEW: The House voted 296–126 to pass @RepBryanSteil’s Stop Insider Trading Act, which would bar members of Congress, the president, the vice president and Supreme Court justices from buying individual stocks. The restrictions would also apply to their spouses and dependent https://t.co/iz5US6UPW4"
-],
-[
-"nic_carter",
-"2130809499732922681",
-"2026-12-09T23:39:07Z",
-74,
-5,
-13,
-2,
-20,
-23233,
-"“Hundreds of millions to billions” is dramatically lower than my estimate for the cost for a cube root speedup (85 bit ECC). Would suggest an even more dramatic ECC break. With no prohibitive memory reqs. Not sure what’s going on here. Maybe something garbled in transit. https://t.co/MVHwehmlfq"
-],
-[
-"VitalikButerin",
-"2130830849767829834",
-"2026-12-10T01:03:58Z",
-151,
-15,
-55,
-0,
-11,
-27986,
-"There is recently strong mood for greater than 128 bit security in Ethereum. It's worth following through on the full set of implications of this.\n\nThe primitives that are most important to make unreasonably ultra-secure are the primitives that are hardest to change. Signature schemes are hard to change because, well, signing infrastructure is a sensitive thing. But there is one thing in Ethereum that is even harder to change: the block structure and state tree.\n\nToday, the execution layer uses keccak and a combination of RLP and MPT to hash, the consensus layer uses SHA256 and SSZ, all with hashes 32 bytes wide (ie. 128-bit security against collisions). But we actually really want the blocks, receipts and state to harden and not change for a hundred years. Reasons:\n\n* Ethereum blockchain verifiers enshrined in hardware (eg. for hardware verification type applications)\n* Private account abstraction (requires a STARK hardcoded to a specific state tree design)\n* Cross-blockchain comms (requires chains to have light clients of each other)\n\nFundamentally, if the underlying infra can easily change, it creates too much pressure to add backdoors. We have to do a big round of changes in 2027-2028. I want it to be the last round.\n\nPractically, this probably means that both execution and consensus layer should upgrade to SHA3-384 (ie. the same f1600 permutation underlying keccak, but taking out 384 bits instead of 256), so we get Merkle branches with 48 bytes (or at the very least, 40 bytes), rather than 32.\n\nOther places where we would want to start thinking:\n\n* Storage key hashing \n* EVM\n* Addresses (actually those are fine up to 160 bits if we give up on collision resistance; see https://t.co/2j9pASX3tY for the consequences of that; imo it's manageable but we should explicitly choose the path not sleepwalk into it)"
-],
-[
-"WuBlockchain",
-"2130825435223306603",
-"2026-12-10T00:42:27Z",
-10,
-2,
-12,
-1,
-0,
-6765,
-"Optimism's OP Labs Reportedly Cuts 50% of Staff as ZK Proof Upgrade Faces Delays\n\nOP Labs, the main developer behind Ethereum Layer 2 network Optimism, has laid off approximately half its staff, according to engineer Paul Dowman, who said he was among those affected. Dowman said https://t.co/9hjQ73ZKID"
-],
-[
-"WuBlockchain",
-"2130814762887897380",
-"2026-12-10T00:00:02Z",
-7,
-0,
-9,
-0,
-1,
-7424,
-"Quantus CEO: Why Is the Bitcoin Community's Response to the Quantum Threat So Slow?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that the Bitcoin community's response to the quantum threat has been relatively slow, and that this is tied to the https://t.co/b5Q4Xh3rQy"
-],
-[
 "matthew_sigel",
 "2130836332876636577",
 "2026-12-10T01:25:45Z",
@@ -2998,5 +2938,41 @@
 9,
 9229,
 "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings\n\nThe SEC’s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts does not involve the offer or sale of securities, provided that the contracts are immutable or no party is authorized to take actions that materially affect returns. Such actions include changing interest rate parameters, eligible lending or collateral assets, and loan-to-value ratios. Technical upgrades, bug fixes, and oracle changes generally do not materially affect returns. Lending pools with broader administrative powers are not automatically deemed investment contracts and remain subject to a case-by-case assessment under the Howey test."
+],
+[
+"WuBlockchain",
+"2133351477930492408",
+"2026-12-17T00:00:02Z",
+6,
+0,
+9,
+2,
+2,
+7754,
+"Exclusive: How Hackers Stole 7,000 BTC From Binance in 2019\n\nOn May 7, 2019, hackers stole 7,000 BTC, then worth about $40 million, from Binance’s hot wallet. Seven years later, a former member of Binance’s security team gave WuBlockchain an exclusive account of the internal https://t.co/Iu082Z330W"
+],
+[
+"cburniske",
+"2133343309838070270",
+"2026-12-16T23:27:35Z",
+223,
+28,
+11,
+2,
+35,
+24224,
+"$ZEC's performance following this upgrade will be informative for other networks as they proceed along their PQAI upgrade path. So far, $ZECUSD and $ZECBTC have merely come into support, we'll see where the 1W charts close. https://t.co/sh64o1aL11 https://t.co/sYvUNT7oaD"
+],
+[
+"matthew_sigel",
+"2133342605878436081",
+"2026-12-16T23:24:47Z",
+36,
+1,
+3,
+0,
+5,
+3847,
+"APLD delivered another 25MWs at Polaris Forge 2 (now up to 50MWs of the planned 300MWs). APLD now has 300MWs delivered/billing.\n\nStill expecting deliveries from CIFR, IREN and BTDR in the next couple weeks. https://t.co/wY5VlNaOo4 https://t.co/kzcS6kXVih"
 ]
 ]

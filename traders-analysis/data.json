@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:14:44Z",
+ "generated_at": "2026-12-19T15:10:33Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 22,
  "history_start": "2026-11-28",
@@ -511,12 +511,11 @@
    "posts": 51,
    "mentions": {
     "NVDA": 2,
-    "SPX": 4,
+    "SPX": 5,
     "BONDS": 2,
     "SEMIS": 2,
     "BIOTECH": 1,
     "VIX": 2,
-    "OIL": 1,
     "NDX": 2,
     "RUT": 1,
     "IWC": 1
@@ -543,23 +542,23 @@
      "lean": "bear"
     },
     {
-     "key": "OIL",
-     "label": "Crude oil",
-     "group": "commodity",
-     "bull": 0,
-     "bear": 1,
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "bull": 1,
+     "bear": 0,
      "neutral": 0,
      "latest": {
-      "stance": "bear",
+      "stance": "bull",
       "confidence": "high",
-      "created_at": "2026-12-12T13:34:07Z",
-      "id": "2131744409146544350",
-      "url": "https://x.com/JC_ParetsX/status/2131744409146544350"
+      "created_at": "2026-12-19T13:26:03.000Z",
+      "id": "2134279094879572008",
+      "url": "https://x.com/JC_ParetsX/status/2134279094879572008"
      },
      "reasons": [
-      "said crashing"
+      "mentioned new highs (applied to the broader market in this post)"
      ],
-     "lean": "bear"
+     "lean": "bull"
     },
     {
      "key": "IWC",
@@ -634,9 +633,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 74,
+   "posts": 76,
    "mentions": {
-    "SPX": 44,
+    "SPX": 45,
     "VIX": 6,
     "NDX": 1
    },
@@ -645,15 +644,15 @@
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
-     "bull": 3,
+     "bull": 4,
      "bear": 0,
      "neutral": 0,
      "latest": {
       "stance": "bull",
       "confidence": "high",
-      "created_at": "2026-12-18T13:31:42Z",
-      "id": "2133918127092101589",
-      "url": "https://x.com/VolSignals/status/2133918127092101589"
+      "created_at": "2026-12-19T13:39:20.000Z",
+      "id": "2134282434820587563",
+      "url": "https://x.com/VolSignals/status/2134282434820587563"
      },
      "reasons": [
       "mentioned a breakout",
@@ -1333,10 +1332,10 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 36,
+   "posts": 39,
    "mentions": {
     "NVDA": 7,
-    "SPX": 10,
+    "SPX": 11,
     "NDX": 5,
     "SEMIS": 11,
     "MU": 6,
@@ -1356,13 +1355,13 @@
     "ORKA": 1,
     "USAR": 1,
     "GOOGL": 3,
+    "KRW": 4,
     "HOUSING": 1,
     "CPNG": 1,
     "AMZN": 1,
     "USD": 2,
     "SAMSUNG": 3,
     "SKHYNIX": 2,
-    "KRW": 3,
     "PANW": 1,
     "CRWD": 1,
     "MSFT": 1,
@@ -2062,6 +2061,31 @@
    "created_at": "2026-12-13T15:25:38Z",
    "text": "Short the FOMC narrative around 50K✔️ \nLook for longs at 45.9K ✔️\n\nNow we need to see 48.7K flip if $BTC is going to sweep the 52K region again.\n\nIf we reclaim these local highs, I’ll be watching for LTF scalp short around 52Ks. If we reject, another sweep into the 44K- 46K range POI is possible.\n\nSo far, my 5th Pivot marked the bottom, FOMC marked the top, and the range POI marked the bottom.",
    "engagement": 375,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134285012228813032",
+   "url": "https://x.com/KillaXBT/status/2134285012228813032",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T13:49:34.000Z",
+   "text": "$BTC\n\nConfirmed a nice little shift in market structure on the LTFs.\n\nAnticipating a test of my POI, where we'll need to observe the reaction. In order to test the 50s, we need to flip this region with conviction, which would likely trigger a squeeze into the low 50s before pushing back down and continuing to range.\n\nFor now, it's just a waiting game to see if we can flip 47.5-48K. Failure to flip this region likely results in a retest of 45.4-46K, which we ideally want to hold for a continuation higher.\n\nSo far, 42K looks to be our range higher low with us front running a sweep of the 40.8K low as anticipated.",
+   "engagement": 370,
    "mentions": [
     {
      "key": "BTC",
@@ -2891,31 +2915,6 @@
      "group": "stock",
      "yahoo": "INTC",
      "how": "$INTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2131758493786861867",
-   "url": "https://x.com/KillaXBT/status/2131758493786861867",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T14:30:05Z",
-   "text": "If we look at the 2022 range, $BTC formed several higher lows and made multiple deviations above the established highs before eventually revisiting the lows.\n\nThat leaves a good chance of BTC returning to the 51K area and potentially deviating above it.\n\nThat’s why I’ve been sharing LTF pivots and setups to help navigate these conditions while we wait for the broader trend to shift, with my HTF positioning in place.\n\nThe 1st, 5th and FOMC pivots have all played out well, giving 3 solid scalps. Now we watch for another sweep of the 51K area for a potential scalp short, or a sweep of the internal LTF lows if given.",
-   "engagement": 220,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
     }
    ],
    "stances": [],
@@ -5442,54 +5441,6 @@
    "cues": []
   },
   {
-   "id": "2131744409146544350",
-   "url": "https://x.com/JC_ParetsX/status/2131744409146544350",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T13:34:07Z",
-   "text": "Crude Oil prices are crashing because inflation is out of control. https://t.co/8RXbPQJBuQ",
-   "engagement": 84,
-   "mentions": [
-    {
-     "key": "OIL",
-     "label": "Crude oil",
-     "group": "commodity",
-     "yahoo": "CL=F",
-     "how": "Crude"
-    }
-   ],
-   "stances": [
-    {
-     "key": "OIL",
-     "label": "Crude oil",
-     "group": "commodity",
-     "yahoo": "CL=F",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "said crashing"
-     ],
-     "how": [
-      "Oil"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "said crashing",
-     "match": "crashing"
-    }
-   ]
-  },
-  {
    "id": "2132899883904545220",
    "url": "https://x.com/VolSignals/status/2132899883904545220",
    "author": "VolSignals",
@@ -6032,29 +5983,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2131743272804499666",
-   "url": "https://x.com/JC_ParetsX/status/2131743272804499666",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T13:29:36Z",
-   "text": "New 52-week lows for regional banks. One of the most important industry groups in the entire market. https://t.co/uG1IW4R2wj",
-   "engagement": 75,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned new lows",
-     "match": "New 52-week lows"
-    }
-   ]
   },
   {
    "id": "2133604432273121479",
@@ -7200,6 +7128,54 @@
    "cues": []
   },
   {
+   "id": "2134279094879572008",
+   "url": "https://x.com/JC_ParetsX/status/2134279094879572008",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T13:26:03.000Z",
+   "text": "Just for perspective, the average stock in the S&amp;P500 was up nearly 5% in October, close to the highest levels in history. Then in November the avg S&amp;P500 stock fell 0.2%. And in December so far, the avg stock is down 1.2%. Could easily make a new all-time high before New Years.",
+   "engagement": 56,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P500"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "mentioned new highs (applied to the broader market in this post)"
+     ],
+     "how": [
+      "S&P500"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned new highs",
+     "match": "new all-time high"
+    }
+   ]
+  },
+  {
    "id": "2133897894734307718",
    "url": "https://x.com/JC_ParetsX/status/2133897894734307718",
    "author": "JC_ParetsX",
@@ -7425,6 +7401,23 @@
    "created_at": "2026-12-14T14:38:49Z",
    "text": "BE: potential..... https://t.co/fe6OJZP1QN",
    "engagement": 54,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134288280111685890",
+   "url": "https://x.com/JC_ParetsX/status/2134288280111685890",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T14:02:33.000Z",
+   "text": "This was always so stupid. Instead they should have made fake vegetables made out of real meat. https://t.co/CPSVVxIFc0",
+   "engagement": 53,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -8903,6 +8896,54 @@
    "cues": []
   },
   {
+   "id": "2134282434820587563",
+   "url": "https://x.com/VolSignals/status/2134282434820587563",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T13:39:20.000Z",
+   "text": "In market making, you don't know the customers the way you would if you were the brokers handling them\n\nso it's common to label flows colloquially\n\n- the \"go around\" was the rolling split collar trade that would start at one broker and then go around the trading floor\n\n- XSP was the put selling program that would split flow between SPX and XSP in order to distribute allocation across SMAs\n\n- andre 3000 was the daily put seller that would hit the bid on 3k lots on the screens \n\n- IB whale is the 200 point delta trader that would route clips of 10k lots electronically for floor execution to KSI at the IB par on the SPX floor\n\n- what do we call someone who's bought nearly 150,000 far, far OTM call spreads across 3 months of tenors that could pay over 80:1 if they hit?",
+   "engagement": 34,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "SPX"
+     ],
+     "bull_score": 3,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
+  },
+  {
    "id": "2132882872528666724",
    "url": "https://x.com/JC_ParetsX/status/2132882872528666724",
    "author": "JC_ParetsX",
@@ -9441,6 +9482,23 @@
    "cues": []
   },
   {
+   "id": "2134302172447695182",
+   "url": "https://x.com/VolSignals/status/2134302172447695182",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T14:57:45.000Z",
+   "text": "ZeroHedge has the right strike.. 7250 is the one everybody is watching into Dec 31\n\nbut should you set up for a PIN there?\n\nI spent 15 years as a market maker.. here's how it works\n\nMMs are SHORT over 50k options between 7200 and 7300\n\nand pinning is NOT a short option feature\n\n(thread) https://t.co/D4u6fkdbkq",
+   "engagement": 29,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133615778603663686",
    "url": "https://x.com/VolSignals/status/2133615778603663686",
    "author": "VolSignals",
@@ -9501,6 +9559,23 @@
    "created_at": "2026-12-14T16:09:36Z",
    "text": "My goal is to get in at the beginning of what will become a major trend. If I can get in at the beginning, I can pyramid into a sizable position and ride it for a big move. -Lukas Fröhlich @TheShortBear 188/n https://t.co/b9PLYapuJD",
    "engagement": 29,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134286422022754548",
+   "url": "https://x.com/dubidubabap/status/2134286422022754548",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T13:55:10.000Z",
+   "text": "Complete guide to reading AI model names for local AI beginners (e.g. Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf): covers developers (OpenAI/GPT, Anthropic/Claude, Google/Gemini & Gemma, Meta/Llama, xAI/Grok, Alibaba/Qwen, DeepSeek, Kimi, GLM, MiniMax, Mistral, LG EXAONE, Naver HyperCLOVA X), parameter counts (7B–1T), Dense vs. MoE (active vs. total parameters), quantization (FP32 down to 1-bit, Q4_K_M as baseline, Unsloth Dynamic UD-Q4_K_XL), inference terms (offloading, tok/s, TTFT, prefill/decode, MTP, speculative decoding), and local AI tools (Hugging Face, llama.cpp, Ollama, LM Studio, vLLM, Open WebUI, OpenCode). Notes that in iterative coding and quant research, a faster 30B model often outperforms a slower 70B model in practice, and key trends for personal AI are MoE, low-bit quantization, memory efficiency, and inference acceleration.",
+   "engagement": 28,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -12939,6 +13014,38 @@
    ]
   },
   {
+   "id": "2134290432570143114",
+   "url": "https://x.com/dubidubabap/status/2134290432570143114",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T14:11:06.000Z",
+   "text": "Why do so many people want to become influencers? Honestly, money — attention itself has become an economic asset, and small payments from tens of thousands of followers add up fast. The problem is that this creates rampant fake track records and profit screenshots on social media, especially YouTube, Instagram, and Threads. Just like in the stock market: if a trading strategy truly has alpha, publishing it and inviting mass competition dilutes the alpha — especially for low-barrier strategies. Scammers prey on people's wishful thinking, persuading even 1% of a million viewers to buy a 100,000 KRW course for 1 billion KRW in revenue.",
+   "engagement": 6,
+   "mentions": [
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "how": "KRW"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133911910944760254",
    "url": "https://x.com/sentimentrader/status/2133911910944760254",
    "author": "sentimentrader",
@@ -13953,6 +14060,23 @@
    "cues": []
   },
   {
+   "id": "2134301878385340707",
+   "url": "https://x.com/dubidubabap/status/2134301878385340707",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T14:56:35.000Z",
+   "text": "Hands-on test of 6 local AI models on a single RTX 5070 Ti 16GB (Ryzen 7 9800X3D, 64GB DDR5, Basalt/llama.cpp + OpenCode) across quant research, backtest bug detection, Korean context, and code fixes. Raising the output token limit from 384 to 1,536 lifted Google's Gemma 4 26B A4B from 5th (8/18) to tied 1st (17/18, 94.4%, 93/93 code checks) alongside Qwen4 35B A3B (17/18, 13.27s vs. 36.93s — ~2.8x faster). Speculative decoding verification width 8 sped Gemma 4 up 2.53x (12.17s -> 4.81s). LG EXAONE 4.5 33B scored 0/18 and timed out at 600s after flipping cash-flow signs on buys/sells. Kept Qwen4 (primary coding/quant), Gemma 4 (secondary reasoning/cross-check), Glimmer, Mistral, and BGE-m3-ko; deleted Inkling and EXAONE (freed 37.64GB). Plans a Qwen4 + Gemma cross-verification workflow to catch look-ahead bias, missing trading costs, and position sizing errors in quant research.",
+   "engagement": 0,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133940891924545756",
    "url": "https://x.com/trendforce/status/2133940891924545756",
    "author": "trendforce",
@@ -14301,11 +14425,27 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 303,
+    "posts": 304,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2134302760661033222",
+    "url": "https://x.com/NikkeiAsia/status/2134302760661033222",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-19T15:00:06.000Z",
+    "text": "China's automation and low production costs are making it harder for Southeast Asian countries to compete in manufacturing.\nhttps://t.co/m7tPkaDB3I",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2134264986671411312",
     "url": "https://x.com/Focus_Taiwan/status/2134264986671411312",
@@ -22060,12 +22200,18 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 101,
+   "mentions": 104,
    "traders_mentioning": 14,
-   "bull": 2,
+   "bull": 3,
    "bear": 3,
    "neutral": 0,
    "bulls": [
+    {
+     "handle": "JC_ParetsX",
+     "name": "J.C. Parets",
+     "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+     "lean": "bull"
+    },
     {
      "handle": "VolSignals",
      "name": "VolSignals",
@@ -22100,7 +22246,7 @@
     }
    ],
    "neutrals": [],
-   "score": -0.2,
+   "score": 0.0,
    "flag": "split",
    "price": {
     "date": "2026-12-18",
@@ -22480,22 +22626,15 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 6,
-   "traders_mentioning": 5,
+   "mentions": 5,
+   "traders_mentioning": 4,
    "bull": 0,
-   "bear": 1,
+   "bear": 0,
    "neutral": 0,
    "bulls": [],
-   "bears": [
-    {
-     "handle": "JC_ParetsX",
-     "name": "J.C. Parets",
-     "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-     "lean": "bear"
-    }
-   ],
+   "bears": [],
    "neutrals": [],
-   "score": -1.0,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-18",
@@ -22692,7 +22831,7 @@
    "always": true,
    "yahoo": "KRW=X",
    "proxy_note": "USD/KRW",
-   "mentions": 3,
+   "mentions": 4,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -24034,7 +24173,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 101,
+   "n": 104,
    "traders": 14
   },
   {
@@ -24122,13 +24261,6 @@
    "traders": 5
   },
   {
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "n": 6,
-   "traders": 5
-  },
-  {
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
@@ -24141,6 +24273,13 @@
    "group": "stock",
    "n": 5,
    "traders": 2
+  },
+  {
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "n": 5,
+   "traders": 4
   },
   {
    "key": "ORCL",
@@ -24192,6 +24331,13 @@
    "traders": 1
   },
   {
+   "key": "KRW",
+   "label": "Korean won",
+   "group": "korea",
+   "n": 4,
+   "traders": 1
+  },
+  {
    "key": "ZIM",
    "label": "ZIM",
    "group": "stock",
@@ -24223,13 +24369,6 @@
    "key": "DUOL",
    "label": "DUOL",
    "group": "stock",
-   "n": 3,
-   "traders": 1
-  },
-  {
-   "key": "KRW",
-   "label": "Korean won",
-   "group": "korea",
    "n": 3,
    "traders": 1
   },
@@ -26626,8 +26765,8 @@
      },
      {
       "key": "SPX",
-      "n": 4,
-      "lean": null
+      "n": 5,
+      "lean": "bull"
      },
      {
       "key": "SEMIS",
@@ -26681,8 +26820,8 @@
      },
      {
       "key": "OIL",
-      "n": 1,
-      "lean": "bear"
+      "n": 0,
+      "lean": null
      },
      {
       "key": "SILVER",
@@ -27030,7 +27169,7 @@
      },
      {
       "key": "SPX",
-      "n": 44,
+      "n": 45,
       "lean": "bull"
      },
      {
@@ -29353,7 +29492,7 @@
      },
      {
       "key": "SPX",
-      "n": 10,
+      "n": 11,
       "lean": "bull"
      },
      {
@@ -30234,35 +30373,6 @@
    "excerpt": "Big Picture View $APLD \n\nStrongest long term support zone within our system\n\n⏺️ Quarterly Smart Money Band\n⏺️ Weekly Point of Control\n⏺️ Monthly Smart Money Zone\n\n12  month target $27.50\n\nWill update when the Daily flips bullish and confirm"
   },
   {
-   "post_id": "2131744409146544350",
-   "url": "https://x.com/JC_ParetsX/status/2131744409146544350",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "created_at": "2026-12-12T13:34:07Z",
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "said crashing"
-   ],
-   "yahoo": "CL=F",
-   "proxy_note": "priced via CL=F",
-   "price_then": {
-    "date": "2026-12-11",
-    "close": 77.2
-   },
-   "price_now": {
-    "date": "2026-12-18",
-    "close": 80.72
-   },
-   "pct": 4.56,
-   "aligned": false,
-   "excerpt": "Crude Oil prices are crashing because inflation is out of control. https://t.co/8RXbPQJBuQ"
-  },
-  {
    "post_id": "2132870540209836374",
    "url": "https://x.com/alphatrends/status/2132870540209836374",
    "author": "alphatrends",
@@ -30319,6 +30429,35 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "There are 3 zones on today's charm map..\n\nOne where the options expiring this afternoon pull the S&amp;P back towards a single level.\n\nOne where a breakout gets pushed along instead.\n\nAnd one where the index is supported.\n\nCharm creates rea"
+  },
+  {
+   "post_id": "2134279094879572008",
+   "url": "https://x.com/JC_ParetsX/status/2134279094879572008",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "created_at": "2026-12-19T13:26:03.000Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "mentioned new highs (applied to the broader market in this post)"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-12-18",
+    "close": 7305.0698
+   },
+   "price_now": {
+    "date": "2026-12-18",
+    "close": 7305.0698
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Just for perspective, the average stock in the S&amp;P500 was up nearly 5% in October, close to the highest levels in history. Then in November the avg S&amp;P500 stock fell 0.2%. And in December so far, the avg stock is down 1.2%. Could ea"
   },
   {
    "post_id": "2133540049153118353",
@@ -30609,6 +30748,35 @@
    "pct": 5.84,
    "aligned": true,
    "excerpt": "$OSCR Smart Money Band Failed ❌\n\nBand is now closing red for the week and $OSCR is down -10% since the post\n\nThere is a slight chance we bounce, but most of the time we will sell off to Monthly Support and Volume Support\n\nNext major level i"
+  },
+  {
+   "post_id": "2134282434820587563",
+   "url": "https://x.com/VolSignals/status/2134282434820587563",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "created_at": "2026-12-19T13:39:20.000Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-12-18",
+    "close": 7305.0698
+   },
+   "price_now": {
+    "date": "2026-12-18",
+    "close": 7305.0698
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "In market making, you don't know the customers the way you would if you were the brokers handling them\n\nso it's common to label flows colloquially\n\n- the \"go around\" was the rolling split collar trade that would start at one broker and then"
   },
   {
    "post_id": "2133615778603663686",
@@ -54410,12 +54578,13 @@
    "date": "2026-12-19",
    "markets": {
     "SPX": {
-     "bull": 2,
+     "bull": 3,
      "bear": 3,
      "neutral": 0,
-     "score": -0.2,
-     "mentions": 101,
+     "score": 0.0,
+     "mentions": 104,
      "traders": {
+      "JC_ParetsX": "bull",
       "VolSignals": "bull",
       "dubidubabap": "bull",
       "markminervini": "bear",
@@ -54548,13 +54717,11 @@
     },
     "OIL": {
      "bull": 0,
-     "bear": 1,
+     "bear": 0,
      "neutral": 0,
-     "score": -1.0,
-     "mentions": 6,
-     "traders": {
-      "JC_ParetsX": "bear"
-     }
+     "score": 0.0,
+     "mentions": 5,
+     "traders": {}
     },
     "BONDS": {
      "bull": 1,
@@ -54627,7 +54794,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "XAU": {
@@ -55550,5 +55717,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-19T13:13:36Z"
+ "desk_updated": "2026-12-19T15:09:31Z"
 }

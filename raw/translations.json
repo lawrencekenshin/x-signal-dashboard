@@ -980,5 +980,17 @@
     "en": "Good news for GPT-6.3 Astra users.\n\nOpenAI's Tibo announced a year-end usage limit reset.\n\nIt is scheduled to reset by 9:00 AM KST on Sunday, December 20.\n\nYou'll be able to catch up on backlogged work over the weekend. https://t.co/n4Kz2IQ1ZG",
     "original": "GPT-6.3 Astra 사용자들에게 희소식.\n\nOpenAI의 Tibo가 연말을 맞아 사용량 한도 리셋을 예고했다.\n\n한국시간 12월 20일(일) 오전 9시까지 리셋될 예정이다.\n\n주말 동안 밀린 작업을 몰아서 처리할 수 있겠다. https://t.co/n4Kz2IQ1ZG",
     "lang": "ko"
+  },
+  "2134286422022754548": {
+    "lang": "ko",
+    "en": "Complete guide to reading AI model names for local AI beginners (e.g. Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf): covers developers (OpenAI/GPT, Anthropic/Claude, Google/Gemini & Gemma, Meta/Llama, xAI/Grok, Alibaba/Qwen, DeepSeek, Kimi, GLM, MiniMax, Mistral, LG EXAONE, Naver HyperCLOVA X), parameter counts (7B–1T), Dense vs. MoE (active vs. total parameters), quantization (FP32 down to 1-bit, Q4_K_M as baseline, Unsloth Dynamic UD-Q4_K_XL), inference terms (offloading, tok/s, TTFT, prefill/decode, MTP, speculative decoding), and local AI tools (Hugging Face, llama.cpp, Ollama, LM Studio, vLLM, Open WebUI, OpenCode). Notes that in iterative coding and quant research, a faster 30B model often outperforms a slower 70B model in practice, and key trends for personal AI are MoE, low-bit quantization, memory efficiency, and inference acceleration."
+  },
+  "2134290432570143114": {
+    "lang": "ko",
+    "en": "Why do so many people want to become influencers? Honestly, money — attention itself has become an economic asset, and small payments from tens of thousands of followers add up fast. The problem is that this creates rampant fake track records and profit screenshots on social media, especially YouTube, Instagram, and Threads. Just like in the stock market: if a trading strategy truly has alpha, publishing it and inviting mass competition dilutes the alpha — especially for low-barrier strategies. Scammers prey on people's wishful thinking, persuading even 1% of a million viewers to buy a 100,000 KRW course for 1 billion KRW in revenue."
+  },
+  "2134301878385340707": {
+    "lang": "ko",
+    "en": "Hands-on test of 6 local AI models on a single RTX 5070 Ti 16GB (Ryzen 7 9800X3D, 64GB DDR5, Basalt/llama.cpp + OpenCode) across quant research, backtest bug detection, Korean context, and code fixes. Raising the output token limit from 384 to 1,536 lifted Google's Gemma 4 26B A4B from 5th (8/18) to tied 1st (17/18, 94.4%, 93/93 code checks) alongside Qwen4 35B A3B (17/18, 13.27s vs. 36.93s — ~2.8x faster). Speculative decoding verification width 8 sped Gemma 4 up 2.53x (12.17s -> 4.81s). LG EXAONE 4.5 33B scored 0/18 and timed out at 600s after flipping cash-flow signs on buys/sells. Kept Qwen4 (primary coding/quant), Gemma 4 (secondary reasoning/cross-check), Glimmer, Mistral, and BGE-m3-ko; deleted Inkling and EXAONE (freed 37.64GB). Plans a Qwen4 + Gemma cross-verification workflow to catch look-ahead bias, missing trading costs, and position sizing errors in quant research."
   }
 }

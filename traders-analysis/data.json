@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:09:12Z",
+ "generated_at": "2026-12-19T19:12:56Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 23,
  "history_start": "2026-11-28",
@@ -202,7 +202,7 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 16,
+   "posts": 17,
    "mentions": {
     "SILVER": 4,
     "XAU": 1,
@@ -419,8 +419,10 @@
    "usic": false,
    "why": "Jason Shapiro's Crowded Market Report; featured as The Contrarian in Schwager's Unknown Market Wizards.",
    "url": "https://x.com/Crowded_Mkt_Rpt",
-   "posts": 0,
-   "mentions": {},
+   "posts": 1,
+   "mentions": {
+    "BTC": 1
+   },
    "markets": []
   },
   {
@@ -1132,7 +1134,7 @@
    "usic": true,
    "why": "USIC podium two years running: 2nd in the 2024 stock division at +433.5%, and 2nd in the 2025 $1M+ stock division at +167.5%.",
    "url": "https://x.com/CFlanders7",
-   "posts": 2,
+   "posts": 1,
    "mentions": {},
    "markets": []
   },
@@ -1546,7 +1548,7 @@
    "posts": 35,
    "mentions": {
     "BTC": 29,
-    "SPX": 2,
+    "SPX": 3,
     "USD": 2
    },
    "markets": [
@@ -1555,19 +1557,22 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 1,
-     "bear": 3,
+     "bear": 4,
      "neutral": 0,
      "latest": {
       "stance": "bear",
-      "confidence": "high",
-      "created_at": "2026-12-17T19:51:30Z",
-      "id": "2133651318610829815",
-      "url": "https://x.com/KillaXBT/status/2133651318610829815"
+      "confidence": "low",
+      "created_at": "2026-12-19T18:45:42.000Z",
+      "id": "2134359537255657961",
+      "url": "https://x.com/KillaXBT/status/2134359537255657961"
      },
      "reasons": [
       "mentioned a plunge",
       "described a bounce",
-      "called a bear market"
+      "called a bear market",
+      "said bullish",
+      "said bearish",
+      "talked about shorting"
      ],
      "lean": "bear"
     }
@@ -2730,31 +2735,6 @@
    "cues": []
   },
   {
-   "id": "2131822571867762948",
-   "url": "https://x.com/KillaXBT/status/2131822571867762948",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T18:44:43Z",
-   "text": "Slow bleed/chop &gt; Accumulation &gt; Expansion. (Q4-Q1)\n\nRe-accumulation &gt; Expansion &gt; (Q2-Q3)\n\nNew ATHs &gt; (Q4-Q1 2028). \n\nThat is my timeline for $BTC.",
-   "engagement": 243,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2133693630099452068",
    "url": "https://x.com/KillaXBT/status/2133693630099452068",
    "author": "KillaXBT",
@@ -3081,6 +3061,78 @@
    "cues": []
   },
   {
+   "id": "2134359537255657961",
+   "url": "https://x.com/KillaXBT/status/2134359537255657961",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T18:45:42.000Z",
+   "text": "$BTC\n\nShorting Monday high since 126K has been flawless.\n\nIt's relatively simple. Observe the market structure, whether bullish or bearish, and identify if we're pumping into supply or forming a bearish retest. If the structure aligns, the trigger for a scalp short is fairly simple.\n\nI've been sharing this pattern for over a year now. Roughly 85% of the time, Monday forms a pivot high, whilst the remaining 15% forms a pivot low.\n\nObserve the narrative, market structure & if both support the idea, execute.",
+   "engagement": 189,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "low",
+     "reasons": [
+      "said bullish",
+      "said bearish",
+      "talked about shorting"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 2,
+     "bear_score": 7
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bear",
+     "reason": "said bearish",
+     "match": "bearish"
+    },
+    {
+     "dir": "bear",
+     "reason": "said bearish",
+     "match": "bearish"
+    },
+    {
+     "dir": "bear",
+     "reason": "talked about shorting",
+     "match": "Shorting"
+    }
+   ]
+  },
+  {
    "id": "2131870151179944190",
    "url": "https://x.com/VolSignals/status/2131870151179944190",
    "author": "VolSignals",
@@ -3391,6 +3443,31 @@
      "group": "stock",
      "yahoo": "CRWV",
      "how": "$CRWV"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134343469791662424",
+   "url": "https://x.com/Crowded_Mkt_Rpt/status/2134343469791662424",
+   "author": "Crowded_Mkt_Rpt",
+   "name": "Crowded Market Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1998181699705094144/A4j0-d2d_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-19T17:41:52.000Z",
+   "text": "Good news for the Bitcoin crowd.  #Bitcoin  At least in my eyes: https://t.co/oOBOaxzbD0",
+   "engagement": 163,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "Bitcoin"
     }
    ],
    "stances": [],
@@ -4027,23 +4104,6 @@
    "created_at": "2026-12-15T23:15:04Z",
    "text": "If you think stocks are going to collapse and a recession is coming, I don't see anything wrong with aggressively positioning your portfolio to profit from that outcome and rooting for terrible things to happen to those stocks, companies and shareholders. What's wrong with that?",
    "engagement": 127,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2131809352142967295",
-   "url": "https://x.com/CFlanders7/status/2131809352142967295",
-   "author": "CFlanders7",
-   "name": "Christian Flanders",
-   "avatar": "https://pbs.twimg.com/profile_images/2018155035184541696/zrOJJYbc_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": true,
-   "created_at": "2026-12-12T17:52:11Z",
-   "text": "Why I am suspicious of any rally until the fear gets higher. Nothing I’ve seen makes me think we’ve seen a bottom yet. https://t.co/TdV4Yk645c",
-   "engagement": 125,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -7042,6 +7102,23 @@
    "created_at": "2026-12-15T19:40:40Z",
    "text": "I'll be on Making Money with Charles Payne in a few minutes. The negative market worries are now widely known and we'll be discussing how close we are to a new rally and which stocks may lead. \n\n@cvpayne",
    "engagement": 60,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134344748211335568",
+   "url": "https://x.com/PeterLBrandt/status/2134344748211335568",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-19T17:46:56.000Z",
+   "text": "I saw no fewer than three \"reputable\" chart based services who were calling for a bull market based on the continuation chart. Despicable IMO https://t.co/wrXwQVZxON",
+   "engagement": 59,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -13906,8 +13983,8 @@
    "cues": []
   },
   {
-   "id": "2131825700395184622",
-   "url": "https://x.com/dubidubabap/status/2131825700395184622",
+   "id": "2134359139199660277",
+   "url": "https://x.com/dubidubabap/status/2134359139199660277",
    "author": "dubidubabap",
    "name": "ByungJun Ahn",
    "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
@@ -13915,9 +13992,9 @@
    "region": "KR",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-12-12T18:57:09Z",
-   "text": "OpenAI has released research results that may rewrite the history of human mathematics. This announcement deserves attention if only to understand where AI is heading.\n\nOn December 12, OpenAI published 12 new papers written by an internal AI model in its official math research repository.\n\nLooking at just the representative hard problems:\n\n-",
-   "engagement": 3,
+   "created_at": "2026-12-19T18:44:07.000Z",
+   "text": "You can now develop iPhone apps without a MacBook — all with X's $30/month bundled subscription.\n\nMusk has been making an aggressive push in the AI subscription market lately. For $30/month, Premium includes: X blue check & perks, latest Grok AI models, Grok Bot personal AI assistant, Grok Build AI coding agent, image/video generation, web app hosting & database, and Cloud Mac.\n\nThe Cloud Mac added on Dec 17 is especially interesting. User-confirmed specs: Apple M4 Pro, 12-core CPU, 20GB RAM, macOS 26, Xcode & iOS Simulator — essentially renting a Mac in Musk's data center remotely even from a Windows PC.\n\nUse cases:\n1. iPhone app dev: AI writes code, runs it in the iOS Simulator, and fixes bugs (no paid Apple Developer account needed for simulator testing).\n2. E-commerce & site operators: test storefronts in iPhone Safari from search to checkout for layout/button bugs.\n3. Stock investors & quant researchers: have Grok Bot monitor daily 7am filings/IR for new orders, customer qualifications, capex, guidance changes, offerings, and convertibles, then have Grok Build create a personal investment dashboard and iPhone app tracking filings, financials, insider trades, and dilution.\n4. Setup: Premium bundle -> Grok Build -> Agents Window -> Start from scratch -> Run on Cloud -> macOS (remote desktop also available).\n\nLimits: shared weekly cap across Grok/Bot/Build, external models billed separately, beta service, 7-day max VM runtime, programs stop on sleep, specs vary, App Store release requires separate developer registration.\n\nMusk is building an end-to-end ecosystem from idea discovery (X) -> research (Grok) -> automation (Grok Bot) -> coding (Grok Build) -> cloud test/deploy -> marketing & distribution back on X. Distribution is what other AI companies struggle to build, and Musk already owns a global daily-use social network. The meaning of acquiring X in the AI era is getting more interesting by the day.",
+   "engagement": 1,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -14417,7 +14494,7 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 306,
+    "posts": 305,
     "category": "media"
    }
   ],
@@ -22197,22 +22274,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2131801024759210328",
-    "url": "https://x.com/NikkeiAsia/status/2131801024759210328",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-12T17:19:05Z",
-    "text": "North Korea threatens to target Japan's new missile sites https://t.co/aaznJJYOaG",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -22224,7 +22285,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 103,
+   "mentions": 104,
    "traders_mentioning": 14,
    "bull": 3,
    "bear": 3,
@@ -22541,8 +22602,8 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 35,
-   "traders_mentioning": 4,
+   "mentions": 36,
+   "traders_mentioning": 5,
    "bull": 0,
    "bear": 1,
    "neutral": 0,
@@ -24219,15 +24280,15 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 103,
+   "n": 104,
    "traders": 14
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 35,
-   "traders": 4
+   "n": 36,
+   "traders": 5
   },
   {
    "key": "SEMIS",
@@ -26419,7 +26480,7 @@
      },
      {
       "key": "BTC",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -29949,7 +30010,7 @@
      },
      {
       "key": "SPX",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -30190,6 +30251,37 @@
    "pct": 6.0,
    "aligned": true,
    "excerpt": "Don't confuse a relief rally with the real bottom.\n\n$SPY and $QQQ just hit our short-term low, and a bounce makes sense before the true test.\n\nHere's my worst-case long-term scenario and what has to happen to call the actual bottom.\n\nWatch "
+  },
+  {
+   "post_id": "2134359537255657961",
+   "url": "https://x.com/KillaXBT/status/2134359537255657961",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-19T18:45:42.000Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "low",
+   "reasons": [
+    "said bullish",
+    "said bearish",
+    "talked about shorting"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-19",
+    "close": 47159.9883
+   },
+   "price_now": {
+    "date": "2026-12-19",
+    "close": 47159.9883
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "$BTC\n\nShorting Monday high since 126K has been flawless.\n\nIt's relatively simple. Observe the market structure, whether bullish or bearish, and identify if we're pumping into supply or forming a bearish retest. If the structure aligns, the "
   },
   {
    "post_id": "2132490544966504878",
@@ -55336,7 +55428,7 @@
      "bear": 3,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 103,
+     "mentions": 104,
      "traders": {
       "JC_ParetsX": "bull",
       "VolSignals": "bull",
@@ -55436,7 +55528,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 35,
+     "mentions": 36,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -56484,5 +56576,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-19T17:07:27Z"
+ "desk_updated": "2026-12-19T19:11:35Z"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:14:44Z",
+ "generated_at": "2026-12-19T13:14:44Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 22,
  "history_start": "2026-11-28",
@@ -435,15 +435,15 @@
    "url": "https://x.com/sentimentrader",
    "posts": 26,
    "mentions": {
-    "SPX": 12,
-    "GOLD": 1,
-    "GDX": 1,
-    "NDX": 2,
+    "SPX": 13,
+    "GOLD": 2,
+    "GDX": 2,
     "KRE": 1,
     "HYG": 2,
-    "BONDS": 3,
+    "BONDS": 4,
     "VIX": 2,
-    "XLE": 1
+    "XLE": 1,
+    "NDX": 1
    },
    "markets": []
   },
@@ -508,7 +508,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 47,
+   "posts": 51,
    "mentions": {
     "NVDA": 2,
     "SPX": 4,
@@ -517,7 +517,7 @@
     "BIOTECH": 1,
     "VIX": 2,
     "OIL": 1,
-    "NDX": 1,
+    "NDX": 2,
     "RUT": 1,
     "IWC": 1
    },
@@ -636,8 +636,8 @@
    "url": "https://x.com/VolSignals",
    "posts": 74,
    "mentions": {
-    "SPX": 43,
-    "VIX": 7,
+    "SPX": 44,
+    "VIX": 6,
     "NDX": 1
    },
    "markets": [
@@ -1543,9 +1543,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 35,
+   "posts": 34,
    "mentions": {
-    "BTC": 29,
+    "BTC": 28,
     "SPX": 2,
     "USD": 2
    },
@@ -1554,7 +1554,7 @@
      "key": "BTC",
      "label": "Bitcoin",
      "group": "crypto",
-     "bull": 2,
+     "bull": 1,
      "bear": 3,
      "neutral": 0,
      "latest": {
@@ -3697,54 +3697,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2131732165658583290",
-   "url": "https://x.com/KillaXBT/status/2131732165658583290",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T12:45:28Z",
-   "text": "$BTC 4% Bounce since ✅\n\n\"Majority of the time when we sweep leverage clusters we see some-what of a strong reaction.\" https://t.co/twE59Azrli",
-   "engagement": 145,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "described a bounce"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "Bounce"
-    }
-   ]
   },
   {
    "id": "2133373864780706193",
@@ -6382,31 +6334,6 @@
    "cues": []
   },
   {
-   "id": "2131721440437121319",
-   "url": "https://x.com/VolSignals/status/2131721440437121319",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T12:02:51Z",
-   "text": "Someone paid 14 cents for VIX 160 calls on Friday..\n\nthis trade is actually very common.. we've seen it more than 60 times in the last two years\n\n@OJRenick's piece on the \"Armageddon\" calls is a good one, and Brent's read (a margin hedge) fits everything in the record\n\nhere's the https://t.co/A9BmoKCmmY https://t.co/CqdwU3BbyQ",
-   "engagement": 69,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2133271516339204440",
    "url": "https://x.com/JC_ParetsX/status/2133271516339204440",
    "author": "JC_ParetsX",
@@ -9010,27 +8937,19 @@
    "cues": []
   },
   {
-   "id": "2131720691263348851",
-   "url": "https://x.com/Chartfest1/status/2131720691263348851",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "id": "2134267164802564605",
+   "url": "https://x.com/JC_ParetsX/status/2134267164802564605",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
    "style": "technical",
    "region": "",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-12-12T11:59:52Z",
-   "text": "Saturday Poll.\n\nThe next 100 points for the S&amp;P?",
-   "engagement": 34,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
+   "created_at": "2026-12-19T12:38:39.000Z",
+   "text": "European stocks are on pace to close out the quarter at the highest levels in the continent's entire history. https://t.co/bxwmuBs0Qq",
+   "engagement": 33,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -9154,6 +9073,71 @@
    "mentions": [],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2134270871648776197",
+   "url": "https://x.com/VolSignals/status/2134270871648776197",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T12:53:23.000Z",
+   "text": "Since November 23rd someone has quietly accumulated over 140 thousand SPX call spreads, paying up to $2.75 billion if ITM at expiration.",
+   "engagement": 31,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134267972382322762",
+   "url": "https://x.com/JC_ParetsX/status/2134267972382322762",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T12:41:52.000Z",
+   "text": "London is about to make it 8 consecutive quarters of gains, and 13 out of the past 14. What a consistent run for British equities. https://t.co/tbcCkrKARW",
+   "engagement": 31,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134263434695016710",
+   "url": "https://x.com/JC_ParetsX/status/2134263434695016710",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T12:23:50.000Z",
+   "text": "Things are so bad for tech right now that the average software stock is pushing up against new all-time highs https://t.co/6MPhsS4daJ",
+   "engagement": 31,
+   "mentions": [],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "mentioned new highs",
+     "match": "new all-time highs"
+    }
+   ]
   },
   {
    "id": "2134027493904384251",
@@ -9451,31 +9435,6 @@
      "group": "stock",
      "yahoo": "GDX",
      "how": "$GDX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2131722987816505367",
-   "url": "https://x.com/sentimentrader/status/2131722987816505367",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-12T12:09:00Z",
-   "text": "Since 1987, the Nasdaq 100 has finished higher from January through July in all 10 years preceding a presidential election, averaging a gain of 26.2%. 2027 is the next such year, but the case stays conditional on the Nasdaq 100 finding its footing.\n\nEuropean breadth surged across https://t.co/OPlqMMViT9",
-   "engagement": 30,
-   "mentions": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "Nasdaq 100"
     }
    ],
    "stances": [],
@@ -10621,6 +10580,31 @@
    "cues": []
   },
   {
+   "id": "2134272190233403673",
+   "url": "https://x.com/JC_ParetsX/status/2134272190233403673",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T12:58:37.000Z",
+   "text": "The Nasdaq100 is now back above the Leopold Low from July, leaving all those short sellers below $QQQ 660 stuck and most likely in a whole lot of trouble. https://t.co/ZoRAACJibE",
+   "engagement": 20,
+   "mentions": [
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "$QQQ"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133958230451666998",
    "url": "https://x.com/AdamHGrimes/status/2133958230451666998",
    "author": "AdamHGrimes",
@@ -11341,6 +11325,31 @@
    "cues": []
   },
   {
+   "id": "2134257487020798247",
+   "url": "https://x.com/Chartfest1/status/2134257487020798247",
+   "author": "Chartfest1",
+   "name": "Helene Meisler",
+   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T12:00:12.000Z",
+   "text": "Saturday Poll.\n\nThe next 100 points for the S&amp;P?",
+   "engagement": 14,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133993288512545007",
    "url": "https://x.com/dubidubabap/status/2133993288512545007",
    "author": "dubidubabap",
@@ -11951,6 +11960,52 @@
    "text": "The most aesthetically pleasing charts to my eye are these private credit asset managers on the weekly inverted 🤣",
    "engagement": 11,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134259702808662104",
+   "url": "https://x.com/sentimentrader/status/2134259702808662104",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-19T12:09:00.000Z",
+   "text": "More than two-thirds of S&P 500 stocks were at least 10% below their highs. After similar readings since 1994, the index was higher four months later 82% of the time, with a median gain of 6.5%.\n\nCredit stress returned 25 days after the last episode ended, with CDX at a 126 day high and high yield bond breadth at a 252 day low. After past 30 day re-triggers, the S&P 500 closed 10% or more below its signal close within three months in 61% of 23 cases, versus 16% on all trading days.\n\nGold miners have their own Santa rally. Since 2006, $GDX has risen in 15 of 20 years from the close of December's 11th trading day through January's first, with seven gains of 7% or more. This year's window opened on Dec 15.\n\nSeven studies across four asset groups this week.\n\nU.S. Stocks • Developed Mkts • High Yield • Gold Miners\n\nThe full studies behind these signals: https://t.co/Zat3mxTFCl",
+   "engagement": 10,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "GOLD",
+     "label": "Gold",
+     "group": "commodity",
+     "yahoo": "GC=F",
+     "how": "Gold"
+    },
+    {
+     "key": "BONDS",
+     "label": "US bonds (TLT)",
+     "group": "bonds",
+     "yahoo": "TLT",
+     "how": "bond"
+    },
+    {
+     "key": "GDX",
+     "label": "GDX",
+     "group": "stock",
+     "yahoo": "GDX",
+     "how": "$GDX"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -14202,7 +14257,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 54,
+    "posts": 56,
     "category": "media"
    },
    {
@@ -14246,11 +14301,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 301,
+    "posts": 303,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2134264986671411312",
+    "url": "https://x.com/Focus_Taiwan/status/2134264986671411312",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-19T12:30:00.000Z",
+    "text": "The German state of Saxony announced Friday that 21 institutions with ties to Taiwan have agreed to work together to establish a \"Taiwan-Hub\" aimed at strengthening exchanges with Taiwan across a range of fields.  https://t.co/x77HAIALKs",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134263741193531571",
+    "url": "https://x.com/NikkeiAsia/status/2134263741193531571",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-19T12:25:03.000Z",
+    "text": "Australian lithium miners feel chill as China battery glut looms\nhttps://t.co/YdNpBv4LKH https://t.co/pl2Uxpv4bb",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134251156087918989",
+    "url": "https://x.com/NikkeiAsia/status/2134251156087918989",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-19T11:35:02.000Z",
+    "text": "Indonesian businesses go downmarket as middle class shrinks\n\nFrom $1 meals to cut-price hotels, companies chase price-conscious consumers\nhttps://t.co/G4HOrNyH3R",
+    "engagement": 20,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134249889408450609",
+    "url": "https://x.com/Focus_Taiwan/status/2134249889408450609",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-19T11:30:00.000Z",
+    "text": "Taiwanese suppliers could face further shipment delays and higher administrative costs as the United States steps up scrutiny of the country's semiconductor and AI supply chains to prevent the diversion of advanced chips to China, experts said Saturday.\nhttps://t.co/mX0wja940Q",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134249433722458530",
+    "url": "https://x.com/Focus_Taiwan/status/2134249433722458530",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-19T11:28:12.000Z",
+    "text": "Leaders of the KMT and Taiwan People's Party (TPP) have signaled a willingness to cooperate in the 2028 presidential and legislative elections, with some wanting a joint presidential ticket to be decided no later than the end of March next year. https://t.co/ykPq08Sd2j",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134245629693923550",
+    "url": "https://x.com/NikkeiAsia/status/2134245629693923550",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-19T11:13:05.000Z",
+    "text": "Vietnam fast-tracks airport near Hanoi for APEC leaders\nhttps://t.co/i1QJ2o7ciO https://t.co/Es9M7rzsyK",
+    "engagement": 6,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2134234795752182180",
     "url": "https://x.com/Focus_Taiwan/status/2134234795752182180",
@@ -21898,38 +22049,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2131720737841086615",
-    "url": "https://x.com/Focus_Taiwan/status/2131720737841086615",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-12T12:00:04Z",
-    "text": "Taiwan Semiconductor Manufacturing Co. (TSMC) expanded its share of the global foundry market to a record 74 percent in the third quarter, further widening its lead over rivals, according to Taipei-based market research firm TrendForce Corp. https://t.co/turYuDNhd4",
-    "engagement": 10,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131714444828787046",
-    "url": "https://x.com/NikkeiAsia/status/2131714444828787046",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-12T11:35:03Z",
-    "text": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says\n\nFrench decacorn sees shortened car development time as pressure mounts on automakers\nhttps://t.co/bsJZlttszE",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -21941,7 +22060,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 99,
+   "mentions": 101,
    "traders_mentioning": 14,
    "bull": 2,
    "bear": 3,
@@ -22068,7 +22187,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 16,
+   "mentions": 15,
    "traders_mentioning": 5,
    "bull": 1,
    "bear": 1,
@@ -22252,7 +22371,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 35,
+   "mentions": 34,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 1,
@@ -22303,7 +22422,7 @@
    "always": true,
    "yahoo": "GC=F",
    "proxy_note": "priced via GC=F",
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 4,
    "bull": 1,
    "bear": 0,
@@ -22390,7 +22509,7 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 13,
+   "mentions": 14,
    "traders_mentioning": 5,
    "bull": 1,
    "bear": 0,
@@ -23470,7 +23589,7 @@
    "always": false,
    "yahoo": "GDX",
    "proxy_note": null,
-   "mentions": 1,
+   "mentions": 2,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -23915,15 +24034,8 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 99,
+   "n": 101,
    "traders": 14
-  },
-  {
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "n": 35,
-   "traders": 4
   },
   {
    "key": "SEMIS",
@@ -23931,6 +24043,13 @@
    "group": "sector",
    "n": 35,
    "traders": 10
+  },
+  {
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "n": 34,
+   "traders": 4
   },
   {
    "key": "NVDA",
@@ -23950,14 +24069,14 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 16,
+   "n": 15,
    "traders": 5
   },
   {
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 13,
+   "n": 14,
    "traders": 5
   },
   {
@@ -24010,6 +24129,13 @@
    "traders": 5
   },
   {
+   "key": "GOLD",
+   "label": "Gold",
+   "group": "commodity",
+   "n": 5,
+   "traders": 4
+  },
+  {
    "key": "GOOGL",
    "label": "GOOGL",
    "group": "stock",
@@ -24057,13 +24183,6 @@
    "group": "stock",
    "n": 4,
    "traders": 2
-  },
-  {
-   "key": "GOLD",
-   "label": "Gold",
-   "group": "commodity",
-   "n": 4,
-   "traders": 4
   },
   {
    "key": "IONQ",
@@ -24178,6 +24297,13 @@
    "traders": 2
   },
   {
+   "key": "GDX",
+   "label": "GDX",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
+  },
+  {
    "key": "HOUSING",
    "label": "Homebuilders",
    "group": "sector",
@@ -24278,13 +24404,6 @@
   {
    "key": "EUR",
    "label": "EUR",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "GDX",
-   "label": "GDX",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -24491,14 +24610,14 @@
     "group": "us_index"
    },
    {
-    "key": "BTC",
-    "label": "Bitcoin",
-    "group": "crypto"
-   },
-   {
     "key": "SEMIS",
     "label": "Semiconductors",
     "group": "sector"
+   },
+   {
+    "key": "BTC",
+    "label": "Bitcoin",
+    "group": "crypto"
    },
    {
     "key": "NVDA",
@@ -24592,12 +24711,12 @@
       "lean": "bear"
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -24693,13 +24812,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -24794,14 +24913,14 @@
       "lean": "bear"
      },
      {
-      "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 5,
       "lean": "bull"
+     },
+     {
+      "key": "BTC",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "NVDA",
@@ -24895,12 +25014,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -24996,12 +25115,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25097,13 +25216,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -25198,12 +25317,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25299,12 +25418,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25400,12 +25519,12 @@
       "lean": "bear"
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25501,12 +25620,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25602,12 +25721,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25703,12 +25822,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25804,12 +25923,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25905,12 +26024,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26006,13 +26125,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 4,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "BTC",
+      "n": 4,
       "lean": null
      },
      {
@@ -26107,12 +26226,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26204,16 +26323,16 @@
      },
      {
       "key": "SPX",
-      "n": 12,
-      "lean": null
-     },
-     {
-      "key": "BTC",
-      "n": 0,
+      "n": 13,
       "lean": null
      },
      {
       "key": "SEMIS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26224,7 +26343,7 @@
      },
      {
       "key": "NDX",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -26234,7 +26353,7 @@
      },
      {
       "key": "BONDS",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
@@ -26309,12 +26428,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26410,12 +26529,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26511,13 +26630,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 2,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -26527,7 +26646,7 @@
      },
      {
       "key": "NDX",
-      "n": 1,
+      "n": 2,
       "lean": null
      },
      {
@@ -26612,12 +26731,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26713,12 +26832,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26814,12 +26933,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26911,16 +27030,16 @@
      },
      {
       "key": "SPX",
-      "n": 43,
+      "n": 44,
       "lean": "bull"
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26936,7 +27055,7 @@
      },
      {
       "key": "VIX",
-      "n": 7,
+      "n": 6,
       "lean": null
      },
      {
@@ -27016,14 +27135,14 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 4,
       "lean": "bull"
+     },
+     {
+      "key": "BTC",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "NVDA",
@@ -27117,12 +27236,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27218,12 +27337,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27319,12 +27438,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27420,12 +27539,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27521,12 +27640,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27622,12 +27741,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27723,12 +27842,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27824,12 +27943,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27925,12 +28044,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28026,12 +28145,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 1,
       "lean": null
      },
@@ -28127,12 +28246,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28228,12 +28347,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28329,13 +28448,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "BTC",
+      "n": 1,
       "lean": null
      },
      {
@@ -28430,12 +28549,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28531,12 +28650,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28632,12 +28751,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28733,12 +28852,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28834,12 +28953,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28935,13 +29054,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 2,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -29036,13 +29155,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 7,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 7,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -29137,13 +29256,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -29238,14 +29357,14 @@
       "lean": "bull"
      },
      {
-      "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 11,
       "lean": "bull"
+     },
+     {
+      "key": "BTC",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "NVDA",
@@ -29339,12 +29458,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29440,12 +29559,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29541,12 +29660,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29642,14 +29761,14 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 29,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "BTC",
+      "n": 28,
+      "lean": "bear"
      },
      {
       "key": "NVDA",
@@ -29937,35 +30056,6 @@
    "pct": 8.1,
    "aligned": true,
    "excerpt": "Semi Bulls Listen Up 🚨\n\n$SOXX is now pushed against the Daily Smart Money Band once again\n\nIn order to flip bullish we need to clean this level and closed for TWO SESSIONS above it\n\nThat will signal the first confirmation of the bottom\n\nI w"
-  },
-  {
-   "post_id": "2131732165658583290",
-   "url": "https://x.com/KillaXBT/status/2131732165658583290",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-12-12T12:45:28Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "described a bounce"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-12",
-    "close": 47602.0625
-   },
-   "price_now": {
-    "date": "2026-12-18",
-    "close": 45225.3984
-   },
-   "pct": -4.99,
-   "aligned": false,
-   "excerpt": "$BTC 4% Bounce since ✅\n\n\"Majority of the time when we sweep leverage clusters we see some-what of a strong reaction.\" https://t.co/twE59Azrli"
   },
   {
    "post_id": "2133304410109264047",
@@ -54324,7 +54414,7 @@
      "bear": 3,
      "neutral": 0,
      "score": -0.2,
-     "mentions": 99,
+     "mentions": 101,
      "traders": {
       "VolSignals": "bull",
       "dubidubabap": "bull",
@@ -54364,7 +54454,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 16,
+     "mentions": 15,
      "traders": {
       "dubidubabap": "bull",
       "JC_ParetsX": "bear"
@@ -54423,7 +54513,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 35,
+     "mentions": 34,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -54441,7 +54531,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -54471,7 +54561,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 13,
+     "mentions": 14,
      "traders": {
       "donnelly_brent": "bull"
      }
@@ -54861,7 +54951,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "PLTR": {
@@ -55460,5 +55550,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-19T11:14:34Z"
+ "desk_updated": "2026-12-19T13:13:36Z"
 }

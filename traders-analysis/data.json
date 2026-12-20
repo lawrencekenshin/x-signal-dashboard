@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:08:21Z",
+ "generated_at": "2026-12-20T03:16:07Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 23,
  "history_start": "2026-11-28",
@@ -15,11 +15,11 @@
    "usic": true,
    "why": "Two-time U.S. Investing Championship winner; author of Trade Like a Stock Market Wizard; Stock Market Wizards interviewee.",
    "url": "https://x.com/markminervini",
-   "posts": 5,
+   "posts": 4,
    "mentions": {
     "NDX": 1,
     "SPX": 2,
-    "DJI": 2
+    "DJI": 1
    },
    "markets": [
     {
@@ -511,7 +511,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 50,
+   "posts": 51,
    "mentions": {
     "NVDA": 2,
     "BONDS": 2,
@@ -1334,14 +1334,15 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 41,
+   "posts": 43,
    "mentions": {
+    "SEMIS": 12,
+    "NVDA": 7,
+    "ANT": 2,
+    "META": 1,
     "SPX": 12,
     "NDX": 5,
-    "SEMIS": 11,
-    "NVDA": 6,
     "MU": 6,
-    "ANT": 1,
     "RUT": 4,
     "VIX": 4,
     "BONDS": 6,
@@ -4926,31 +4927,6 @@
    "cues": []
   },
   {
-   "id": "2131921449036161075",
-   "url": "https://x.com/markminervini/status/2131921449036161075",
-   "author": "markminervini",
-   "name": "Mark Minervini",
-   "avatar": "https://pbs.twimg.com/profile_images/1537118279667425281/0AxLCNg4_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": true,
-   "usic": true,
-   "created_at": "2026-12-13T01:17:37Z",
-   "text": "What will the Dow Jones do first?",
-   "engagement": 92,
-   "mentions": [
-    {
-     "key": "DJI",
-     "label": "Dow Jones",
-     "group": "us_index",
-     "yahoo": "^DJI",
-     "how": "Dow Jones"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2134040436213948828",
    "url": "https://x.com/VolSignals/status/2134040436213948828",
    "author": "VolSignals",
@@ -7356,6 +7332,58 @@
    "cues": []
   },
   {
+   "id": "2134458181674033566",
+   "url": "https://x.com/dubidubabap/status/2134458181674033566",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-20T01:17:41Z",
+   "text": "As I have written before, I think Anthropic's ($ANT) Dario Amodei is one of the most hypocritical and ruthless executives in Silicon Valley. Pretending to be the most virtuous person in the world and the most worried about humanity's future while doing what his own company has done is staggering. Here is a summary of what Anthropic has done:\n\n1. Downloaded over 7 million pirated books — knowingly downloaded them at scale and ended up reaching a $1.5 billion settlement in the copyright class action.\n2. Global book-destruction project (\"Project Panama\") — bought millions of physical books, cut off their spines, scanned them, and destroyed the originals; internal documents even stated a goal of destructively scanning every book in the world.\n3. Aggressive scraping of third-party servers — reportedly sent 3.5 million requests in 4 hours to Freelancer and ~1 million/day to iFixit, drawing public complaints over server load and unauthorized scraping.\n4. Mass DMCA takedowns after its own source code leaked — in March 2026, after accidentally leaking Claude Code's source code, it filed copyright takedowns that took down ~8,100 GitHub repos including legitimate projects before admitting the error and withdrawing all but 97.\n5. Cut off an existing customer over acquisition rumors — in June 2025, restricted direct Claude model supply to coding AI firm Windsurf on rumors OpenAI would acquire it (the deal never happened).\n6. Blocked a rival's API access — in July 2025, cut off OpenAI's Claude API access citing ToS violations, while OpenAI said Anthropic could keep using its API.\n7. Misleading paid-plan usage ads — marketed $100/$200 Max plans as 5x/20x Pro usage, which was only on a 5-hour window; weekly Sonnet 4 usage was reportedly ~3.5x and 6x. In Nov 2026 a US federal court let key consumer-misleading claims proceed.\n8. Tightened usage limits for paying subscribers — in March 2026 cut peak-hour limits for Pro and Max subscribers during high demand, lifting them in May.\n9. Quietly degraded model performance — in June 2026 applied a hidden performance downgrade in Fable 5 for certain research queries; changed it after backlash and admitted on Dec 18 it was a mistake.\n10. Banned legitimate paying users — in Dec 2026 a broad account crackdown swept up normal paying customers, with an employee acknowledging false positives.\n11. Massive lobbying for stricter AI regulation — donated $40 million across Feb and July 2026 to pro-regulation group Public First Action.\n12. Political donations targeting Jensen Huang's hearing — clashed repeatedly with Nvidia's ($NVDA) Jensen Huang over AI regulation and China chip exports; FEC data showed 37 Anthropic employees donated $578,600 to senators at his hearing, more than employees of 6 other AI firms combined.\n13. Relaxed its own AI safety commitments — in Feb 2026 softened its unilateral pause commitment to avoid falling behind rivals.\n14. Pushed for government power to halt AI development — in Dec 2026 backed legislation imposing a 60–90 day waiting period and allowing the government to block model training and releases.\n15. Restricting rivals' AI R&D — on Dec 18 announced that starting with the next Opus model it will block LLM pretraining research (training data, tokenizers, new architectures, optimizers, scaling) regardless of model size, routing blocked requests to older models, and said it has already tuned Fable 5.2 training to slow public models' AI R&D capabilities.\n16. Exempting its own internal research AI — claiming external low-GPU algorithmic breakthroughs are dangerous while keeping its own internal models unrestricted.\n\nAfter scraping centuries of human knowledge to build its own AI, it now wants to block latecomers from researching lower-cost AI under the banner of safety—where safety rhetoric aligns neatly with protecting a multi-hundred-billion-dollar moat. By contrast, Meta's ($META) Mark Zuckerberg has at least followed through on supporting open-source AI, releasing Muse Glimmer, Muse Spark Open, and Muse Glimmer 1.5 30B under Apache 2.0 (runnable on a single consumer GPU). In an era where AI drives intellectual labor and science, open-weight models and local AI ecosystems must survive.",
+   "engagement": 54,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "chip"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "ANT",
+     "label": "ANT",
+     "group": "stock",
+     "yahoo": "ANT",
+     "how": "$ANT"
+    },
+    {
+     "key": "META",
+     "label": "META",
+     "group": "stock",
+     "yahoo": "META",
+     "how": "$META"
+    }
+   ],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
+  },
+  {
    "id": "2132908248239902953",
    "url": "https://x.com/LeifSoreide/status/2132908248239902953",
    "author": "LeifSoreide",
@@ -8429,6 +8457,23 @@
    "created_at": "2026-12-13T14:30:01Z",
    "text": "Passive investing is WHAT you own. DCA is HOW you buy. Passive means passing the activity decisions to someone else, or worse a committee. DCA means you put in the same amount on a schedule, no matter the price. There's a difference: One is the selection. The other is the pacing",
    "engagement": 40,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2134482133682995265",
+   "url": "https://x.com/JC_ParetsX/status/2134482133682995265",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-20T02:52:52Z",
+   "text": "I was at a man lunch with college buddies last week and one of the guys asked the table for some financial advice. One of my friends said, \"Just make sure you always have cash on the sidelines so you're ready to take full advantage of other people's misfortunes.\" Nailed it.",
+   "engagement": 39,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -13733,6 +13778,23 @@
    "cues": []
   },
   {
+   "id": "2134465032721465532",
+   "url": "https://x.com/dubidubabap/status/2134465032721465532",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-20T01:44:54Z",
+   "text": "How far have OpenAI's recently claimed proofs of major unsolved math problems actually been verified? From the 167-year-old Riemann Hypothesis to the Birch and Swinnerton-Dyer (BSD) conjecture, one of the 7 Millennium Prize Problems, the pace of OpenAI's math announcements—and external verification—is striking.\n\n1. Recent math problems OpenAI announced:\n- Sep 8: Navier–Stokes equations (~90 years unsolved; Millennium Prize Problem)\n- Dec 4: 4D smooth Poincaré conjecture (proposed counterexample)\n- Dec 12: Riemann Hypothesis & Extended Riemann Hypothesis (1859; Millennium Prize Problem), ABC conjecture (1985), Schanuel's conjecture (1960s)\n- Dec 14: Beal conjecture ($1M prize) + new proof of Fermat's Last Theorem\n- Dec 19: Birch and Swinnerton-Dyer (BSD) conjecture (1960s; Millennium Prize Problem core statement)\nThat is proposed solutions to 3 of the 7 Millennium Prize Problems in ~100 days.\n\n2. Why these problems are so hard: Even checking 10 trillion zeros of the Riemann zeta function doesn't prove the conjecture; a proof must rule out any exception across infinitely many cases.\n\n3. Could these be AI hallucinations? Formal proof verification via Lean lets computers check every logical step strictly. MIT mathematician Andrew Sutherland independently checked OpenAI's published proof code. As of Dec 20:\n- Extended Riemann Hypothesis (~200k lines): passed independent verification\n- ABC conjecture (~250k lines): passed independent verification\n- Schanuel's conjecture (~1.41M lines): individual checks passed; one auxiliary check incomplete due to memory limits\n- Beal conjecture & Fermat's Last Theorem (~180k lines): passed independent verification\n- 4D smooth Poincaré conjecture (~420k lines): passed independent verification\n- Navier–Stokes (in progress): passed multiple verifiers, with questions raised on paper-vs-formal-proof alignment\n- BSD conjecture (in progress): 4 papers and formal proof released Dec 19; external independent verification not yet confirmed.\n(Note: Anthropic researcher Levent Alpöge first published a Lean-verified proof of the original Riemann Hypothesis in November; OpenAI released a broader result via a different approach in December.)\n\n4. Are they officially solved? Three stages apply: (1) formal computer verification, (2) mathematicians confirming the formal statement matches the actual problem, and (3) broad academic acceptance and Clay Mathematics Institute's 2-year post-publication requirement. Currently Clay lists Riemann and Navier–Stokes as Active and BSD as Unsolved.\n\n5. The most striking part: OpenAI's GitHub notes that as standard math benchmarks saturated, it expanded evaluation to real unsolved problems. Theories developed in November for matrix multiplication and complexity were reused in December for number theory and transcendental numbers; an MIT researcher confirmed in Lean that 29 open propositions follow from 4 verified OpenAI results.\n\n6. What matters going forward: AI can parallelize reading, hypothesizing, verifying, and chaining discoveries—especially in math, which has no lab or fab bottleneck. Beyond benchmark scores, AI progress will increasingly be measured by how much new knowledge it discovers, how much passes independent verification, and how fast one discovery unlocks the next.",
+   "engagement": 3,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133638360338207066",
    "url": "https://x.com/sentimentrader/status/2133638360338207066",
    "author": "sentimentrader",
@@ -14439,7 +14501,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 56,
+    "posts": 59,
     "category": "media"
    },
    {
@@ -14450,7 +14512,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 2,
+    "posts": 3,
     "category": "media"
    },
    {
@@ -14461,11 +14523,235 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 309,
+    "posts": 314,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2134487075453899131",
+    "url": "https://x.com/NikkeiAsia/status/2134487075453899131",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T03:12:30Z",
+    "text": "XPeng-backed flying car maker eyes Indonesia launch as early as 2028 https://t.co/sE4Ea8fHMQ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134483949116158361",
+    "url": "https://x.com/NikkeiAsia/status/2134483949116158361",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T03:00:04Z",
+    "text": "Nidec’s accounting scandal is taking another twist as a possible delisting could derail a $2.7 billion lawsuit against the motor maker’s former executives.\nhttps://t.co/kRmtcJFktl",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134482938540478650",
+    "url": "https://x.com/NikkeiAsia/status/2134482938540478650",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T02:56:03Z",
+    "text": "China wants its carmakers to end the price wars that have been denting their profits. Are they listening?\n\nhttps://t.co/aHmSGAMDmh https://t.co/Sib9K1IHDr",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134473629165379619",
+    "url": "https://x.com/NikkeiAsia/status/2134473629165379619",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T02:19:04Z",
+    "text": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss\n\n\"I often tell younger employees, 'Don't worry, your boss will take responsibility for your mistakes'.\"\n\n\"The credit for anything subordinates achieve belongs to the subordinates.\"\n\nhttps://t.co/RPwRbIihVH",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134472952716689740",
+    "url": "https://x.com/YonhapNews/status/2134472952716689740",
+    "author": "YonhapNews",
+    "name": "Yonhap News Agency",
+    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-20T02:16:23Z",
+    "text": "SNU student council to hold general assembly over chief justice's impeachment https://t.co/jJ19JFQgT9",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134472627724894282",
+    "url": "https://x.com/NikkeiAsia/status/2134472627724894282",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T02:15:05Z",
+    "text": "Suzuki nears Ford in global sales, straining India supply chain\n\nAutomaker's head says company needs to go back to manufacturing basics\nhttps://t.co/EOF9gUgyxL",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134471209886568778",
+    "url": "https://x.com/NikkeiAsia/status/2134471209886568778",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T02:09:27Z",
+    "text": "LG pivots to physical AI as Chinese rivals surge in appliances https://t.co/mrgeGtOBzq",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134467813200818366",
+    "url": "https://x.com/NikkeiAsia/status/2134467813200818366",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T01:55:57Z",
+    "text": "Australia's Department of Home Affairs hit by cyberattack https://t.co/9H1Er1EDh8",
+    "engagement": 12,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134463574114291992",
+    "url": "https://x.com/NikkeiAsia/status/2134463574114291992",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T01:39:07Z",
+    "text": "Why does Vietnam want a VIP airport terminal built in about 10 weeks? So APEC leaders can land outside Hanoi for key meetings next next year.\n\nhttps://t.co/Ql1IhEGEKg https://t.co/ARGK10AKEo",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134462545435967568",
+    "url": "https://x.com/JoongAngDaily/status/2134462545435967568",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-20T01:35:01Z",
+    "text": "An EV can cost more to buy, but when gas prices are high, the prospect of skipping the pump sounds appealing. But does the math add up?\n\nDespite soaring costs of gas, the timeline for spending to save with full electrification can be counted in decades.\n\nhttps://t.co/svo6aQWJW4",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134460026517438650",
+    "url": "https://x.com/JoongAngDaily/status/2134460026517438650",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-20T01:25:01Z",
+    "text": "A growing number of Koreans who borrowed to ride this year's stock market boom are ending up in court seeking debt relief, with filings at a 12-year high.\n\nhttps://t.co/zXRMUKdqmR",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134459773655376288",
+    "url": "https://x.com/NikkeiAsia/status/2134459773655376288",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-20T01:24:01Z",
+    "text": "5 killed as Bangladesh security forces clash with Hasina's supporters\n\nDeath toll rises to 17 since ex-PM announced plans to return in November\n\nhttps://t.co/DfMUzOBzI4",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134458071644537322",
+    "url": "https://x.com/JoongAngDaily/status/2134458071644537322",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-20T01:17:15Z",
+    "text": "Air travel between Korea and China is closing in on a record 20 million passengers this year as looser visa rules and the lure of a quick getaway to Qingdao or Shanghai help fill seats.\n\nhttps://t.co/kiPRewRv3Z",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134457536854028481",
+    "url": "https://x.com/JoongAngDaily/status/2134457536854028481",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-20T01:15:07Z",
+    "text": "Soaring prices are pushing many to hold on to their old smartphones longer, and to choose cracked screens, bumps and scratches over new devices and the rising price tags that accompany them.\n\nhttps://t.co/hcc0kwVmp0",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2134450838089199671",
     "url": "https://x.com/TheKoreaHerald/status/2134450838089199671",
@@ -22305,86 +22591,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2131947259289850359",
-    "url": "https://x.com/NikkeiAsia/status/2131947259289850359",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-13T03:00:10Z",
-    "text": "GDP growth across Asia is diverging. The Asian Development Bank (ADB) has raised forecasts for Vietnam, Thailand, and Indonesia, while cutting projections for China and the Philippines.\nhttps://t.co/MpbpXiPWv9 https://t.co/Hk4bNLfkm2",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131935919104012525",
-    "url": "https://x.com/NikkeiAsia/status/2131935919104012525",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-13T02:15:07Z",
-    "text": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says\n\nFrench decacorn sees shortened car development time as pressure mounts on automakers\nhttps://t.co/cCsHcKMZUn",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131927862416437527",
-    "url": "https://x.com/NikkeiAsia/status/2131927862416437527",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-13T01:43:06Z",
-    "text": "Japan’s plan to cut its food tax in April may not serve up much relief to shoppers. Prices of more than 3,600 grocery products are set to rise before then.\n\nhttps://t.co/xyQFeZF6pL",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131921551272382674",
-    "url": "https://x.com/NikkeiAsia/status/2131921551272382674",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-13T01:18:01Z",
-    "text": "BOJ and Japan banks race to catch up on tokenized deposits https://t.co/lyKL7gzJxG",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2131919794760802788",
-    "url": "https://x.com/JoongAngDaily/status/2131919794760802788",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-13T01:11:02Z",
-    "text": "Korea is set to reach $40,000 in per capita GNI this year, while annual exports top $1 trillion for the first time. Yet more than half of economists say its social and institutional development has yet to match its economic achievements. \n\nhttps://t.co/b8ur0RS6xr",
-    "engagement": 7,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -22485,7 +22691,7 @@
    "always": true,
    "yahoo": "^DJI",
    "proxy_note": null,
-   "mentions": 7,
+   "mentions": 6,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 0,
@@ -22565,7 +22771,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 35,
+   "mentions": 36,
    "traders_mentioning": 10,
    "bull": 3,
    "bear": 0,
@@ -22650,7 +22856,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 26,
+   "mentions": 27,
    "traders_mentioning": 12,
    "bull": 0,
    "bear": 3,
@@ -23412,7 +23618,7 @@
    "always": false,
    "yahoo": "ANT",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 4,
    "bull": 1,
    "bear": 0,
@@ -23463,8 +23669,8 @@
    "always": false,
    "yahoo": "META",
    "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -24395,6 +24601,13 @@
    "traders": 15
   },
   {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 36,
+   "traders": 10
+  },
+  {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
@@ -24402,17 +24615,10 @@
    "traders": 5
   },
   {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 35,
-   "traders": 10
-  },
-  {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 26,
+   "n": 27,
    "traders": 12
   },
   {
@@ -24475,8 +24681,15 @@
    "key": "DJI",
    "label": "Dow Jones",
    "group": "us_index",
-   "n": 7,
+   "n": 6,
    "traders": 5
+  },
+  {
+   "key": "ANT",
+   "label": "ANT",
+   "group": "stock",
+   "n": 5,
+   "traders": 4
   },
   {
    "key": "GOLD",
@@ -24519,13 +24732,6 @@
    "group": "stock",
    "n": 4,
    "traders": 3
-  },
-  {
-   "key": "ANT",
-   "label": "ANT",
-   "group": "stock",
-   "n": 4,
-   "traders": 4
   },
   {
    "key": "CRWV",
@@ -24682,6 +24888,13 @@
    "traders": 1
   },
   {
+   "key": "META",
+   "label": "META",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "MSFT",
    "label": "MSFT",
    "group": "stock",
@@ -24803,13 +25016,6 @@
   {
    "key": "MELI",
    "label": "MELI",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "META",
-   "label": "META",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -24974,14 +25180,14 @@
     "group": "us_index"
    },
    {
-    "key": "BTC",
-    "label": "Bitcoin",
-    "group": "crypto"
-   },
-   {
     "key": "SEMIS",
     "label": "Semiconductors",
     "group": "sector"
+   },
+   {
+    "key": "BTC",
+    "label": "Bitcoin",
+    "group": "crypto"
    },
    {
     "key": "NVDA",
@@ -25075,12 +25281,12 @@
       "lean": "bear"
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25121,7 +25327,7 @@
      },
      {
       "key": "DJI",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -25176,13 +25382,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -25277,14 +25483,14 @@
       "lean": "bear"
      },
      {
-      "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 5,
       "lean": "bull"
+     },
+     {
+      "key": "BTC",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "NVDA",
@@ -25378,12 +25584,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25479,12 +25685,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25580,13 +25786,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -25681,12 +25887,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25782,12 +25988,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25883,12 +26089,12 @@
       "lean": "bear"
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -25984,12 +26190,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26085,12 +26291,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26186,12 +26392,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26287,12 +26493,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26388,12 +26594,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26489,13 +26695,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 4,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "BTC",
+      "n": 4,
       "lean": null
      },
      {
@@ -26590,13 +26796,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "BTC",
+      "n": 1,
       "lean": null
      },
      {
@@ -26691,12 +26897,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26792,12 +26998,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26893,12 +27099,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -26994,13 +27200,13 @@
       "lean": "bull"
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 2,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -27095,12 +27301,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27196,12 +27402,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27297,12 +27503,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27398,12 +27604,12 @@
       "lean": "bull"
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27499,14 +27705,14 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "SEMIS",
       "n": 4,
       "lean": "bull"
+     },
+     {
+      "key": "BTC",
+      "n": 0,
+      "lean": null
      },
      {
       "key": "NVDA",
@@ -27600,12 +27806,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27701,12 +27907,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27802,12 +28008,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -27903,12 +28109,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28004,12 +28210,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28105,12 +28311,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28206,12 +28412,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28307,12 +28513,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28408,12 +28614,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28509,12 +28715,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 1,
       "lean": null
      },
@@ -28610,12 +28816,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28711,12 +28917,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -28812,13 +29018,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 1,
+      "key": "SEMIS",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 0,
+      "key": "BTC",
+      "n": 1,
       "lean": null
      },
      {
@@ -28913,12 +29119,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29014,12 +29220,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29115,12 +29321,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29216,12 +29422,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29317,12 +29523,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29418,13 +29624,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 2,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 2,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -29519,13 +29725,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 7,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 7,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -29620,13 +29826,13 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 0,
+      "key": "SEMIS",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 1,
+      "key": "BTC",
+      "n": 0,
       "lean": null
      },
      {
@@ -29721,18 +29927,18 @@
       "lean": "bull"
      },
      {
+      "key": "SEMIS",
+      "n": 12,
+      "lean": "bull"
+     },
+     {
       "key": "BTC",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
-      "n": 11,
-      "lean": "bull"
-     },
-     {
       "key": "NVDA",
-      "n": 6,
+      "n": 7,
       "lean": "bear"
      },
      {
@@ -29822,12 +30028,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -29923,12 +30129,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30024,12 +30230,12 @@
       "lean": null
      },
      {
-      "key": "BTC",
+      "key": "SEMIS",
       "n": 0,
       "lean": null
      },
      {
-      "key": "SEMIS",
+      "key": "BTC",
       "n": 0,
       "lean": null
      },
@@ -30125,14 +30331,14 @@
       "lean": null
      },
      {
-      "key": "BTC",
-      "n": 28,
-      "lean": "bear"
-     },
-     {
       "key": "SEMIS",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "BTC",
+      "n": 28,
+      "lean": "bear"
      },
      {
       "key": "NVDA",
@@ -55564,7 +55770,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 6,
      "traders": {}
     },
     "RUT": {
@@ -55591,7 +55797,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 35,
+     "mentions": 36,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bull",
@@ -55619,7 +55825,7 @@
      "bear": 3,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 26,
+     "mentions": 27,
      "traders": {
       "pdicarlotrader": "bear",
       "afzal_57": "bear",
@@ -55891,7 +56097,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {
       "LeifSoreide": "bull"
      }
@@ -55909,7 +56115,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "AAPL": {
@@ -56687,5 +56893,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-20T01:07:17Z"
+ "desk_updated": "2026-12-20T03:14:39Z"
 }

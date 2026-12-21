@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:16:53Z",
+ "generated_at": "2026-12-21T19:08:22Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 25,
  "history_start": "2026-11-28",
@@ -72,11 +72,11 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 16,
+   "posts": 15,
    "mentions": {
-    "SPX": 8,
-    "NDX": 8,
-    "SEMIS": 5,
+    "SPX": 7,
+    "NDX": 7,
+    "SEMIS": 4,
     "AAPL": 1,
     "RUT": 2,
     "BIOTECH": 1,
@@ -276,7 +276,7 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 23,
+   "posts": 21,
    "mentions": {
     "SPX": 3
    },
@@ -387,11 +387,10 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 10,
+   "posts": 9,
    "mentions": {
     "VIX": 1,
     "BTC": 2,
-    "ZIM": 5,
     "SILVER": 1,
     "ANT": 1,
     "NVDA": 1,
@@ -401,6 +400,7 @@
     "WGS": 2,
     "MELI": 1,
     "SPX": 2,
+    "ZIM": 4,
     "AMZN": 1,
     "NDX": 1,
     "SAMSUNG": 1,
@@ -454,18 +454,40 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 24,
+   "posts": 25,
    "mentions": {
-    "SPX": 12,
+    "SPX": 11,
     "GOLD": 2,
     "GDX": 2,
+    "OIL": 1,
     "KRE": 1,
     "HYG": 2,
     "BONDS": 4,
     "VIX": 2,
+    "XLC": 1,
     "NDX": 1
    },
-   "markets": []
+   "markets": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "low",
+      "created_at": "2026-12-21T18:07:00.000Z",
+      "id": "2135074571267297399",
+      "url": "https://x.com/sentimentrader/status/2135074571267297399"
+     },
+     "reasons": [
+      "cited a historical upside follow-through"
+     ],
+     "lean": "bull"
+    }
+   ]
   },
   {
    "handle": "donnelly_brent",
@@ -654,9 +676,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 79,
+   "posts": 82,
    "mentions": {
-    "SPX": 45,
+    "SPX": 48,
     "VIX": 5,
     "NDX": 1
    },
@@ -1447,8 +1469,8 @@
    "posts": 35,
    "mentions": {
     "BTC": 26,
-    "SPX": 3,
-    "USD": 2
+    "SPX": 2,
+    "USD": 1
    },
    "markets": [
     {
@@ -2142,45 +2164,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "$SPY"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132537797294911976",
-   "url": "https://x.com/KillaXBT/status/2132537797294911976",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T18:06:46Z",
-   "text": "$DXY will most likely shit bricks soon. \n\nIt’s approaching major weekly and monthly resistance just as $BTC forms its bottom. \n\nThe timing and alignment are perfect. DXY cools off > bottom is in on risk assets.\n\nAnd what better place for it to turn than the most important level of all.",
-   "engagement": 341,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    },
-    {
-     "key": "USD",
-     "label": "US dollar",
-     "group": "fx",
-     "yahoo": "DX-Y.NYB",
-     "how": "$DXY"
-    },
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "the market (implied)"
     }
    ],
    "stances": [],
@@ -3712,6 +3695,31 @@
    "cues": []
   },
   {
+   "id": "2135083285969547650",
+   "url": "https://x.com/KillaXBT/status/2135083285969547650",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T18:41:37.000Z",
+   "text": "LTH realized price currently sits at 48K.\n\nUnfortunately, based on previous cycles, $BTC tends to spend a considerable amount of time below this level before ultimately reclaiming it and pushing higher.\n\nSo realistically speaking, get used to some range bound price action. Either way, I believe this is an insane HTF buying opportunity.\n\nI'm already positioned at around 62K, and I'm not going to bullshit anyone into believing that I nailed the bottom. You'll see plenty of people claiming that they did anyways. \n\nAll that matters is I am exposed on a -50% drop.",
+   "engagement": 134,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133975587937243591",
    "url": "https://x.com/OliverKell_/status/2133975587937243591",
    "author": "OliverKell_",
@@ -3937,31 +3945,6 @@
    "text": "👂 👂 👂\n\nBessent has gone from:\n\n“THE HOUSE!” 🏠 📣\n\nto\n\n“the mouse…” 🐀 🤫 https://t.co/DeRyU4lqtD",
    "engagement": 122,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132526047304507554",
-   "url": "https://x.com/ZeeContrarian1/status/2132526047304507554",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T17:20:04Z",
-   "text": "$ZIM BREAKING NEWS\n\nSeveral hedge funds have sent a letter to ZIM and Roi Kahlon, head of Israel’s Government Companies Authority.\n\nTheir argument is that the state must reject the original Hapag-Lloyd acquisition proposal outright because it failed to meet the minimum",
-   "engagement": 122,
-   "mentions": [
-    {
-     "key": "ZIM",
-     "label": "ZIM",
-     "group": "stock",
-     "yahoo": "ZIM",
-     "how": "$ZIM"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -5119,23 +5102,6 @@
    "cues": []
   },
   {
-   "id": "2132545076194848855",
-   "url": "https://x.com/Chartfest1/status/2132545076194848855",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T18:35:41Z",
-   "text": "The 50 and 200 dma's for the QQQs are now one point apart.\n\nI look forward to the hysteria that surrounds Death Cross Twitter.",
-   "engagement": 85,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135016213759611249",
    "url": "https://x.com/LindaRaschke/status/2135016213759611249",
    "author": "LindaRaschke",
@@ -5530,45 +5496,6 @@
      "group": "stock",
      "yahoo": "DJTA",
      "how": "$DJTA"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132529497434124342",
-   "url": "https://x.com/alphatrends/status/2132529497434124342",
-   "author": "alphatrends",
-   "name": "Brian Shannon, CMT",
-   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T17:33:47Z",
-   "text": "shared with subscribers pre market today \n\n$SPY $QQQ $SMH https://t.co/jIiSYPgDPF",
-   "engagement": 78,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "$SMH"
     }
    ],
    "stances": [],
@@ -6999,6 +6926,31 @@
    ]
   },
   {
+   "id": "2135072377927065704",
+   "url": "https://x.com/VolSignals/status/2135072377927065704",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T17:58:17.000Z",
+   "text": "The year end 7250 put was worth almost $1 billion last Tuesday.\n\nLate this morning.. about $90 million.\n\nIt's the same position.. about 27,000 puts and they're still held.\n\nThe S&amp;P closed just under 6900 that Tuesday and was near 7340 late this morning.\n\nMarket makers are short https://t.co/VXzvA6jBsJ",
+   "engagement": 58,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133521615975600182",
    "url": "https://x.com/VolSignals/status/2133521615975600182",
    "author": "VolSignals",
@@ -7939,31 +7891,6 @@
    "cues": []
   },
   {
-   "id": "2132543782717382924",
-   "url": "https://x.com/VolSignals/status/2132543782717382924",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T18:30:33Z",
-   "text": "Market makers just closed the week shorter gamma than at any close in the last two years.\n\nAbout $4.6bn per 1% move in the S&amp;P on Friday.\n\nA week earlier they were flat.\n\nOver half of that short expires on Friday morning 🧵 https://t.co/xnQ0XeykLI",
-   "engagement": 47,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2134955802373079384",
    "url": "https://x.com/VolSignals/status/2134955802373079384",
    "author": "VolSignals",
@@ -8447,6 +8374,31 @@
    "text": "Copper - Allgos at work. (Taylor - buy day below PDL) https://t.co/pxwkbRlP5v",
    "engagement": 39,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2135078424909640047",
+   "url": "https://x.com/VolSignals/status/2135078424909640047",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T18:22:18.000Z",
+   "text": "The S&amp;P went up almost 6% in three sessions last week.\n\nPut skew made its two lowest closes since the start of November right as the rally got going.\n\n25 delta put vol over at the money, 90 days out:\n\nDec 16 = 1.21\nFriday = 1.25\nLate this morning = 1.27\n\nLate this morning the https://t.co/JaNR8Jin3U",
+   "engagement": 38,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -9118,6 +9070,31 @@
    "text": "What do you think people don't like about AI? https://t.co/AKlqc5OO9L",
    "engagement": 32,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2135066085191725521",
+   "url": "https://x.com/VolSignals/status/2135066085191725521",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T17:33:16.000Z",
+   "text": "Around midday Friday market makers were short about $14 billion of gamma in options that expired that same day.\n\nIt was expiration day and the S&amp;P was on its way from 7200 to 7300.\n\nCustomers were net long about 31,000 of that day's calls just after the open and about 53,000 by https://t.co/dcTWRz242u",
+   "engagement": 31,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -10289,25 +10266,50 @@
    "cues": []
   },
   {
-   "id": "2132545358194446558",
-   "url": "https://x.com/Chartfest1/status/2132545358194446558",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
+   "id": "2135074571267297399",
+   "url": "https://x.com/sentimentrader/status/2135074571267297399",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
    "region": "",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-12-14T18:36:48Z",
-   "text": "It was my impression folks were more bullish this year than most on the prospect for 2027. Now thanks to Liz we have data on it.\n\nhttps://t.co/s8U6ZAhwnB https://t.co/Wg4D6tFhYc",
-   "engagement": 23,
-   "mentions": [],
-   "stances": [],
+   "created_at": "2026-12-21T18:07:00.000Z",
+   "text": "Crude oil futures moved into extreme backwardation on Dec 17 as the term structure crossed above 1.05.\n\nOver the past 15 years, crude was higher six months later after just 23% of similar signals (5 of 22), with a median return of -9.0%.\n\nRead more: https://t.co/ynATQDln3H https://t.co/GnAqjEJiOp",
+   "engagement": 22,
+   "mentions": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "how": "Crude"
+    }
+   ],
+   "stances": [
+    {
+     "key": "OIL",
+     "label": "Crude oil",
+     "group": "commodity",
+     "yahoo": "CL=F",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "cited a historical upside follow-through"
+     ],
+     "how": [
+      "crude"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
    "cues": [
     {
      "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
+     "reason": "cited a historical upside follow-through",
+     "match": "higher six months later"
     }
    ]
   },
@@ -10658,6 +10660,31 @@
      "group": "stock",
      "yahoo": "NVDA",
      "how": "$NVDA"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2135084212675907644",
+   "url": "https://x.com/VolSignals/status/2135084212675907644",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T18:45:18.000Z",
+   "text": "20 day realized vol in the S&amp;P was 30 at Friday's close.\n\nTwo big days are about to drop out of that window.\n\nNov 20 = down 3.7%. It drops out at today's close.\nNov 23 = up 4.7%. It drops out tomorrow.\n\nIf the index moves about 0.5% a day from here, realized is about 26 after https://t.co/SXkcW2UIF0",
+   "engagement": 20,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
     }
    ],
    "stances": [],
@@ -11133,6 +11160,23 @@
    "cues": []
   },
   {
+   "id": "2135069904751755682",
+   "url": "https://x.com/dubidubabap/status/2135069904751755682",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T17:48:27.000Z",
+   "text": "Watching AI models leapfrog each other lately makes me feel strongly that the end of knowledge work is much closer than we thought.\n\nNot long ago, people were casually saying GPT was finished.\n\nThen GPT-6.3 Astra launched on Dec 11, and just ten days later on Dec 21, OpenAI shocked everyone again by announcing Voyager and GPT-Ada.\n\nThe game development case they showcased is especially striking.\n\nA small dev team built two game prototypes in two weeks. They produced detailed 3D assets—work that could take a human artist a week—in 4 hours, and during the design phase they could play and compare two different game concepts in a single afternoon.\n\nWhat comes next is obvious.\n\nClaude will surge back, Gemini will flip the table again, and GPT will catch up once more—an endless cycle.\n\nYet there is a frightening asymmetry in this race.\n\nHumans take years to acquire new skills, and years more to pass them on to others.\n\nOnce AI acquires a capability, it can be deployed to countless users simultaneously.\n\nTraining 1 million skilled developers takes massive time and educational investment, whereas AI can replicate that same capability at scale as long as compute is available.\n\nNever in human history has it been so easy to copy not just knowledge itself, but the ability to apply that knowledge to real work.\n\nOn top of that, AI is now participating in the research and development of the next generation of AI.\n\nHonestly, it is hard even to imagine where things will be a year from now.\n\nAnd I think the first visible shift in the knowledge-work market will be a drop in new hiring rather than mass layoffs.\n\nIf more companies can double revenue without hiring additional staff, the link between economic growth and job growth will weaken first.\n\nAI labs will keep trading the #1 spot back and forth.\n\nBut knowledge work that humans hand over to AI rarely comes back to humans.",
+   "engagement": 16,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135058343693545756",
    "url": "https://x.com/PradeepBonde/status/2135058343693545756",
    "author": "PradeepBonde",
@@ -11426,31 +11470,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P 500"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132525525390242067",
-   "url": "https://x.com/sentimentrader/status/2132525525390242067",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T17:18:00Z",
-   "text": "$SPY fell 3.13% last week. Its last five reported daily fund flows were all negative.\nFive-day cumulative flows ranked in the bottom 2.4% of the past year's readings, the weakest since September 17.\n\nSee the chart behind this move: https://t.co/goloEvF0e8 https://t.co/cRHSqOCrQr",
-   "engagement": 15,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
     }
    ],
    "stances": [],
@@ -12587,6 +12606,31 @@
    ]
   },
   {
+   "id": "2135067021830160793",
+   "url": "https://x.com/sentimentrader/status/2135067021830160793",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T17:37:00.000Z",
+   "text": "$XLC sentiment was at 18.57 on Tuesday. By Friday, it was 92.06.\n\nSince 2018, when sentiment has been at 90 or higher, $XLC has averaged a 1.11% loss over the next five sessions but a 1.68% gain over the next 20 (17 non-overlapping cases).\n\nSee the chart behind this move: https://t.co/fcf26srRAd",
+   "engagement": 9,
+   "mentions": [
+    {
+     "key": "XLC",
+     "label": "XLC",
+     "group": "stock",
+     "yahoo": "XLC",
+     "how": "$XLC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2134855847708922259",
    "url": "https://x.com/trendforce/status/2134855847708922259",
    "author": "trendforce",
@@ -13394,23 +13438,6 @@
    "usic": false,
    "created_at": "2026-12-14T20:29:36Z",
    "text": "OpenAI has unveiled 'Skydive', an AI agent that operates your computer in real time by voice and text. It's macOS-only for now, with Windows support planned.\n\n1. Key features\n- Real-time screen recognition and mouse/keyboard control\n- Works across multiple programs\n- Draws and annotates directly on screen\n- Starts working before you finish your voice instruction\n- You can correct and intervene mid-task\n\n2. Performance and availability\n- 17x faster response than the previous Computer Use\n- Up to 26x faster in Fastest mode\n- OSWorld 2.1 task time cut from about 11 minutes to 2\n- For ChatGPT Pro and Business Premium\n\n3. What changes\nI said recently that today's way of using AI is just a transition and that people will end up simply talking to AI. The change is coming much faster than expected. People dislike hassle, and technology has evolved to reduce effort. We'll spend less time learning complex software or prompt writing; you'll describe the result and AI will pick the program and do the work. Software competitiveness will depend on how efficiently AI can access and use it. The era of natural language as the universal computer interface is arriving faster than expected.",
-   "engagement": 5,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132526945711857919",
-   "url": "https://x.com/dubidubabap/status/2132526945711857919",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T17:23:38Z",
-   "text": "Here's how to actually build the combined commercial-AI + local-AI work setup I introduced earlier. No special computer or programming knowledge needed — let an AI agent handle everything from finding the right model for your machine to installing, connecting and tuning it.\n\n1. Overall setup\n- ORCA: manage multiple AI agents in one environment\n- Claude Code, Codex, Gemini: commercial AI agents\n- Basalt, Ollama, LM Studio, llama.cpp, etc.: local AI runtimes\n- OpenCode: use local AI as a task-executing agent\n- Qwen, DeepSeek, etc.: models to run locally\nPick programs and models to suit your hardware and goals.\n\n2. Find the local AI that fits your computer\nCPU, GPU, VRAM, RAM and storage differ, so the best model and runtime differ. Ask Claude Code or Codex to analyze your machine and research compatible runtimes, the latest runnable models, suitable quantization, inference speed and memory use, coding/agent ability, and licenses. Don't just pick the biggest model that runs — weigh real speed, accuracy and stability; for agent use, instruction-following and tool-calling matter.\n\n3. Install and connect\nInstall the chosen runtime and model, start a local API server, connect it to OpenCode or a compatible agent. Once connected, local AI can read files, edit code, run terminal commands and tests. Finally enable the local agent in ORCA.\n\n4. Split the work\nCommercial AI: architecture, complex reasoning and decisions, hard problems, task plans and acceptance criteria, final verification.\nLocal AI: repetitive code implementation/edits, document sorting, data preprocessing, running tests and log analysis, file cleanup, routine tasks.\nCommercial AI plans and sets criteria, local AI executes, then automated tests and commercial AI verify. Keep specs, progress and shared rules in files so agents can hand off; route anything local AI can't solve back to commercial AI.\n\n5. Don't know how to install?\nCopy the prompt below to an agent like Claude Code or Codex that can edit files and run the terminal on your machine.\n[Prompt, summarized] Build a multi-agent environment using commercial and local AI to save commercial usage limits and inference cost while maximizing productivity: (1) inspect my hardware and dev environment; (2) research the latest local models and runtimes without limiting to specific ones; (3) compare reasoning, speed, memory, coding, tool-calling, license, compatibility; (4) pick and install from official sources and verify file integrity; (5) optimize GPU/CPU allocation, quantization, context length, memory; (6) set up a local API server and connect OpenCode or a compatible agent; (7) configure ORCA to use Claude Code, Codex, Gemini and local AI together, finding workarounds for incompatibilities; (8) benchmark real file edits, coding, commands, tests and debugging and pick the best combo from measurements; (9) route work by difficulty; (10) set up automated tests, review, rework and escalation to commercial AI; (11) create shared rules, task specs and handoff docs; (12) write startup scripts and a manual that survive reboots; (13) actually install, configure, optimize, test and fix — verify it works, don't just explain; (14) back up the existing setup, don't expose the local API to the internet, and ask before payments, admin-permission changes or deleting important files. Base everything on current official docs, source code and real benchmarks.\n\nAfter setup, keep adjusting the split based on your own work. You don't need a perfect automation system from day one — hand one repetitive task to local AI, check accuracy and speed, and expand gradually. Having AI build your AI work environment is itself a very useful way to use AI.",
    "engagement": 5,
    "mentions": [],
    "stances": [],
@@ -14363,11 +14390,43 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 320,
+    "posts": 317,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2135081384934801686",
+    "url": "https://x.com/NikkeiAsia/status/2135081384934801686",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-21T18:34:04.000Z",
+    "text": "Japan plans rapid renewable buildup to power AI data centers https://t.co/Ei9La1Gxz0",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135079130362163588",
+    "url": "https://x.com/NikkeiAsia/status/2135079130362163588",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-21T18:25:07.000Z",
+    "text": "Condo prices in prime Tokyo districts fall more sharply than in 2008 https://t.co/DJgbFkpiEl",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2135057093346378113",
     "url": "https://x.com/NikkeiAsia/status/2135057093346378113",
@@ -22783,86 +22842,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2132552372471628034",
-    "url": "https://x.com/NikkeiAsia/status/2132552372471628034",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T19:04:41Z",
-    "text": "How Japan's Takaichi outmaneuvered opposition to win key tax cut https://t.co/ZwzDAsQZm2",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132550191525896359",
-    "url": "https://x.com/NikkeiAsia/status/2132550191525896359",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T18:56:01Z",
-    "text": "GM, Tata supplier Wavelock to lift auto emblem output in US and India https://t.co/4hdV9NuWxe",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132540120158904355",
-    "url": "https://x.com/NikkeiAsia/status/2132540120158904355",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T18:15:59Z",
-    "text": "Apple Pay launches in Pakistan as US tech giant expands reach\n\n\"Apple is generally slower than Google in emerging markets since Apple needs bank issuers on board, as they are the ones that pay the extra fee at around 0.15%.\"\n\nhttps://t.co/dS7NbaDZP3",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132531473274073349",
-    "url": "https://x.com/NikkeiAsia/status/2132531473274073349",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T17:41:38Z",
-    "text": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap https://t.co/0kxhn6DQHj",
-    "engagement": 14,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132528076332441844",
-    "url": "https://x.com/NikkeiAsia/status/2132528076332441844",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T17:28:08Z",
-    "text": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT https://t.co/pNdvdBvWUP",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -22935,7 +22914,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 26,
+   "mentions": 25,
    "traders_mentioning": 11,
    "bull": 1,
    "bear": 0,
@@ -23037,7 +23016,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 37,
+   "mentions": 36,
    "traders_mentioning": 10,
    "bull": 3,
    "bear": 0,
@@ -23301,15 +23280,22 @@
    "always": true,
    "yahoo": "CL=F",
    "proxy_note": "priced via CL=F",
-   "mentions": 4,
-   "traders_mentioning": 3,
-   "bull": 0,
+   "mentions": 5,
+   "traders_mentioning": 4,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "sentimentrader",
+     "name": "SentimenTrader",
+     "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-21",
@@ -23352,7 +23338,7 @@
    "always": true,
    "yahoo": "DX-Y.NYB",
    "proxy_note": "priced via DXY",
-   "mentions": 6,
+   "mentions": 5,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -23848,28 +23834,6 @@
    }
   },
   {
-   "key": "ZIM",
-   "label": "ZIM",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ZIM",
-   "proxy_note": null,
-   "mentions": 5,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-21",
-    "close": 32.9
-   }
-  },
-  {
    "key": "FPS",
    "label": "FPS",
    "group": "stock",
@@ -24165,6 +24129,28 @@
    "score": 0.0,
    "flag": null,
    "price": null
+  },
+  {
+   "key": "ZIM",
+   "label": "ZIM",
+   "group": "stock",
+   "always": false,
+   "yahoo": "ZIM",
+   "proxy_note": null,
+   "mentions": 4,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-21",
+    "close": 32.9
+   }
   },
   {
    "key": "EUR",
@@ -24698,6 +24684,28 @@
    }
   },
   {
+   "key": "XLC",
+   "label": "XLC",
+   "group": "stock",
+   "always": false,
+   "yahoo": "XLC",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-21",
+    "close": 115.4
+   }
+  },
+  {
    "key": "MSFT",
    "label": "MSFT",
    "group": "stock",
@@ -24732,7 +24740,7 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 37,
+   "n": 36,
    "traders": 10
   },
   {
@@ -24753,7 +24761,7 @@
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 26,
+   "n": 25,
    "traders": 11
   },
   {
@@ -24813,13 +24821,6 @@
    "traders": 3
   },
   {
-   "key": "USD",
-   "label": "US dollar",
-   "group": "fx",
-   "n": 6,
-   "traders": 4
-  },
-  {
    "key": "CRWV",
    "label": "CRWV",
    "group": "stock",
@@ -24834,11 +24835,18 @@
    "traders": 4
   },
   {
-   "key": "ZIM",
-   "label": "ZIM",
-   "group": "stock",
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
    "n": 5,
-   "traders": 1
+   "traders": 4
+  },
+  {
+   "key": "USD",
+   "label": "US dollar",
+   "group": "fx",
+   "n": 5,
+   "traders": 4
   },
   {
    "key": "ANT",
@@ -24869,18 +24877,18 @@
    "traders": 2
   },
   {
-   "key": "OIL",
-   "label": "Crude oil",
-   "group": "commodity",
-   "n": 4,
-   "traders": 3
-  },
-  {
    "key": "SILVER",
    "label": "Silver",
    "group": "commodity",
    "n": 4,
    "traders": 2
+  },
+  {
+   "key": "ZIM",
+   "label": "ZIM",
+   "group": "stock",
+   "n": 4,
+   "traders": 1
   },
   {
    "key": "AAPL",
@@ -25226,6 +25234,13 @@
    "traders": 1
   },
   {
+   "key": "XLC",
+   "label": "XLC",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "XLE",
    "label": "XLE",
    "group": "stock",
@@ -25308,11 +25323,6 @@
     "group": "us_index"
    },
    {
-    "key": "USD",
-    "label": "US dollar",
-    "group": "fx"
-   },
-   {
     "key": "MU",
     "label": "MU",
     "group": "stock"
@@ -25330,6 +25340,11 @@
    {
     "key": "GOLD",
     "label": "Gold",
+    "group": "commodity"
+   },
+   {
+    "key": "OIL",
+    "label": "Crude oil",
     "group": "commodity"
    }
   ],
@@ -25409,11 +25424,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25430,6 +25440,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -25510,11 +25525,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25531,6 +25541,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -25572,12 +25587,12 @@
      },
      {
       "key": "SPX",
-      "n": 8,
+      "n": 7,
       "lean": "bear"
      },
      {
       "key": "SEMIS",
-      "n": 5,
+      "n": 4,
       "lean": "bull"
      },
      {
@@ -25592,7 +25607,7 @@
      },
      {
       "key": "NDX",
-      "n": 8,
+      "n": 7,
       "lean": null
      },
      {
@@ -25608,11 +25623,6 @@
      {
       "key": "RUT",
       "n": 2,
-      "lean": null
-     },
-     {
-      "key": "USD",
-      "n": 0,
       "lean": null
      },
      {
@@ -25633,6 +25643,11 @@
      {
       "key": "GOLD",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
       "lean": null
      }
     ]
@@ -25712,11 +25727,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25733,6 +25743,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -25813,11 +25828,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25834,6 +25844,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -25914,11 +25929,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25935,6 +25945,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26015,11 +26030,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26036,6 +26046,11 @@
      },
      {
       "key": "GOLD",
+      "n": 1,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 1,
       "lean": null
      }
@@ -26116,11 +26131,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26137,6 +26147,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26217,11 +26232,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26238,6 +26248,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26318,11 +26333,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26339,6 +26349,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26419,11 +26434,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26440,6 +26450,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26520,11 +26535,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26542,6 +26552,11 @@
      {
       "key": "GOLD",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 2,
       "lean": null
      }
     ]
@@ -26621,11 +26636,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26642,6 +26652,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26722,11 +26737,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26743,6 +26753,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26823,11 +26838,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26844,6 +26854,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26924,11 +26939,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26945,6 +26955,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -26986,7 +27001,7 @@
      },
      {
       "key": "SPX",
-      "n": 12,
+      "n": 11,
       "lean": null
      },
      {
@@ -27025,11 +27040,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27048,6 +27058,11 @@
       "key": "GOLD",
       "n": 2,
       "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
+      "lean": "bull"
      }
     ]
    },
@@ -27126,11 +27141,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27147,6 +27157,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27227,11 +27242,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27248,6 +27258,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27328,11 +27343,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27349,6 +27359,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27429,11 +27444,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27450,6 +27460,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27530,11 +27545,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27551,6 +27561,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27631,11 +27646,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27652,6 +27662,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27693,7 +27708,7 @@
      },
      {
       "key": "SPX",
-      "n": 45,
+      "n": 48,
       "lean": "bull"
      },
      {
@@ -27732,11 +27747,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27753,6 +27763,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27833,11 +27848,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 2,
       "lean": null
@@ -27854,6 +27864,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -27934,11 +27949,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27955,6 +27965,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28035,11 +28050,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28056,6 +28066,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28136,11 +28151,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28157,6 +28167,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28237,11 +28252,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28258,6 +28268,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28338,11 +28353,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28359,6 +28369,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28439,11 +28454,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28460,6 +28470,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28540,11 +28555,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28561,6 +28571,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28641,11 +28656,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28662,6 +28672,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28742,11 +28757,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28763,6 +28773,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28843,11 +28858,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28864,6 +28874,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -28944,11 +28959,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28965,6 +28975,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29045,11 +29060,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29066,6 +29076,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29146,11 +29161,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29167,6 +29177,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29247,11 +29262,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29268,6 +29278,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29348,11 +29363,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29369,6 +29379,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29449,11 +29464,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29470,6 +29480,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29550,11 +29565,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29571,6 +29581,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29651,11 +29666,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29672,6 +29682,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29752,11 +29767,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29773,6 +29783,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29853,11 +29868,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29874,6 +29884,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -29954,11 +29969,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29976,6 +29986,11 @@
      {
       "key": "GOLD",
       "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
       "lean": null
      }
     ]
@@ -30055,11 +30070,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 4,
       "lean": "neutral"
@@ -30078,6 +30088,11 @@
       "key": "GOLD",
       "n": 1,
       "lean": "bull"
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
      }
     ]
    },
@@ -30156,11 +30171,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30177,6 +30187,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -30257,11 +30272,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30278,6 +30288,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -30358,11 +30373,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30379,6 +30389,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -30420,7 +30435,7 @@
      },
      {
       "key": "SPX",
-      "n": 3,
+      "n": 2,
       "lean": null
      },
      {
@@ -30459,11 +30474,6 @@
       "lean": null
      },
      {
-      "key": "USD",
-      "n": 2,
-      "lean": null
-     },
-     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30480,6 +30490,11 @@
      },
      {
       "key": "GOLD",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
       "n": 0,
       "lean": null
      }
@@ -31302,6 +31317,35 @@
    "pct": 3.91,
    "aligned": true,
    "excerpt": "But the Discount Smart Money Band $NET \n\nSell into strength / new highs\n\nDon’t over complicate it 🔥 https://t.co/8kdEBdwi3f https://t.co/Kf3J02o80U"
+  },
+  {
+   "post_id": "2135074571267297399",
+   "url": "https://x.com/sentimentrader/status/2135074571267297399",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "created_at": "2026-12-21T18:07:00.000Z",
+   "key": "OIL",
+   "label": "Crude oil",
+   "group": "commodity",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "cited a historical upside follow-through"
+   ],
+   "yahoo": "CL=F",
+   "proxy_note": "priced via CL=F",
+   "price_then": {
+    "date": "2026-12-21",
+    "close": 81.21
+   },
+   "price_now": {
+    "date": "2026-12-21",
+    "close": 81.21
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Crude oil futures moved into extreme backwardation on Dec 17 as the term structure crossed above 1.05.\n\nOver the past 15 years, crude was higher six months later after just 23% of similar signals (5 of 22), with a median return of -9.0%.\n\nR"
   },
   {
    "post_id": "2134042386233966717",
@@ -57088,7 +57132,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 26,
+     "mentions": 25,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -57124,7 +57168,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 37,
+     "mentions": 36,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bull",
@@ -57207,12 +57251,14 @@
      }
     },
     "OIL": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 4,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 5,
+     "traders": {
+      "sentimentrader": "bull"
+     }
     },
     "BONDS": {
      "bull": 1,
@@ -57229,7 +57275,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 5,
      "traders": {}
     },
     "TAIEX": {
@@ -57406,14 +57452,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "ZIM": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 5,
-     "traders": {}
-    },
     "FPS": {
      "bull": 0,
      "bear": 0,
@@ -57520,6 +57558,14 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 1,
+     "traders": {}
+    },
+    "ZIM": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 4,
      "traders": {}
     },
     "EUR": {
@@ -57714,6 +57760,14 @@
      "mentions": 1,
      "traders": {}
     },
+    "XLC": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
     "MSFT": {
      "bull": 0,
      "bear": 0,
@@ -57877,10 +57931,6 @@
     "date": "2026-12-21",
     "close": 32.37
    },
-   "ZIM": {
-    "date": "2026-12-21",
-    "close": 32.9
-   },
    "FPS": {
     "date": "2026-12-21",
     "close": 25.14
@@ -57928,6 +57978,10 @@
    "MELI": {
     "date": "2026-12-21",
     "close": 1483.22
+   },
+   "ZIM": {
+    "date": "2026-12-21",
+    "close": 32.9
    },
    "XLF": {
     "date": "2026-12-21",
@@ -58024,6 +58078,10 @@
    "2330.TW": {
     "date": "2026-12-18",
     "close": 2125.0
+   },
+   "XLC": {
+    "date": "2026-12-21",
+    "close": 115.4
    }
   },
   "failures": [
@@ -58069,7 +58127,6 @@
    "NFLX",
    "P",
    "NAVN",
-   "ZIM",
    "FPS",
    "ANT",
    "SAIL",
@@ -58082,6 +58139,7 @@
    "UBER",
    "WGS",
    "MELI",
+   "ZIM",
    "XLF",
    "AVGO",
    "CRDO",
@@ -58104,6 +58162,7 @@
    "ORCL",
    "ORKA",
    "USAR",
+   "XLC",
    "MSFT",
    "2330.TW"
   ]
@@ -58146,5 +58205,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-21T17:15:28Z"
+ "desk_updated": "2026-12-21T19:08:10Z"
 }

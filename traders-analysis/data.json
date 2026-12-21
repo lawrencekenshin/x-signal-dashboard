@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:10:13Z",
+ "generated_at": "2026-12-21T09:18:40Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 24,
  "history_start": "2026-11-28",
@@ -390,7 +390,7 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 15,
+   "posts": 14,
    "mentions": {
     "VIX": 1,
     "BTC": 4,
@@ -1199,8 +1199,13 @@
    "usic": false,
    "why": "TF International Securities (HK) analyst known for Apple and tech supply-chain research. Posts in Chinese and English.",
    "url": "https://x.com/mingchikuo",
-   "posts": 1,
-   "mentions": {},
+   "posts": 2,
+   "mentions": {
+    "SEMIS": 1,
+    "NVDA": 1,
+    "TAIEX": 1,
+    "SPX": 1
+   },
    "markets": []
   },
   {
@@ -1273,37 +1278,37 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 39,
+   "posts": 42,
    "mentions": {
-    "SEMIS": 10,
+    "KOSPI": 11,
+    "SEMIS": 11,
     "NVDA": 6,
     "ANT": 2,
     "META": 1,
     "VIX": 5,
-    "KRW": 4,
-    "SPX": 12,
+    "KRW": 6,
+    "SPX": 13,
     "NDX": 5,
     "MU": 5,
     "RUT": 4,
     "BONDS": 5,
     "AMD": 1,
     "CRDO": 1,
+    "CPNG": 2,
     "UBER": 1,
     "GOLD": 1,
-    "KOSPI": 8,
     "DJI": 2,
     "ORCL": 4,
     "NET": 1,
     "CRWV": 1,
     "ORKA": 1,
     "USAR": 1,
+    "SAMSUNG": 3,
+    "SKHYNIX": 3,
     "GOOGL": 2,
     "HOUSING": 1,
-    "CPNG": 1,
     "AMZN": 1,
     "USD": 2,
-    "SAMSUNG": 2,
-    "SKHYNIX": 2,
     "PANW": 1,
     "CRWD": 1,
     "MSFT": 1,
@@ -1388,6 +1393,25 @@
       "mentioned new lows"
      ],
      "lean": "bear"
+    },
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-21T07:14:42.000Z",
+      "id": "2134910414525997122",
+      "url": "https://x.com/dubidubabap/status/2134910414525997122"
+     },
+     "reasons": [
+      "said bought"
+     ],
+     "lean": "bull"
     },
     {
      "key": "VIX",
@@ -4651,23 +4675,6 @@
    ]
   },
   {
-   "id": "2132395675727917212",
-   "url": "https://x.com/ZeeContrarian1/status/2132395675727917212",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-14T08:42:01Z",
-   "text": "Perhaps the best investment advice I’ve ever come across wasn’t in a book about investing, but in a Buddhist book, The Other Shore by Thich Nhat Hanh..\n\n“We must learn to transcend our own views in order to progress on our path.” https://t.co/GEPsbQysUp",
-   "engagement": 99,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2133600187251581220",
    "url": "https://x.com/MacroCharts/status/2133600187251581220",
    "author": "MacroCharts",
@@ -5729,6 +5736,31 @@
    "cues": []
   },
   {
+   "id": "2134911881622278604",
+   "url": "https://x.com/dubidubabap/status/2134911881622278604",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T07:20:31.000Z",
+   "text": "Found something amusing in the news. Amid talk of potentially relocating the Bank of Korea (BOK) headquarters to Sejong City, Governor Shin Hyun-song sent a memo to staff saying: \"An abrupt relocation of the central bank's headquarters is like separating the heart from the body.\"\n\nLooking back at past BOK reports, however, is quite interesting:\n- In 2015, BOK's Busan branch projected that relocating public financial institutions to Busan would attract private financial firms and help foster the local financial industry.\n- In 2023, the BOK pointed to capital-area concentration and regional decline, proposing relocating public institutions around regional hub cities.\n- In 2024, it argued that scattering public institutions too thinly limited economic impact and urged concentrating them in a few hub cities.\n\nEven funnier: Research Director Lee Dong-ryeol, a co-author of that 2023 report, was the representative who read out the BOK's joint statement opposing relocating the central bank out of Seoul. The BOK also explained that if a financial hub like Seoul forms elsewhere in the future, it would naturally play a role there — but if everyone thinks that way, who moves first to build a financial hub?\n\nThat is agglomeration economics in action: every individual organization has rational reasons to stay in Seoul, and decades of those rational choices produced today's capital-area overcrowding. While the central bank's special role and crisis-response needs are understandable, it's a reminder of human nature: when someone else's workplace moves to the regions, people see regional revitalization and job creation; when their own workplace is on the table, they see inefficiency and social cost.",
+   "engagement": 77,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133918127092101589",
    "url": "https://x.com/VolSignals/status/2133918127092101589",
    "author": "VolSignals",
@@ -5899,6 +5931,52 @@
      "match": "the short side"
     }
    ]
+  },
+  {
+   "id": "2134918434643439888",
+   "url": "https://x.com/mingchikuo/status/2134918434643439888",
+   "author": "mingchikuo",
+   "name": "郭明錤｜Ming-Chi Kuo",
+   "avatar": "https://pbs.twimg.com/profile_images/1899476262839779328/cLKEoPBG_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T07:46:34.000Z",
+   "text": "Why did US Commerce Secretary Howard Lutnick and President Donald Trump, speaking just a day apart last week, both try to shift the focus of the AI chip smuggling debate away from whether Jensen Huang and Nvidia followed the law and whether the US government did its job, and instead pin the national security risks on where the chips are made (Taiwan)?  \n\nAt the Dec 17 Senate hearing, Lutnick brought up that the chips are made in Taiwan about 7 times. The next day at Mar-a-Lago, in a single stretch of remarks, Trump said the chips are made in China 5 times and in Taiwan twice. He even volunteered that Lutnick may not have stressed the point enough.\n\nWith both of them going out of their way to emphasize where the chips are made, it’s hard to see this as a coincidence.\n\n(Excerpts and sources are at the end. Trump's wording on where the chips are made also raises a geopolitical controversy, which I'm setting aside here.)\n\n1. A possible motive for shifting the focus\n\nThis may be because the Trump administration is about to face much heavier political scrutiny. Democrats take control of both chambers of Congress in January 2027. Beyond continuing to investigate whether Jensen and Nvidia violated export controls, they're expected to dig deeper into the administration's responsibility for its own decisions.\n\nShifting the focus to where chips are made may help move some of the responsibility for policy decisions onto the way the US semiconductor industry has been structured for decades. It also sets up a political defense ahead of time, in case later investigations turn up damaging information.\n\nBut stopping AI chip smuggling involves at least three things: manufacturing and logistics, export controls, and business models. Putting too much weight on where chips are made clearly oversimplifies the problem. The best counterexample: Google's TPUs are also made in Taiwan, so why haven't they drawn smuggling controversies on the scale of Nvidia GPUs?\n\nManufacturing, logistics, and business models do affect how hard smuggling is to stop. But that is a separate question from whether the government planned and enforced AI chip export controls in America's best interest. Enforcement being hard doesn't mean the government has met its policy and enforcement responsibilities, and that is the core question Congress will pursue.\n\n2. Potential investment risks\n\nIf this reasoning holds, the near-term impact on the stock market is limited. But as Democrats widen the investigations and step up accountability next year, earlier market concerns could flare up again, including whether Jensen can stay on as Nvidia CEO, Nvidia's corporate governance, and what tighter export controls would mean for GPU shipment momentum. Even if the AI chip export control bill the Senate passed on Dec 20 becomes law, there is still room to tighten export controls further.\n\nOne thing to watch: if Congress's wider investigations and new legislation cost the Trump administration its flexibility to use AI chip export controls as leverage in trade talks, US-China trade friction could become a new investment risk, including tighter rare earth export controls, higher tariffs, and another round of supply chain conflict.\n\n3. Supporting material: excerpts from Lutnick and Trump\n\n(1) Lutnick at the Senate hearing (Dec 17)\n\n“We keep talking about smuggling, but we don't talk about the fact that this is all built in Taiwan … Why isn’t that the first thing?”\n\nhttps://t.co/Jn5mWRqQGf\n\n(2) Official press release from Republican Sen. Kevin Cramer (Dec 17)\n\nThe release from Cramer, a Republican, says directly that Lutnick tried to turn the Committee's attention to the risks created by chips being made in Taiwan.\n\n“When Lutnick attempted to turn the Committee’s attention to the vulnerabilities created by chips being manufactured in Taiwan …”\n\nhttps://t.co/rqBgkjtrIr\n\n(3) Trump at Mar-a-Lago (Dec 18)\n\nTrump even named Lutnick unprompted and reinforced the point Lutnick had made the day before, which makes it hard to see the two as a coincidence.\n\n“I'm not sure that Howard really said it strongly or strongly enough … They're made in Taiwan, to be exact. They're made in China. … Let’s not send them to the place that makes them. So it’s a pretty crazy situation …”\n\nhttps://t.co/npU9nJKu1H",
+   "engagement": 75,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "semiconductor"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "Nvidia"
+    },
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2133687209685606741",
@@ -11351,6 +11429,45 @@
    "cues": []
   },
   {
+   "id": "2134918750726136125",
+   "url": "https://x.com/dubidubabap/status/2134918750726136125",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T07:47:49.000Z",
+   "text": "Could Coupang day-labor hiring be used to gauge Korea's perceived economy?\n\nI recently saw news that over 800 people applied for 400 openings at a single Coupang ($CPNG) logistics center. If the economy were strong and jobs plentiful, how many people would opt for grueling overnight loading shifts? Conversely, when times get tough, not only the unemployed but also salaried workers and self-employed people short on living expenses flock to short-term gigs.\n\nSo I pulled actual data: 36 months of Ministry of Employment day-labor job postings/seekers, 15 months of logistics/delivery/construction occupation data, 24 months of Coupang Fulfillment Services (CFS) National Pension subscribers, and data from short-term gig platform Geupgu.\n\n1. More people are seeking day-labor work: On Employment24 (Aug–Oct each year for seasonality), the share of new job-seeker registrations wanting day labor rose from 8.68% (90,109) in 2024 to 9.86% (105,074) in 2025 and 10.08% (107,735) in 2026 (+19.6% over two years vs +2.9% total registrations), though the pace of increase has recently slowed.\n\n2. Short-term gig market (Geupgu, first week of Dec 2026 YoY): job postings +32%, hiring businesses +34%, applicants +62%, applications +84%, confirmed hires +60% — meaning applications per posting +39.4%, applications per seeker +13.6%, applications per confirmed hire +15.0%. However, adjusting for platform growth and actual hiring, applicants per confirmed hire rose just 1.3%. Looking only at \"+84% applications\" would have been misleading.\n\n3. Official employment stats (Nov 2026 YoY): regular workers +304k, temporary -90k, daily workers -105k. Combined temporary/daily employment fell -195k in Nov (worsening from -67k in Aug). Q3 temporary/daily workers hit 5.727M, a 31-year Q3 low, with ~75% of daily-worker losses concentrated in construction.\n\n4. Counter-evidence: On Employment24 (Aug–Oct 2026 vs 2025), job openings outpaced job seekers in delivery/transport (+10.5% vs +1.7%), forklift/material-handling (+27.0% vs -1.4%), and simple construction/mining (+36.1% vs -13.0%). CFS National Pension subscribers rose 7.4% YoY to 48,440 in Oct 2026, so there is little evidence overall logistics labor demand is collapsing.\n\n5. What the unemployment rate misses: If a worker earning 3M KRW/month takes a Coupang side job after work to cover loan interest and living costs, the unemployment rate doesn't budge. If a single-income household becomes dual-income out of financial stress, the employment rate actually improves. The data shows labor-market polarization: regular jobs up, temporary/daily down. One headline about crowded Coupang shifts isn't enough to call a recession, but in an era of 2% unemployment, tracking how many people need two jobs to maintain their living standard may be the statistic Korea's economy really needs.",
+   "engagement": 15,
+   "mentions": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "Korea"
+    },
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "how": "KRW"
+    },
+    {
+     "key": "CPNG",
+     "label": "CPNG",
+     "group": "stock",
+     "yahoo": "CPNG",
+     "how": "$CPNG"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2133763780178034893",
    "url": "https://x.com/dubidubabap/status/2133763780178034893",
    "author": "dubidubabap",
@@ -12861,6 +12978,94 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2134910414525997122",
+   "url": "https://x.com/dubidubabap/status/2134910414525997122",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-21T07:14:42.000Z",
+   "text": "[Dec 21 Domestic Stock Market] On the day Hyundai Motor surged 15%, semiconductors added an entire Hyundai Motor in market cap.\n\nKOSPI 5,290.34 (+2.72%) | KOSDAQ 759.19 (+1.64%)\n\nHyundai Motor was the standout stock, but the market-cap math is striking:\n- Samsung Electronics ($005930): +4.21% / +44.1T KRW market cap\n- SK Hynix ($000660): +1.80% / +15.5T KRW market cap\n- Hyundai Motor ($005380): +15.23% / +8.2T KRW market cap\n\nJust the two chipmakers added 59.6T KRW in a single day — nearly matching Hyundai Motor's entire common-stock market cap of 62.1T KRW.\n\n1. Morning vs afternoon shift: At 11 AM, Hyundai Motor was up 10.28% while Samsung was +0.51%, SK Hynix -0.24%, and KOSPI +0.96%. After institutions net bought an additional 822.6B KRW, semis rebounded and KOSPI made ~65% of its daily gain after 11 AM.\n\n2. Semiconductor exports remain strong (Dec 1–20 preliminary): Total exports $78.9B (+83.5% YoY), semiconductors $39.3B (+237.3%, 49.8% of total exports). Daily-average chip exports (working-day adjusted) rose ~5.3% MoM vs Nov 1–20 ($38.5B). Stocks have pulled back sharply from highs while exports keep hitting records — the market's real doubt is whether customers can sustain current memory prices and long-term supply volumes next year.\n\n3. Hyundai Motor moving on robotics again ahead of CES 2027 in January: Hyundai Motor +15.23% (4.52x 20-day avg volume), Hyundai AutoEver ($307950) +13.69%, Hyundai Mobis ($012330) +8.50%. Samsung (1.07x) and SK Hynix (0.59x) had much quieter volume. Hyundai Group's edge is building robots and parts while owning factories to deploy and validate them at scale before external sales.\n\n4. Institutions net bought 1.298T KRW (foreigners cash -423.9B KRW, futures +2,568 contracts; retail -905.7B KRW). Coincidentally, the FSS chief said today that the 10.76T KRW stock market stabilization fund is active and expansion is under discussion (exact participation undisclosed). KOSPI is 0.9% below its 50-day MA (5,338). Watch for foreign cash buying and semi volume recovery; ultimately, next year's memory prices will decide KOSPI's medium-to-long-term direction.",
+   "engagement": 7,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "semis"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "KOSPI"
+    },
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "$005930"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "$000660"
+    },
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "how": "KRW"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bought"
+     ],
+     "how": [
+      "KRW"
+     ],
+     "bull_score": 6,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    },
+    {
+     "dir": "bull",
+     "reason": "said bought",
+     "match": "bought"
+    }
+   ]
   },
   {
    "id": "2134087317958852701",
@@ -14459,7 +14664,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 63,
+    "posts": 64,
     "category": "media"
    },
    {
@@ -14470,7 +14675,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 86,
+    "posts": 82,
     "category": "media"
    },
    {
@@ -14481,7 +14686,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 59,
+    "posts": 58,
     "category": "media"
    },
    {
@@ -14503,11 +14708,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 321,
+    "posts": 316,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2134939750641352728",
+    "url": "https://x.com/TheKoreaHerald/status/2134939750641352728",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-21T09:11:16.000Z",
+    "text": "Woori Bank plans to include artificial intelligence use in executive performance reviews in 2027, as part of a broader push to deploy AI agents across lending and other core operations. \n\nhttps://t.co/NyQHYlVBXH https://t.co/lBR6ag4PB2",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134935865738793213",
+    "url": "https://x.com/Focus_Taiwan/status/2134935865738793213",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-21T08:55:50.000Z",
+    "text": "Shares in Taiwan closed nearly 3 percent higher on Monday, buoyed by interest in AI-related stocks after markets in the United States rallied for a third consecutive day on Friday, analysts said.\nhttps://t.co/B47cjuX0RW https://t.co/jxPo4Pk9St",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134928737456054550",
+    "url": "https://x.com/NikkeiAsia/status/2134928737456054550",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-21T08:27:30.000Z",
+    "text": "Shanghai ride-hailing clampdown puts gig economy in spotlight https://t.co/bg7SSRSwM0",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134928170637836435",
+    "url": "https://x.com/NikkeiAsia/status/2134928170637836435",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-21T08:25:15.000Z",
+    "text": "Vietnam's $16bn airport's opening faces delay until October 2027 https://t.co/nySNBhD8aP",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134928005776740442",
+    "url": "https://x.com/Focus_Taiwan/status/2134928005776740442",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-21T08:24:36.000Z",
+    "text": "Taiwan's WiAdvance Technology remains confident it can secure computing power for its artificial intelligence (AI) services despite efforts in the U.S. Congress to tighten chip export controls, the company's chair said Monday. https://t.co/EvTe6lnpkX",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2134914390688198872",
+    "url": "https://x.com/TheKoreaHerald/status/2134914390688198872",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-21T07:30:30.000Z",
+    "text": "Canada's pursuit of HD Hyundai Heavy Industries' engineering expertise for its next-generation destroyers may point to a shift in South Korea's naval export strategy. \n\nhttps://t.co/4T7wbrt8F5 https://t.co/Rocyl6Qx4t",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2134908418926190774",
     "url": "https://x.com/TheKoreaHerald/status/2134908418926190774",
@@ -22811,246 +23112,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2132404199631495387",
-    "url": "https://x.com/NikkeiAsia/status/2132404199631495387",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T09:15:54Z",
-    "text": "BRICS diplomats doubt Miami G20 can produce consensus https://t.co/P4hPLAW6nj",
-    "engagement": 9,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132403986825089238",
-    "url": "https://x.com/NikkeiAsia/status/2132403986825089238",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T09:15:03Z",
-    "text": "OPINION: I was wrong: Japan now needs nuclear-powered submarines\n\nChina's growing naval reach has fundamentally changed Tokyo's strategic calculations\nhttps://t.co/IJh4jRv7Sq",
-    "engagement": 47,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132399656231432505",
-    "url": "https://x.com/NikkeiAsia/status/2132399656231432505",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T08:57:50Z",
-    "text": "Volkswagen loses $1.25bn Indian tax appeal, threatening investment https://t.co/flJN4b193K",
-    "engagement": 42,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132398826774569118",
-    "url": "https://x.com/Focus_Taiwan/status/2132398826774569118",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-14T08:54:33Z",
-    "text": "The central bank is likely to raise its key interest rates by 12.5 basis points to help stabilize the foreign exchange market, following the U.S. Federal Reserve's second rate increase of the year last week,  economist Dachrahn Wu (吳大任) said. https://t.co/tNzkYo0dGM",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132398261252022668",
-    "url": "https://x.com/JoongAngDaily/status/2132398261252022668",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T08:52:18Z",
-    "text": "The tribunal rejected Elliott’s bid for compound preaward interest but ruled legal-cost interest should run from July 2023, while Korea’s court challenge had earlier sent the case back for review.\n\nhttps://t.co/pp2h5gBWeO",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132390977662829047",
-    "url": "https://x.com/NikkeiAsia/status/2132390977662829047",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T08:23:21Z",
-    "text": "A controversial passenger railway built by China in Malaysia has begun operations, promising to spur economic development, but also adding to the Southeast Asian country's debt burden.\n\nhttps://t.co/1Gz7jKTd6p https://t.co/rZ0kAEyQ64",
-    "engagement": 38,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132386633253105829",
-    "url": "https://x.com/NikkeiAsia/status/2132386633253105829",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T08:06:05Z",
-    "text": "Japanese businessman returns home after serving China spy sentence https://t.co/HPf7g8MKx6",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132386088840769776",
-    "url": "https://x.com/NikkeiAsia/status/2132386088840769776",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T08:03:56Z",
-    "text": "Vietnam's Sun PhuQuoc Air signs $19.5bn deal for Boeing 777X jets https://t.co/HDOFuSpOO5",
-    "engagement": 9,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132385669326459338",
-    "url": "https://x.com/TheKoreaHerald/status/2132385669326459338",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T08:02:16Z",
-    "text": "President Lee Jae Myung appointed Han Jun-ho as interior minister Monday despite mounting allegations of inflated credentials and a poll showing that only 17 percent of South Koreans considered him fit for the job. \n\nhttps://t.co/eltKDw9ttc https://t.co/XEhhms88bv",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132385143868285281",
-    "url": "https://x.com/TheKoreaHerald/status/2132385143868285281",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T08:00:10Z",
-    "text": "President Lee Jae Myung expressed confidence that Seoul and Washington would soon reach a deal on South Korea's uranium enrichment and spent nuclear fuel reprocessing for civilian purposes, despite months of stalled negotiations. \n\nhttps://t.co/wL4QrWPnwB https://t.co/0yMYSad9nG",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132384158135505195",
-    "url": "https://x.com/TheKoreaHerald/status/2132384158135505195",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T07:56:15Z",
-    "text": "North Korean leader Kim Jong-un needs a younger, more technologically skilled generation to modernize his country's economy. But the very changes needed to achieve that goal risk exposing young North Koreans to ideas his regime has spent decades trying to keep out. https://t.co/xLDiYFtl9D",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132384055169581516",
-    "url": "https://x.com/TheKoreaHerald/status/2132384055169581516",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T07:55:51Z",
-    "text": "North Korean leader Kim Jong-un has devoted his first public appearances since his state visit to China to domestic economic development, remaining silent on last week's missile launches as the US and Chinese leaders prepare to meet at the Group of 20 summit. https://t.co/kbHdn1pxzD",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132383798281023974",
-    "url": "https://x.com/NikkeiAsia/status/2132383798281023974",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-14T07:54:49Z",
-    "text": "Trump-Xi summit may buy time but deeper tensions threaten 2027 https://t.co/JjQnP82MmN",
-    "engagement": 7,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132383528406880258",
-    "url": "https://x.com/TheKoreaHerald/status/2132383528406880258",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T07:53:45Z",
-    "text": "South Korea's Supreme Court on Monday upheld a nine-year prison sentence for former Interior Minister Lee Sang-min, marking the first final conviction on insurrection charges stemming from former President Yoon Suk Yeol's Dec. 3, 2024, declaration of martial law. https://t.co/lPRQ3iACtm",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132373620836180293",
-    "url": "https://x.com/TheKoreaHerald/status/2132373620836180293",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-14T07:14:23Z",
-    "text": "Seoul stocks rebound on tech gains, falling oil prices\n#Kospi #Kosdaq #stocks #updates \nhttps://t.co/IzcO5IgIiv https://t.co/1gBNX2MnS3",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -23062,8 +23123,8 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 105,
-   "traders_mentioning": 15,
+   "mentions": 107,
+   "traders_mentioning": 16,
    "bull": 2,
    "bear": 3,
    "neutral": 1,
@@ -23232,8 +23293,8 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 37,
-   "traders_mentioning": 10,
+   "mentions": 39,
+   "traders_mentioning": 11,
    "bull": 3,
    "bear": 0,
    "neutral": 0,
@@ -23317,8 +23378,8 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 27,
-   "traders_mentioning": 12,
+   "mentions": 28,
+   "traders_mentioning": 13,
    "bull": 1,
    "bear": 3,
    "neutral": 0,
@@ -23569,8 +23630,8 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 1,
-   "traders_mentioning": 1,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -23635,7 +23696,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 9,
+   "mentions": 12,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -23657,7 +23718,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -23679,7 +23740,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 3,
+   "mentions": 4,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -23701,15 +23762,22 @@
    "always": true,
    "yahoo": "KRW=X",
    "proxy_note": "USD/KRW",
-   "mentions": 4,
+   "mentions": 6,
    "traders_mentioning": 1,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-20",
@@ -24746,6 +24814,28 @@
    }
   },
   {
+   "key": "CPNG",
+   "label": "CPNG",
+   "group": "stock",
+   "always": false,
+   "yahoo": "CPNG",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-18",
+    "close": 18.05
+   }
+  },
+  {
    "key": "APLD",
    "label": "APLD",
    "group": "stock",
@@ -24900,28 +24990,6 @@
    }
   },
   {
-   "key": "CPNG",
-   "label": "CPNG",
-   "group": "stock",
-   "always": false,
-   "yahoo": "CPNG",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-18",
-    "close": 18.05
-   }
-  },
-  {
    "key": "MSFT",
    "label": "MSFT",
    "group": "stock",
@@ -24949,15 +25017,15 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 105,
-   "traders": 15
+   "n": 107,
+   "traders": 16
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 37,
-   "traders": 10
+   "n": 39,
+   "traders": 11
   },
   {
    "key": "BTC",
@@ -24970,8 +25038,8 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 27,
-   "traders": 12
+   "n": 28,
+   "traders": 13
   },
   {
    "key": "NDX",
@@ -24995,6 +25063,13 @@
    "traders": 5
   },
   {
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "n": 12,
+   "traders": 2
+  },
+  {
    "key": "RUT",
    "label": "Russell 2000",
    "group": "us_index",
@@ -25002,11 +25077,11 @@
    "traders": 6
   },
   {
-   "key": "KOSPI",
-   "label": "KOSPI",
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
    "group": "korea",
-   "n": 9,
-   "traders": 2
+   "n": 8,
+   "traders": 3
   },
   {
    "key": "MU",
@@ -25016,11 +25091,11 @@
    "traders": 2
   },
   {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
+   "key": "KRW",
+   "label": "Korean won",
    "group": "korea",
-   "n": 7,
-   "traders": 3
+   "n": 6,
+   "traders": 1
   },
   {
    "key": "TSMC",
@@ -25086,13 +25161,6 @@
    "traders": 1
   },
   {
-   "key": "KRW",
-   "label": "Korean won",
-   "group": "korea",
-   "n": 4,
-   "traders": 1
-  },
-  {
    "key": "NBIS",
    "label": "NBIS",
    "group": "stock",
@@ -25117,6 +25185,13 @@
    "key": "SILVER",
    "label": "Silver",
    "group": "commodity",
+   "n": 4,
+   "traders": 2
+  },
+  {
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
    "n": 4,
    "traders": 2
   },
@@ -25163,13 +25238,6 @@
    "traders": 1
   },
   {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
-   "n": 3,
-   "traders": 2
-  },
-  {
    "key": "SPCX",
    "label": "SPCX",
    "group": "stock",
@@ -25196,6 +25264,13 @@
    "group": "sector",
    "n": 2,
    "traders": 2
+  },
+  {
+   "key": "CPNG",
+   "label": "CPNG",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
   },
   {
    "key": "CRWD",
@@ -25247,6 +25322,13 @@
    "traders": 2
   },
   {
+   "key": "TAIEX",
+   "label": "TAIEX",
+   "group": "taiwan",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "UBER",
    "label": "UBER",
    "group": "stock",
@@ -25284,13 +25366,6 @@
   {
    "key": "CHYM",
    "label": "CHYM",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "CPNG",
-   "label": "CPNG",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -25443,13 +25518,6 @@
    "traders": 1
   },
   {
-   "key": "TAIEX",
-   "label": "TAIEX",
-   "group": "taiwan",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "USAR",
    "label": "USAR",
    "group": "stock",
@@ -25554,14 +25622,14 @@
     "group": "stock"
    },
    {
+    "key": "KRW",
+    "label": "Korean won",
+    "group": "korea"
+   },
+   {
     "key": "DJI",
     "label": "Dow Jones",
     "group": "us_index"
-   },
-   {
-    "key": "CRWV",
-    "label": "CRWV",
-    "group": "stock"
    }
   ],
   "rows": [
@@ -25655,13 +25723,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 1,
+      "key": "KRW",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
-      "n": 0,
+      "key": "DJI",
+      "n": 1,
       "lean": null
      }
     ]
@@ -25756,12 +25824,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -25857,12 +25925,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -25958,12 +26026,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26059,12 +26127,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26160,13 +26228,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 1,
+      "key": "KRW",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
-      "n": 0,
+      "key": "DJI",
+      "n": 1,
       "lean": null
      }
     ]
@@ -26261,12 +26329,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26362,12 +26430,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26463,12 +26531,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26564,12 +26632,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26665,12 +26733,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26766,12 +26834,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26867,12 +26935,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -26968,12 +27036,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27069,12 +27137,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27170,12 +27238,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27271,12 +27339,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27372,12 +27440,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27473,12 +27541,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27574,12 +27642,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27675,12 +27743,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27776,12 +27844,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27877,12 +27945,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -27978,12 +28046,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28079,13 +28147,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
-      "n": 4,
+      "key": "DJI",
+      "n": 0,
       "lean": null
      }
     ]
@@ -28180,12 +28248,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28281,12 +28349,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28382,12 +28450,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28483,12 +28551,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28584,13 +28652,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 1,
+      "key": "KRW",
+      "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
-      "n": 0,
+      "key": "DJI",
+      "n": 1,
       "lean": null
      }
     ]
@@ -28685,12 +28753,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28786,12 +28854,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28887,12 +28955,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -28988,12 +29056,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29089,12 +29157,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29190,12 +29258,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29291,12 +29359,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29392,12 +29460,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29493,12 +29561,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29594,12 +29662,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29695,12 +29763,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29796,12 +29864,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29818,7 +29886,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -29843,12 +29911,12 @@
      },
      {
       "key": "SPX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
       "key": "SEMIS",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -29858,7 +29926,7 @@
      },
      {
       "key": "NVDA",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -29897,12 +29965,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -29998,12 +30066,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -30099,12 +30167,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -30200,12 +30268,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -30227,7 +30295,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 8,
+      "n": 11,
       "lean": null
      },
      {
@@ -30237,22 +30305,22 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
       "key": "SPX",
-      "n": 12,
+      "n": 13,
       "lean": "bull"
      },
      {
       "key": "SEMIS",
-      "n": 10,
+      "n": 11,
       "lean": "bull"
      },
      {
@@ -30301,13 +30369,13 @@
       "lean": null
      },
      {
-      "key": "DJI",
-      "n": 2,
-      "lean": null
+      "key": "KRW",
+      "n": 6,
+      "lean": "bull"
      },
      {
-      "key": "CRWV",
-      "n": 1,
+      "key": "DJI",
+      "n": 2,
       "lean": null
      }
     ]
@@ -30402,12 +30470,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -30503,12 +30571,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -30604,12 +30672,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -30705,12 +30773,12 @@
       "lean": null
      },
      {
-      "key": "DJI",
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
-      "key": "CRWV",
+      "key": "DJI",
       "n": 0,
       "lean": null
      }
@@ -31853,6 +31921,35 @@
    "pct": 13.43,
    "aligned": true,
    "excerpt": "US market wrap (12/14). The midday rebound attempt failed; selling grew late and all major indexes closed near their lows. S&P 500 6,984.58 (-1.15%), Nasdaq 23,308.75 (-1.18%), Nasdaq 100 25,951.63 (-1.37%), SOX 8,886.08 (-3.07%), Dow 48,49"
+  },
+  {
+   "post_id": "2134910414525997122",
+   "url": "https://x.com/dubidubabap/status/2134910414525997122",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-21T07:14:42.000Z",
+   "key": "KRW",
+   "label": "Korean won",
+   "group": "korea",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bought"
+   ],
+   "yahoo": "KRW=X",
+   "proxy_note": "USD/KRW",
+   "price_then": {
+    "date": "2026-12-20",
+    "close": 1344.02
+   },
+   "price_now": {
+    "date": "2026-12-20",
+    "close": 1344.02
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 21 Domestic Stock Market] On the day Hyundai Motor surged 15%, semiconductors added an entire Hyundai Motor in market cap.\n\nKOSPI 5,290.34 (+2.72%) | KOSDAQ 759.19 (+1.64%)\n\nHyundai Motor was the standout stock, but the market-cap math"
   },
   {
    "post_id": "2132496997940883468",
@@ -56719,7 +56816,7 @@
      "bear": 3,
      "neutral": 1,
      "score": -0.167,
-     "mentions": 105,
+     "mentions": 107,
      "traders": {
       "VolSignals": "bull",
       "dubidubabap": "bull",
@@ -56771,7 +56868,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 37,
+     "mentions": 39,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bull",
@@ -56799,7 +56896,7 @@
      "bear": 3,
      "neutral": 0,
      "score": -0.5,
-     "mentions": 27,
+     "mentions": 28,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bear",
@@ -56884,7 +56981,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "TSMC": {
@@ -56908,7 +57005,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 9,
+     "mentions": 12,
      "traders": {}
     },
     "SAMSUNG": {
@@ -56916,7 +57013,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "SKHYNIX": {
@@ -56924,16 +57021,18 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "KRW": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 4,
-     "traders": {}
+     "score": 1.0,
+     "mentions": 6,
+     "traders": {
+      "dubidubabap": "bull"
+     }
     },
     "XAU": {
      "bull": 0,
@@ -57307,6 +57406,14 @@
       "JC_ParetsX": "bull"
      }
     },
+    "CPNG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 2,
+     "traders": {}
+    },
     "APLD": {
      "bull": 0,
      "bear": 0,
@@ -57356,14 +57463,6 @@
      "traders": {}
     },
     "USAR": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "CPNG": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -57646,6 +57745,10 @@
     "date": "2026-12-18",
     "close": 165.25
    },
+   "CPNG": {
+    "date": "2026-12-18",
+    "close": 18.05
+   },
    "APLD": {
     "date": "2026-12-18",
     "close": 12.27
@@ -57673,10 +57776,6 @@
    "USAR": {
     "date": "2026-12-18",
     "close": 5.09
-   },
-   "CPNG": {
-    "date": "2026-12-18",
-    "close": 18.05
    },
    "MSFT": {
     "date": "2026-12-18",
@@ -57758,6 +57857,7 @@
    "KRE",
    "HYG",
    "IWC",
+   "CPNG",
    "APLD",
    "MRVL",
    "ALAB",
@@ -57765,7 +57865,6 @@
    "ORCL",
    "ORKA",
    "USAR",
-   "CPNG",
    "MSFT",
    "2330.TW"
   ]
@@ -57808,5 +57907,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-21T07:08:29Z"
+ "desk_updated": "2026-12-21T09:16:28Z"
 }

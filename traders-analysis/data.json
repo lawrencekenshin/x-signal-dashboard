@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:10:39Z",
+ "generated_at": "2026-12-22T03:12:01Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 25,
  "history_start": "2026-11-28",
@@ -72,9 +72,9 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 16,
+   "posts": 17,
    "mentions": {
-    "SPX": 7,
+    "SPX": 8,
     "NDX": 7,
     "SEMIS": 4,
     "AAPL": 1,
@@ -388,7 +388,7 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 9,
+   "posts": 8,
    "mentions": {
     "VIX": 1,
     "BTC": 2,
@@ -402,32 +402,11 @@
     "MELI": 1,
     "SPX": 2,
     "ZIM": 4,
-    "AMZN": 1,
     "NDX": 1,
     "SAMSUNG": 1,
     "SNAP": 1
    },
-   "markets": [
-    {
-     "key": "AMZN",
-     "label": "AMZN",
-     "group": "stock",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-15T02:52:54Z",
-      "id": "2132670205578866808",
-      "url": "https://x.com/ZeeContrarian1/status/2132670205578866808"
-     },
-     "reasons": [
-      "mentioned new highs"
-     ],
-     "lean": "bull"
-    }
-   ]
+   "markets": []
   },
   {
    "handle": "Crowded_Mkt_Rpt",
@@ -996,7 +975,7 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 14,
+   "posts": 13,
    "mentions": {
     "ANT": 1,
     "PANW": 1,
@@ -1246,9 +1225,9 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 28,
+   "posts": 27,
    "mentions": {
-    "SEMIS": 9,
+    "SEMIS": 8,
     "TSMC": 4,
     "NVDA": 3,
     "SAMSUNG": 3
@@ -1265,7 +1244,7 @@
    "usic": false,
    "why": "Taiwan financial-data platform for macro, industry, and equity charts and indicators.",
    "url": "https://x.com/MacroMicroMe",
-   "posts": 8,
+   "posts": 7,
    "mentions": {
     "SPX": 1,
     "TAIEX": 1,
@@ -1287,7 +1266,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 36,
+   "posts": 35,
    "mentions": {
     "KOSPI": 10,
     "SEMIS": 10,
@@ -1490,9 +1469,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 35,
+   "posts": 36,
    "mentions": {
-    "BTC": 26,
+    "BTC": 27,
     "SPX": 2,
     "USD": 1
    },
@@ -1502,14 +1481,14 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 1,
-     "bear": 5,
+     "bear": 6,
      "neutral": 0,
      "latest": {
       "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-21T13:57:00.000Z",
-      "id": "2135011659601088994",
-      "url": "https://x.com/KillaXBT/status/2135011659601088994"
+      "created_at": "2026-12-22T01:09:33.000Z",
+      "id": "2135180908873613603",
+      "url": "https://x.com/KillaXBT/status/2135180908873613603"
      },
      "reasons": [
       "called a bear market",
@@ -2192,6 +2171,54 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2135180908873613603",
+   "url": "https://x.com/KillaXBT/status/2135180908873613603",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T01:09:33.000Z",
+   "text": "$BTC \n\nShorts are shorting this entire leg down. 🤣 https://t.co/3WJzkYjQiA",
+   "engagement": 322,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "talked about shorting"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 0,
+     "bear_score": 3
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "talked about shorting",
+     "match": "shorting"
+    }
+   ]
   },
   {
    "id": "2133536125306236950",
@@ -6029,19 +6056,27 @@
    ]
   },
   {
-   "id": "2132649344054567275",
-   "url": "https://x.com/LeifSoreide/status/2132649344054567275",
-   "author": "LeifSoreide",
-   "name": "Leif Soreide",
-   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+   "id": "2135197405150925056",
+   "url": "https://x.com/alphatrends/status/2135197405150925056",
+   "author": "alphatrends",
+   "name": "Brian Shannon, CMT",
+   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
    "style": "momentum",
    "region": "",
    "wizard": false,
-   "usic": true,
-   "created_at": "2026-12-15T01:30:00Z",
-   "text": "Santa rally update: he's here, he's on full margin, and he doesn't use stops. https://t.co/ZeLxWirKIs",
-   "engagement": 72,
-   "mentions": [],
+   "usic": false,
+   "created_at": "2026-12-22T02:15:06.000Z",
+   "text": "Ok, I overlaid $SPY and highlighted market periods whild the reading was below 55\n\nlooks like another interesting statistic that doesnt really help to make money https://t.co/Vrz3kJ8JTU https://t.co/eAhFfvX6Bg",
+   "engagement": 71,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "$SPY"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -7732,54 +7767,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2132670205578866808",
-   "url": "https://x.com/ZeeContrarian1/status/2132670205578866808",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T02:52:54Z",
-   "text": "$AMZN - An alternative to buying the stock\n\nSometimes there are stocks I would love to own at lower prices. Amazon is a good example.\n\nI believe the stock will move higher over time, but since my portfolio is already 100% invested, I’m not keen to allocate additional capital to it at the current price.\n\nIf it goes lower, however, I would be very happy to build a meaningful position.\n\nSo what do I do?\n\nI sell puts at lower prices and structure call ratio spreads at higher prices. I usually open these structures for a small debit or at no cost at all.\n\nThe logic:\n\n• If the stock moves moderately higher, I can make money.\n\n• If the stock rallies aggressively, I aim to close the ratio spread at a minimal loss. In such a scenario, my entire portfolio is probably doing very well anyway.\n\n• If the stock falls to the prices where I sold the puts, I’m a happy buyer.\n\n• If the stock goes nowhere, I can benefit from time decay since I sell considerably more options than I buy.\n\nMy ideal scenario is actually for the stock to stay within a relatively narrow range over the next month. Up 5%, down 5%, but no meaningful move in either direction.\n\n$AMZN’s 52-week high is $287. If Amazon is making new 52-week highs, chances are the broader market is doing very well and my portfolio is benefiting significantly. In such a scenario, I would be perfectly comfortable taking a small loss on this trade, assuming I can exit the position as planned.\n\nPlease don’t copy my trades.\n\nI’m sharing the logic, not recommending the trade. You might find this approach interesting for stocks you have researched yourself and would genuinely be happy to own at lower prices.\n\nMake sure you fully understand the risks, particularly on the upside from uncovered calls.\n\nBelow is an example of such a trade on $AMZN.",
-   "engagement": 52,
-   "mentions": [
-    {
-     "key": "AMZN",
-     "label": "AMZN",
-     "group": "stock",
-     "yahoo": "AMZN",
-     "how": "$AMZN"
-    }
-   ],
-   "stances": [
-    {
-     "key": "AMZN",
-     "label": "AMZN",
-     "group": "stock",
-     "yahoo": "AMZN",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "mentioned new highs"
-     ],
-     "how": [
-      "$AMZN"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "mentioned new highs",
-     "match": "new 52-week highs"
-    }
-   ]
   },
   {
    "id": "2133649769180352543",
@@ -12257,23 +12244,6 @@
    "cues": []
   },
   {
-   "id": "2132660665693474842",
-   "url": "https://x.com/dubidubabap/status/2132660665693474842",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T02:15:00Z",
-   "text": "An open-source AI has arrived that nearly catches GPT 6.2 Sol and Claude Opus 5.5 in some areas. It's free and can even run on a personal PC: DeepSeek V4.1-Flash-1214.\n\n1. Key benchmarks (DeepSeek / GPT 6.2 Sol / Claude Opus 5.5)\n- Terminal-Bench: 61.1 / 61.5 / 66.4\n- SWE-sweep: 13.1 / 11.6 / 10.1\n- OSWorld: 83.3 / 75.5 / 87.2\n- Research math: 65.7 / 86.2 / 81.3\n\nThere's still a gap in hard math and scientific reasoning, but most everyday users rarely need research-level math. What matters is that it comes close to the top commercial models in the high-utility areas: coding, work automation, computer use and agent tasks.\n\n2. Running it locally\n- Model size: 748B\n- 1-bit quantized size: 233–250GB\n- Can be attempted from about 64GB of memory\n- Fast NVMe SSD recommended\n- Unsloth Desktop support\n- MIT license\nMoE and Engram offloading let it run with far less memory than the full model size. Note the benchmarks are for the original model; quantized performance and speed need separate verification.\n\n3. The change to watch\nEven with several top commercial AI subscriptions, heavy agent use runs into usage limits. Local AI has no per-token billing or weekly caps beyond hardware and electricity, so you can run as many agents and automations as you like. Given how fast open-weight models and quantization are improving, I think the era when ordinary users handle most practical tasks without pricey AI subscriptions is not far off.\n\nOfficial resources — install guide: https://t.co/vNjovV1jZ9 · model download: https://t.co/d1k1Mq3q7x",
-   "engagement": 12,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2134694004201598991",
    "url": "https://x.com/JC_ParetsX/status/2134694004201598991",
    "author": "JC_ParetsX",
@@ -13582,48 +13552,6 @@
    "cues": []
   },
   {
-   "id": "2132670989876310146",
-   "url": "https://x.com/trendforce/status/2132670989876310146",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T02:56:01Z",
-   "text": "As one of the key AI chip solution providers that the Chinese government is actively seeking to nurture, Huawei is expected to continue receiving substantial resource allocations over the next few years, despite severe HBM and advanced foundry capacity shortages across China's AI industry in 2027. This support is expected to enable Huawei to more than double its AI chip shipments in 2027, according to TrendForce estimates.",
-   "engagement": 5,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "chip"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132660701827330239",
-   "url": "https://x.com/MacroMicroMe/status/2132660701827330239",
-   "author": "MacroMicroMe",
-   "name": "MacroMicro",
-   "avatar": "https://pbs.twimg.com/profile_images/1735511978914033664/PmzKpJam_bigger.jpg",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T02:15:08Z",
-   "text": "🚨 China’s November 2026 economic data underscores broad domestic sluggishness:\n\n✔️ Retail sales edged up 0.5% YoY (missing the 0.7% forecast) and slipped -0.2% MoM, as sharp drops in automobiles (-20.5%) and jewelry (-11.1%) offset modest gains in everyday staples and online shopping.\n\n✔️ Slower Factory Output: Industrial production expanded 4.6% YoY, below the 4.9%–5.0% consensus and down from October's 4.8%. Softer manufacturing (4.8%) and sluggish mining (0.3%) weighed on overall growth, despite utilities climbing 7.3%.\n\n✔️ Deepening Investment Slump: Year-to-date Fixed Asset Investment contracted further to -8.90% (down from -8.10% in October), marking the steepest decline since January 2020.",
-   "engagement": 5,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2134999073942118890",
    "url": "https://x.com/sentimentrader/status/2134999073942118890",
    "author": "sentimentrader",
@@ -14592,7 +14520,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 54,
+    "posts": 56,
     "category": "media"
    },
    {
@@ -14603,7 +14531,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 6,
+    "posts": 7,
     "category": "media"
    },
    {
@@ -14614,11 +14542,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 320,
+    "posts": 316,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2135203021793452501",
+    "url": "https://x.com/NikkeiAsia/status/2135203021793452501",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T02:37:25.000Z",
+    "text": "Asian tech stocks slump as US passes AI chip export control bill https://t.co/88V6LL5QlA",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135199768486047852",
+    "url": "https://x.com/YonhapNews/status/2135199768486047852",
+    "author": "YonhapNews",
+    "name": "Yonhap News Agency",
+    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T02:24:29.000Z",
+    "text": "(2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting https://t.co/3j8y9TEn9m",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135197926028632205",
+    "url": "https://x.com/NikkeiAsia/status/2135197926028632205",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T02:17:10.000Z",
+    "text": "Bank of Korea staff cry foul over proposed move out of Seoul https://t.co/Q2PC6oCS6b",
+    "engagement": 6,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135195355041939591",
+    "url": "https://x.com/JoongAngDaily/status/2135195355041939591",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T02:06:57.000Z",
+    "text": "Korea's chips are booming. Not everyone is feeling it. Next year, the government is earmarking 50 trillion won to narrow the gap. \n\nhttps://t.co/bgoGa9fgKs",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135188026342989915",
+    "url": "https://x.com/JoongAngDaily/status/2135188026342989915",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T01:37:50.000Z",
+    "text": "Yonsei University adopted a resolution condemning the National Assembly’s passage of an impeachment motion against Supreme Court Chief Justice Jo Hee-de — the fourth to do so.\n\nhttps://t.co/NmBj0saVuZ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135185495311220926",
+    "url": "https://x.com/NikkeiAsia/status/2135185495311220926",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T01:27:46.000Z",
+    "text": "Thailand energy major Banpu aims to meet solar demand from industrial parks https://t.co/zTeV4tLe08",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2135179264932868292",
     "url": "https://x.com/YonhapNews/status/2135179264932868292",
@@ -23034,118 +23058,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2132671813503099185",
-    "url": "https://x.com/NikkeiAsia/status/2132671813503099185",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T02:59:18Z",
-    "text": "Hasina's proposed return to Bangladesh adds to instability, hits India ties https://t.co/UYvMks74u1",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132669162300276976",
-    "url": "https://x.com/NikkeiAsia/status/2132669162300276976",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T02:48:46Z",
-    "text": "Indian schools, training companies rush to meet demand for AI skills\n\nPrograms for specialized roles, corporate tie-ups among approaches to plugging skills gap\n\nhttps://t.co/K7pfhlNW2F",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132663291247776133",
-    "url": "https://x.com/NikkeiAsia/status/2132663291247776133",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T02:25:26Z",
-    "text": "TSMC's $265bn bet on America https://t.co/0BUAwnK6mN",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132654810037912038",
-    "url": "https://x.com/NikkeiAsia/status/2132654810037912038",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T01:51:44Z",
-    "text": "Poland PM's Beijing trip highlights nation's role as EU-China bridge https://t.co/UTJ5aT8uws",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132650859540382065",
-    "url": "https://x.com/NikkeiAsia/status/2132650859540382065",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T01:36:02Z",
-    "text": "BRICS diplomats doubt Miami G20 can produce consensus https://t.co/etAvqq2u7C",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132650287001207042",
-    "url": "https://x.com/NikkeiAsia/status/2132650287001207042",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T01:33:45Z",
-    "text": "US signs trade deals with Vietnam and India at G20 in Miami https://t.co/xKQwSDI1tP",
-    "engagement": 25,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132647677523345674",
-    "url": "https://x.com/NikkeiAsia/status/2132647677523345674",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T01:23:23Z",
-    "text": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap\nhttps://t.co/6PctiA9Faw",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -23157,7 +23069,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 109,
+   "mentions": 110,
    "traders_mentioning": 18,
    "bull": 3,
    "bear": 3,
@@ -23326,7 +23238,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 36,
+   "mentions": 35,
    "traders_mentioning": 10,
    "bull": 2,
    "bear": 0,
@@ -23482,7 +23394,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 32,
+   "mentions": 33,
    "traders_mentioning": 6,
    "bull": 0,
    "bear": 1,
@@ -24085,22 +23997,15 @@
    "always": false,
    "yahoo": "AMZN",
    "proxy_note": null,
-   "mentions": 4,
-   "traders_mentioning": 4,
-   "bull": 1,
+   "mentions": 3,
+   "traders_mentioning": 3,
+   "bull": 0,
    "bear": 0,
    "neutral": 0,
-   "bulls": [
-    {
-     "handle": "ZeeContrarian1",
-     "name": "Z",
-     "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
+   "bulls": [],
    "bears": [],
    "neutrals": [],
-   "score": 1.0,
+   "score": 0.0,
    "flag": null,
    "price": {
     "date": "2026-12-21",
@@ -25132,21 +25037,21 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 109,
+   "n": 110,
    "traders": 18
   },
   {
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 36,
+   "n": 35,
    "traders": 10
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 32,
+   "n": 33,
    "traders": 6
   },
   {
@@ -25262,13 +25167,6 @@
    "traders": 2
   },
   {
-   "key": "AMZN",
-   "label": "AMZN",
-   "group": "stock",
-   "n": 4,
-   "traders": 4
-  },
-  {
    "key": "DJI",
    "label": "Dow Jones",
    "group": "us_index",
@@ -25309,6 +25207,13 @@
    "group": "stock",
    "n": 3,
    "traders": 2
+  },
+  {
+   "key": "AMZN",
+   "label": "AMZN",
+   "group": "stock",
+   "n": 3,
+   "traders": 3
   },
   {
    "key": "CRDO",
@@ -26014,7 +25919,7 @@
      },
      {
       "key": "SPX",
-      "n": 7,
+      "n": 8,
       "lean": "bear"
      },
      {
@@ -30261,7 +30166,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 9,
+      "n": 8,
       "lean": null
      },
      {
@@ -30872,7 +30777,7 @@
      },
      {
       "key": "BTC",
-      "n": 26,
+      "n": 27,
       "lean": "bear"
      },
      {
@@ -31016,6 +30921,35 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "$BTC\n\nYet another week, monday doing the exact same thing again. \n\nWe have seen a -3% drop from the weekly open. \n\nThe underfeated pattern of this bear cycle has been shorting on monday every single week. https://t.co/YVq62aMKWW"
+  },
+  {
+   "post_id": "2135180908873613603",
+   "url": "https://x.com/KillaXBT/status/2135180908873613603",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-22T01:09:33.000Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "talked about shorting"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-21",
+    "close": 45049.1094
+   },
+   "price_now": {
+    "date": "2026-12-21",
+    "close": 45049.1094
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "$BTC \n\nShorts are shorting this entire leg down. 🤣 https://t.co/3WJzkYjQiA"
   },
   {
    "post_id": "2133536125306236950",
@@ -31541,35 +31475,6 @@
    "pct": 6.15,
    "aligned": false,
    "excerpt": "At least folks are calling this market what it is: a bear market.\n\nThey can keep their 20% downs to score it that way but the action says it isn't a bull. https://t.co/rI0vixgC0h"
-  },
-  {
-   "post_id": "2132670205578866808",
-   "url": "https://x.com/ZeeContrarian1/status/2132670205578866808",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "created_at": "2026-12-15T02:52:54Z",
-   "key": "AMZN",
-   "label": "AMZN",
-   "group": "stock",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "mentioned new highs"
-   ],
-   "yahoo": "AMZN",
-   "proxy_note": "priced via AMZN",
-   "price_then": {
-    "date": "2026-12-15",
-    "close": 250.87
-   },
-   "price_now": {
-    "date": "2026-12-21",
-    "close": 267.8301
-   },
-   "pct": 6.76,
-   "aligned": true,
-   "excerpt": "$AMZN - An alternative to buying the stock\n\nSometimes there are stocks I would love to own at lower prices. Amazon is a good example.\n\nI believe the stock will move higher over time, but since my portfolio is already 100% invested, I’m not "
   },
   {
    "post_id": "2135134441261732172",
@@ -57572,7 +57477,7 @@
      "bear": 3,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 109,
+     "mentions": 110,
      "traders": {
       "VolSignals": "bull",
       "Trader_mcaruso": "bull",
@@ -57624,7 +57529,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.667,
-     "mentions": 36,
+     "mentions": 35,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bull",
@@ -57673,7 +57578,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 32,
+     "mentions": 33,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -57885,14 +57790,12 @@
      "traders": {}
     },
     "AMZN": {
-     "bull": 1,
+     "bull": 0,
      "bear": 0,
      "neutral": 0,
-     "score": 1.0,
-     "mentions": 4,
-     "traders": {
-      "ZeeContrarian1": "bull"
-     }
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
     },
     "NFLX": {
      "bull": 0,
@@ -58713,5 +58616,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-22T01:10:27Z"
+ "desk_updated": "2026-12-22T03:11:11Z"
 }

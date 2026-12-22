@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:17:06Z",
+ "generated_at": "2026-12-22T09:11:12Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 25,
  "history_start": "2026-11-28",
@@ -388,13 +388,13 @@
    "usic": false,
    "why": "Posts special-situations and contrarian/volatility commentary; self-described former Wall Street professional.",
    "url": "https://x.com/ZeeContrarian1",
-   "posts": 7,
+   "posts": 6,
    "mentions": {
     "VIX": 1,
     "BTC": 1,
     "SILVER": 1,
     "ANT": 1,
-    "ZIM": 4,
+    "ZIM": 3,
     "SPX": 1,
     "NDX": 1,
     "SAMSUNG": 1,
@@ -1258,21 +1258,21 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 37,
+   "posts": 39,
    "mentions": {
-    "KOSPI": 10,
-    "SEMIS": 10,
+    "KOSPI": 11,
+    "SEMIS": 12,
     "NVDA": 6,
     "ANT": 3,
     "META": 2,
-    "VIX": 4,
-    "KRW": 6,
+    "VIX": 5,
+    "KRW": 7,
     "SPX": 12,
     "NDX": 4,
     "MU": 4,
     "RUT": 3,
     "BONDS": 4,
-    "AMD": 1,
+    "AMD": 2,
     "CRDO": 1,
     "CPNG": 2,
     "UBER": 1,
@@ -1280,8 +1280,8 @@
     "DJI": 2,
     "ORCL": 2,
     "NET": 1,
-    "SAMSUNG": 3,
-    "SKHYNIX": 3,
+    "SAMSUNG": 4,
+    "SKHYNIX": 4,
     "GOOGL": 2,
     "HOUSING": 1,
     "AMZN": 1,
@@ -1386,6 +1386,25 @@
       "said bought"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-22T07:45:28.000Z",
+      "id": "2135280544841621922",
+      "url": "https://x.com/dubidubabap/status/2135280544841621922"
+     },
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "lean": "bear"
     },
     {
      "key": "MU",
@@ -6916,31 +6935,6 @@
    "cues": []
   },
   {
-   "id": "2132746175942140287",
-   "url": "https://x.com/ZeeContrarian1/status/2132746175942140287",
-   "author": "ZeeContrarian1",
-   "name": "Z",
-   "avatar": "https://pbs.twimg.com/profile_images/1990588690784202752/Mvs1EJOx_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T07:54:47Z",
-   "text": "$ZIM – What's going to happen now?\n\nAnyone who has followed my posts over the past few months has seen that I was right all along. I predicted how the workers' committee would act, how Miri Regev would act, and the developments around the golden share, long before any of it happened.\n\nThis is less a financial story and more a story of psychology and politics https://t.co/DKhK95oWXO",
-   "engagement": 62,
-   "mentions": [
-    {
-     "key": "ZIM",
-     "label": "ZIM",
-     "group": "stock",
-     "yahoo": "ZIM",
-     "how": "$ZIM"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2132996724641681866",
    "url": "https://x.com/VolSignals/status/2132996724641681866",
    "author": "VolSignals",
@@ -12247,6 +12241,61 @@
    "cues": []
   },
   {
+   "id": "2135291368729960554",
+   "url": "https://x.com/dubidubabap/status/2135291368729960554",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T08:28:28.000Z",
+   "text": "When a technical sell signal appeared on the chart and I delayed selling because of positive news, returns fell and max drawdown widened. Yet in 51 out of 69 cases where a stock was overheated, positive news hit, and insiders also sold, the stock still rose over the following month. A very interesting result.\n\nI had always wondered: why does great news pour out right when technicals say to sell, and bad news flood in as soon as a chart breaks down? Does news move prices, or do prices create news? I reviewed financial economics papers and ran my own backtest.\n\n1. Do companies release good news to sell stock?\nA 2018 Review of Financial Studies paper found discretionary news releases rise 20% in months when CEOs can vest/sell equity compensation—concentrated in positive news, with fewer releases the month before and after—boosting price and liquidity as CEOs cash out.\n\n2. Even after prices move, news tone shifts.\nIn overheated zones (RSI >= 70), positive articles rise; on days stocks break below the 20-day moving average, negative articles jump ~53%. Looking only at articles published between that day's close and the next close, stocks outperforming $SOXX by 3%+ saw a ~31% higher chance of positive news the next day, while those lagging by 3%+ saw a ~69% higher chance of negative news—even after controlling for fundamentals, volume, and volatility.\n\n3. Do insiders really sell at the top?\nIn overheated zones (RSI >= 70), insider selling is 1.95x normal, and positive news + insider selling together is 2.17x normal. Yet across those 69 cases, the next 20 trading days averaged +13.78% (+5.92%p vs $SOXX), with 73.91% rising. Overheated stocks with positive news and no insider selling also gained 10.85% (only a 0.30%p gap after controls). Example: on Oct 6, 2025, when $AMD announced its major OpenAI GPU deal, its chief legal officer sold at $226.01 (70 cents off the high)—under a trading plan set 4 months earlier—and the stock climbed to $259.65 twenty trading days later.\n\n4. Chart vs. news backtest (24 stocks, equal weight, sell on close below 20-day MA, hold cash 20 days, 0.1% one-way cost):\n- Buy & hold: +163.05% / MDD -49.05%\n- Follow technical sell rule: +119.67% / MDD -20.23%\n- Delay sell on positive-news-only days: +101.51% / MDD -26.07%\nDelaying sells on good news cut return by ~18%p and worsened MDD by ~6%p (bottom 36% of 5,000 random trials), though shortening cash hold to 5 days flipped the result.\n\n5. The key takeaway is information redundancy: a strong chart, analyst target hikes, and bullish AI articles often all stem from the same demand narrative—confirming one piece of information three times. Be especially wary when a chart gives a sell signal and you start hunting for bullish articles to justify holding.",
+   "engagement": 11,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "volatility"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "$SOXX"
+    },
+    {
+     "key": "AMD",
+     "label": "AMD",
+     "group": "stock",
+     "yahoo": "AMD",
+     "how": "$AMD"
+    }
+   ],
+   "stances": [],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bear",
+     "reason": "mentioned a drawdown",
+     "match": "drawdown"
+    }
+   ]
+  },
+  {
    "id": "2135234590138843586",
    "url": "https://x.com/dubidubabap/status/2135234590138843586",
    "author": "dubidubabap",
@@ -13970,6 +14019,82 @@
    "cues": []
   },
   {
+   "id": "2135280544841621922",
+   "url": "https://x.com/dubidubabap/status/2135280544841621922",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T07:45:28.000Z",
+   "text": "[Dec 22 Korea Stock Market]\nKOSPI plunged 2.21%, yet more stocks rose than fell (486 up, 377 down). Roughly 85 trillion KRW in market cap vanished in a single day from Samsung Electronics and SK Hynix alone.\n- KOSPI: 5,173.41 (-2.21%)\n- KOSDAQ: 744.27 (-1.97%)\n- Samsung Electronics ($005930): -3.61%\n- SK Hynix ($000660): -5.21%\n\nThree things to watch in today's market:\n\n1. Foreigners were already selling semiconductors.\nThe US House passage of the China chip export control bill was cited as today's catalyst, but foreigners had already been net sellers of KOSPI for 12 straight sessions (Dec 4–21 cumulative net selling: 12.544 trillion KRW, 72% of it in Samsung Electronics and SK Hynix), plus another 1.1318 trillion KRW sold today.\n\n2. US chip rules affect Korean companies unevenly.\nThe US House passed the bill 331–0. Under the MATCH Act, existing China fabs of qualifying foreign firms (such as Samsung's Xi'an fab and SK Hynix's Wuxi fab) have exemptions, though the separate 2027 renewal of US equipment import licenses is the immediate issue. Restrictions on upgrades/expansion erode cost competitiveness over time, but delays to Chinese local memory makers' expansion could slow global supply growth and actually help Korean memory pricing power. Korean materials/equipment suppliers selling to China face direct revenue hits.\n\n3. Exports are at record highs, yet stocks are falling.\nDec 1–20 preliminary exports: Total $78.9B (+83.5% YoY), Semiconductors $39.3B (+237.3% YoY)—half of Korea's total exports. KOSPI's 20-day MA sits at 5,156 (intraday low today: 5,152), while Samsung and SK Hynix have already broken below their 20-day MAs.\n\nThree things to check next: (1) whether foreign selling in semis ends, (2) US licensing conditions for China fab equipment, and (3) whether memory prices and next year's operating profit estimates keep getting revised higher. With exports up 237% and shares still sliding, further upward revisions to earnings expectations—not absolute earnings size—will dictate direction.",
+   "engagement": 2,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "semis"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "KOSPI"
+    },
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "$005930"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "$000660"
+    },
+    {
+     "key": "KRW",
+     "label": "Korean won",
+     "group": "korea",
+     "yahoo": "KRW=X",
+     "how": "KRW"
+    }
+   ],
+   "stances": [
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "stance": "bear",
+     "confidence": "low",
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "how": [
+      "KOSPI"
+     ],
+     "bull_score": 0,
+     "bear_score": 1
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "mentioned a plunge",
+     "match": "plunged"
+    }
+   ]
+  },
+  {
    "id": "2134395591501525393",
    "url": "https://x.com/McClellanOsc/status/2134395591501525393",
    "author": "McClellanOsc",
@@ -14445,7 +14570,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 71,
+    "posts": 70,
     "category": "media"
    },
    {
@@ -14456,7 +14581,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 73,
+    "posts": 83,
     "category": "media"
    },
    {
@@ -14467,7 +14592,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 60,
+    "posts": 62,
     "category": "media"
    },
    {
@@ -14494,6 +14619,278 @@
    }
   ],
   "posts": [
+   {
+    "id": "2135301704572715319",
+    "url": "https://x.com/TheKoreaHerald/status/2135301704572715319",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T09:09:33.000Z",
+    "text": "North Korea's economy expanded 3.5 percent in 2025, marking its third consecutive year of growth on the back of increased industrial production and recovering external trade, though its per capita income remained at just 3.6 percent of South Korea's, government data showed Tuesday. \n\nhttps://t.co/T4oyhxDfMp",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135301569138565334",
+    "url": "https://x.com/JoongAngDaily/status/2135301569138565334",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T09:09:00.000Z",
+    "text": "Some 20 North Korean land mines have been discovered in the second half of this year alone in Ganghwa County, Incheon, which borders waterways shared by the two Koreas. \n\nhttps://t.co/LgzJOz8i8l",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135301472879616490",
+    "url": "https://x.com/Focus_Taiwan/status/2135301472879616490",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-22T09:08:37.000Z",
+    "text": "Taiwan shares closed sharply lower Tuesday, led by artificial intelligence (AI)-related stocks, after the U.S. House of Representatives passed sweeping chip export control legislation targeting China overnight, dealers said.\nhttps://t.co/UYBJjlSuzn",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135299752199684286",
+    "url": "https://x.com/NikkeiAsia/status/2135299752199684286",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T09:01:47.000Z",
+    "text": "Vietnam's Volvo distributor acquires Google search rival Coc Coc\n\nTasco aims to build a digital platform with toll payments and maps for drivers\nhttps://t.co/lMCvvGLqkH https://t.co/TIZhxZABsW",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135293206308790695",
+    "url": "https://x.com/NikkeiAsia/status/2135293206308790695",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T08:35:46.000Z",
+    "text": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture\nhttps://t.co/ByUlzTCmsv",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135288172590301316",
+    "url": "https://x.com/NikkeiAsia/status/2135288172590301316",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T08:15:46.000Z",
+    "text": "Tower for trade deal: Vietnam takes advantage of Trump's private business\nhttps://t.co/JzwJ1C6exE",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135286943025861007",
+    "url": "https://x.com/JoongAngDaily/status/2135286943025861007",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:10:53.000Z",
+    "text": "Hyundai’s planned EV expansion in İzmit faces added uncertainty as EU talks over recognizing Korean-made auto parts collapsed, with France opposing a compromise. \n\nhttps://t.co/keQnqPvFsw",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135286717015904344",
+    "url": "https://x.com/TheKoreaHerald/status/2135286717015904344",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:09:59.000Z",
+    "text": "With the government set to announce its second round of public institution relocations outside Seoul on Wednesday, employees of nonpublic institutions, including the Bank of Korea, are on edge as their organizations have emerged as potential relocation candidates. \n\nhttps://t.co/1ggOcb9cpY",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135286584471654420",
+    "url": "https://x.com/TheKoreaHerald/status/2135286584471654420",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:09:28.000Z",
+    "text": "As South Korea seeks to convince Washington that it is ready to lead its own defense, US President Donald Trump is once again questioning why American troops should remain in the country.\n\nhttps://t.co/16aKasr0K6 https://t.co/MrStOxMvjF",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135286419585224763",
+    "url": "https://x.com/TheKoreaHerald/status/2135286419585224763",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:08:48.000Z",
+    "text": "China's transformation from a low-cost manufacturing hub into a prolific source of innovative drug candidates and a biotechnology powerhouse is forcing Korean drugmakers to reconsider a longstanding competitive relationship. \n\nhttps://t.co/wDcLeSz4Ld https://t.co/iFq69zyGMe",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135285925236113846",
+    "url": "https://x.com/TheKoreaHerald/status/2135285925236113846",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:06:50.000Z",
+    "text": "Korea’s textile industry, which once helped power the country’s economic rise, is gearing up for a second act by dressing robots — pivoting decades of know-how in functional materials and ergonomic design into robot apparel to unlock new growth engines. \n\nhttps://t.co/WloK9Vl2Mb https://t.co/Y910U7SqZJ",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135285732679856582",
+    "url": "https://x.com/TheKoreaHerald/status/2135285732679856582",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:06:05.000Z",
+    "text": "Uncertainty remains for Korean automakers and parts suppliers over access to electric vehicle incentives in Europe, as they wait for the European Union to decide whether Korean-made auto parts can count toward regional-content requirements under proposed industrial protection rules. \n\nhttps://t.co/0NQADfCirj",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135285388860154341",
+    "url": "https://x.com/TheKoreaHerald/status/2135285388860154341",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:04:43.000Z",
+    "text": "North Korean leader Kim Jong-un has reaffirmed his commitment to expanding the country’s nuclear arsenal, effectively taking disarmament off the table ahead of any potential meeting with Donald Trump. \n\nhttps://t.co/bcL0BYef9C https://t.co/Ur1J7biqvn",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135285154272714878",
+    "url": "https://x.com/TheKoreaHerald/status/2135285154272714878",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:03:47.000Z",
+    "text": "Gold has lost much of its shine this year, with prices tumbling more than 30 percent from their peak. But as retail investors nurse losses from what was once one of the hottest investment trends, a heavyweight buyer has returned to the market: South Korea's central bank. \n\nhttps://t.co/3oxDv0rCCl",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135284676608585977",
+    "url": "https://x.com/TheKoreaHerald/status/2135284676608585977",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T08:01:53.000Z",
+    "text": "South Korea is counting on another year of semiconductor-led growth in 2027 to deliver more jobs and stronger household finances, while building an economy less dependent on its chipmakers. \n\nhttps://t.co/AI8Xl7ZtRx https://t.co/Ej2W7R2OcG",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135284137267171509",
+    "url": "https://x.com/TheKoreaHerald/status/2135284137267171509",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T07:59:44.000Z",
+    "text": "SEJONG — North Korea’s food crop production fell an estimated 0.9 percent in 2026 from a year earlier as drought and heavy rainfall disrupted the growth of key crops, South Korea’s Rural Development Administration said Monday. \n\nhttps://t.co/BKMH4RrbVT https://t.co/FlB0F3v0GI",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135277908788969915",
+    "url": "https://x.com/TheKoreaHerald/status/2135277908788969915",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T07:34:59.000Z",
+    "text": "Seoul shares end over 2% lower on tech losses\n#Kospi #Kosdaq #stocks #updates \nhttps://t.co/lC0phgK1nv https://t.co/THZEAp6XhE",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2135269849656131935",
     "url": "https://x.com/Focus_Taiwan/status/2135269849656131935",
@@ -22845,102 +23242,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2132764522339319988",
-    "url": "https://x.com/NikkeiAsia/status/2132764522339319988",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T09:07:41Z",
-    "text": "Singapore's Bridge Data Centres enters Japan amid US chip curbs https://t.co/hlaj6EPILA",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132762590187028545",
-    "url": "https://x.com/Focus_Taiwan/status/2132762590187028545",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-15T09:00:00Z",
-    "text": "Shares in Taiwan tumbled more than 900 points Tuesday as tech stocks took a beating after heavy losses suffered by their counterparts in the United States overnight amid continued concerns over the global AI outlook, dealers said.\nhttps://t.co/XjXidaGgDN",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132758813132685484",
-    "url": "https://x.com/Focus_Taiwan/status/2132758813132685484",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-15T08:45:00Z",
-    "text": "The Ministry of National Defense said Tuesday its decision to increase the frequency of refresher training for reservists was based on the call-up systems of other countries. \nhttps://t.co/6ST8j5Lpfc",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132755034844651641",
-    "url": "https://x.com/TheKoreaHerald/status/2132755034844651641",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-15T08:29:59Z",
-    "text": "Hyundai Motor is set to acquire a controlling stake in Hyundai Motor Argentina, as the Korean automaker seeks to expand its presence in Central and South America. \n\nhttps://t.co/W2nDgyaQrs https://t.co/CswgozHNhm",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132749833714688136",
-    "url": "https://x.com/NikkeiAsia/status/2132749833714688136",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T08:09:19Z",
-    "text": "Why higher rates are not luring Japanese money home https://t.co/tdduJgia4c",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132741802994118919",
-    "url": "https://x.com/NikkeiAsia/status/2132741802994118919",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T07:37:24Z",
-    "text": "A symbol of stronger China-Malaysia ties or a growing debt burden?\nMalaysia’s $18 billion China-built railway raises questions about the cost of closer cooperation.\nhttps://t.co/2ZPwbWy3oE https://t.co/2wS105QieT",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -23092,7 +23393,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 15,
+   "mentions": 16,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 1,
@@ -23121,7 +23422,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 35,
+   "mentions": 37,
    "traders_mentioning": 9,
    "bull": 2,
    "bear": 0,
@@ -23532,15 +23833,22 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 11,
+   "mentions": 12,
    "traders_mentioning": 2,
    "bull": 0,
-   "bear": 0,
+   "bear": 1,
    "neutral": 0,
    "bulls": [],
-   "bears": [],
+   "bears": [
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+     "lean": "bear"
+    }
+   ],
    "neutrals": [],
-   "score": 0.0,
+   "score": -1.0,
    "flag": null,
    "price": {
     "date": "2026-12-18",
@@ -23554,7 +23862,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -23576,7 +23884,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 3,
+   "mentions": 4,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -23598,7 +23906,7 @@
    "always": true,
    "yahoo": "KRW=X",
    "proxy_note": "USD/KRW",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 1,
    "bull": 1,
    "bear": 0,
@@ -23741,7 +24049,7 @@
    "always": false,
    "yahoo": "AMD",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 5,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -24258,7 +24566,7 @@
    "always": false,
    "yahoo": "ZIM",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 3,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -24883,7 +25191,7 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 35,
+   "n": 37,
    "traders": 9
   },
   {
@@ -24911,14 +25219,14 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 15,
+   "n": 16,
    "traders": 5
   },
   {
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 11,
+   "n": 12,
    "traders": 2
   },
   {
@@ -24929,18 +25237,25 @@
    "traders": 4
   },
   {
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
+   "group": "korea",
+   "n": 8,
+   "traders": 3
+  },
+  {
+   "key": "KRW",
+   "label": "Korean won",
+   "group": "korea",
+   "n": 7,
+   "traders": 1
+  },
+  {
    "key": "RUT",
    "label": "Russell 2000",
    "group": "us_index",
    "n": 7,
    "traders": 4
-  },
-  {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
-   "n": 7,
-   "traders": 3
   },
   {
    "key": "GOLD",
@@ -24950,17 +25265,17 @@
    "traders": 5
   },
   {
-   "key": "KRW",
-   "label": "Korean won",
-   "group": "korea",
-   "n": 6,
-   "traders": 1
-  },
-  {
    "key": "MU",
    "label": "MU",
    "group": "stock",
    "n": 6,
+   "traders": 2
+  },
+  {
+   "key": "AMD",
+   "label": "AMD",
+   "group": "stock",
+   "n": 5,
    "traders": 2
   },
   {
@@ -24999,13 +25314,6 @@
    "traders": 4
   },
   {
-   "key": "AMD",
-   "label": "AMD",
-   "group": "stock",
-   "n": 4,
-   "traders": 2
-  },
-  {
    "key": "DJI",
    "label": "Dow Jones",
    "group": "us_index",
@@ -25027,9 +25335,9 @@
    "traders": 2
   },
   {
-   "key": "ZIM",
-   "label": "ZIM",
-   "group": "stock",
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
    "n": 4,
    "traders": 1
   },
@@ -25090,18 +25398,18 @@
    "traders": 1
   },
   {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
-   "n": 3,
-   "traders": 1
-  },
-  {
    "key": "SPCX",
    "label": "SPCX",
    "group": "stock",
    "n": 3,
    "traders": 2
+  },
+  {
+   "key": "ZIM",
+   "label": "ZIM",
+   "group": "stock",
+   "n": 3,
+   "traders": 1
   },
   {
    "key": "AVGO",
@@ -25480,6 +25788,11 @@
     "group": "us_index"
    },
    {
+    "key": "KRW",
+    "label": "Korean won",
+    "group": "korea"
+   },
+   {
     "key": "MU",
     "label": "MU",
     "group": "stock"
@@ -25490,18 +25803,13 @@
     "group": "commodity"
    },
    {
-    "key": "KRW",
-    "label": "Korean won",
-    "group": "korea"
-   },
-   {
     "key": "CRWV",
     "label": "CRWV",
     "group": "stock"
    },
    {
-    "key": "ANT",
-    "label": "ANT",
+    "key": "AMD",
+    "label": "AMD",
     "group": "stock"
    }
   ],
@@ -25581,6 +25889,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25591,17 +25904,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25682,6 +25990,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25692,17 +26005,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25783,6 +26091,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25793,17 +26106,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25884,6 +26192,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25894,17 +26207,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25985,6 +26293,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -25995,17 +26308,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26086,6 +26394,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26096,17 +26409,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26187,6 +26495,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26197,17 +26510,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26288,6 +26596,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26298,17 +26611,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26389,6 +26697,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26399,17 +26712,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26490,6 +26798,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26500,17 +26813,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26591,6 +26899,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26601,17 +26914,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26692,6 +27000,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26702,17 +27015,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26793,6 +27101,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26803,17 +27116,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26894,6 +27202,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -26904,17 +27217,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26995,6 +27303,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27005,18 +27318,13 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 1,
+      "key": "AMD",
+      "n": 0,
       "lean": null
      }
     ]
@@ -27096,6 +27404,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27106,17 +27419,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27197,6 +27505,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27207,17 +27520,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27298,6 +27606,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27308,17 +27621,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27399,6 +27707,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27409,17 +27722,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27500,6 +27808,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27510,17 +27823,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27601,6 +27909,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27611,17 +27924,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27702,6 +28010,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27712,17 +28025,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27803,6 +28111,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27813,17 +28126,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27904,6 +28212,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -27914,17 +28227,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28005,6 +28313,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 2,
       "lean": null
@@ -28015,18 +28328,13 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 5,
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 0,
+      "key": "AMD",
+      "n": 3,
       "lean": null
      }
     ]
@@ -28106,6 +28414,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28116,17 +28429,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28207,6 +28515,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28217,17 +28530,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28308,6 +28616,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28318,17 +28631,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28409,6 +28717,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28419,17 +28732,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28510,6 +28818,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28520,17 +28833,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28611,6 +28919,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28621,17 +28934,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28712,6 +29020,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28722,17 +29035,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28813,6 +29121,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28823,17 +29136,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -28914,6 +29222,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -28924,17 +29237,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29015,6 +29323,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29025,18 +29338,13 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 1,
+      "key": "AMD",
+      "n": 0,
       "lean": null
      }
     ]
@@ -29116,6 +29424,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29126,17 +29439,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29217,6 +29525,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29227,17 +29540,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29318,6 +29626,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29328,17 +29641,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29419,6 +29727,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29429,17 +29742,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29520,6 +29828,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29530,17 +29843,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29621,6 +29929,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29631,17 +29944,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29722,6 +30030,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29732,17 +30045,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29823,6 +30131,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29833,17 +30146,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -29924,6 +30232,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -29934,17 +30247,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -30025,6 +30333,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30035,17 +30348,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -30126,6 +30434,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30136,17 +30449,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -30168,8 +30476,8 @@
      },
      {
       "key": "KOSPI",
-      "n": 10,
-      "lean": null
+      "n": 11,
+      "lean": "bear"
      },
      {
       "key": "TSMC",
@@ -30178,12 +30486,12 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
@@ -30193,7 +30501,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 10,
+      "n": 12,
       "lean": "neutral"
      },
      {
@@ -30213,7 +30521,7 @@
      },
      {
       "key": "VIX",
-      "n": 4,
+      "n": 5,
       "lean": null
      },
      {
@@ -30227,6 +30535,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 7,
+      "lean": "bull"
+     },
+     {
       "key": "MU",
       "n": 4,
       "lean": "neutral"
@@ -30237,18 +30550,13 @@
       "lean": "bull"
      },
      {
-      "key": "KRW",
-      "n": 6,
-      "lean": "bull"
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
-      "n": 3,
+      "key": "AMD",
+      "n": 2,
       "lean": null
      }
     ]
@@ -30328,6 +30636,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30338,17 +30651,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -30429,6 +30737,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30439,17 +30752,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -30530,6 +30838,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30540,17 +30853,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -30631,6 +30939,11 @@
       "lean": null
      },
      {
+      "key": "KRW",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "MU",
       "n": 0,
       "lean": null
@@ -30641,17 +30954,12 @@
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "CRWV",
       "n": 0,
       "lean": null
      },
      {
-      "key": "ANT",
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -31822,6 +32130,35 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "[Dec 21 Domestic Stock Market] On the day Hyundai Motor surged 15%, semiconductors added an entire Hyundai Motor in market cap.\n\nKOSPI 5,290.34 (+2.72%) | KOSDAQ 759.19 (+1.64%)\n\nHyundai Motor was the standout stock, but the market-cap math"
+  },
+  {
+   "post_id": "2135280544841621922",
+   "url": "https://x.com/dubidubabap/status/2135280544841621922",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2026-12-22T07:45:28.000Z",
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "stance": "bear",
+   "confidence": "low",
+   "reasons": [
+    "mentioned a plunge"
+   ],
+   "yahoo": "^KS11",
+   "proxy_note": "priced via ^KS11",
+   "price_then": {
+    "date": "2026-12-18",
+    "close": 5150.48
+   },
+   "price_now": {
+    "date": "2026-12-18",
+    "close": 5150.48
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "[Dec 22 Korea Stock Market]\nKOSPI plunged 2.21%, yet more stocks rose than fell (486 up, 377 down). Roughly 85 trillion KRW in market cap vanished in a single day from Samsung Electronics and SK Hynix alone.\n- KOSPI: 5,173.41 (-2.21%)\n- KOS"
   },
   {
    "post_id": "2133177206809747959",
@@ -57344,7 +57681,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 15,
+     "mentions": 16,
      "traders": {
       "JC_ParetsX": "bear"
      }
@@ -57354,7 +57691,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.667,
-     "mentions": 35,
+     "mentions": 37,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bull",
@@ -57490,18 +57827,20 @@
     },
     "KOSPI": {
      "bull": 0,
-     "bear": 0,
+     "bear": 1,
      "neutral": 0,
-     "score": 0.0,
-     "mentions": 11,
-     "traders": {}
+     "score": -1.0,
+     "mentions": 12,
+     "traders": {
+      "dubidubabap": "bear"
+     }
     },
     "SAMSUNG": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "SKHYNIX": {
@@ -57509,7 +57848,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 4,
      "traders": {}
     },
     "KRW": {
@@ -57517,7 +57856,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -57569,7 +57908,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 5,
      "traders": {}
     },
     "NBIS": {
@@ -57757,7 +58096,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 4,
+     "mentions": 3,
      "traders": {}
     },
     "EUR": {
@@ -58415,5 +58754,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-22T07:16:54Z"
+ "desk_updated": "2026-12-22T09:09:56Z"
 }

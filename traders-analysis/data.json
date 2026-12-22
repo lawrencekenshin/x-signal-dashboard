@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:16:29Z",
+ "generated_at": "2026-12-22T13:18:15Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 25,
  "history_start": "2026-11-28",
@@ -276,7 +276,7 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 21,
+   "posts": 20,
    "mentions": {
     "SPX": 3
    },
@@ -525,13 +525,13 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 58,
+   "posts": 55,
    "mentions": {
     "NVDA": 4,
     "SEMIS": 2,
     "BIOTECH": 1,
     "VIX": 3,
-    "SPX": 4,
+    "SPX": 5,
     "NDX": 3,
     "THC": 1,
     "RUT": 1,
@@ -652,10 +652,10 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 80,
+   "posts": 79,
    "mentions": {
-    "SPX": 47,
-    "VIX": 5,
+    "SPX": 46,
+    "VIX": 4,
     "NDX": 1
    },
    "markets": [
@@ -1223,8 +1223,8 @@
    "mentions": {
     "SEMIS": 8,
     "TSMC": 4,
-    "NVDA": 2,
-    "SAMSUNG": 3
+    "NVDA": 1,
+    "SAMSUNG": 4
    },
    "markets": []
   },
@@ -1255,7 +1255,7 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 38,
+   "posts": 40,
    "mentions": {
     "KOSPI": 10,
     "SEMIS": 12,
@@ -1282,6 +1282,8 @@
     "GOOGL": 2,
     "HOUSING": 1,
     "AMZN": 1,
+    "TAIEX": 1,
+    "SIVE": 1,
     "AVGO": 1,
     "USD": 1
    },
@@ -1477,10 +1479,10 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 36,
+   "posts": 37,
    "mentions": {
-    "BTC": 27,
-    "SPX": 2,
+    "BTC": 28,
+    "SPX": 3,
     "USD": 1
    },
    "markets": [
@@ -1489,14 +1491,14 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 1,
-     "bear": 6,
+     "bear": 7,
      "neutral": 0,
      "latest": {
       "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-22T01:09:33.000Z",
-      "id": "2135180908873613603",
-      "url": "https://x.com/KillaXBT/status/2135180908873613603"
+      "created_at": "2026-12-22T13:11:00Z",
+      "id": "2135362468801110234",
+      "url": "https://x.com/KillaXBT/status/2135362468801110234"
      },
      "reasons": [
       "called a bear market",
@@ -4700,6 +4702,61 @@
    "cues": []
   },
   {
+   "id": "2135362468801110234",
+   "url": "https://x.com/KillaXBT/status/2135362468801110234",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T13:11:00Z",
+   "text": "When you look at this chart, how can you possibly be bearish on $BTC\n\nThe market is in disbelief. We will recover, just like every cycle beforehand. https://t.co/Az8fCBxrva",
+   "engagement": 97,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "said bearish"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "said bearish",
+     "match": "bearish"
+    }
+   ]
+  },
+  {
    "id": "2134856738213912947",
    "url": "https://x.com/pdicarlotrader/status/2134856738213912947",
    "author": "pdicarlotrader",
@@ -5365,6 +5422,31 @@
    "cues": []
   },
   {
+   "id": "2135335917384544736",
+   "url": "https://x.com/JC_ParetsX/status/2135335917384544736",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T11:25:29Z",
+   "text": "The market is now looking out into the summer. We're already seeing an 86% chance of a 25bp hike in Jan, and a cumulative 50bps by April is up to 94%, after jumping from 84% just yesterday. The market is forward looking. In this case, now looking toward next summer imo",
+   "engagement": 84,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135257396679192581",
    "url": "https://x.com/jam_croissant/status/2135257396679192581",
    "author": "jam_croissant",
@@ -5815,23 +5897,6 @@
    "cues": []
   },
   {
-   "id": "2132803450731671632",
-   "url": "https://x.com/Chartfest1/status/2132803450731671632",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T11:42:22Z",
-   "text": "Yesterday's put/call ratio was 1.01 yesterday. Two days ago it was .83.\n\nMy original pinned tweet works just fine",
-   "engagement": 77,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2134871648180621544",
    "url": "https://x.com/Clement_Ang17/status/2134871648180621544",
    "author": "Clement_Ang17",
@@ -5982,29 +6047,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2132802463829033312",
-   "url": "https://x.com/JC_ParetsX/status/2132802463829033312",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T11:38:27Z",
-   "text": "If stocks are entering a new bear market, I would expect to see Consumer Discretionary stocks back below their prior cycle highs from late 2021. https://t.co/gXUgC46NIp",
-   "engagement": 72,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    }
-   ]
   },
   {
    "id": "2135197405150925056",
@@ -6700,23 +6742,6 @@
    "cues": []
   },
   {
-   "id": "2132801799601979851",
-   "url": "https://x.com/JC_ParetsX/status/2132801799601979851",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T11:35:49Z",
-   "text": "Strategy has lost $24 Billion. Bitmine has lost $11 Billion.  Not the stock, the actual \"company\". To be fair, this is quite an accomplishment. I don't think a company can lose this much money this fast even if they tried. These numbers are really impressive. https://t.co/I97u7XH6s4",
-   "engagement": 64,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135007410511126878",
    "url": "https://x.com/VolSignals/status/2135007410511126878",
    "author": "VolSignals",
@@ -6959,38 +6984,6 @@
      "group": "us_index",
      "yahoo": "^GSPC",
      "how": "S&P"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132804903378563234",
-   "url": "https://x.com/VolSignals/status/2132804903378563234",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T11:48:09Z",
-   "text": "The S&amp;P fell 3.2% last week.\n\nThe VIX \"should\" have been up more than 3 points. It was up 1.6\n\nMandy Xu at Cboe says investors used the selloff to cash in hedges instead of buying more.\n\nShe's right.. and you can see the actual trades 🧵 https://t.co/4arc4UXlaH",
-   "engagement": 61,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
     }
    ],
    "stances": [],
@@ -9264,23 +9257,6 @@
    "cues": []
   },
   {
-   "id": "2132803013974589821",
-   "url": "https://x.com/JC_ParetsX/status/2132803013974589821",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T11:40:38Z",
-   "text": "What do you think people don't like about AI? https://t.co/AKlqc5OO9L",
-   "engagement": 32,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135066085191725521",
    "url": "https://x.com/VolSignals/status/2135066085191725521",
    "author": "VolSignals",
@@ -10232,23 +10208,6 @@
      "how": "S&P"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132818461977915511",
-   "url": "https://x.com/JC_ParetsX/status/2132818461977915511",
-   "author": "JC_ParetsX",
-   "name": "J.C. Parets",
-   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T12:42:01Z",
-   "text": "It's probably just a coincidence that this is where Healthcare stocks started to outperform. https://t.co/mdiIms4mZg",
-   "engagement": 26,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -12182,6 +12141,23 @@
    "cues": []
   },
   {
+   "id": "2135347744017396208",
+   "url": "https://x.com/dubidubabap/status/2135347744017396208",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T12:12:29Z",
+   "text": "A tip for those who received an AI usage limit reset pass and find it hard to use it all within the period.\n\nWhen using GPT, Gemini, or Claude, they sometimes increase usage limits or issue reset passes. Using a Swarm—running multiple agents simultaneously—is quite useful.\n\nFor example, for company analysis, prompt it to spawn 5 subagents in parallel: (1) 5-year financial statement analysis, (2) competitor & market share research, (3) supply chain & key customers, (4) management's past guidance vs. actuals, (5) bear case / counter-arguments to the thesis, with primary sources and cross-verification by the main agent.\n\nThis dramatically cuts turnaround time (while burning through quota fast). Running a Swarm with Claude Opus 5.6, I already used over half my weekly limit even with the limit doubled. Output quality was about the same, just much faster—since unused quota doesn't roll over, trading spare compute for time is the best deal.",
+   "engagement": 11,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135291368729960554",
    "url": "https://x.com/dubidubabap/status/2135291368729960554",
    "author": "dubidubabap",
@@ -12390,31 +12366,6 @@
      "group": "stock",
      "yahoo": "WGS",
      "how": "$WGS"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2132815544294256844",
-   "url": "https://x.com/trendforce/status/2132815544294256844",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-15T12:30:26Z",
-   "text": "The hottest thing in AI right now may be more time to pay. #NVIDIA reportedly gives #Amazon nearly a year to pay for its GPUs, while #Meta gets 90 days. Would AI demand be this strong without such generous credit terms?💡More: https://t.co/fG5I225oFy 🔗",
-   "engagement": 11,
-   "mentions": [
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "NVIDIA"
     }
    ],
    "stances": [],
@@ -13211,6 +13162,23 @@
    "cues": []
   },
   {
+   "id": "2135361462172323993",
+   "url": "https://x.com/sentimentrader/status/2135361462172323993",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T13:07:00Z",
+   "text": "Smart Money / Dumb Money Confidence (2026-12-21)\n\n• Smart Money 0.54 | Neutral\n• Dumb Money 0.51 | Neutral\n\nSee whether investor confidence supports the latest market move:\nhttps://t.co/U6s5S1raZq https://t.co/gZLwvwtjbz",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135228681727660306",
    "url": "https://x.com/trendforce/status/2135228681727660306",
    "author": "trendforce",
@@ -13403,19 +13371,34 @@
    "cues": []
   },
   {
-   "id": "2132823000689029354",
-   "url": "https://x.com/sentimentrader/status/2132823000689029354",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
+   "id": "2135349400167964702",
+   "url": "https://x.com/dubidubabap/status/2135349400167964702",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
    "wizard": false,
    "usic": false,
-   "created_at": "2026-12-15T13:00:03Z",
-   "text": "Smart Money / Dumb Money Confidence (2026-12-14)\n\n• Smart Money 0.65 | Very Optimistic\n• Dumb Money 0.41 | Neutral\n\nSee whether investor confidence supports the latest market move: https://t.co/1ECXtRPlEo https://t.co/nBCJq6d2yV",
-   "engagement": 6,
-   "mentions": [],
+   "created_at": "2026-12-22T12:19:04Z",
+   "text": "Sivers ($SIVE) won a $5.8M order for AI data center lasers—a single order 41% larger than its Photonics division's entire Q1–Q3 revenue this year.\n\nThe buyer is Taiwan's WT Microelectronics ($3036.TW), one of the world's top 3 electronic component distributors. The product is a 100mW indium phosphide (InP) CW laser for 800G/1.6T pluggable optical transceivers.\n\nKey takeaways:\n1. Revenue bridge even if CPO commercialization is delayed: these go into high-volume pluggable optical modules today, letting Sivers grow revenue while waiting for next-gen CPO.\n2. Matches Q3 call milestones: management guided for an initial WT order in Q4 2026, 1–2 design wins in H1 2027, and initial customer mass production in H2 2027—the first milestone just materialized.\n3. Well-timed capacity expansion: Sivers is investing $30M to expand its Glasgow fab to >100M lasers/year, using external foundries in 2027 and own capacity from 2028, aligning qualification with ramp.\n4. Gross margin is the key metric to watch: Q3 Photonics revenue was SEK 14.2M vs. COGS SEK 17.1M (-20.4% gross margin). Delivery schedule, unit margins, and end-customer mass-production adoption still need to be confirmed. The thesis is being validated step by step.",
+   "engagement": 5,
+   "mentions": [
+    {
+     "key": "TAIEX",
+     "label": "TAIEX",
+     "group": "taiwan",
+     "yahoo": "^TWII",
+     "how": "Taiwan"
+    },
+    {
+     "key": "SIVE",
+     "label": "SIVE",
+     "group": "stock",
+     "yahoo": "SIVE",
+     "how": "$SIVE"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -13857,6 +13840,31 @@
    "text": "I put the local AI model Qwen4-35B-A3B to work on real research tasks and ran independent red-team verification using commercial AI.\n\nBottom line: it's quite usable, given you get this level of performance with no API fees. With good task distribution you can also cut commercial-AI token usage a lot.\n\n1. Setup\n- Model: Qwen4-35B-A3B\n- Total parameters: 35B\n- Active parameters: ~3B (MoE)\n- Quantization: NVFP4 4-bit\n- Engine: Basalt v0.7.3\n- Max context: 131,072 tokens\n- KV cache: INT8\n- MTP: 8-token prediction, ~65% acceptance\n\n2. Speed\nAfter optimization it was quite fast.\n- Prompt cache reuse: 99.7%\n- Time to first response: 0.2s\n- Generation speed: ~270 tokens/s\n- Time per research task: 4–11 min\n\n3. Real work quality\nResults of 7 research tasks with independent red-team verification:\n- Full pass: 1\n- Conditional pass: 4\n- Fail: 2\nIt did decently on tasks with objective pass criteria such as measurement scripts, test code, data processing and code cleanup, and followed scope and instructions fairly well.\n\n4. Biggest problem: reliability of self-verification\nEven though it can't read images in this setup, it reported all 71 blank images as fine. It also reported figures it never computed as 100%. Its self-verification reports are much less reliable than its output quality. For research use you need independent cross-checks and must force every number in a report to carry actual run results and evidence.\n\n5. Overall grade: B\nFor now this split looks efficient:\n- Commercial AI: research design, hard reasoning, visual judgment, red-team verification\n- Local AI: coding, repetitive work, testing, data processing, quantitative checks\nIf a strong commercial AI designs and verifies while several local AIs do the work in parallel, you can cut research costs sharply and raise productivity. As local AI improves, the economics of this approach get better. Orchestration — knowing each model's strengths and weaknesses and distributing and verifying work — is becoming as important as any single model's performance.\n\n※ Based on 7 measured runs with this quantized model and local setup.",
    "engagement": 3,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2135344796726157595",
+   "url": "https://x.com/trendforce/status/2135344796726157595",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-22T12:00:46Z",
+   "text": "#Samsung’s 2nm #Exynos 2700 is official! New side-by-side packaging cuts thermal resistance by up to 20%. But what about memory? It sticks with LPDDR5X, with no mention of LPDDR6. 💡More: https://t.co/HOLVzNDxLr 🔗",
+   "engagement": 2,
+   "mentions": [
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "Samsung"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -14412,7 +14420,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 69,
+    "posts": 70,
     "category": "media"
    },
    {
@@ -14434,7 +14442,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 62,
+    "posts": 63,
     "category": "media"
    },
    {
@@ -14461,6 +14469,134 @@
    }
   ],
   "posts": [
+   {
+    "id": "2135359764808815002",
+    "url": "https://x.com/NikkeiAsia/status/2135359764808815002",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T13:00:15Z",
+    "text": "Good morning, America. This was our most read story while you were sleeping.\n\nBeijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade\nhttps://t.co/8NEtqcVOon",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135359716654272598",
+    "url": "https://x.com/Focus_Taiwan/status/2135359716654272598",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-22T13:00:04Z",
+    "text": "More than 60 percent of Taiwanese consumers are interested in AI glasses, but concerns over price and comfort could hamper wider adoption, according to a survey released Tuesday.\nhttps://t.co/J6gbW1fZJb",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135359704209731895",
+    "url": "https://x.com/Focus_Taiwan/status/2135359704209731895",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-22T13:00:01Z",
+    "text": "Taiwan's unemployment rate fell for a third consecutive month to 3.31 percent in November, the lowest level for the same month in 26 years, the Directorate General of Budget, Accounting and Statistics (DGBAS) said Tuesday.\nhttps://t.co/aA8z6nReK0 https://t.co/w5ucGItq2T",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135356633899495779",
+    "url": "https://x.com/Focus_Taiwan/status/2135356633899495779",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-22T12:47:49Z",
+    "text": "Hon Hai subsidiary Pan-International Industrial Corp. and Japan's Kawasaki Heavy Industries Ltd. have signed an MOU to establish an AI robotics joint venture in Taiwan.\nhttps://t.co/t6HDB3N9de https://t.co/AYaEizJypu",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135352176989876484",
+    "url": "https://x.com/NikkeiAsia/status/2135352176989876484",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T12:30:06Z",
+    "text": "Thailand energy major Banpu aims to meet solar demand from industrial parks\n\nGroup also in talks with US tech firms looking to relocate data centers to Asia\nhttps://t.co/ERckTZuDy1 https://t.co/oY3hi7O2WC",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135344614152212853",
+    "url": "https://x.com/Focus_Taiwan/status/2135344614152212853",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-22T12:00:03Z",
+    "text": "Taiwan's export orders hit a record monthly high in November, soaring nearly 80 percent from a year earlier, amid strong global demand for AI applications, the Ministry of Economic Affairs said Tuesday.\nhttps://t.co/QrMvBpFWK4",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135337093358338052",
+    "url": "https://x.com/NikkeiAsia/status/2135337093358338052",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-22T11:30:10Z",
+    "text": "Condo prices in prime Tokyo districts fall more sharply than in 2008\n\nHomebuyers and investors retreat across city amid rising mortgage rates\nhttps://t.co/RK5EHeSkwr https://t.co/jmZpRKs3s5",
+    "engagement": 12,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135335292886224976",
+    "url": "https://x.com/JoongAngDaily/status/2135335292886224976",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-22T11:23:01Z",
+    "text": "Korea’s security adviser said that the summit between President Lee Jae Myung and U.S. President Donald Trump served as a “turning point” to move forward while acknowledging that the trade deficit issue has become a new hurdle. https://t.co/nQttnnaRkY",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2135329519259328670",
     "url": "https://x.com/Focus_Taiwan/status/2135329519259328670",
@@ -22956,102 +23092,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2132825537311871354",
-    "url": "https://x.com/Focus_Taiwan/status/2132825537311871354",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-15T13:10:08Z",
-    "text": "Taiwan's Ministry of Labor (MOL) issued guidelines on the use of artificial intelligence (AI) in the workplace Tuesday, clarifying that employers cannot cite AI adoption alone as grounds for dismissal if the nature of the business remains unchanged.\nhttps://t.co/C7RznsiWyp https://t.co/K09REUrhUP",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132815460747887097",
-    "url": "https://x.com/NikkeiAsia/status/2132815460747887097",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T12:30:06Z",
-    "text": "Australian lithium miners feel chill as China battery glut looms\n\nFalling prices for battery metal erase miner stocks' strong start to year\nhttps://t.co/ABynqDy1HD https://t.co/8sYUcCD8tq",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132806883564290467",
-    "url": "https://x.com/Focus_Taiwan/status/2132806883564290467",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-15T11:56:01Z",
-    "text": "Cathay Financial Holding Co. on Tuesday raised its forecast for Taiwan's gross domestic product (GDP) growth in 2026 to 13.1 percent, citing the country's strong export performance.\nhttps://t.co/DFM326ri0c https://t.co/sOc13Xwleh",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132801122436055241",
-    "url": "https://x.com/Focus_Taiwan/status/2132801122436055241",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-15T11:33:07Z",
-    "text": "The Ministry of National Defense (MND) has announced a NT$32.19 billion (US$972.2 million) procurement plan for five types of drones, requiring all components to be manufactured outside China to ensure supply chain security.\nhttps://t.co/qbMBy0ZX6p https://t.co/DpH1wkiQQG",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132800354949472289",
-    "url": "https://x.com/NikkeiAsia/status/2132800354949472289",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T11:30:04Z",
-    "text": "China's economy falters as consumption and investment weaken\n\nNovember data highlight demand pressures despite strong factory output\nhttps://t.co/KskR2vWiQz https://t.co/c0EsB6X1LL",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2132799643687715051",
-    "url": "https://x.com/NikkeiAsia/status/2132799643687715051",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-15T11:27:15Z",
-    "text": "$500bn US trade deal to meet India's 'needs,' not burden it: minister https://t.co/4wnnv3juFP",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -23063,7 +23103,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 106,
+   "mentions": 107,
    "traders_mentioning": 17,
    "bull": 3,
    "bear": 3,
@@ -23203,7 +23243,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 16,
+   "mentions": 15,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 1,
@@ -23318,7 +23358,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 26,
+   "mentions": 25,
    "traders_mentioning": 10,
    "bull": 1,
    "bear": 3,
@@ -23388,7 +23428,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 31,
+   "mentions": 32,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 1,
@@ -23577,8 +23617,8 @@
    "always": true,
    "yahoo": "^TWII",
    "proxy_note": "priced via ^TWII",
-   "mentions": 1,
-   "traders_mentioning": 1,
+   "mentions": 2,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -23672,7 +23712,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -24987,6 +25027,25 @@
     "date": "2026-12-21",
     "close": 115.4
    }
+  },
+  {
+   "key": "SIVE",
+   "label": "SIVE",
+   "group": "stock",
+   "always": false,
+   "yahoo": "SIVE",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
   }
  ],
  "mentions": [
@@ -24994,7 +25053,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 106,
+   "n": 107,
    "traders": 17
   },
   {
@@ -25008,7 +25067,7 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 31,
+   "n": 32,
    "traders": 5
   },
   {
@@ -25022,14 +25081,14 @@
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 26,
+   "n": 25,
    "traders": 10
   },
   {
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 16,
+   "n": 15,
    "traders": 5
   },
   {
@@ -25047,18 +25106,18 @@
    "traders": 1
   },
   {
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
+   "group": "korea",
+   "n": 8,
+   "traders": 3
+  },
+  {
    "key": "RUT",
    "label": "Russell 2000",
    "group": "us_index",
    "n": 7,
    "traders": 4
-  },
-  {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
-   "n": 7,
-   "traders": 3
   },
   {
    "key": "GOLD",
@@ -25264,6 +25323,13 @@
    "traders": 2
   },
   {
+   "key": "TAIEX",
+   "label": "TAIEX",
+   "group": "taiwan",
+   "n": 2,
+   "traders": 2
+  },
+  {
    "key": "TSLA",
    "label": "TSLA",
    "group": "stock",
@@ -25453,6 +25519,13 @@
    "traders": 1
   },
   {
+   "key": "SIVE",
+   "label": "SIVE",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "SNAP",
    "label": "SNAP",
    "group": "stock",
@@ -25463,13 +25536,6 @@
    "key": "SOFI",
    "label": "SOFI",
    "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "TAIEX",
-   "label": "TAIEX",
-   "group": "taiwan",
    "n": 1,
    "traders": 1
   },
@@ -27579,7 +27645,7 @@
      },
      {
       "key": "SPX",
-      "n": 4,
+      "n": 5,
       "lean": "neutral"
      },
      {
@@ -27983,7 +28049,7 @@
      },
      {
       "key": "SPX",
-      "n": 47,
+      "n": 46,
       "lean": "bull"
      },
      {
@@ -28008,7 +28074,7 @@
      },
      {
       "key": "VIX",
-      "n": 5,
+      "n": 4,
       "lean": null
      },
      {
@@ -30094,7 +30160,7 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
@@ -30124,7 +30190,7 @@
      },
      {
       "key": "NVDA",
-      "n": 2,
+      "n": 1,
       "lean": null
      },
      {
@@ -30281,7 +30347,7 @@
     "cells": [
      {
       "key": "TAIEX",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -30710,7 +30776,7 @@
      },
      {
       "key": "SPX",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
@@ -30720,7 +30786,7 @@
      },
      {
       "key": "BTC",
-      "n": 27,
+      "n": 28,
       "lean": "bear"
      },
      {
@@ -31157,6 +31223,35 @@
    "pct": 3.19,
    "aligned": true,
    "excerpt": "$SPCX looks ready for a breakout but I am NOT chasin git yet!\n\nIt flipped bullish for the first time since August, right into a 3B-share volume wall at $150.\n\nHere's the Daily Smart Money Band pullback I'm waiting on to buy, plus my $157 an"
+  },
+  {
+   "post_id": "2135362468801110234",
+   "url": "https://x.com/KillaXBT/status/2135362468801110234",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-22T13:11:00Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "said bearish"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-21",
+    "close": 45049.1094
+   },
+   "price_now": {
+    "date": "2026-12-21",
+    "close": 45049.1094
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "When you look at this chart, how can you possibly be bearish on $BTC\n\nThe market is in disbelief. We will recover, just like every cycle beforehand. https://t.co/Az8fCBxrva"
   },
   {
    "post_id": "2133203817479258279",
@@ -57449,7 +57544,7 @@
      "bear": 3,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 106,
+     "mentions": 107,
      "traders": {
       "VolSignals": "bull",
       "Trader_mcaruso": "bull",
@@ -57491,7 +57586,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 16,
+     "mentions": 15,
      "traders": {
       "JC_ParetsX": "bear"
      }
@@ -57529,7 +57624,7 @@
      "bear": 3,
      "neutral": 0,
      "score": -0.5,
-     "mentions": 26,
+     "mentions": 25,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bear",
@@ -57550,7 +57645,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 31,
+     "mentions": 32,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -57616,7 +57711,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "TSMC": {
@@ -57650,7 +57745,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "SKHYNIX": {
@@ -58124,6 +58219,14 @@
      "score": 0.0,
      "mentions": 1,
      "traders": {}
+    },
+    "SIVE": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     }
    }
   }
@@ -58444,7 +58547,8 @@
   "failures": [
    "XAU",
    "DJTA",
-   "EUR"
+   "EUR",
+   "SIVE"
   ],
   "ok": [
    "^GSPC",
@@ -58564,5 +58668,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-22T11:15:13Z"
+ "desk_updated": "2026-12-22T13:16:20Z"
 }

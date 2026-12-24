@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:17:30Z",
+ "generated_at": "2026-12-24T01:15:52Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 27,
  "history_start": "2026-11-28",
@@ -219,7 +219,7 @@
    "usic": false,
    "why": "Editor of The McClellan Market Report; continues the McClellan Oscillator and Summation Index work.",
    "url": "https://x.com/McClellanOsc",
-   "posts": 10,
+   "posts": 11,
    "mentions": {
     "OIL": 2,
     "GOLD": 2,
@@ -628,10 +628,10 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 44,
+   "posts": 42,
    "mentions": {
-    "SPX": 8,
-    "NDX": 6,
+    "SPX": 7,
+    "NDX": 5,
     "ASTS": 2,
     "NOK": 2,
     "GOOGL": 2,
@@ -657,14 +657,11 @@
     "AVGO": 1,
     "AIP": 1,
     "AAPL": 1,
-    "CRDO": 2,
+    "CRDO": 1,
     "HUT": 1,
     "NET": 1,
     "DUOL": 1,
-    "SHOP": 1,
-    "APLD": 1,
-    "MRVL": 1,
-    "ALAB": 1
+    "SHOP": 1
    },
    "markets": [
     {
@@ -691,7 +688,7 @@
      "key": "NDX",
      "label": "Nasdaq 100",
      "group": "us_index",
-     "bull": 1,
+     "bull": 0,
      "bear": 1,
      "neutral": 0,
      "latest": {
@@ -702,10 +699,9 @@
       "url": "https://x.com/pdicarlotrader/status/2135148318363906510"
      },
      "reasons": [
-      "described a bounce",
       "mentioned a breakdown"
      ],
-     "lean": "neutral"
+     "lean": "bear"
     },
     {
      "key": "MU",
@@ -1091,7 +1087,7 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 27,
+   "posts": 26,
    "mentions": {
     "SEMIS": 7,
     "NVDA": 1,
@@ -1313,9 +1309,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 35,
+   "posts": 34,
    "mentions": {
-    "BTC": 26,
+    "BTC": 25,
     "SPX": 2
    },
    "markets": [
@@ -1886,31 +1882,6 @@
      "match": "bounce"
     }
    ]
-  },
-  {
-   "id": "2133351495898706329",
-   "url": "https://x.com/KillaXBT/status/2133351495898706329",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T00:00:07Z",
-   "text": "Current thoughts: $BTC https://t.co/NazvQjFS9J",
-   "engagement": 320,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2135670702262874533",
@@ -2509,61 +2480,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2133341904230109451",
-   "url": "https://x.com/pdicarlotrader/status/2133341904230109451",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-16T23:22:00Z",
-   "text": "Don't confuse a relief rally with the real bottom.\n\n$SPY and $QQQ just hit our short-term low, and a bounce makes sense before the true test.\n\nHere's my worst-case long-term scenario and what has to happen to call the actual bottom.\n\nWatch now 👇 https://t.co/SLiCSotfx3",
-   "engagement": 235,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    }
-   ],
-   "stances": [
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "described a bounce"
-     ],
-     "how": [
-      "$QQQ"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "described a bounce",
-     "match": "bounce"
-    }
-   ]
   },
   {
    "id": "2135800376158822442",
@@ -4062,6 +3978,23 @@
    "created_at": "2026-12-17T17:41:01Z",
    "text": "The put/call ratio is .65\n\nSMPT big time.",
    "engagement": 101,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2135891689650958366",
+   "url": "https://x.com/McClellanOsc/status/2135891689650958366",
+   "author": "McClellanOsc",
+   "name": "Tom McClellan",
+   "avatar": "https://pbs.twimg.com/profile_images/1366219300042731521/hN65_xGU_bigger.jpg",
+   "style": "breadth",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-24T00:13:56.000Z",
+   "text": "Lutnick's testimony might have been a catalyst, but the Fed adding $10 billion of T-Bill purchases as \"reserve management\" was the fuel. Correlation to Fed balance sheet changes has been very tight, except for the Nov. 20 low. https://t.co/jUTaxbqg8r https://t.co/iGRMIwF9XC",
+   "engagement": 99,
    "mentions": [],
    "stances": [],
    "cues": []
@@ -11093,52 +11026,6 @@
    "cues": []
   },
   {
-   "id": "2133368580037071327",
-   "url": "https://x.com/pdicarlotrader/status/2133368580037071327",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T01:08:00Z",
-   "text": "4 long-term setups on my radar right now \n$APLD $MRVL $ALAB $CRDO\n\nIn this video, I break down:\n\n-&gt; The long-term buy zone for each (Monthly Smart Money Bands)\n\n-&gt; Exactly how I wait for short-term confirmation\n\nWatch now 🎥 https://t.co/1vd2J8VFyR",
-   "engagement": 14,
-   "mentions": [
-    {
-     "key": "APLD",
-     "label": "APLD",
-     "group": "stock",
-     "yahoo": "APLD",
-     "how": "$APLD"
-    },
-    {
-     "key": "MRVL",
-     "label": "MRVL",
-     "group": "stock",
-     "yahoo": "MRVL",
-     "how": "$MRVL"
-    },
-    {
-     "key": "ALAB",
-     "label": "ALAB",
-     "group": "stock",
-     "yahoo": "ALAB",
-     "how": "$ALAB"
-    },
-    {
-     "key": "CRDO",
-     "label": "CRDO",
-     "group": "stock",
-     "yahoo": "CRDO",
-     "how": "$CRDO"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135854996470255810",
    "url": "https://x.com/dubidubabap/status/2135854996470255810",
    "author": "dubidubabap",
@@ -12771,23 +12658,6 @@
    "cues": []
   },
   {
-   "id": "2133364509104562539",
-   "url": "https://x.com/trendforce/status/2133364509104562539",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T00:51:49Z",
-   "text": "From security IP to hardware upgrades, #PQC could unlock new opportunities in waves. Here’s how the beneficiaries stack up over time. 👇 https://t.co/xFO6G6YA0m",
-   "engagement": 3,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135344796726157595",
    "url": "https://x.com/trendforce/status/2135344796726157595",
    "author": "trendforce",
@@ -13293,7 +13163,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 87,
+    "posts": 88,
     "category": "media"
    },
    {
@@ -13304,7 +13174,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 60,
+    "posts": 58,
     "category": "media"
    },
    {
@@ -13332,6 +13202,134 @@
   ],
   "posts": [
    {
+    "id": "2135899982624649307",
+    "url": "https://x.com/TheKoreaHerald/status/2135899982624649307",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-24T00:46:53.000Z",
+    "text": "Seoul stocks open higher on eased US-China trade tensions\n#Kospi #Kosdaq #stocks #updates\nhttps://t.co/GEE6mokBH1 https://t.co/pnLJDeBdsN",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135896178965287101",
+    "url": "https://x.com/NikkeiAsia/status/2135896178965287101",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-24T00:31:46.000Z",
+    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n\nAnalysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve\nhttps://t.co/oAGCS6mw3w",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135890432651345953",
+    "url": "https://x.com/TheKoreaHerald/status/2135890432651345953",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-24T00:08:56.000Z",
+    "text": "University students protested Wednesday night against the impeachment of Supreme Court Chief Justice Jo Hee-de as they marched to the National Assembly in Yeouido, Seoul. \n\nhttps://t.co/PnTbqvEfmr https://t.co/CQYd15LQIJ",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135889968715174019",
+    "url": "https://x.com/NikkeiAsia/status/2135889968715174019",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-24T00:07:06.000Z",
+    "text": "From Trump to Takaichi, populist politics take toll on national strength\nhttps://t.co/KyOON0TDct",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135885191772045346",
+    "url": "https://x.com/NikkeiAsia/status/2135885191772045346",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-23T23:48:07.000Z",
+    "text": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI\nhttps://t.co/833i7xTrcb",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135881915823480985",
+    "url": "https://x.com/NikkeiAsia/status/2135881915823480985",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-23T23:35:06.000Z",
+    "text": "US-China trade truce extended 6 months to July 10, Bessent says\nhttps://t.co/RO2UcIlV7p",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135877062057500939",
+    "url": "https://x.com/NikkeiAsia/status/2135877062057500939",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-23T23:15:48.000Z",
+    "text": "China's local state-owned enterprises scrap $18bn in bond sales\nhttps://t.co/WNr4UKsb76",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2135877060933333030",
+    "url": "https://x.com/NikkeiAsia/status/2135877060933333030",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-23T23:15:48.000Z",
+    "text": "China's EV threat pushes Toyota and Nissan to look past 70-year rivalry\nhttps://t.co/TaLMrXOzz1",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
     "id": "2135875604025118911",
     "url": "https://x.com/JoongAngDaily/status/2135875604025118911",
     "author": "JoongAngDaily",
@@ -13341,7 +13339,7 @@
     "region": "KR",
     "created_at": "2026-12-23T23:10:01.000Z",
     "text": "It took Korea 12 years to go from $30,000 to $40,000 in GDP per capita. A semiconductor boom could push it to $50,000 in just 12 months if the won strengthens.\n\nhttps://t.co/MOo4rL1dNr",
-    "engagement": 0,
+    "engagement": 1,
     "category": "media",
     "translated": false,
     "lang": "",
@@ -21602,150 +21600,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2133360302154772821",
-    "url": "https://x.com/TheKoreaHerald/status/2133360302154772821",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-17T00:35:06Z",
-    "text": "Seoul stocks open sharply higher on revived hopes for AI trade\n#Kospi #Kosdaq #stocks #updates \nhttps://t.co/flYL5DhlLy https://t.co/9rjh6ssqJ5",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133359123416662406",
-    "url": "https://x.com/NikkeiAsia/status/2133359123416662406",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-17T00:30:25Z",
-    "text": "Philippine Senate set to hand Sara Duterte impeachment verdict https://t.co/AG6fJsovfJ",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133359040583397715",
-    "url": "https://x.com/NikkeiAsia/status/2133359040583397715",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-17T00:30:05Z",
-    "text": "Good morning, Asia. This was our most read story while you were sleeping.\n\nJPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York\nhttps://t.co/hiYZw48ltv",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133357996147093754",
-    "url": "https://x.com/JoongAngDaily/status/2133357996147093754",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-17T00:25:56Z",
-    "text": "The U.S. Chamber of Commerce has urged Korea's antitrust watchdog to withdraw a proposal that would tighten rules on price abuse by dominant companies, warning that it would strain trade ties between the two countries.\n\nhttps://t.co/uirlP7txiX",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133352233894895707",
-    "url": "https://x.com/NikkeiAsia/status/2133352233894895707",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-17T00:03:02Z",
-    "text": "Indian auto parts maker Motherson buys Japanese, Philippine firms\n\nDeals valuing companies at $533mn is part of push into nonauto and precision segments\nhttps://t.co/tyZI0JTRtE",
-    "engagement": 11,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133349722018508845",
-    "url": "https://x.com/NikkeiAsia/status/2133349722018508845",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-16T23:53:04Z",
-    "text": "Suzuki nears Ford in global sales, straining India supply chain\nhttps://t.co/lqDLKNjq1Z",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133347229456855073",
-    "url": "https://x.com/NikkeiAsia/status/2133347229456855073",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-16T23:43:09Z",
-    "text": "Trend Micro struggles to cash in on blitz of Japan cyberattacks https://t.co/mpxS7f9OT9",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133347204270014695",
-    "url": "https://x.com/NikkeiAsia/status/2133347204270014695",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-16T23:43:03Z",
-    "text": "EU weighs excluding Japan, South Korea auto parts from EV incentives\nhttps://t.co/9Y4BziqwZ1",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133346309868269715",
-    "url": "https://x.com/JoongAngDaily/status/2133346309868269715",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-16T23:39:30Z",
-    "text": "Goodbye Asiana: Korean Air officially launched as an integrated airline on Thursday, completing its merger with Asiana Airlines after a six-year quest and forming a carrier that ranks around 10th in the world.\nhttps://t.co/ltPNW6w6WS",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -21757,7 +21611,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 101,
+   "mentions": 100,
    "traders_mentioning": 16,
    "bull": 3,
    "bear": 0,
@@ -21805,22 +21659,22 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 24,
+   "mentions": 23,
    "traders_mentioning": 9,
    "bull": 0,
-   "bear": 0,
-   "neutral": 1,
+   "bear": 1,
+   "neutral": 0,
    "bulls": [],
-   "bears": [],
-   "neutrals": [
+   "bears": [
     {
      "handle": "pdicarlotrader",
      "name": "Peter DiCarlo",
      "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "neutral"
+     "lean": "bear"
     }
    ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": -1.0,
    "flag": null,
    "price": {
     "date": "2026-12-23",
@@ -22045,7 +21899,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 30,
+   "mentions": 29,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 1,
@@ -23117,7 +22971,7 @@
    "always": false,
    "yahoo": "CRDO",
    "proxy_note": null,
-   "mentions": 3,
+   "mentions": 2,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -23550,72 +23404,6 @@
    }
   },
   {
-   "key": "APLD",
-   "label": "APLD",
-   "group": "stock",
-   "always": false,
-   "yahoo": "APLD",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-23",
-    "close": 10.675
-   }
-  },
-  {
-   "key": "MRVL",
-   "label": "MRVL",
-   "group": "stock",
-   "always": false,
-   "yahoo": "MRVL",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-23",
-    "close": 160.18
-   }
-  },
-  {
-   "key": "ALAB",
-   "label": "ALAB",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ALAB",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-23",
-    "close": 205.3
-   }
-  },
-  {
    "key": "GDX",
    "label": "GDX",
    "group": "stock",
@@ -23662,7 +23450,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 101,
+   "n": 100,
    "traders": 16
   },
   {
@@ -23676,14 +23464,14 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 30,
+   "n": 29,
    "traders": 5
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 24,
+   "n": 23,
    "traders": 9
   },
   {
@@ -23813,13 +23601,6 @@
    "traders": 3
   },
   {
-   "key": "CRDO",
-   "label": "CRDO",
-   "group": "stock",
-   "n": 3,
-   "traders": 2
-  },
-  {
    "key": "IONQ",
    "label": "IONQ",
    "group": "stock",
@@ -23850,6 +23631,13 @@
   {
    "key": "AVGO",
    "label": "AVGO",
+   "group": "stock",
+   "n": 2,
+   "traders": 2
+  },
+  {
+   "key": "CRDO",
+   "label": "CRDO",
    "group": "stock",
    "n": 2,
    "traders": 2
@@ -23939,22 +23727,8 @@
    "traders": 1
   },
   {
-   "key": "ALAB",
-   "label": "ALAB",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "ANF",
    "label": "ANF",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "APLD",
-   "label": "APLD",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -24053,13 +23827,6 @@
   {
    "key": "IWC",
    "label": "IWC",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "MRVL",
-   "label": "MRVL",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -26752,7 +26519,7 @@
      },
      {
       "key": "SPX",
-      "n": 8,
+      "n": 7,
       "lean": null
      },
      {
@@ -26767,8 +26534,8 @@
      },
      {
       "key": "NDX",
-      "n": 6,
-      "lean": "neutral"
+      "n": 5,
+      "lean": "bear"
      },
      {
       "key": "NVDA",
@@ -29388,7 +29155,7 @@
      },
      {
       "key": "BTC",
-      "n": 26,
+      "n": 25,
       "lean": "bear"
      },
      {
@@ -29706,35 +29473,6 @@
    "pct": 4.51,
    "aligned": false,
    "excerpt": "Current PA looks more similar to the 2019 &amp; 2023 bear market recoveries.\n\nIn 2019, $BTC formed the bear market low before ranging into Q2 and ultimately pushing higher.\n\nIn 2023, we saw more of a V-shaped recovery, retracing 50% of the "
-  },
-  {
-   "post_id": "2133341904230109451",
-   "url": "https://x.com/pdicarlotrader/status/2133341904230109451",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "created_at": "2026-12-16T23:22:00Z",
-   "key": "NDX",
-   "label": "Nasdaq 100",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "described a bounce"
-   ],
-   "yahoo": "^NDX",
-   "proxy_note": "priced via ^NDX",
-   "price_then": {
-    "date": "2026-12-16",
-    "close": 26252.6797
-   },
-   "price_now": {
-    "date": "2026-12-23",
-    "close": 27665.5039
-   },
-   "pct": 5.38,
-   "aligned": true,
-   "excerpt": "Don't confuse a relief rally with the real bottom.\n\n$SPY and $QQQ just hit our short-term low, and a bounce makes sense before the true test.\n\nHere's my worst-case long-term scenario and what has to happen to call the actual bottom.\n\nWatch "
   },
   {
    "post_id": "2134359537255657961",
@@ -57431,7 +57169,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.75,
-     "mentions": 101,
+     "mentions": 100,
      "traders": {
       "donnelly_brent": "bull",
       "VolSignals": "bull",
@@ -57441,12 +57179,12 @@
     },
     "NDX": {
      "bull": 0,
-     "bear": 0,
-     "neutral": 1,
-     "score": 0.0,
-     "mentions": 24,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 23,
      "traders": {
-      "pdicarlotrader": "neutral"
+      "pdicarlotrader": "bear"
      }
     },
     "DJI": {
@@ -57527,7 +57265,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 30,
+     "mentions": 29,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -57912,7 +57650,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 3,
+     "mentions": 2,
      "traders": {}
     },
     "XLK": {
@@ -58058,30 +57796,6 @@
      "traders": {}
     },
     "UBER": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "APLD": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "MRVL": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "ALAB": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -58408,18 +58122,6 @@
     "date": "2026-12-23",
     "close": 61.45
    },
-   "APLD": {
-    "date": "2026-12-23",
-    "close": 10.675
-   },
-   "MRVL": {
-    "date": "2026-12-23",
-    "close": 160.18
-   },
-   "ALAB": {
-    "date": "2026-12-23",
-    "close": 205.3
-   },
    "GDX": {
     "date": "2026-12-23",
     "close": 76.445
@@ -58508,9 +58210,6 @@
    "SHOP",
    "CPNG",
    "UBER",
-   "APLD",
-   "MRVL",
-   "ALAB",
    "GDX",
    "2330.TW"
   ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:15:07Z",
+ "generated_at": "2026-12-24T23:12:11Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 28,
  "history_start": "2026-11-28",
@@ -50,12 +50,12 @@
    "usic": false,
    "why": "CMT; author of Technical Analysis Using Multiple Timeframes and Maximum Trading Gains with Anchored VWAP.",
    "url": "https://x.com/alphatrends",
-   "posts": 14,
+   "posts": 13,
    "mentions": {
     "ANF": 2,
     "NVDA": 3,
-    "SPX": 5,
-    "NDX": 4,
+    "SPX": 4,
+    "NDX": 3,
     "RUT": 2,
     "SEMIS": 2,
     "BIOTECH": 2,
@@ -340,11 +340,12 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 25,
+   "posts": 26,
    "mentions": {
     "SPX": 10,
     "NDX": 2,
     "OIL": 2,
+    "XLF": 1,
     "SILVER": 1,
     "GOLD": 1,
     "BONDS": 2,
@@ -567,9 +568,9 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 65,
+   "posts": 63,
    "mentions": {
-    "SPX": 36,
+    "SPX": 35,
     "VIX": 3,
     "NDX": 1
    },
@@ -1099,20 +1100,18 @@
    "mentions": {
     "KOSPI": 9,
     "SEMIS": 12,
-    "NVDA": 6,
+    "NVDA": 5,
     "ANT": 3,
     "META": 3,
-    "VIX": 4,
+    "VIX": 3,
     "KRW": 6,
     "SPX": 9,
     "NDX": 5,
-    "MU": 3,
-    "RUT": 2,
-    "BONDS": 4,
-    "AMD": 3,
-    "CRDO": 1,
+    "MU": 2,
     "SAMSUNG": 4,
     "SKHYNIX": 4,
+    "AMD": 2,
+    "BONDS": 3,
     "XLE": 1,
     "AMZN": 1,
     "CDNS": 1,
@@ -1124,6 +1123,7 @@
     "TAIEX": 1,
     "SIVE": 1,
     "DJI": 1,
+    "RUT": 1,
     "AVGO": 1
    },
    "markets": [
@@ -1151,7 +1151,7 @@
      "key": "SEMIS",
      "label": "Semiconductors",
      "group": "sector",
-     "bull": 1,
+     "bull": 0,
      "bear": 1,
      "neutral": 1,
      "latest": {
@@ -1163,11 +1163,10 @@
      },
      "reasons": [
       "mentioned a plunge",
-      "called the market oversold",
       "described a bounce",
       "mentioned new lows"
      ],
-     "lean": "neutral"
+     "lean": "bear"
     },
     {
      "key": "NVDA",
@@ -1283,7 +1282,7 @@
    "url": "https://x.com/KillaXBT",
    "posts": 34,
    "mentions": {
-    "BTC": 24,
+    "BTC": 25,
     "SPX": 2
    },
    "markets": [
@@ -1292,14 +1291,14 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 1,
-     "bear": 8,
+     "bear": 9,
      "neutral": 0,
      "latest": {
       "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-24T15:45:00.000Z",
-      "id": "2136126000089923895",
-      "url": "https://x.com/KillaXBT/status/2136126000089923895"
+      "created_at": "2026-12-24T21:35:38.000Z",
+      "id": "2136214238398189588",
+      "url": "https://x.com/KillaXBT/status/2136214238398189588"
      },
      "reasons": [
       "called a bear market",
@@ -1658,6 +1657,54 @@
      "dir": "bear",
      "reason": "talked about shorting",
      "match": "shorting"
+    }
+   ]
+  },
+  {
+   "id": "2136214238398189588",
+   "url": "https://x.com/KillaXBT/status/2136214238398189588",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-24T21:35:38.000Z",
+   "text": "Either we are going to see the quickest bottom formation in history, with $BTC essentially V shape recovering from the lows and pushing up in Q1 next year. \n\nOR we are going to range at the lows, meaning our bull market is put on hold due to the fact that this bear cycle has been longer.\n\nEither way, cycles are adjusting. This isn't a traditional bear market, it's been far worse in terms of duration than previous ones.",
+   "engagement": 361,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "called a bear market"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
     }
    ]
   },
@@ -2335,23 +2382,6 @@
      "how": "$BTC"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2133693630099452068",
-   "url": "https://x.com/KillaXBT/status/2133693630099452068",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T22:39:38Z",
-   "text": "We have some good news and some bad news.\n\nThe good news is that the bottom is extremely close, if not already in.\n\nThe bad news is that this cycle has taken considerably longer to bottom, which may have disrupted the traditional cycle timings. Meaning we could spend longer https://t.co/S8z4dAUKmL",
-   "engagement": 239,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -4628,38 +4658,6 @@
    "cues": []
   },
   {
-   "id": "2133687209685606741",
-   "url": "https://x.com/alphatrends/status/2133687209685606741",
-   "author": "alphatrends",
-   "name": "Brian Shannon, CMT",
-   "avatar": "https://pbs.twimg.com/profile_images/1012525576127578117/cH48Dagy_bigger.jpg",
-   "style": "momentum",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T22:14:07Z",
-   "text": "All kinds of companies are under attack, financial assets seem safe but what if something happens on a large scale, are you over exposed in any accounts??\n\nKnow what the FDIC and SIPC cover before there is a problem. \n\nNot paranoid, just proactive and prepared.\n\n$SPY $QQQ etc https://t.co/evBD50Pf8E",
-   "engagement": 75,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135837488069615878",
    "url": "https://x.com/LindaRaschke/status/2135837488069615878",
    "author": "LindaRaschke",
@@ -4927,31 +4925,6 @@
      "group": "stock",
      "yahoo": "CRWV",
      "how": "$CRWV"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2133672729068924975",
-   "url": "https://x.com/VolSignals/status/2133672729068924975",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T21:16:34Z",
-   "text": "More than $9 TRILLION of options expire tomorrow.. on track to be the largest expiration on record.\n\nJoe Adinolfi at MarketWatch has the number, and what it could mean for the S&amp;P into year end, and I'm quoted in it:\n\nhttps://t.co/BDMsT9wxO5\n\n(thread)",
-   "engagement": 69,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
     }
    ],
    "stances": [],
@@ -8507,6 +8480,31 @@
    ]
   },
   {
+   "id": "2136214583237042376",
+   "url": "https://x.com/sentimentrader/status/2136214583237042376",
+   "author": "sentimentrader",
+   "name": "SentimenTrader",
+   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-24T21:37:00.000Z",
+   "text": "96.1% of $XLF constituents are back above their 10-day moving averages. Yet the sector's put/call ratio jumped from 0.74 to 1.20 on Wednesday. In 15 similar episodes since 2013, $XLF averaged a 0.75% loss over the next 10 trading sessions.\n\nSee the XLF Aggregated Put/Call Ratio: https://t.co/btEmVNlZzs",
+   "engagement": 21,
+   "mentions": [
+    {
+     "key": "XLF",
+     "label": "XLF",
+     "group": "stock",
+     "yahoo": "XLF",
+     "how": "$XLF"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136113894103863625",
    "url": "https://x.com/JC_ParetsX/status/2136113894103863625",
    "author": "JC_ParetsX",
@@ -8745,117 +8743,6 @@
    "mentions": [],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2133684234477084920",
-   "url": "https://x.com/dubidubabap/status/2133684234477084920",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T22:02:18Z",
-   "text": "[Dec 17 US Stock Market] Strongest semiconductor rebound in 24 years, and what Micron revealed about market expectations\n\nThe Philadelphia Semiconductor Index (SOX) surged 15.2% in two days — its biggest two-day gain since November 2002 — in a market that was worrying about an AI bubble burst just two days ago.\n\n▪ S&P 500 +3.19%\n▪ Nasdaq +4.14%\n▪ Nasdaq 100 +4.39%\n▪ Philadelphia Semiconductor (SOX) +8.65%\n▪ Russell 2000 +2.34%\n▪ VIX -14.77%\n\nNvidia $NVDA +11.75% | AMD $AMD +11.60% | Micron $MU +7.24% | Credo $CRDO +15.66%\n\nKey takeaways:\n1. Tech surged even as yields rose: The US 10-year Treasury yield approached 5%. Despite high rates, Oracle and Jabil earnings plus hopes for US-China semiconductor cooperation sparked the rebound, amplified by oversold buying, short covering, and dealer short-gamma hedging ahead of Dec 18 quad witching (per BTIG).\n2. Micron FY2027 Q1 earnings: Revenue $63.6B (+366% YoY), Adj. EPS $39.93 (+737% YoY), Adj. gross margin 87%, Adj. operating margin 83.6%, Adj. FCF $36.5B, plus $36B added to buyback authorization. Cloud Memory ($20.91B) and Core Data Center ($20.89B) made up ~66% of revenue and 80.1% of QoQ revenue growth. Micron locked in price and volume for all 2027 HBM supply, with long-term strategic agreements rising from 19 to 29 (~$172B remaining performance obligations).\n3. Why Micron fell ~5% after hours: Next-quarter revenue guidance of $68.0B (vs $67.64B consensus) implies QoQ growth slowing from 17.3% to 6.9%, with gross margin flat at 87%. DRAM ASP rose ~10% QoQ and NAND low-20s% QoQ (NAND revenue +18% despite lower shipments).\n4. How to read the rebound: Nasdaq advancers outnumbered decliners >3:1, yet 52-week lows (160) still exceeded highs (76) and volume was below the 20-day average. NVDA is still ~43% below its 52-week high. Post-expiration pullback will be the real test of whether the bottom holds (key levels: NVDA $130.35/$139.63, MU $811.67/$863.67, $QQQ $650.19/$679.53, $SPY $704.87/$735.65).",
-   "engagement": 21,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPY"
-    },
-    {
-     "key": "NDX",
-     "label": "Nasdaq 100",
-     "group": "us_index",
-     "yahoo": "^NDX",
-     "how": "$QQQ"
-    },
-    {
-     "key": "RUT",
-     "label": "Russell 2000",
-     "group": "us_index",
-     "yahoo": "IWM",
-     "how": "Russell 2000"
-    },
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "VIX"
-    },
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "SOX"
-    },
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "$NVDA"
-    },
-    {
-     "key": "BONDS",
-     "label": "US bonds (TLT)",
-     "group": "bonds",
-     "yahoo": "TLT",
-     "how": "Treasury"
-    },
-    {
-     "key": "AMD",
-     "label": "AMD",
-     "group": "stock",
-     "yahoo": "AMD",
-     "how": "$AMD"
-    },
-    {
-     "key": "MU",
-     "label": "MU",
-     "group": "stock",
-     "yahoo": "MU",
-     "how": "$MU"
-    },
-    {
-     "key": "CRDO",
-     "label": "CRDO",
-     "group": "stock",
-     "yahoo": "CRDO",
-     "how": "$CRDO"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "stance": "bull",
-     "confidence": "low",
-     "reasons": [
-      "called the market oversold"
-     ],
-     "how": [
-      "semiconductor"
-     ],
-     "bull_score": 1,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "called the market oversold",
-     "match": "oversold"
-    }
-   ]
   },
   {
    "id": "2135547774183829946",
@@ -9655,23 +9542,6 @@
    "usic": false,
    "created_at": "2026-12-18T18:13:00Z",
    "text": "Credit stress has returned quickly, 25 days after the last episode ended. The six-month damage in past re-triggers was not evenly spread. It clustered in 2008-09 and 2022. https://t.co/YWtTeKlWUd https://t.co/ZygtJdcYzw",
-   "engagement": 16,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2133682353532756236",
-   "url": "https://x.com/VolSignals/status/2133682353532756236",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-17T21:54:49Z",
-   "text": "Yes, path is hard on this one at times\n\nBut this play made a fortune out of the March 26 low https://t.co/95IIF38JPb",
    "engagement": 16,
    "mentions": [],
    "stances": [],
@@ -11733,6 +11603,45 @@
    "cues": []
   },
   {
+   "id": "2136234614914199993",
+   "url": "https://x.com/dubidubabap/status/2136234614914199993",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-24T22:56:36.000Z",
+   "text": "[Dec 24 US Stock Market] All 11 sectors of the S&P 500 rose, yet the Philadelphia Semiconductor Index fell 0.90%. Even more interesting is the futures market action. Speculative net longs in Nasdaq 100 futures rose by 18,866 contracts, while actual long positions declined. Micron, which posted record earnings, ...",
+   "engagement": 1,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P 500"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "Nasdaq 100"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semiconductor"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135600907262046676",
    "url": "https://x.com/dubidubabap/status/2135600907262046676",
    "author": "dubidubabap",
@@ -12039,7 +11948,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 59,
+    "posts": 57,
     "category": "media"
    },
    {
@@ -12061,11 +11970,59 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 310,
+    "posts": 311,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2136226858383347801",
+    "url": "https://x.com/NikkeiAsia/status/2136226858383347801",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-24T22:25:46.000Z",
+    "text": "China robot vacuum maker Dreame catches lifeline from https://t.co/cDtQlX041t after EV U-turn\nhttps://t.co/o9SoY4koLY",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2136219308527133115",
+    "url": "https://x.com/NikkeiAsia/status/2136219308527133115",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-24T21:55:46.000Z",
+    "text": "Japan stock buybacks surpass dividends as Toyota leads surge\nhttps://t.co/Hb5Qojsmft",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2136209241920659916",
+    "url": "https://x.com/NikkeiAsia/status/2136209241920659916",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-24T21:15:46.000Z",
+    "text": "More workers, fewer good jobs: Prabowo's Indonesian prosperity eclipse\nhttps://t.co/MUl0L139Cj",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2136194153704735179",
     "url": "https://x.com/NikkeiAsia/status/2136194153704735179",
@@ -20353,70 +20310,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2133700227676659795",
-    "url": "https://x.com/JoongAngDaily/status/2133700227676659795",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-17T23:05:51Z",
-    "text": "Falling crop prices at the market mixed with soaring operational costs are squeezing Korean farmers on both ends, raising the risk of reduced planting next season and higher food prices in 2027. \n\nhttps://t.co/woIoQ0WQme",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133700109955150301",
-    "url": "https://x.com/JoongAngDaily/status/2133700109955150301",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-17T23:05:23Z",
-    "text": "After years of fighting AI usage, actors and agencies are now embracing licensed digital likeness deals, even though legal frameworks and payment standards are still up in the air. \n\nhttps://t.co/qpiAxhNi5h",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133689402572333247",
-    "url": "https://x.com/NikkeiAsia/status/2133689402572333247",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-17T22:22:50Z",
-    "text": "Japan civilian control faces scrutiny after SDF officer's death https://t.co/iRQwGjJTfZ",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2133685646367629586",
-    "url": "https://x.com/NikkeiAsia/status/2133685646367629586",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-17T22:07:54Z",
-    "text": "Olympus to exit Iran as turmoil hampers medical device business https://t.co/c1SKyQzmGC",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -20428,7 +20321,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 83,
+   "mentions": 81,
    "traders_mentioning": 15,
    "bull": 4,
    "bear": 0,
@@ -20475,7 +20368,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 23,
+   "mentions": 22,
    "traders_mentioning": 9,
    "bull": 0,
    "bear": 1,
@@ -20533,7 +20426,7 @@
    "always": true,
    "yahoo": "IWM",
    "proxy_note": "priced via IWM",
-   "mentions": 5,
+   "mentions": 4,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -20555,7 +20448,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 10,
+   "mentions": 9,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 1,
@@ -20587,19 +20480,19 @@
    "mentions": 30,
    "traders_mentioning": 7,
    "bull": 0,
-   "bear": 0,
-   "neutral": 1,
+   "bear": 1,
+   "neutral": 0,
    "bulls": [],
-   "bears": [],
-   "neutrals": [
+   "bears": [
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
+     "lean": "bear"
     }
    ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": -1.0,
    "flag": null,
    "price": {
     "date": "2026-12-24",
@@ -20657,7 +20550,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 21,
+   "mentions": 20,
    "traders_mentioning": 7,
    "bull": 1,
    "bear": 1,
@@ -20715,7 +20608,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 28,
+   "mentions": 29,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 1,
@@ -20846,7 +20739,7 @@
    "always": true,
    "yahoo": "TLT",
    "proxy_note": "priced via TLT",
-   "mentions": 9,
+   "mentions": 8,
    "traders_mentioning": 5,
    "bull": 0,
    "bear": 0,
@@ -21216,7 +21109,7 @@
    "always": false,
    "yahoo": "MU",
    "proxy_note": null,
-   "mentions": 6,
+   "mentions": 5,
    "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
@@ -21252,7 +21145,7 @@
    "always": false,
    "yahoo": "AMD",
    "proxy_note": null,
-   "mentions": 6,
+   "mentions": 5,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -21736,8 +21629,8 @@
    "always": false,
    "yahoo": "CRDO",
    "proxy_note": null,
-   "mentions": 2,
-   "traders_mentioning": 2,
+   "mentions": 1,
+   "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -21939,6 +21832,28 @@
    "price": {
     "date": "2026-12-24",
     "close": 396.98
+   }
+  },
+  {
+   "key": "XLF",
+   "label": "XLF",
+   "group": "stock",
+   "always": false,
+   "yahoo": "XLF",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-24",
+    "close": 56.1
    }
   },
   {
@@ -22171,7 +22086,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 83,
+   "n": 81,
    "traders": 15
   },
   {
@@ -22185,21 +22100,21 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 28,
+   "n": 29,
    "traders": 4
   },
   {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 23,
+   "n": 22,
    "traders": 9
   },
   {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 21,
+   "n": 20,
    "traders": 7
   },
   {
@@ -22213,14 +22128,14 @@
    "key": "VIX",
    "label": "VIX / vol",
    "group": "us_index",
-   "n": 10,
+   "n": 9,
    "traders": 4
   },
   {
    "key": "BONDS",
    "label": "US bonds (TLT)",
    "group": "bonds",
-   "n": 9,
+   "n": 8,
    "traders": 5
   },
   {
@@ -22245,13 +22160,6 @@
    "traders": 2
   },
   {
-   "key": "AMD",
-   "label": "AMD",
-   "group": "stock",
-   "n": 6,
-   "traders": 2
-  },
-  {
    "key": "KRW",
    "label": "Korean won",
    "group": "korea",
@@ -22259,17 +22167,17 @@
    "traders": 1
   },
   {
-   "key": "MU",
-   "label": "MU",
-   "group": "stock",
-   "n": 6,
-   "traders": 3
-  },
-  {
    "key": "SKHYNIX",
    "label": "SK Hynix",
    "group": "korea",
    "n": 6,
+   "traders": 2
+  },
+  {
+   "key": "AMD",
+   "label": "AMD",
+   "group": "stock",
+   "n": 5,
    "traders": 2
   },
   {
@@ -22280,9 +22188,9 @@
    "traders": 2
   },
   {
-   "key": "RUT",
-   "label": "Russell 2000",
-   "group": "us_index",
+   "key": "MU",
+   "label": "MU",
+   "group": "stock",
    "n": 5,
    "traders": 3
   },
@@ -22292,6 +22200,13 @@
    "group": "stock",
    "n": 4,
    "traders": 2
+  },
+  {
+   "key": "RUT",
+   "label": "Russell 2000",
+   "group": "us_index",
+   "n": 4,
+   "traders": 3
   },
   {
    "key": "USD",
@@ -22355,13 +22270,6 @@
    "group": "sector",
    "n": 2,
    "traders": 1
-  },
-  {
-   "key": "CRDO",
-   "label": "CRDO",
-   "group": "stock",
-   "n": 2,
-   "traders": 2
   },
   {
    "key": "DJI",
@@ -22464,6 +22372,13 @@
   {
    "key": "CPNG",
    "label": "CPNG",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "CRDO",
+   "label": "CRDO",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -22656,6 +22571,13 @@
    "group": "stock",
    "n": 1,
    "traders": 1
+  },
+  {
+   "key": "XLF",
+   "label": "XLF",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
   }
  ],
  "heatmap": {
@@ -22716,29 +22638,19 @@
     "group": "us_index"
    },
    {
-    "key": "BONDS",
-    "label": "US bonds (TLT)",
-    "group": "bonds"
-   },
-   {
     "key": "GOLD",
     "label": "Gold",
     "group": "commodity"
    },
    {
+    "key": "BONDS",
+    "label": "US bonds (TLT)",
+    "group": "bonds"
+   },
+   {
     "key": "OIL",
     "label": "Crude oil",
     "group": "commodity"
-   },
-   {
-    "key": "MU",
-    "label": "MU",
-    "group": "stock"
-   },
-   {
-    "key": "AMD",
-    "label": "AMD",
-    "group": "stock"
    },
    {
     "key": "KRW",
@@ -22748,6 +22660,16 @@
    {
     "key": "GOOGL",
     "label": "GOOGL",
+    "group": "stock"
+   },
+   {
+    "key": "MU",
+    "label": "MU",
+    "group": "stock"
+   },
+   {
+    "key": "AMD",
+    "label": "AMD",
     "group": "stock"
    }
   ],
@@ -22817,27 +22739,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22848,6 +22760,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -22918,27 +22840,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22949,6 +22861,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -22990,7 +22912,7 @@
      },
      {
       "key": "SPX",
-      "n": 5,
+      "n": 4,
       "lean": null
      },
      {
@@ -23005,7 +22927,7 @@
      },
      {
       "key": "NDX",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -23019,27 +22941,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 2,
       "lean": null
      },
      {
-      "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
+      "key": "BONDS",
       "n": 1,
       "lean": null
      },
      {
-      "key": "AMD",
+      "key": "OIL",
       "n": 0,
       "lean": null
      },
@@ -23050,6 +22962,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 1,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23120,27 +23042,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23151,6 +23063,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23221,27 +23143,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23252,6 +23164,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23322,27 +23244,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 1,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23353,6 +23265,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23423,28 +23345,18 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 1,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 0,
       "lean": null
      },
      {
@@ -23454,6 +23366,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23524,27 +23446,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23555,6 +23467,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23625,27 +23547,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23656,6 +23568,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23726,27 +23648,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23757,6 +23669,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23827,27 +23749,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23858,6 +23770,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -23928,28 +23850,18 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 2,
       "lean": "bull"
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
       "n": 2,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 0,
       "lean": null
      },
      {
@@ -23959,6 +23871,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24029,27 +23951,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24060,6 +23972,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24130,27 +24052,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24161,6 +24073,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24231,27 +24153,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24262,6 +24174,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24332,28 +24254,18 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 1,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 0,
       "lean": null
      },
      {
@@ -24363,6 +24275,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24433,13 +24355,13 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 2,
+      "key": "GOLD",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "GOLD",
-      "n": 1,
+      "key": "BONDS",
+      "n": 2,
       "lean": null
      },
      {
@@ -24448,22 +24370,22 @@
       "lean": "bull"
      },
      {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24534,27 +24456,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24565,6 +24477,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24635,27 +24557,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24666,6 +24578,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24736,27 +24658,17 @@
       "lean": "bear"
      },
      {
-      "key": "BONDS",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24767,6 +24679,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24837,27 +24759,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24868,6 +24780,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -24938,27 +24860,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24969,6 +24881,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25039,27 +24961,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25070,6 +24982,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25111,7 +25033,7 @@
      },
      {
       "key": "SPX",
-      "n": 36,
+      "n": 35,
       "lean": "bull"
      },
      {
@@ -25140,27 +25062,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25171,6 +25083,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25241,28 +25163,18 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
      {
       "key": "OIL",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 2,
-      "lean": "bull"
-     },
-     {
-      "key": "AMD",
-      "n": 3,
       "lean": null
      },
      {
@@ -25273,6 +25185,16 @@
      {
       "key": "GOOGL",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 2,
+      "lean": "bull"
+     },
+     {
+      "key": "AMD",
+      "n": 3,
       "lean": null
      }
     ]
@@ -25342,27 +25264,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25373,6 +25285,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25443,27 +25365,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25474,6 +25386,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25544,27 +25466,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25575,6 +25487,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25645,27 +25567,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25676,6 +25588,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25746,27 +25668,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25777,6 +25689,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25847,27 +25769,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25878,6 +25790,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -25948,27 +25870,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -25979,6 +25891,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26049,27 +25971,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26080,6 +25992,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26150,27 +26072,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26181,6 +26093,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26251,27 +26173,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26282,6 +26194,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26352,27 +26274,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26383,6 +26295,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26453,27 +26375,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26484,6 +26396,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26554,27 +26476,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26585,6 +26497,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26655,27 +26577,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26686,6 +26598,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26756,27 +26678,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26787,6 +26699,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26857,27 +26779,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26888,6 +26800,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -26958,27 +26880,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -26989,6 +26901,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27059,27 +26981,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27090,6 +27002,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27160,27 +27082,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27191,6 +27103,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27261,27 +27183,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27292,6 +27204,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27362,12 +27284,12 @@
       "lean": null
      },
      {
-      "key": "BONDS",
+      "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
-      "key": "GOLD",
+      "key": "BONDS",
       "n": 0,
       "lean": null
      },
@@ -27377,22 +27299,22 @@
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "KRW",
       "n": 0,
       "lean": null
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27440,7 +27362,7 @@
      {
       "key": "SEMIS",
       "n": 12,
-      "lean": "neutral"
+      "lean": "bear"
      },
      {
       "key": "BTC",
@@ -27454,17 +27376,12 @@
      },
      {
       "key": "NVDA",
-      "n": 6,
+      "n": 5,
       "lean": "bear"
      },
      {
       "key": "VIX",
-      "n": 4,
-      "lean": null
-     },
-     {
-      "key": "BONDS",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -27473,18 +27390,13 @@
       "lean": null
      },
      {
-      "key": "OIL",
-      "n": 0,
+      "key": "BONDS",
+      "n": 3,
       "lean": null
      },
      {
-      "key": "MU",
-      "n": 3,
-      "lean": "neutral"
-     },
-     {
-      "key": "AMD",
-      "n": 3,
+      "key": "OIL",
+      "n": 0,
       "lean": null
      },
      {
@@ -27495,6 +27407,16 @@
      {
       "key": "GOOGL",
       "n": 4,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 2,
+      "lean": "neutral"
+     },
+     {
+      "key": "AMD",
+      "n": 2,
       "lean": null
      }
     ]
@@ -27564,27 +27486,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27595,6 +27507,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27665,27 +27587,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27696,6 +27608,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27766,27 +27688,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27797,6 +27709,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27848,7 +27770,7 @@
      },
      {
       "key": "BTC",
-      "n": 24,
+      "n": 25,
       "lean": "bear"
      },
      {
@@ -27867,27 +27789,17 @@
       "lean": null
      },
      {
-      "key": "BONDS",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "GOLD",
       "n": 0,
       "lean": null
      },
      {
+      "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "OIL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -27898,6 +27810,16 @@
      },
      {
       "key": "GOOGL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      }
@@ -27992,6 +27914,35 @@
    "pct": 10.62,
    "aligned": false,
    "excerpt": "$BTC\n\nYet another week, monday doing the exact same thing again. \n\nWe have seen a -3% drop from the weekly open. \n\nThe underfeated pattern of this bear cycle has been shorting on monday every single week. https://t.co/YVq62aMKWW"
+  },
+  {
+   "post_id": "2136214238398189588",
+   "url": "https://x.com/KillaXBT/status/2136214238398189588",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-24T21:35:38.000Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "called a bear market"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-24",
+    "close": 49761.3086
+   },
+   "price_now": {
+    "date": "2026-12-24",
+    "close": 49761.3086
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Either we are going to see the quickest bottom formation in history, with $BTC essentially V shape recovering from the lows and pushing up in Q1 next year. \n\nOR we are going to range at the lows, meaning our bull market is put on hold due t"
   },
   {
    "post_id": "2135386880292069696",
@@ -28749,35 +28700,6 @@
    "pct": -3.72,
    "aligned": true,
    "excerpt": "[Dec 18 US Markets] Micron's plunge and structural shifts in the memory industry\nMicron ($MU) fell 6.22% despite posting record earnings, but the release reveals major shifts for judging the semiconductor cycle.\n1. Is the chip rally over? O"
-  },
-  {
-   "post_id": "2133684234477084920",
-   "url": "https://x.com/dubidubabap/status/2133684234477084920",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-17T22:02:18Z",
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "stance": "bull",
-   "confidence": "low",
-   "reasons": [
-    "called the market oversold"
-   ],
-   "yahoo": "SMH",
-   "proxy_note": "priced via SMH",
-   "price_then": {
-    "date": "2026-12-17",
-    "close": 467.0442
-   },
-   "price_now": {
-    "date": "2026-12-24",
-    "close": 451.9
-   },
-   "pct": -3.24,
-   "aligned": false,
-   "excerpt": "[Dec 17 US Stock Market] Strongest semiconductor rebound in 24 years, and what Micron revealed about market expectations\n\nThe Philadelphia Semiconductor Index (SOX) surged 15.2% in two days — its biggest two-day gain since November 2002 — i"
   },
   {
    "post_id": "2134817546985730105",
@@ -56483,7 +56405,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 83,
+     "mentions": 81,
      "traders": {
       "donnelly_brent": "bull",
       "JC_ParetsX": "bull",
@@ -56496,7 +56418,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 23,
+     "mentions": 22,
      "traders": {
       "pdicarlotrader": "bear"
      }
@@ -56516,7 +56438,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 4,
      "traders": {}
     },
     "VIX": {
@@ -56524,19 +56446,19 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 10,
+     "mentions": 9,
      "traders": {
       "JC_ParetsX": "bear"
      }
     },
     "SEMIS": {
      "bull": 0,
-     "bear": 0,
-     "neutral": 1,
-     "score": 0.0,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
      "mentions": 30,
      "traders": {
-      "dubidubabap": "neutral"
+      "dubidubabap": "bear"
      }
     },
     "BIOTECH": {
@@ -56560,7 +56482,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 21,
+     "mentions": 20,
      "traders": {
       "alphatrends": "bull",
       "dubidubabap": "bear"
@@ -56579,7 +56501,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 28,
+     "mentions": 29,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -56625,7 +56547,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 9,
+     "mentions": 8,
      "traders": {}
     },
     "USD": {
@@ -56759,7 +56681,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.5,
-     "mentions": 6,
+     "mentions": 5,
      "traders": {
       "pdicarlotrader": "bull",
       "dubidubabap": "neutral"
@@ -56770,7 +56692,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 6,
+     "mentions": 5,
      "traders": {}
     },
     "NBIS": {
@@ -56946,7 +56868,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "XLK": {
@@ -57016,6 +56938,14 @@
      "traders": {
       "pdicarlotrader": "bull"
      }
+    },
+    "XLF": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
     },
     "THC": {
      "bull": 0,
@@ -57393,6 +57323,10 @@
    "2330.TW": {
     "date": "2026-12-23",
     "close": 2065.0
+   },
+   "XLF": {
+    "date": "2026-12-24",
+    "close": 56.1
    }
   },
   "failures": [
@@ -57462,6 +57396,7 @@
    "XLE",
    "PLTR",
    "NET",
+   "XLF",
    "THC",
    "IWC",
    "CDNS",
@@ -57512,5 +57447,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-24T21:14:09Z"
+ "desk_updated": "2026-12-24T23:10:32Z"
 }

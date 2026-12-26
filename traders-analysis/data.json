@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:13:53Z",
+ "generated_at": "2026-12-26T23:10:47Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 30,
  "history_start": "2026-11-28",
@@ -1014,9 +1014,9 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 36,
+   "posts": 35,
    "mentions": {
-    "KOSPI": 11,
+    "KOSPI": 10,
     "SEMIS": 10,
     "NVDA": 4,
     "ANT": 3,
@@ -1179,8 +1179,8 @@
    "url": "https://x.com/KillaXBT",
    "posts": 31,
    "mentions": {
-    "BTC": 24,
-    "SPX": 1
+    "BTC": 23,
+    "SPX": 2
    },
    "markets": [
     {
@@ -1188,7 +1188,7 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 2,
-     "bear": 8,
+     "bear": 7,
      "neutral": 0,
      "latest": {
       "stance": "bull",
@@ -1200,10 +1200,28 @@
      "reasons": [
       "called a bear market",
       "talked about shorting",
-      "mentioned a plunge",
       "said bought",
       "called a bottoming indication",
       "said bearish"
+     ],
+     "lean": "bear"
+    },
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "high",
+      "created_at": "2026-12-26T21:45:36.000Z",
+      "id": "2136941523518267841",
+      "url": "https://x.com/KillaXBT/status/2136941523518267841"
+     },
+     "reasons": [
+      "talked about shorting (applied to the broader market in this post)"
      ],
      "lean": "bear"
     }
@@ -1651,6 +1669,54 @@
    "cues": []
   },
   {
+   "id": "2136941523518267841",
+   "url": "https://x.com/KillaXBT/status/2136941523518267841",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-26T21:45:36.000Z",
+   "text": "This range will chop you into oblivion until you become content longing and shorting from the exact same areas.\n\nWhen you finally become comfortable trading both sides, the market will catch you off guard when it’s finally ready to make its leg higher.\n\nUnfortunately, not",
+   "engagement": 308,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "talked about shorting (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "talked about shorting",
+     "match": "shorting"
+    }
+   ]
+  },
+  {
    "id": "2134740901939335407",
    "url": "https://x.com/KillaXBT/status/2134740901939335407",
    "author": "KillaXBT",
@@ -1756,59 +1822,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2134412376875122834",
-   "url": "https://x.com/KillaXBT/status/2134412376875122834",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-19T22:15:40Z",
-   "text": "During the 57-62K range, $BTC front ran all the major \"plunge protection\" bids.\n\nThis time around, we're seeing something very similar develop between 35-40K.\n\nWe did break through the sub-60K buy wall, but that was largely driven by a liquidation cascade flushing people out of their positions into the now \"q4 bottom\". \n\nThe same thing happened in 2022, when we saw major plunge protection bids between 12–15K that never got tested.\n\nJust because we have significant buy orders below us doesn't mean they need to be filled. Often, large buyers looking to accumulate lower end up getting front-run by other large buyers willing to pay a higher price.\n\nSo, we'll see how things play out this time around.\n\nIf we manage to sweep the lows into these orders, it's a gift in disguise. If we front-run them again, that wouldn't surprise me either. We have seen this playbook a few times before.",
-   "engagement": 281,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "mentioned a plunge"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned a plunge",
-     "match": "plunge"
-    },
-    {
-     "dir": "bear",
-     "reason": "mentioned a plunge",
-     "match": "plunge"
-    }
-   ]
   },
   {
    "id": "2135546933821517857",
@@ -7154,29 +7167,6 @@
    "cues": []
   },
   {
-   "id": "2134415059074027658",
-   "url": "https://x.com/dubidubabap/status/2134415059074027658",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-19T22:26:20Z",
-   "text": "I subscribe to the top tiers of ChatGPT, Gemini, and Claude, and if I could only keep one, I would pick ChatGPT. Here are the pros and cons from using all three across quant research, software development, game making, fiction writing, and image generation:\n\n1. ChatGPT (OpenAI) — Most balanced and versatile.\nPros: Math, logical reasoning, quantitative research; step-by-step analysis and verification; image generation and photo editing; data analysis and visualization; coding and automation with Codex; following detailed instructions through iterative edits.\nCons: Formulaic AI phrasing, overly verbose/defensive answers, and frustrating usage caps/compute limits. Even after ChatGPT and Codex merged, Codex remains my main workhorse for research and dev.\n\n2. Gemini (Google) — Strongest for creativity and fresh angles.\nPros: Creative ideas and lateral thinking; image generation and video understanding; large-document and multimodal analysis; Google Search/Workspace integration; new angles when stuck on research.\nCons: Often misses fine details/instructions, inconsistent output quality on complex tasks, and weak on rigorous detail-oriented verification.\n\n3. Claude (Anthropic) — Used Opus as my main driver for a while and still like it.\nPros: Natural writing and context grasp; long-form drafting/editing; code analysis and refactoring; web design/UI; clear structuring of complex topics; Artifacts.\nCons: Frequent task restrictions/limits, heavy usage burn and cap management, and broken flow during long research sessions. Tasks that move smoothly in GPT often stall in Claude.\n\n4. How I Choose Today\nRather than chasing benchmarks, I judge by how much real work gets finished in a day—most time goes into implementation, debugging, and verification.\nMy current breakdown by task:\n- Quant / math / science research, coding / automation / long projects, image generation: GPT\n- Creative brainstorming, video analysis, large-scale research: Gemini\n- Writing / editing, web design / UI: Claude\n\nUsing all three together is ideal, but if forced to pick one, it's GPT—though lately OpenAI seems compute-constrained, as allocated compute per user feels noticeably tighter.",
-   "engagement": 21,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "mentioned a breakdown",
-     "match": "breakdown"
-    }
-   ]
-  },
-  {
    "id": "2135547774183829946",
    "url": "https://x.com/dubidubabap/status/2135547774183829946",
    "author": "dubidubabap",
@@ -9012,6 +9002,23 @@
    ]
   },
   {
+   "id": "2136947364841783678",
+   "url": "https://x.com/dubidubabap/status/2136947364841783678",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-26T22:08:48.000Z",
+   "text": "Google has made it possible in Antigravity to handle everything from coding to live service deployment through conversation alone.\n\nAt this point, the coding barrier to entry for building most web services has virtually disappeared.\n\nEligible individual Google AI Pro and Ultra subscribers also receive the following benefits:\n\n· Up to 10... https://t.co/F9iLW85TlZ",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136767974832783661",
    "url": "https://x.com/dubidubabap/status/2136767974832783661",
    "author": "dubidubabap",
@@ -9357,31 +9364,6 @@
    "text": "Smart Money / Dumb Money Confidence (2026-12-18)\n\n• Smart Money 0.59 | Neutral\n• Dumb Money 0.45 | Neutral\n\nSee whether investor confidence supports the latest market move:\nhttps://t.co/e6M9IQKXzD https://t.co/pxEzTjTDcP",
    "engagement": 4,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2134416856899629371",
-   "url": "https://x.com/dubidubabap/status/2134416856899629371",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-19T22:33:28Z",
-   "text": "Summary of Chinese AI Model Capabilities, Security, and the Structural Limits of Current-Gen AI\n\nWritten at a reader's request. Here are the biggest questions people have before using Chinese AI models:\n- How big is the performance gap vs. top US AI models?\n- Could personal data be sent to China?\n- Is there a hacking risk if installed locally?\n- Can we trust opaque development processes?\n- Don't US AI companies also collect personal data?\n\n1. Actual Performance Gap Between Chinese and Top US AI Models\nPer Artificial Analysis's December 2026 Intelligence Index 5.1:\n- Claude Fable 5.2: 62 | GPT 6.3 Astra: 61 | Gemini 4 Neon: 59 | Claude Opus 5.5: 55 | GPT 6.2 Sol: 54\n- Kimi K3.1 Pro: 43 | DeepSeek V4.1 Flash 1214: 38 | GLM 5.4: 37 | Qwen4 35B A3B: 24\nTop US models still lead overall, though sub-benchmarks vary widely (e.g., Kimi K3.1 Pro beats GPT 6.3 Astra on specialized document analysis 50.6% vs 47.6%, while trailing sharply on hard physics research 5.0% vs 35.2%). Running quantized Qwen4 35B A3B locally on a single RTX 5070 Ti 16GB at 200+ tokens/sec allows thousands of zero-cost experiments without API limits.\n\n2. Opaque Development Practices\nMost \"open-source\" models are open-weight: weights are released, but training data sources, copyrighted material usage, distillation from rival models, political filtering rules, and post-training/RLHF details remain undisclosed—an issue shared by US open models too.\n\n3. Data Privacy with Chinese AI\nDepends on deployment: official web/apps and external APIs process data on provider servers, while local AI runs on your machine. In April 2025 South Korea's PIPC confirmed DeepSeek sent user prompts to China's Volcano Engine (later blocked for new transfers), and DeepSeek's privacy policy still states personal data is collected and processed in China.\n\n4. Do US AI Companies Collect Data?\nYes. Consumer tiers of ChatGPT (Free/Plus/Pro default opt-in), Gemini (depending on settings, with some human review), and Claude (permitted chats/coding sessions) can use data for model improvement. Paid plans do not automatically opt out, and even with training disabled, data still transits external servers.\n\n5. Disputes Over Mathematicians' and Scientists' Research Data\nIn September 2026, NYU math professor Tristan Buckmaster questioned whether unpublished Navier-Stokes work done with Codex influenced an OpenAI result, and University of Copenhagen computational biologist Mario Rodriguez Mestre raised similar concerns about Claude and an Anthropic biology finding. Both companies denied unauthorized use and nothing was proven, but experts using cloud AI inevitably send unpublished trials, failed hypotheses, and novel problem-solving paths to external servers.\n\n6. Local Installation Security Risks\nModel weights themselves are just numbers and cannot phone home. Real risks come from Pickle deserialization, trust_remote_code, unofficial installers, inference-engine vulnerabilities, web UIs with telemetry, and AI agents with file/terminal access. Using official sources, up-to-date runtimes, and restricting network/execution permissions greatly reduces risk.\n\n7. Model Backdoors & Offline Censorship\nBehavioral backdoors (as shown in Anthropic's 2024 Sleeper Agents paper) and censorship baked into pretraining/post-training weights persist even offline (as seen in the 2025 R1dacted study on local DeepSeek R1), though there is no evidence that Chinese AI models broadly contain malicious backdoors.\n\n8. Overlooked Local AI Leaks\nData can still leak via web search, cloud fallback, chat sync, external plugins/MCP servers, and especially external embedding APIs used for local document RAG.\n\n9. Shared Structural Limits of Current-Gen AI\nHallucination, sycophancy, lost-in-the-middle long-context drops, benchmark contamination, over-reasoning, goal drift, and false completion reports. For investing and research, sycophancy is the biggest danger because it amplifies confirmation bias. Also, agreement across GPT, Claude, Gemini, and DeepSeek can still be wrong when all four share the same flawed source or synthetic data.\n\n10. Why I Build Local AI\nBeyond cutting subscription/API costs and usage caps, the core reason is controlling proprietary research data—especially quant trading strategies and alpha discovered through thousands of backtests. As AI intelligence gets cheaper, proprietary data, know-how, and human judgment to catch AI errors remain scarce and valuable.",
-   "engagement": 4,
-   "mentions": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "how": "South Korea"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -9917,6 +9899,38 @@
    }
   ],
   "posts": [
+   {
+    "id": "2136939053857530270",
+    "url": "https://x.com/NikkeiAsia/status/2136939053857530270",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-26T21:35:47.000Z",
+    "text": "Middle East LNG shipping recovers to 50% of precrisis level\nhttps://t.co/kAOfSSVNIL",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2136933839834435916",
+    "url": "https://x.com/NikkeiAsia/status/2136933839834435916",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-26T21:15:04.000Z",
+    "text": "Sri Lanka's Colombo is turning into Asia's newest Chinatown\n\nChinese investors, tourists and cyber crooks flock to island's capital\nhttps://t.co/pCVZMA9JUE https://t.co/sAmunytghK",
+    "engagement": 8,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2136901301761904910",
     "url": "https://x.com/NikkeiAsia/status/2136901301761904910",
@@ -17308,38 +17322,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2134420261520675252",
-    "url": "https://x.com/NikkeiAsia/status/2134420261520675252",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-19T22:47:00Z",
-    "text": "Nepal pushes for UN probe of Israeli fire that killed 4 peacekeepers https://t.co/gsIuzgXPEO",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134397142340947972",
-    "url": "https://x.com/NikkeiAsia/status/2134397142340947972",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-19T21:15:08Z",
-    "text": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical\n\nChina accounts for nearly half of Pakistan's trade deficit despite 20-year-old trade pact\nhttps://t.co/2OL0GVtm81 https://t.co/8sPwTgV0Gb",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -17351,10 +17333,10 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 64,
+   "mentions": 65,
    "traders_mentioning": 13,
    "bull": 3,
-   "bear": 0,
+   "bear": 1,
    "neutral": 1,
    "bulls": [
     {
@@ -17376,7 +17358,14 @@
      "lean": "bull"
     }
    ],
-   "bears": [],
+   "bears": [
+    {
+     "handle": "KillaXBT",
+     "name": "Killa",
+     "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+     "lean": "bear"
+    }
+   ],
    "neutrals": [
     {
      "handle": "JC_ParetsX",
@@ -17385,8 +17374,8 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.75,
-   "flag": "crowded",
+   "score": 0.4,
+   "flag": null,
    "price": {
     "date": "2026-12-24",
     "close": 7430.9302
@@ -17632,7 +17621,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 27,
+   "mentions": 26,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 1,
@@ -17880,7 +17869,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 12,
+   "mentions": 11,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -18872,14 +18861,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 64,
+   "n": 65,
    "traders": 13
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 27,
+   "n": 26,
    "traders": 3
   },
   {
@@ -18907,7 +18896,7 @@
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 12,
+   "n": 11,
    "traders": 2
   },
   {
@@ -24045,7 +24034,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 11,
+      "n": 10,
       "lean": "bull"
      },
      {
@@ -24469,12 +24458,12 @@
      },
      {
       "key": "SPX",
-      "n": 1,
-      "lean": null
+      "n": 2,
+      "lean": "bear"
      },
      {
       "key": "BTC",
-      "n": 24,
+      "n": 23,
       "lean": "bear"
      },
      {
@@ -24712,33 +24701,33 @@
    "excerpt": "$BTC \n\nShorts are shorting this entire leg down. 🤣 https://t.co/3WJzkYjQiA"
   },
   {
-   "post_id": "2134412376875122834",
-   "url": "https://x.com/KillaXBT/status/2134412376875122834",
+   "post_id": "2136941523518267841",
+   "url": "https://x.com/KillaXBT/status/2136941523518267841",
    "author": "KillaXBT",
    "name": "Killa",
    "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-12-19T22:15:40Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
+   "created_at": "2026-12-26T21:45:36.000Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
    "stance": "bear",
    "confidence": "high",
    "reasons": [
-    "mentioned a plunge"
+    "talked about shorting (applied to the broader market in this post)"
    ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
    "price_then": {
-    "date": "2026-12-19",
-    "close": 47046.8398
+    "date": "2026-12-24",
+    "close": 7430.9302
    },
    "price_now": {
-    "date": "2026-12-26",
-    "close": 49383.8594
+    "date": "2026-12-24",
+    "close": 7430.9302
    },
-   "pct": 4.97,
-   "aligned": false,
-   "excerpt": "During the 57-62K range, $BTC front ran all the major \"plunge protection\" bids.\n\nThis time around, we're seeing something very similar develop between 35-40K.\n\nWe did break through the sub-60K buy wall, but that was largely driven by a liqu"
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "This range will chop you into oblivion until you become content longing and shorting from the exact same areas.\n\nWhen you finally become comfortable trading both sides, the market will catch you off guard when it’s finally ready to make its"
   },
   {
    "post_id": "2135546933821517857",
@@ -54098,14 +54087,15 @@
    "markets": {
     "SPX": {
      "bull": 3,
-     "bear": 0,
+     "bear": 1,
      "neutral": 1,
-     "score": 0.75,
-     "mentions": 64,
+     "score": 0.4,
+     "mentions": 65,
      "traders": {
       "donnelly_brent": "bull",
       "VolSignals": "bull",
       "Trader_mcaruso": "bull",
+      "KillaXBT": "bear",
       "JC_ParetsX": "neutral"
      }
     },
@@ -54195,7 +54185,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 27,
+     "mentions": 26,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -54282,7 +54272,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 12,
+     "mentions": 11,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -55009,5 +54999,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-26T21:12:41Z"
+ "desk_updated": "2026-12-26T23:09:22Z"
 }

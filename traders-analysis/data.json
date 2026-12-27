@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:14:53Z",
+ "generated_at": "2026-12-27T23:09:53Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 31,
  "history_start": "2026-11-28",
@@ -513,10 +513,10 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 41,
+   "posts": 44,
    "mentions": {
-    "SPX": 26,
-    "VIX": 3
+    "SPX": 30,
+    "VIX": 4
    },
    "markets": [
     {
@@ -550,7 +550,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 23,
+   "posts": 24,
    "mentions": {
     "SPX": 6,
     "NDX": 3,
@@ -558,12 +558,12 @@
     "NOK": 2,
     "GOOGL": 2,
     "AMZN": 1,
-    "SEMIS": 4,
-    "NVDA": 6,
+    "SEMIS": 5,
+    "NVDA": 7,
     "CRWV": 2,
-    "INTC": 2,
-    "MU": 3,
-    "AMD": 3,
+    "INTC": 3,
+    "MU": 4,
+    "AMD": 4,
     "NBIS": 2,
     "IREN": 2,
     "HOOD": 2,
@@ -600,6 +600,25 @@
      "reasons": [
       "said bullish",
       "described a bounce"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-27T21:56:49Z",
+      "id": "2137306735106732237",
+      "url": "https://x.com/pdicarlotrader/status/2137306735106732237"
+     },
+     "reasons": [
+      "cited a buy signal"
      ],
      "lean": "bull"
     },
@@ -653,8 +672,9 @@
    "usic": false,
    "why": "Unknown Market Wizards interviewee; social-arbitrage / consumer-trend trader and founder of Ticker Tags ($20k to eight-figure track record).",
    "url": "https://x.com/ChrisCamillo",
-   "posts": 2,
+   "posts": 4,
    "mentions": {
+    "TSLA": 2,
     "SPX": 1,
     "AMZN": 1
    },
@@ -756,7 +776,7 @@
    "usic": false,
    "why": "Veteran options/vol PM and former SPX market maker; founder of Kai Wealth / Kai Volatility (formerly Aegea). Dealer-flow, vanna/charm, and market-structure commentary.",
    "url": "https://x.com/jam_croissant",
-   "posts": 6,
+   "posts": 7,
    "mentions": {
     "OIL": 1,
     "USD": 1,
@@ -1194,7 +1214,7 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 2,
-     "bear": 7,
+     "bear": 6,
      "neutral": 0,
      "latest": {
       "stance": "bull",
@@ -1235,6 +1255,56 @@
   }
  ],
  "posts": [
+  {
+   "id": "2137296462828495325",
+   "url": "https://x.com/ChrisCamillo/status/2137296462828495325",
+   "author": "ChrisCamillo",
+   "name": "Chris Camillo",
+   "avatar": "https://pbs.twimg.com/profile_images/2095729595446403072/akEWrK8H_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-27T21:16:00Z",
+   "text": "10 minutes from losing my Cybercab virginity. $TSLA https://t.co/Fs0h50dzxm",
+   "engagement": 1213,
+   "mentions": [
+    {
+     "key": "TSLA",
+     "label": "TSLA",
+     "group": "stock",
+     "yahoo": "TSLA",
+     "how": "$TSLA"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2137298533271425324",
+   "url": "https://x.com/ChrisCamillo/status/2137298533271425324",
+   "author": "ChrisCamillo",
+   "name": "Chris Camillo",
+   "avatar": "https://pbs.twimg.com/profile_images/2095729595446403072/akEWrK8H_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-27T21:24:14Z",
+   "text": "first date with Cybercab and my legs are already up. $TSLA https://t.co/Ob6AykkIr7",
+   "engagement": 891,
+   "mentions": [
+    {
+     "key": "TSLA",
+     "label": "TSLA",
+     "group": "stock",
+     "yahoo": "TSLA",
+     "how": "$TSLA"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
   {
    "id": "2136126000089923895",
    "url": "https://x.com/KillaXBT/status/2136126000089923895",
@@ -1307,54 +1377,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2134771575807246435",
-   "url": "https://x.com/KillaXBT/status/2134771575807246435",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-20T22:03:00.000Z",
-   "text": "$BTC will close 2 yearly candles red for the first time in history.\n\nUnfortunately, previous cycle metrics will gradually start breaking one by one, and eventually, so will the 4 year cycle itself.\n\nWe've already deviated from numerous historical cycle metrics this cycle, and I believe the reliability of using previous on-chain metrics will slowly diminish over time.\n\nFirstly, we formed an ATH pre-halving.\n\nSecondly, the rally from 57K to 87K saw us reclaim numerous key bull market metrics, MAs and historical averages, structurally suggesting that the bottom was in at 57K, despite seasonality suggesting otherwise. Ultimately, that entire rally resulted in nothing more than a lower high.\n\nEven though onchain metrics gave bull market signals. \n\nWe've experienced our longest bear market to date and are on course for 2 consecutive red yearly candle closes within a single bear cycle, something we've never seen before.\n\nOver time, I believe many historical onchain metrics will gradually lose their relevance, with only a small minority remaining consistently reliable.\n\nI'm also convinced that the next bull cycle will look very different from previous cycles, whether that means topping significantly earlier or later than anticipated.\n\nThere are already numerous signs that market dynamics are subtly changing. Whether people are willing to accept that or not, the technicals are already beginning to reflect it.",
-   "engagement": 397,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "stance": "bear",
-     "confidence": "high",
-     "reasons": [
-      "called a bear market"
-     ],
-     "how": [
-      "$BTC"
-     ],
-     "bull_score": 0,
-     "bear_score": 2
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bear",
-     "reason": "called a bear market",
-     "match": "bear market"
-    }
-   ]
   },
   {
    "id": "2135492352395690342",
@@ -1805,6 +1827,31 @@
    "cues": []
   },
   {
+   "id": "2137310231164342519",
+   "url": "https://x.com/KillaXBT/status/2137310231164342519",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T22:10:43Z",
+   "text": "Better get used to trading the range because we'll likely be doing nothing for a while.\n\nWe spend 70% of the time ranging, especially after major impulses or corrections.\n\nUnfortunately, it's likely going to be a while before $BTC reclaims the 60s. We've only recently established this range and will likely remain within it for a while longer.",
+   "engagement": 300,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135546933821517857",
    "url": "https://x.com/pdicarlotrader/status/2135546933821517857",
    "author": "pdicarlotrader",
@@ -2119,6 +2166,82 @@
    "cues": []
   },
   {
+   "id": "2137306735106732237",
+   "url": "https://x.com/pdicarlotrader/status/2137306735106732237",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T21:56:49Z",
+   "text": "Semis just showed their first REAL signs of a bottom.\n\nSupport alone isn't a buy signal.\n\nSupport + strength is.\n\nWe finally have both.\n\nI break down all 5 charts and when I plan to buy.\n\nWatch this before you buy 👇\n\n$NVDA  $AMD  $INTC  $MU $SOXX https://t.co/x9dfiDMM5Y",
+   "engagement": 232,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "$SOXX"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "AMD",
+     "label": "AMD",
+     "group": "stock",
+     "yahoo": "AMD",
+     "how": "$AMD"
+    },
+    {
+     "key": "INTC",
+     "label": "INTC",
+     "group": "stock",
+     "yahoo": "INTC",
+     "how": "$INTC"
+    },
+    {
+     "key": "MU",
+     "label": "MU",
+     "group": "stock",
+     "yahoo": "MU",
+     "how": "$MU"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "cited a buy signal"
+     ],
+     "how": [
+      "Semis"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "cited a buy signal",
+     "match": "buy signal"
+    }
+   ]
+  },
+  {
    "id": "2135800376158822442",
    "url": "https://x.com/KillaXBT/status/2135800376158822442",
    "author": "KillaXBT",
@@ -2399,23 +2522,6 @@
      "how": "$NFLX"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2134759450778947628",
-   "url": "https://x.com/VolSignals/status/2134759450778947628",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-20T21:14:49.000Z",
-   "text": "Who spends $33 million on call spreads that pay up to $2.75 billion?\n\nSomeone has been at it since the November low.. and hasn't sold one.\n\nI saw this same trade in March. $11M spent.. about $300M cashed out.\n\nHere's how the first one played out.\n\n(short thread) https://t.co/DQMK5YDbLa",
-   "engagement": 181,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -4156,6 +4262,38 @@
    ]
   },
   {
+   "id": "2137303782262186021",
+   "url": "https://x.com/VolSignals/status/2137303782262186021",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T21:45:05Z",
+   "text": "Market makers were short $220 million of vega in S&P options at Thursday's close.\n\nVIX closed at 14.8.\n\nThose two don't usually go together..\n\nIn the last two years market makers have been that short or shorter on 49 days. The median VIX on those days was about 20.\n\nOnly three of the 49 had a VIX under 16. Two of them were this Wednesday and Thursday.\n\nAnd on the 50 days VIX closed this low or lower, market makers were close to flat vega on the median day.\n\nVIX closed above 25 on Dec 15 with market makers short $312 million. So vol came in a lot more than the position did.\n\nCustomers are still long about $500 million of vega.",
+   "engagement": 72,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    },
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135197405150925056",
    "url": "https://x.com/alphatrends/status/2135197405150925056",
    "author": "alphatrends",
@@ -4664,6 +4802,31 @@
    "usic": false,
    "created_at": "2026-12-21T13:40:07.000Z",
    "text": "Today's charm map is one color around the S&amp;P all morning.\n\nThen around midday a pocket of the opposite flow opens up.. right around where the index is trading now.\n\nThat pocket comes from the options expiring this afternoon.\n\nIt changes the second half of the day.\n\n(thread) https://t.co/nmwTJS1hN4",
+   "engagement": 63,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2137311336312750350",
+   "url": "https://x.com/VolSignals/status/2137311336312750350",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T22:15:06Z",
+   "text": "The S&P closed 35 points under Goldman's next CTA line on Thursday.\n\n7431 against 7466.\n\nThat's the medium term signal in their model as of last week. Above it they have trend followers buying about $61 billion of US stocks over a month if the market keeps rising.\n\nTo get there the index has to go through the most long gamma in the market maker position..\n\nAt Thursday's close market makers were long gamma from about 7385 up to about 7600.\n\nThe most is around 7490.. about $5.4 billion per 1%. That's about 14,500 S&P futures to SELL on a 1% rally.\n\nAbove 7600 they're short again. About $3 billion per 1% at 7700.\n\nSo on this position market makers are selling futures the whole way up to Goldman's line and for another 130 points past it.",
    "engagement": 63,
    "mentions": [
     {
@@ -6531,6 +6694,23 @@
    "cues": []
   },
   {
+   "id": "2137322645737873831",
+   "url": "https://x.com/jam_croissant/status/2137322645737873831",
+   "author": "jam_croissant",
+   "name": "Cem Karsan",
+   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T23:00:02Z",
+   "text": "Since 1982, falling rates and a supply-side model have helped fuel an extraordinary period of growth and innovation. But every cycle has consequences, and inequality is an important part of this one. @ITCConf https://t.co/8sOvUV5iNE",
+   "engagement": 29,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2135751167791538287",
    "url": "https://x.com/donnelly_brent/status/2135751167791538287",
    "author": "donnelly_brent",
@@ -6646,6 +6826,31 @@
      "group": "us_index",
      "yahoo": "^VIX",
      "how": "$VIX"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2137320650293264635",
+   "url": "https://x.com/VolSignals/status/2137320650293264635",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T22:52:07Z",
+   "text": "Monday's key levels just went out to VS Pro.\n\nevery level is either a TEST or a BALANCE-\n\nTest = a strike where market makers are short. Their hedging pushes the market away from it\n\nBalance = a strike where market makers are long. Their hedging pushes the market towards it\n\nthe S&P closed Thursday in the low 7400s, right on a balance\n\nthis is Monday's position with the levels marked. Strikes are blurred.. members have them",
+   "engagement": 28,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "S&P"
     }
    ],
    "stances": [],
@@ -7641,6 +7846,31 @@
      "group": "stock",
      "yahoo": "SHOP",
      "how": "$SHOP"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2137318714282312038",
+   "url": "https://x.com/VolSignals/status/2137318714282312038",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T22:44:25Z",
+   "text": "the amount of \"positive gamma\" on the profile is not even \"normal\" compared to levels which were commonplace over the last 1-2 years\n\nthe SPX gamma hedging flows don't even yet offset the synthetic negative gamma from the leveraged ETF complex at these levels. https://t.co/nLIGWcHw0F",
+   "engagement": 17,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "SPX"
     }
    ],
    "stances": [],
@@ -9747,7 +9977,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 50,
+    "posts": 51,
     "category": "media"
    },
    {
@@ -9769,11 +9999,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 266,
+    "posts": 268,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2137323081911652467",
+    "url": "https://x.com/JoongAngDaily/status/2137323081911652467",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T23:01:46Z",
+    "text": "AI is taking center stage in business strategies of Korea's four conglomerates as their leaders seek to capitalize on the semiconductor boom and unlock new growth opportunities in robotics and AI infrastructure.\n\nhttps://t.co/Tm267E7ZqK",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137322563151782370",
+    "url": "https://x.com/JoongAngDaily/status/2137322563151782370",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T22:59:43Z",
+    "text": "A string of acquittals of officials accused of involvement in the Dec. 3 martial law episode has fueled criticism that the comprehensive special counsel team’s pursuit of insurrection suspects was driven more by ambition than by evidence.\n\nhttps://t.co/ZRCLXtBeFR",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137322405945045273",
+    "url": "https://x.com/JoongAngDaily/status/2137322405945045273",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T22:59:05Z",
+    "text": "The Trump administration aims to expand the focus of the South Korea-U.S. alliance itself — not just that of U.S. troops stationed in South Korea — to countering China, according to an updated U.S. congressional report.\n\nhttps://t.co/zPUNXsrApG",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137319777299206486",
+    "url": "https://x.com/NikkeiAsia/status/2137319777299206486",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T22:48:39Z",
+    "text": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope\n\nWestinghouse licensing fees restrain South Korea's KEPCO, KHNP in Europe for now\n\nhttps://t.co/xYiaUoMajo",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137314024043770141",
+    "url": "https://x.com/NikkeiAsia/status/2137314024043770141",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T22:25:47Z",
+    "text": "Trump says he'll let export control bill become law without his signature\nhttps://t.co/PjEkvFEzIT",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137296405483888967",
+    "url": "https://x.com/NikkeiAsia/status/2137296405483888967",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T21:15:46Z",
+    "text": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027\nhttps://t.co/t0DReMqUsF",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2137281307444912638",
     "url": "https://x.com/NikkeiAsia/status/2137281307444912638",
@@ -16845,54 +17171,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2134787725639188794",
-    "url": "https://x.com/NikkeiAsia/status/2134787725639188794",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T23:07:10.000Z",
-    "text": "Taiwan's diplomatic scene bustles despite international exclusion\nhttps://t.co/6uH9AIYpXL",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134787325460713617",
-    "url": "https://x.com/JoongAngDaily/status/2134787325460713617",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-20T23:05:35.000Z",
-    "text": "The government-backed AI assistant initiative \"AI for All\" is drawing mounting criticism for falling short of expectations — from the choice of service providers to the lack of competitiveness of homegrown AI models. \n\nhttps://t.co/s71AyD4bWv",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134786908265808215",
-    "url": "https://x.com/JoongAngDaily/status/2134786908265808215",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-20T23:03:56.000Z",
-    "text": "As student groups both vocally support and oppose Jo Hee-de's ouster, rising tensions are leading to fears of physical confrontations.\n\nhttps://t.co/ls3jA5PbCD",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -16904,7 +17182,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 66,
+   "mentions": 70,
    "traders_mentioning": 14,
    "bull": 4,
    "bear": 1,
@@ -17038,7 +17316,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 7,
+   "mentions": 8,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -17060,12 +17338,19 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 24,
+   "mentions": 25,
    "traders_mentioning": 6,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 1,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [
     {
@@ -17075,7 +17360,7 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.0,
+   "score": 0.5,
    "flag": null,
    "price": {
     "date": "2026-12-24",
@@ -17133,7 +17418,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 19,
+   "mentions": 20,
    "traders_mentioning": 7,
    "bull": 1,
    "bear": 1,
@@ -17535,6 +17820,28 @@
    }
   },
   {
+   "key": "TSLA",
+   "label": "TSLA",
+   "group": "stock",
+   "always": false,
+   "yahoo": "TSLA",
+   "proxy_note": null,
+   "mentions": 3,
+   "traders_mentioning": 2,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-24",
+    "close": 393.52
+   }
+  },
+  {
    "key": "ASTS",
    "label": "ASTS",
    "group": "stock",
@@ -17658,7 +17965,7 @@
    "always": false,
    "yahoo": "INTC",
    "proxy_note": null,
-   "mentions": 2,
+   "mentions": 3,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -17680,7 +17987,7 @@
    "always": false,
    "yahoo": "MU",
    "proxy_note": null,
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
@@ -17709,7 +18016,7 @@
    "always": false,
    "yahoo": "AMD",
    "proxy_note": null,
-   "mentions": 5,
+   "mentions": 6,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -18294,28 +18601,6 @@
    }
   },
   {
-   "key": "TSLA",
-   "label": "TSLA",
-   "group": "stock",
-   "always": false,
-   "yahoo": "TSLA",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-24",
-    "close": 393.52
-   }
-  },
-  {
    "key": "XLF",
    "label": "XLF",
    "group": "stock",
@@ -18538,7 +18823,7 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 66,
+   "n": 70,
    "traders": 14
   },
   {
@@ -18552,8 +18837,15 @@
    "key": "SEMIS",
    "label": "Semiconductors",
    "group": "sector",
-   "n": 24,
+   "n": 25,
    "traders": 6
+  },
+  {
+   "key": "NVDA",
+   "label": "NVIDIA",
+   "group": "stock",
+   "n": 20,
+   "traders": 7
   },
   {
    "key": "NDX",
@@ -18561,13 +18853,6 @@
    "group": "us_index",
    "n": 19,
    "traders": 6
-  },
-  {
-   "key": "NVDA",
-   "label": "NVIDIA",
-   "group": "stock",
-   "n": 19,
-   "traders": 7
   },
   {
    "key": "KOSPI",
@@ -18591,6 +18876,20 @@
    "traders": 2
   },
   {
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
+   "n": 8,
+   "traders": 4
+  },
+  {
+   "key": "MU",
+   "label": "MU",
+   "group": "stock",
+   "n": 7,
+   "traders": 3
+  },
+  {
    "key": "OIL",
    "label": "Crude oil",
    "group": "commodity",
@@ -18598,11 +18897,11 @@
    "traders": 4
   },
   {
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "n": 7,
-   "traders": 4
+   "key": "AMD",
+   "label": "AMD",
+   "group": "stock",
+   "n": 6,
+   "traders": 2
   },
   {
    "key": "GOLD",
@@ -18617,20 +18916,6 @@
    "group": "korea",
    "n": 6,
    "traders": 1
-  },
-  {
-   "key": "MU",
-   "label": "MU",
-   "group": "stock",
-   "n": 6,
-   "traders": 3
-  },
-  {
-   "key": "AMD",
-   "label": "AMD",
-   "group": "stock",
-   "n": 5,
-   "traders": 2
   },
   {
    "key": "BONDS",
@@ -18682,11 +18967,25 @@
    "traders": 1
   },
   {
+   "key": "INTC",
+   "label": "INTC",
+   "group": "stock",
+   "n": 3,
+   "traders": 1
+  },
+  {
    "key": "SPCX",
    "label": "SPCX",
    "group": "stock",
    "n": 3,
    "traders": 3
+  },
+  {
+   "key": "TSLA",
+   "label": "TSLA",
+   "group": "stock",
+   "n": 3,
+   "traders": 2
   },
   {
    "key": "ANF",
@@ -18719,13 +19018,6 @@
   {
    "key": "HOOD",
    "label": "HOOD",
-   "group": "stock",
-   "n": 2,
-   "traders": 1
-  },
-  {
-   "key": "INTC",
-   "label": "INTC",
    "group": "stock",
    "n": 2,
    "traders": 1
@@ -18969,13 +19261,6 @@
    "traders": 1
   },
   {
-   "key": "TSLA",
-   "label": "TSLA",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "TSMC",
    "label": "TSMC",
    "group": "taiwan",
@@ -19033,19 +19318,14 @@
     "group": "sector"
    },
    {
-    "key": "NDX",
-    "label": "Nasdaq 100",
-    "group": "us_index"
-   },
-   {
     "key": "NVDA",
     "label": "NVIDIA",
     "group": "stock"
    },
    {
-    "key": "OIL",
-    "label": "Crude oil",
-    "group": "commodity"
+    "key": "NDX",
+    "label": "Nasdaq 100",
+    "group": "us_index"
    },
    {
     "key": "VIX",
@@ -19055,6 +19335,16 @@
    {
     "key": "MU",
     "label": "MU",
+    "group": "stock"
+   },
+   {
+    "key": "OIL",
+    "label": "Crude oil",
+    "group": "commodity"
+   },
+   {
+    "key": "AMD",
+    "label": "AMD",
     "group": "stock"
    },
    {
@@ -19070,11 +19360,6 @@
    {
     "key": "GOOGL",
     "label": "GOOGL",
-    "group": "stock"
-   },
-   {
-    "key": "AMD",
-    "label": "AMD",
     "group": "stock"
    },
    {
@@ -19134,17 +19419,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19155,6 +19435,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19170,11 +19460,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19235,17 +19520,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19256,6 +19536,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19271,11 +19561,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19336,18 +19621,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 3,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 3,
       "lean": "bull"
      },
      {
-      "key": "OIL",
-      "n": 0,
+      "key": "NDX",
+      "n": 3,
       "lean": null
      },
      {
@@ -19358,6 +19638,16 @@
      {
       "key": "MU",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
+      "n": 0,
       "lean": null
      },
      {
@@ -19372,11 +19662,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19437,17 +19722,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19458,6 +19738,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19473,11 +19763,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19538,17 +19823,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19559,6 +19839,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19574,11 +19864,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19639,17 +19924,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19660,6 +19940,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19675,11 +19965,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19740,17 +20025,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19761,6 +20041,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19776,11 +20066,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19841,17 +20126,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -19862,6 +20142,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19877,11 +20167,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19942,18 +20227,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -19963,6 +20243,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -19978,11 +20268,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20043,17 +20328,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20064,6 +20344,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20079,11 +20369,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20144,17 +20429,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20165,6 +20445,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20180,11 +20470,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20245,17 +20530,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20266,6 +20546,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20281,11 +20571,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20346,17 +20631,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20367,6 +20647,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20382,11 +20672,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20447,17 +20732,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20468,6 +20748,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20483,11 +20773,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20548,17 +20833,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20569,6 +20849,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20584,11 +20874,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20649,18 +20934,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -20670,6 +20950,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20685,11 +20975,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20750,12 +21035,22 @@
       "lean": null
      },
      {
+      "key": "NVDA",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NDX",
       "n": 5,
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -20765,12 +21060,7 @@
       "lean": "bull"
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20786,11 +21076,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20851,17 +21136,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20872,6 +21152,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20887,11 +21177,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20952,17 +21237,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -20973,6 +21253,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -20988,11 +21278,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21053,18 +21338,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "OIL",
-      "n": 0,
+      "key": "NDX",
+      "n": 1,
       "lean": null
      },
      {
@@ -21074,6 +21354,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21089,11 +21379,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21154,17 +21439,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21175,6 +21455,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21190,11 +21480,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21255,17 +21540,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21276,6 +21556,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21291,11 +21581,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21356,17 +21641,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21377,6 +21657,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21392,11 +21682,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21443,7 +21728,7 @@
      },
      {
       "key": "SPX",
-      "n": 26,
+      "n": 30,
       "lean": "bull"
      },
      {
@@ -21457,12 +21742,22 @@
       "lean": null
      },
      {
+      "key": "NVDA",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
+      "n": 4,
+      "lean": null
+     },
+     {
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -21472,12 +21767,7 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 3,
-      "lean": null
-     },
-     {
-      "key": "MU",
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21493,11 +21783,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21554,7 +21839,12 @@
      },
      {
       "key": "SEMIS",
-      "n": 4,
+      "n": 5,
+      "lean": "bull"
+     },
+     {
+      "key": "NVDA",
+      "n": 7,
       "lean": null
      },
      {
@@ -21563,9 +21853,14 @@
       "lean": "bear"
      },
      {
-      "key": "NVDA",
-      "n": 6,
+      "key": "VIX",
+      "n": 0,
       "lean": null
+     },
+     {
+      "key": "MU",
+      "n": 4,
+      "lean": "bull"
      },
      {
       "key": "OIL",
@@ -21573,14 +21868,9 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
+      "key": "AMD",
+      "n": 4,
       "lean": null
-     },
-     {
-      "key": "MU",
-      "n": 3,
-      "lean": "bull"
      },
      {
       "key": "GOLD",
@@ -21595,11 +21885,6 @@
      {
       "key": "GOOGL",
       "n": 2,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 3,
       "lean": null
      },
      {
@@ -21659,17 +21944,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21680,6 +21960,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21695,11 +21985,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21760,17 +22045,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21781,6 +22061,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21796,11 +22086,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21861,17 +22146,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21882,6 +22162,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21897,11 +22187,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21962,17 +22247,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -21983,6 +22263,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -21998,11 +22288,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22063,17 +22348,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22084,6 +22364,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22099,11 +22389,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22164,17 +22449,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22185,6 +22465,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22200,11 +22490,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22265,17 +22550,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22286,6 +22566,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22301,11 +22591,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22366,12 +22651,22 @@
       "lean": null
      },
      {
+      "key": "NVDA",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "NDX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "NVDA",
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "MU",
       "n": 0,
       "lean": null
      },
@@ -22381,12 +22676,7 @@
       "lean": "bear"
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "MU",
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22402,11 +22692,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22467,17 +22752,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22488,6 +22768,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22503,11 +22793,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22568,17 +22853,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22589,6 +22869,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22604,11 +22894,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22669,17 +22954,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22690,6 +22970,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22705,11 +22995,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22770,17 +23055,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22791,6 +23071,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22806,11 +23096,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22871,17 +23156,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22892,6 +23172,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22907,11 +23197,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -22972,17 +23257,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -22993,6 +23273,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23008,11 +23298,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23073,17 +23358,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23094,6 +23374,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23109,11 +23399,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23174,17 +23459,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23195,6 +23475,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23210,11 +23500,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23275,17 +23560,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23296,6 +23576,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23311,11 +23601,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23376,17 +23661,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 1,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23397,6 +23677,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23412,11 +23702,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23477,17 +23762,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23498,6 +23778,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23513,11 +23803,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23578,17 +23863,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 3,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23599,6 +23879,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23614,11 +23904,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23679,18 +23964,13 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
-      "n": 1,
+      "key": "NDX",
+      "n": 0,
       "lean": null
      },
      {
@@ -23700,6 +23980,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 1,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23715,11 +24005,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23780,18 +24065,13 @@
       "lean": "neutral"
      },
      {
-      "key": "NDX",
-      "n": 6,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 4,
       "lean": "bear"
      },
      {
-      "key": "OIL",
-      "n": 0,
+      "key": "NDX",
+      "n": 6,
       "lean": null
      },
      {
@@ -23801,6 +24081,16 @@
      },
      {
       "key": "MU",
+      "n": 2,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 2,
       "lean": null
      },
@@ -23817,11 +24107,6 @@
      {
       "key": "GOOGL",
       "n": 3,
-      "lean": null
-     },
-     {
-      "key": "AMD",
-      "n": 2,
       "lean": null
      },
      {
@@ -23881,17 +24166,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -23902,6 +24182,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23917,11 +24207,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -23982,17 +24267,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -24003,6 +24283,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24018,11 +24308,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24083,17 +24368,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -24104,6 +24384,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24119,11 +24409,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24184,17 +24469,12 @@
       "lean": null
      },
      {
-      "key": "NDX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "NVDA",
       "n": 0,
       "lean": null
      },
      {
-      "key": "OIL",
+      "key": "NDX",
       "n": 0,
       "lean": null
      },
@@ -24205,6 +24485,16 @@
      },
      {
       "key": "MU",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "OIL",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24220,11 +24510,6 @@
      },
      {
       "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "AMD",
       "n": 0,
       "lean": null
      },
@@ -24266,35 +24551,6 @@
    "pct": 1.43,
    "aligned": false,
    "excerpt": "During bear market years, Christmas has often been followed by a retracement heading into January 1st.\n\nIf anything, what we tend to see more often is a range.\n\nSo, despite $BTC pushing higher this Christmas Eve, I wouldn't be surprised to "
-  },
-  {
-   "post_id": "2134771575807246435",
-   "url": "https://x.com/KillaXBT/status/2134771575807246435",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "created_at": "2026-12-20T22:03:00.000Z",
-   "key": "BTC",
-   "label": "Bitcoin",
-   "group": "crypto",
-   "stance": "bear",
-   "confidence": "high",
-   "reasons": [
-    "called a bear market"
-   ],
-   "yahoo": "BTC-USD",
-   "proxy_note": "priced via BTC-USD",
-   "price_then": {
-    "date": "2026-12-20",
-    "close": 46406.3281
-   },
-   "price_now": {
-    "date": "2026-12-27",
-    "close": 49893.3086
-   },
-   "pct": 7.51,
-   "aligned": false,
-   "excerpt": "$BTC will close 2 yearly candles red for the first time in history.\n\nUnfortunately, previous cycle metrics will gradually start breaking one by one, and eventually, so will the 4 year cycle itself.\n\nWe've already deviated from numerous hist"
   },
   {
    "post_id": "2135011659601088994",
@@ -24498,6 +24754,35 @@
    "pct": 6.16,
    "aligned": true,
    "excerpt": "Unironically, $BTC is going to bottom almost precisely at the level where the IBIT ETF launched. \n\nRetail bought the entire move up, only for BlackRock to buy it all back -70% lower. 😂 https://t.co/W989D7FhUn"
+  },
+  {
+   "post_id": "2137306735106732237",
+   "url": "https://x.com/pdicarlotrader/status/2137306735106732237",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "created_at": "2026-12-27T21:56:49Z",
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "cited a buy signal"
+   ],
+   "yahoo": "SMH",
+   "proxy_note": "priced via SMH",
+   "price_then": {
+    "date": "2026-12-24",
+    "close": 448.65
+   },
+   "price_now": {
+    "date": "2026-12-24",
+    "close": 448.65
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Semis just showed their first REAL signs of a bottom.\n\nSupport alone isn't a buy signal.\n\nSupport + strength is.\n\nWe finally have both.\n\nI break down all 5 charts and when I plan to buy.\n\nWatch this before you buy 👇\n\n$NVDA  $AMD  $INTC  $MU"
   },
   {
    "post_id": "2136804517475701128",
@@ -54360,7 +54645,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.6,
-     "mentions": 66,
+     "mentions": 70,
      "traders": {
       "donnelly_brent": "bull",
       "JC_ParetsX": "bull",
@@ -54402,16 +54687,17 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {}
     },
     "SEMIS": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 1,
-     "score": 0.0,
-     "mentions": 24,
+     "score": 0.5,
+     "mentions": 25,
      "traders": {
+      "pdicarlotrader": "bull",
       "dubidubabap": "neutral"
      }
     },
@@ -54436,7 +54722,7 @@
      "bear": 1,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 19,
+     "mentions": 20,
      "traders": {
       "alphatrends": "bull",
       "dubidubabap": "bear"
@@ -54573,6 +54859,14 @@
       "dubidubabap": "bull"
      }
     },
+    "TSLA": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 3,
+     "traders": {}
+    },
     "ASTS": {
      "bull": 1,
      "bear": 0,
@@ -54620,7 +54914,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 3,
      "traders": {}
     },
     "MU": {
@@ -54628,7 +54922,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -54638,7 +54932,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 5,
+     "mentions": 6,
      "traders": {}
     },
     "NBIS": {
@@ -54849,14 +55143,6 @@
      "mentions": 1,
      "traders": {}
     },
-    "TSLA": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
     "XLF": {
      "bull": 0,
      "bear": 0,
@@ -55040,6 +55326,10 @@
     "date": "2026-12-27",
     "close": 1332.78
    },
+   "TSLA": {
+    "date": "2026-12-24",
+    "close": 393.52
+   },
    "ASTS": {
     "date": "2026-12-24",
     "close": 27.83
@@ -55172,10 +55462,6 @@
     "date": "2026-12-24",
     "close": 57.17
    },
-   "TSLA": {
-    "date": "2026-12-24",
-    "close": 393.52
-   },
    "XLF": {
     "date": "2026-12-24",
     "close": 56.1
@@ -55246,6 +55532,7 @@
    "005930.KS",
    "000660.KS",
    "KRW=X",
+   "TSLA",
    "ASTS",
    "NOK",
    "GOOGL",
@@ -55279,7 +55566,6 @@
    "HUT",
    "XLE",
    "PYPL",
-   "TSLA",
    "XLF",
    "THC",
    "META",
@@ -55330,5 +55616,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-27T21:14:48Z"
+ "desk_updated": "2026-12-27T23:09:35Z"
 }

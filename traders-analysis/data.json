@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:17:38Z",
+ "generated_at": "2026-12-27T11:08:25Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 30,
  "history_start": "2026-11-28",
@@ -165,7 +165,7 @@
    "usic": false,
    "why": "Longtime RealMoney/TheStreet technician, known for hand-drawn charts and internals. Replacement account after @hmeisler was hacked.",
    "url": "https://x.com/Chartfest1",
-   "posts": 7,
+   "posts": 6,
    "mentions": {
     "NDX": 1,
     "SPX": 1
@@ -515,7 +515,7 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 41,
+   "posts": 40,
    "mentions": {
     "SPX": 26,
     "VIX": 3
@@ -1183,10 +1183,11 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 32,
+   "posts": 33,
    "mentions": {
-    "BTC": 24,
-    "SPX": 2
+    "BTC": 25,
+    "SPX": 2,
+    "BNB": 1
    },
    "markets": [
     {
@@ -2555,6 +2556,38 @@
    "text": "US President Donald Trump says he’ll sign the Export Controls Modernization Act of 2026 (S.6088), signaling a shift in his leverage with China from “the power to decide” to “the power to implement” export controls. For investors, the two key factors to watch are how aggressively",
    "engagement": 164,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2137137665963429943",
+   "url": "https://x.com/KillaXBT/status/2137137665963429943",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-27T10:45:00Z",
+   "text": "I think one of the best looking assets currently is $BNB. \n\nI believe we see 1k+ in the next 1.5 years easily. \n\nRisk diversification aside from holding BTC. https://t.co/dKx9w7UgwS",
+   "engagement": 164,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "BTC"
+    },
+    {
+     "key": "BNB",
+     "label": "BNB",
+     "group": "stock",
+     "yahoo": "BNB",
+     "how": "$BNB"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -6956,29 +6989,6 @@
    "cues": []
   },
   {
-   "id": "2134599495610487070",
-   "url": "https://x.com/Chartfest1/status/2134599495610487070",
-   "author": "Chartfest1",
-   "name": "Helene Meisler",
-   "avatar": "https://pbs.twimg.com/profile_images/1863548016046612480/Gw1mazKu_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-20T10:39:13Z",
-   "text": "The results are in and folks have are bullish. In the 7 years I have been doing this poll this is only the 9th time the net + spread is over 30.\n8 times this wide spread came after an extended run. Only once near a low (Tariff Tantrum). Last time this wide was mid June.\nTYVM! https://t.co/aRbCMzHvRL",
-   "engagement": 25,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    }
-   ]
-  },
-  {
    "id": "2136504588580610134",
    "url": "https://x.com/PradeepBonde/status/2136504588580610134",
    "author": "PradeepBonde",
@@ -7350,29 +7360,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2134592581807804488",
-   "url": "https://x.com/VolSignals/status/2134592581807804488",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-20T10:11:44Z",
-   "text": "Dealer call positioning is dominated by the call fly detailed in my quoted thread\n\nCustomers bought the 7200 + 7300 strikes, sold 7250\n\nThis spread the gamma, making 7300 the largest dealer strike heading into 12/31, not 7250\n\nhttps://t.co/1HO3yzvrm3 https://t.co/Ui9rhdYtHy",
-   "engagement": 20,
-   "mentions": [],
-   "stances": [],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
   },
   {
    "id": "2136140001960247607",
@@ -9984,11 +9971,107 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 264,
+    "posts": 266,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2137141888608051303",
+    "url": "https://x.com/NikkeiAsia/status/2137141888608051303",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T11:01:47Z",
+    "text": "Japan automakers double lineup of foreign-built cars sold at home\nToyota, Suzuki lead charge to efficiently serve shrinking domestic market\nhttps://t.co/toOjUL8zJr",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137141459321020449",
+    "url": "https://x.com/Focus_Taiwan/status/2137141459321020449",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-27T11:00:04Z",
+    "text": "Taiwan became the third-largest source of U.S. goods imports in the 12 months through October 2026, overtaking China for the first time in 34 years, according to U.S. Census Bureau data.\nhttps://t.co/pUeCKe0i9F",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137134499615908062",
+    "url": "https://x.com/NikkeiAsia/status/2137134499615908062",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T10:32:25Z",
+    "text": "Memory crunch erodes grip of Chinese smartphone brands in India\n\nSmaller and newer Indian names like Lava are gaining an edge with budget handsets\n\nhttps://t.co/PfzLExtEAJ",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137126788924866913",
+    "url": "https://x.com/NikkeiAsia/status/2137126788924866913",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T10:01:47Z",
+    "text": "Myanmar's real estate development appears to have reached a turning point as construction delays caused by building materials shortages erode consumer confidence in the property market.\nhttps://t.co/nVMQbOqgbQ",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137126351371178263",
+    "url": "https://x.com/Focus_Taiwan/status/2137126351371178263",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-27T10:00:02Z",
+    "text": "Taiwan has removed all 47 satellite positioning antennas installed nationwide as part of a network promoted by overseas company GEODNET, amid concerns that the equipment could support China's BeiDou Navigation Satellite System.\nhttps://t.co/xt0TSByFaY",
+    "engagement": 10,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137122761373798522",
+    "url": "https://x.com/NikkeiAsia/status/2137122761373798522",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T09:45:46Z",
+    "text": "India's energy shock, AI challenges: Top South Asia stories of 2026\n\nEnergy shortages hit business and reshaped trade\nhttps://t.co/uh8eip44E9",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2137107724533907863",
     "url": "https://x.com/TheKoreaHerald/status/2137107724533907863",
@@ -17060,70 +17143,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2134597189422764513",
-    "url": "https://x.com/NikkeiAsia/status/2134597189422764513",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T10:30:03Z",
-    "text": "Massive data leaks, empty shelves -- a wave of cyberattacks is wreaking havoc across Australia.\nhttps://t.co/WHwySS4Vim",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134597181990375453",
-    "url": "https://x.com/Focus_Taiwan/status/2134597181990375453",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-20T10:30:01Z",
-    "text": "All 108 U.S.-made M1A2T Abrams tanks are expected to complete required training and become fully combat-ready in the second quarter of 2027, a military source told CNA on Sunday. https://t.co/DXEm5yvKb0",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134585874603987014",
-    "url": "https://x.com/NikkeiAsia/status/2134585874603987014",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T09:45:05Z",
-    "text": "Early Anthropic investor bets on Japan as physical AI hub\n\nAnjney Midha sees pooled resources with West as 'only way' to compete with China\nhttps://t.co/fmKYrgF3gp",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134582079803527436",
-    "url": "https://x.com/Focus_Taiwan/status/2134582079803527436",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-20T09:30:01Z",
-    "text": "Taiwan on Saturday thanked the U.S. Congress for passing legislation containing provisions aimed at promoting closer Taiwan-U.S. space cooperation, pledging to continue working more closely with Washington in various fields. https://t.co/dPrpeJyOiO",
-    "engagement": 14,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -17423,7 +17442,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 27,
+   "mentions": 28,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 1,
@@ -18043,6 +18062,25 @@
     "date": "2026-12-24",
     "close": 65.59
    }
+  },
+  {
+   "key": "BNB",
+   "label": "BNB",
+   "group": "stock",
+   "always": false,
+   "yahoo": "BNB",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": null
   },
   {
    "key": "P",
@@ -18758,7 +18796,7 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 27,
+   "n": 28,
    "traders": 3
   },
   {
@@ -19030,6 +19068,13 @@
   {
    "key": "AVGO",
    "label": "AVGO",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "BNB",
+   "label": "BNB",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -24381,7 +24426,7 @@
      },
      {
       "key": "BTC",
-      "n": 24,
+      "n": 25,
       "lean": "bear"
      },
      {
@@ -54103,7 +54148,7 @@
      "bear": 1,
      "neutral": 0,
      "score": -1.0,
-     "mentions": 27,
+     "mentions": 28,
      "traders": {
       "KillaXBT": "bear"
      }
@@ -54319,6 +54364,14 @@
      "neutral": 0,
      "score": 0.0,
      "mentions": 2,
+     "traders": {}
+    },
+    "BNB": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
      "traders": {}
     },
     "P": {
@@ -54858,6 +54911,7 @@
    }
   },
   "failures": [
+   "BNB",
    "SIVE"
   ],
   "ok": [
@@ -54969,5 +55023,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-27T09:17:32Z"
+ "desk_updated": "2026-12-27T11:07:59Z"
 }

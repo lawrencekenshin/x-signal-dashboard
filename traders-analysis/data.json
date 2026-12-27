@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:14:15Z",
+ "generated_at": "2026-12-27T07:16:05Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 30,
  "history_start": "2026-11-28",
@@ -1017,15 +1017,13 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 35,
+   "posts": 34,
    "mentions": {
     "KOSPI": 11,
     "SEMIS": 10,
     "NVDA": 4,
     "ANT": 2,
     "SPX": 8,
-    "VIX": 3,
-    "KRW": 7,
     "NDX": 6,
     "PYPL": 1,
     "SPCX": 1,
@@ -1039,7 +1037,9 @@
     "AMZN": 1,
     "CDNS": 1,
     "SNPS": 1,
+    "KRW": 6,
     "CPNG": 1,
+    "VIX": 2,
     "TQQQ": 1,
     "USD": 1,
     "TAIEX": 1,
@@ -6309,38 +6309,6 @@
    "cues": []
   },
   {
-   "id": "2134525941892485575",
-   "url": "https://x.com/dubidubabap/status/2134525941892485575",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-20T05:46:56.000Z",
-   "text": "Why do people say futures and options end in bankruptcy? Looking at it from a statistics and quant perspective is quite interesting. Suppose you have a great trading strategy with a 55% win rate and a 1:1 risk-reward ratio, starting with 10M KRW and sizing proportionally to current capital. After 100 trades (55 wins, 45 losses), final capital by per-trade risk is: ±2% → 11.97M KRW, ±10% → 16.50M KRW, ±20% → 9.86M KRW, ±30% → 1.98M KRW, ±40% → 0.11M KRW. Same win rate and risk-reward, yet position sizing alone turns a +65% gain into a -99% wipeout. At ±30% per trade, the expected value is 192.19M KRW, while the median is 1.98M KRW — non-ergodicity in investing, where a tiny number of extreme winners skews the ensemble average away from what one trader experiences over time. In continuous-time constant leverage, long-term log growth is g = Lμ − ½L²σ²: return scales linearly with leverage, volatility drag scales with leverage squared. For 10% expected return and 20% volatility (ex-financing), expected log growth peaks at 2.5x (+12.5%), hits 0% at 5x, and drops to -12% at 6x and -100% at 10x — before fees, financing, slippage, forced liquidation, and price gaps. Even a 0.1% per-trade wipeout risk reaches 9.52% ruin over 100 trades, 63.23% over 1,000, and 99.33% over 5,000. Futures and options are useful for hedging and measured leverage can improve compounding, but over-betting your statistical edge drives even a great strategy to zero. Most investors focus on predicting market direction and miss the key mathematical question: how much can I bet and survive? Survival is the foremost prerequisite for compounding.",
-   "engagement": 31,
-   "mentions": [
-    {
-     "key": "VIX",
-     "label": "VIX / vol",
-     "group": "us_index",
-     "yahoo": "^VIX",
-     "how": "volatility"
-    },
-    {
-     "key": "KRW",
-     "label": "Korean won",
-     "group": "korea",
-     "yahoo": "KRW=X",
-     "how": "KRW"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2136576971039535311",
    "url": "https://x.com/sentimentrader/status/2136576971039535311",
    "author": "sentimentrader",
@@ -9955,7 +9923,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 55,
+    "posts": 56,
     "category": "media"
    },
    {
@@ -9966,7 +9934,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 73,
+    "posts": 75,
     "category": "media"
    },
    {
@@ -9977,7 +9945,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 46,
+    "posts": 49,
     "category": "media"
    },
    {
@@ -9988,7 +9956,7 @@
     "region": "KR",
     "why": "South Korea's national wire service, headquartered in Seoul.",
     "url": "https://x.com/YonhapNews",
-    "posts": 3,
+    "posts": 2,
     "category": "media"
    },
    {
@@ -9999,11 +9967,139 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 270,
+    "posts": 264,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2137084750099517520",
+    "url": "https://x.com/TheKoreaHerald/status/2137084750099517520",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T07:14:44.000Z",
+    "text": "The Bank of Korea has formed a task force to challenge the government's decision to move its headquarters to Sejong, channeling its resistance through the legislative process and direct talks with the administration. \n\nhttps://t.co/6EP14CdbrL https://t.co/OW8bekQzer",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137080646732226838",
+    "url": "https://x.com/TheKoreaHerald/status/2137080646732226838",
+    "author": "TheKoreaHerald",
+    "name": "The Korea Herald 코리아헤럴드",
+    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T06:58:25.000Z",
+    "text": "South Korea's medical schools appear to be regaining ground in the competition for top students, with more applicants turning down offers from semiconductor engineering programs that provide a direct pathway to jobs at the country's largest chipmakers. \n\nhttps://t.co/tdN4qm1CY7 https://t.co/UnZtYKXifb",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137080433321853235",
+    "url": "https://x.com/JoongAngDaily/status/2137080433321853235",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T06:57:34.000Z",
+    "text": "The chipmaker will send large volumes to global customers for validation and develop custom memory for AI accelerator launch schedules. \n\nhttps://t.co/A8YfBj4Wsp",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137079979607293962",
+    "url": "https://x.com/NikkeiAsia/status/2137079979607293962",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T06:55:46.000Z",
+    "text": "Japan automakers double lineup of foreign-built cars sold at home\nhttps://t.co/toOjUL8zJr",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137072116126400726",
+    "url": "https://x.com/Focus_Taiwan/status/2137072116126400726",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-27T06:24:32.000Z",
+    "text": "Unity with the smaller opposition Taiwan People's Party is \"very important\" if the Kuomintang (KMT) wants to return to power in 2028, former Taichung Mayor Lu Shiow-yen of the KMT said Saturday.\nhttps://t.co/6n9U9Z24LP",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137062426205925707",
+    "url": "https://x.com/JoongAngDaily/status/2137062426205925707",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T05:46:01.000Z",
+    "text": "Nvidia's grip on the global high bandwidth memory (HBM) market as its leading buyer is expected to loosen next year. The shifting market landscape could pave the way for Samsung Electronics to overtake SK hynix as the world's largest HBM supplier.\n\nhttps://t.co/lq6afOqELG",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137059208654651657",
+    "url": "https://x.com/JoongAngDaily/status/2137059208654651657",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-27T05:33:14.000Z",
+    "text": "President Lee Jae Myung took to X on Saturday to ask the opposition People Power Party to end its filibusters and defend its position against relocating the Bank of Korea to Sejong. \n\nhttps://t.co/FYO0RK9ZZv",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2137058168026837361",
+    "url": "https://x.com/NikkeiAsia/status/2137058168026837361",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-27T05:29:06.000Z",
+    "text": "How did Japan’s yen interventions turn Japanese retail currency traders into unlikely winners?\nhttps://t.co/WVxAmBJ1ot https://t.co/0yojXOSORz",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2137047265680224685",
     "url": "https://x.com/NikkeiAsia/status/2137047265680224685",
@@ -17011,150 +17107,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2134548111141855299",
-    "url": "https://x.com/NikkeiAsia/status/2134548111141855299",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T07:15:02.000Z",
-    "text": "Mitsubishi Heavy open to building nuclear subs, if Japan asks\n\nCEO says it 'would consider it' in light of company's energy, defense technology\nhttps://t.co/TavO0sxBl0",
-    "engagement": 29,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134544443026055229",
-    "url": "https://x.com/YonhapNews/status/2134544443026055229",
-    "author": "YonhapNews",
-    "name": "Yonhap News Agency",
-    "avatar": "https://pbs.twimg.com/profile_images/750857919948738561/BCOzVPou_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-20T07:00:27.000Z",
-    "text": "(2nd LD) SNU student council to hold general assembly over chief justice's impeachment https://t.co/vGy8vrFfDB",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134543105571332338",
-    "url": "https://x.com/NikkeiAsia/status/2134543105571332338",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T06:55:08.000Z",
-    "text": "China's unofficial 20-fold hike in export charges slows Nepal trade\n\nFloods, Beijing security concerns leave just 1 continuously operational crossing\n\nhttps://t.co/dsznBtiUq6",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134540866211459478",
-    "url": "https://x.com/NikkeiAsia/status/2134540866211459478",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T06:46:15.000Z",
-    "text": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision https://t.co/LQolvljsG7",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134535825681518638",
-    "url": "https://x.com/NikkeiAsia/status/2134535825681518638",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T06:26:13.000Z",
-    "text": "Why BYD chose a hybrid pickup for its 1st Malaysia-assembled vehicle\n\nThe decision to assemble the Shark 6 signals BYD's ambition to expand beyond passenger EVs into a market dominated by diesel-powered vehicles and Japanese automakers, such as Toyota.\n\nhttps://t.co/FN20GIoXPw",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134530561137897786",
-    "url": "https://x.com/NikkeiAsia/status/2134530561137897786",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T06:05:18.000Z",
-    "text": "The Philippine Senate's conviction of Sara Duterte upends domestic politics ahead of the 2028 presidential polls, as attention now turns to President Ferdinand Marcos Jr.'s search for a new vice president, who could emerge as the nation's next leader.\n\nhttps://t.co/yP8VStgadf",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134525389829513460",
-    "url": "https://x.com/NikkeiAsia/status/2134525389829513460",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T05:44:45.000Z",
-    "text": "Aridge, the flying-car developer affiliated with XPeng, has signed an agreement with Indonesia's national airline to explore uses for its vehicles in the country, with commercial operations possible as early as 2028.\n\nhttps://t.co/6S0RpECxIB",
-    "engagement": 7,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134519941709603203",
-    "url": "https://x.com/NikkeiAsia/status/2134519941709603203",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T05:23:06.000Z",
-    "text": "Cybersecurity: Australia's Department of Home Affairs hit by cyberattack\n\nThe home affairs department, responsible for national security, said that as a precaution it had taken \"some online forms and portals offline while investigations continue.\"\n\nhttps://t.co/eYLaTAWryc",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2134518434582909226",
-    "url": "https://x.com/NikkeiAsia/status/2134518434582909226",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-20T05:17:06.000Z",
-    "text": "US set to wall off market from Chinese cars as analysts warn of pitfalls\nhttps://t.co/muCDLEXbqq https://t.co/LfC5lvZZhD",
-    "engagement": 10,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -17301,7 +17253,7 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 8,
+   "mentions": 7,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -17775,7 +17727,7 @@
    "always": true,
    "yahoo": "KRW=X",
    "proxy_note": "USD/KRW",
-   "mentions": 7,
+   "mentions": 6,
    "traders_mentioning": 1,
    "bull": 1,
    "bear": 0,
@@ -18835,23 +18787,16 @@
    "traders": 2
   },
   {
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "n": 8,
-   "traders": 4
-  },
-  {
-   "key": "KRW",
-   "label": "Korean won",
-   "group": "korea",
-   "n": 7,
-   "traders": 1
-  },
-  {
    "key": "OIL",
    "label": "Crude oil",
    "group": "commodity",
+   "n": 7,
+   "traders": 4
+  },
+  {
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
    "n": 7,
    "traders": 4
   },
@@ -18868,6 +18813,13 @@
    "group": "commodity",
    "n": 6,
    "traders": 4
+  },
+  {
+   "key": "KRW",
+   "label": "Korean won",
+   "group": "korea",
+   "n": 6,
+   "traders": 1
   },
   {
    "key": "MU",
@@ -19280,19 +19232,14 @@
     "group": "stock"
    },
    {
-    "key": "VIX",
-    "label": "VIX / vol",
-    "group": "us_index"
-   },
-   {
     "key": "OIL",
     "label": "Crude oil",
     "group": "commodity"
    },
    {
-    "key": "KRW",
-    "label": "Korean won",
-    "group": "korea"
+    "key": "VIX",
+    "label": "VIX / vol",
+    "group": "us_index"
    },
    {
     "key": "MU",
@@ -19308,6 +19255,11 @@
     "key": "BONDS",
     "label": "US bonds (TLT)",
     "group": "bonds"
+   },
+   {
+    "key": "KRW",
+    "label": "Korean won",
+    "group": "korea"
    },
    {
     "key": "GOOGL",
@@ -19381,17 +19333,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19407,6 +19354,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -19482,17 +19434,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19508,6 +19455,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -19583,17 +19535,12 @@
       "lean": "bull"
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19610,6 +19557,11 @@
      {
       "key": "BONDS",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "KRW",
+      "n": 0,
       "lean": null
      },
      {
@@ -19684,17 +19636,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19710,6 +19657,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -19785,17 +19737,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19811,6 +19758,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -19886,17 +19838,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19912,6 +19859,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -19987,17 +19939,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20013,6 +19960,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20088,17 +20040,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20114,6 +20061,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20189,17 +20141,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20215,6 +20162,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20290,17 +20242,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20316,6 +20263,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20391,17 +20343,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20417,6 +20364,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20492,17 +20444,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20518,6 +20465,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20593,17 +20545,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20619,6 +20566,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20694,17 +20646,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20720,6 +20667,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20795,17 +20747,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20821,6 +20768,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20896,17 +20848,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 1,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20922,6 +20869,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -20997,17 +20949,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 4,
       "lean": "bull"
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21023,6 +20970,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21098,18 +21050,13 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
@@ -21124,6 +21071,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21199,17 +21151,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21225,6 +21172,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21300,18 +21252,13 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
@@ -21327,6 +21274,11 @@
      {
       "key": "BONDS",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "KRW",
+      "n": 0,
       "lean": null
      },
      {
@@ -21401,17 +21353,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21427,6 +21374,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21502,17 +21454,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21528,6 +21475,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21603,17 +21555,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21629,6 +21576,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21704,18 +21656,13 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 3,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 0,
+      "key": "VIX",
+      "n": 3,
       "lean": null
      },
      {
@@ -21730,6 +21677,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21805,17 +21757,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21831,6 +21778,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -21906,17 +21858,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21932,6 +21879,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22007,17 +21959,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22033,6 +21980,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22108,17 +22060,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22134,6 +22081,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22209,17 +22161,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22235,6 +22182,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22310,17 +22262,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22336,6 +22283,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22411,17 +22363,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22437,6 +22384,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22512,17 +22464,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22538,6 +22485,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22613,17 +22565,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 1,
       "lean": "bear"
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22639,6 +22586,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22714,17 +22666,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22740,6 +22687,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22815,17 +22767,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22841,6 +22788,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -22916,17 +22868,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22942,6 +22889,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23017,17 +22969,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23043,6 +22990,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23118,17 +23070,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23144,6 +23091,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23219,17 +23171,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23245,6 +23192,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23320,17 +23272,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23346,6 +23293,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23421,17 +23373,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23447,6 +23394,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23522,17 +23474,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23548,6 +23495,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23623,17 +23575,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23649,6 +23596,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23724,17 +23676,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23750,6 +23697,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -23825,17 +23777,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23852,6 +23799,11 @@
      {
       "key": "BONDS",
       "n": 1,
+      "lean": null
+     },
+     {
+      "key": "KRW",
+      "n": 0,
       "lean": null
      },
      {
@@ -23926,17 +23878,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 1,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23952,6 +23899,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -24027,19 +23979,14 @@
       "lean": "bear"
      },
      {
-      "key": "VIX",
-      "n": 3,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
-      "n": 7,
-      "lean": "bull"
+      "key": "VIX",
+      "n": 2,
+      "lean": null
      },
      {
       "key": "MU",
@@ -24055,6 +24002,11 @@
       "key": "BONDS",
       "n": 3,
       "lean": null
+     },
+     {
+      "key": "KRW",
+      "n": 6,
+      "lean": "bull"
      },
      {
       "key": "GOOGL",
@@ -24128,17 +24080,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24154,6 +24101,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -24229,17 +24181,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24255,6 +24202,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -24330,17 +24282,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24356,6 +24303,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -24431,17 +24383,12 @@
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "OIL",
       "n": 0,
       "lean": null
      },
      {
-      "key": "KRW",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24457,6 +24404,11 @@
      },
      {
       "key": "BONDS",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "KRW",
       "n": 0,
       "lean": null
      },
@@ -54081,7 +54033,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 8,
+     "mentions": 7,
      "traders": {}
     },
     "SEMIS": {
@@ -54247,7 +54199,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 7,
+     "mentions": 6,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -55000,5 +54952,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-27T05:12:58Z"
+ "desk_updated": "2026-12-27T07:16:00Z"
 }

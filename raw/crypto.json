@@ -588,66 +588,6 @@
 "Tom Lee: Suspects Some Traders Learned of Cryptographic Risks Early and Shorted the Market\n\nBitmine Chairman Tom Lee @fundstrat  said in a December 14 interview with Coinage @coinage_media   that the persistent selling in tech stocks and crypto markets in October raised questions https://t.co/c8INpI7T6h"
 ],
 [
-"lopp",
-"2135772275638997450",
-"2026-12-23T16:19:25.000Z",
-131,
-28,
-14,
-1,
-9,
-4090,
-"The very concept of intellectual property is bogus: it's a state sanctioned monopoly on information that was created by standing upon the shoulders of our ancestors. Knowledge cannot be owned nor can it be stolen. Knowledge can only be shared; it belongs to humanity at large. https://t.co/CdLYAzmSHt"
-],
-[
-"matthew_sigel",
-"2135769729919070371",
-"2026-12-23T16:09:18.000Z",
-37,
-4,
-4,
-0,
-10,
-3239,
-"Good illustration of tighter money in the compute market: data center debt yields have fanned out from ~6–7% to 6.4–12% since August, and the gap between the best and worst credits keeps widening.\n\nWe'll have more on this next week. https://t.co/khtj57a9Ml"
-],
-[
-"EleanorTerrett",
-"2135767680602751083",
-"2026-12-23T16:01:10.000Z",
-147,
-24,
-11,
-1,
-8,
-13976,
-"🚨NEW: The Supreme Court is scheduled to consider whether to take up three prediction market cases involving @Kalshi, @cryptocom and @RobinhoodApp at its conference on January 8.\n\nAt stake is whether federal commodities law preempts state gambling laws when it comes to sports"
-],
-[
-"EricBalchunas",
-"2135758604355641587",
-"2026-12-23T15:25:06.000Z",
-87,
-8,
-8,
-4,
-18,
-18790,
-"SEMI-SHOCK: Goldman sachs is acquiring KraneShares. Wow, that's GS' 3rd ETF acquisition in like a year (that has to be record). KraneShares is $7b with almost all of it in $KWEB the china internet ETF, which charges 69bps = cash cow. Interesting.. https://t.co/Gon4FlCor4"
-],
-[
-"EricBalchunas",
-"2135757662109245913",
-"2026-12-23T15:21:21.000Z",
-37,
-1,
-8,
-1,
-3,
-9911,
-"The S&amp;P 500 needs its favorite stock back. The index misses Nvidia worse than the Eagles miss Jalen Hurts. Compounding SPY's returns on days Nvidia gained would have generated a return of about 98%, compared with a loss of roughly 42% on days the stock declined. \"the market vibe https://t.co/4CCH4K8Ujj"
-],
-[
 "WuBlockchain",
 "2137172289573822861",
 "2026-12-27T13:02:35.000Z",
@@ -1810,5 +1750,101 @@
 5,
 3747,
 "$RIOT extended the maturity of its $573M DDTL bridge financing from Dec 31 to Feb 28, 2027 in order to align with the timing of project financing for the Rockdale Data Center. \n\nInitial 96MW on track for delivery in Dec 2027 at Rockdale, with full 191 MWs by June 2028 \n\nContinue https://t.co/40YPxMyJgG"
+],
+[
+"WuBlockchain",
+"2138310190181261700",
+"2026-12-30T16:24:11Z",
+11,
+1,
+11,
+0,
+3,
+8261,
+"Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum’s execution layer, based on EIP-8141 (Frames). Significantly revised following feedback over the past month, the proposal aims to preserve the security properties and functionality of existing ECDSA EOAs, enable greater flexibility for multisigs, alternative signature algorithms and privacy protocols, and facilitate rapid deployment.\n\nThe proposal supports upgrading existing ECDSA EOAs to default accounts or creating default accounts without going through ECDSA, with a standardized PQ key-to-address derivation formula across all Frames-compatible chains. Users can customize authentication, execution logic and transaction structures, including multisigs combining leanSPHINCS, SLH-DSA and ML-DSA. The design also aims to maintain compatibility with existing offchain message signing mechanisms and lay the groundwork for censorship-resistant PQAI privacy protocols, low-gas signatures and proofs based on EIP-8288, and private account abstraction."
+],
+[
+"VitalikButerin",
+"2138306835966754872",
+"2026-12-30T16:10:52Z",
+301,
+52,
+60,
+7,
+20,
+19720,
+"Alpha EVM implementations of verifiers for major signature algorithms from @ncsgy, usable within EIP-8141:\n\nhttps://t.co/9B81WFQRXu\n\nVerification still ongoing.\n\nGas costs are in most cases only slightly above the calldata price floor (48 per byte for proof frames). The proposed f1600 opcode ( https://t.co/WIKoGZjRHP ) would push these costs significantly lower in many cases.\n\nNote that even these EVM implementations are ultimately short-term crutches, hopefully within 6 months we'll have EIP-8288 and you'll be able to get 20-40k gas cost (!!) for all signature algorithms by wrapping them with a leanPCS STARK."
+],
+[
+"VitalikButerin",
+"2138306704278475155",
+"2026-12-30T16:10:20Z",
+18,
+2,
+1,
+0,
+3,
+37350,
+"Alpha EVM implementations of verifiers for major signature algorithms, usable within EIP-8141:\n\nhttps://t.co/9B81WFRpN2\n\nVerification still ongoing.\n\nGas costs are in most cases only slightly above the calldata price floor (48 per byte for proof frames). The proposed f1600 opcode ( https://t.co/WIKoGZkpxn ) would push these costs significantly lower in many cases.\n\nNote that even these EVM implementations are ultimately short-term crutches, hopefully within 6 months we'll have EIP-8288 and you'll be able to get 20-40k gas cost (!!) for all signature algorithms by wrapping them with a leanPCS STARK."
+],
+[
+"VitalikButerin",
+"2138304053960679587",
+"2026-12-30T15:59:48Z",
+871,
+137,
+100,
+25,
+107,
+86457,
+"The proposal for upgrading Ethereum's execution layer to native PQAI-safe accounts is based around EIP-8141 (Frames). This proposal has been very significantly updated in response to feedback over the last month! This thread will explain the latest version.\n\nThe core goals of the PQAI account transition are:\n\n1. Continuity: there should be a PQAI-safe standard account that has the same security properties and functionality that we have with present-day ECDSA EOAs\n2. Generality: the design fits in naturally into a framework that enables much more flexibility and power for multisigs, other signature algorithms, privacy protocols, etc - basically, the long-time AA goals\n3. Implementability: it can be rolled out quickly\n\nFinally, we want (1) and (2) to fit together into a coherent schema, and not look like two separate sub-systems that everyone will have to have if statements between (like the status quo EOA vs SCW split)\n\nBasically, do the right thing both for today and for tomorrow.\n\nThe solution:\n\nEIP-8141\n+ an upgrade mechanism\n+ modularity\n+ well-chosen defaults\n\nIn diagram form:"
+],
+[
+"matthew_sigel",
+"2138296824930935213",
+"2026-12-30T15:31:05Z",
+101,
+6,
+4,
+4,
+12,
+14884,
+"*SPACEX, TESLA CUT OFF FROM ANTHROPIC AI MODELS: NYT"
+],
+[
+"lopp",
+"2138295929488748741",
+"2026-12-30T15:27:31Z",
+22,
+6,
+9,
+0,
+2,
+4119,
+"bloodmoney \nexnode\nrbitcoin\n\n3 from-scratch Bitcoin clients released in just the past 6 months. https://t.co/G2mdY4gkhi"
+],
+[
+"EleanorTerrett",
+"2138294760280297746",
+"2026-12-30T15:22:53Z",
+415,
+79,
+21,
+6,
+32,
+20476,
+"🚨NEW: The @NYDFS has finalized its stablecoin regulations to align with the GENIUS Act, which takes effect in 19 days.\n\nThe department says it’s preparing to submit its regulatory framework for federal certification and expects an expedited review pursuant to Section 4(c)(7) of the legislation.\n\nIt’s also updated its guidance to allow crypto firms with NYDFS-approved coin listing policies to list qualifying stablecoins without seeking approval for each individual coin."
+],
+[
+"matthew_sigel",
+"2138294365420498997",
+"2026-12-30T15:21:18Z",
+43,
+6,
+3,
+0,
+7,
+4591,
+"CEO of Axios says AI has lifted revenue per employee by 70% and supported growth without headcount expansion freeing up staff for higher-value task and reducing repetitive work.\nSays results so far include happier employees, new local journalism products, and some job creation. https://t.co/wJVzldnRjJ"
 ]
 ]

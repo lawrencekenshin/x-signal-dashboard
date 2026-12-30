@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:14:49Z",
+ "generated_at": "2026-12-30T19:14:17Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 34,
  "history_start": "2026-11-28",
@@ -162,9 +162,31 @@
    "usic": false,
    "why": "Multi-decade futures trader, Market Wizards interviewee, and author behind The Factor Report (classical charting).",
    "url": "https://x.com/PeterLBrandt",
-   "posts": 4,
-   "mentions": {},
-   "markets": []
+   "posts": 5,
+   "mentions": {
+    "SILVER": 1
+   },
+   "markets": [
+    {
+     "key": "SILVER",
+     "label": "Silver",
+     "group": "commodity",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-30T17:47:34Z",
+      "id": "2138331171285323809",
+      "url": "https://x.com/PeterLBrandt/status/2138331171285323809"
+     },
+     "reasons": [
+      "said bullish"
+     ],
+     "lean": "bull"
+    }
+   ]
   },
   {
    "handle": "bbands",
@@ -331,13 +353,12 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 28,
+   "posts": 26,
    "mentions": {
     "NDX": 8,
-    "SPX": 10,
+    "SPX": 9,
     "OIL": 3,
     "XLF": 1,
-    "SILVER": 1,
     "XLRE": 2,
     "XLK": 1
    },
@@ -374,7 +395,7 @@
    "usic": false,
    "why": "President of Spectra Markets; author of Alpha Trader and am/FX.",
    "url": "https://x.com/donnelly_brent",
-   "posts": 3,
+   "posts": 4,
    "mentions": {
     "USD": 1
    },
@@ -493,31 +514,11 @@
    "url": "https://x.com/VolSignals",
    "posts": 37,
    "mentions": {
-    "SPX": 16,
+    "SPX": 15,
     "SILVER": 1,
     "VIX": 2
    },
-   "markets": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-23T17:20:10Z",
-      "id": "2135787561347887615",
-      "url": "https://x.com/VolSignals/status/2135787561347887615"
-     },
-     "reasons": [
-      "said bought"
-     ],
-     "lean": "bull"
-    }
-   ]
+   "markets": []
   },
   {
    "handle": "pdicarlotrader",
@@ -529,15 +530,15 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 29,
+   "posts": 33,
    "mentions": {
     "NFLX": 3,
     "GOOGL": 2,
-    "SEMIS": 1,
-    "NVDA": 2,
-    "AMD": 1,
-    "INTC": 1,
-    "MU": 3,
+    "SEMIS": 2,
+    "NVDA": 3,
+    "AMD": 2,
+    "INTC": 2,
+    "MU": 4,
     "SPCX": 2,
     "HOOD": 5,
     "SNDK": 2,
@@ -546,9 +547,10 @@
     "CRWV": 1,
     "NBIS": 2,
     "IREN": 2,
-    "SPX": 2,
+    "SPX": 4,
     "SOFI": 2,
     "ASTS": 2,
+    "NDX": 3,
     "FPS": 1,
     "ZETA": 1,
     "GOOG": 1,
@@ -558,7 +560,6 @@
     "RIVN": 1,
     "SNAP": 1,
     "ONDS": 1,
-    "NDX": 1,
     "SHOP": 1,
     "NKE": 1,
     "AVGO": 1
@@ -870,7 +871,7 @@
    "usic": false,
    "why": "Veteran options/vol PM and former SPX market maker; founder of Kai Wealth / Kai Volatility (formerly Aegea). Dealer-flow, vanna/charm, and market-structure commentary.",
    "url": "https://x.com/jam_croissant",
-   "posts": 7,
+   "posts": 8,
    "mentions": {
     "OIL": 1,
     "USD": 1
@@ -921,7 +922,7 @@
    "usic": true,
    "why": "2019 U.S. Investing Championship stock-division winner (+60.9%); momentum and breakout trader.",
    "url": "https://x.com/LeifSoreide",
-   "posts": 3,
+   "posts": 4,
    "mentions": {
     "SEMIS": 1,
     "AVGO": 1
@@ -1613,6 +1614,31 @@
    "cues": []
   },
   {
+   "id": "2138338384695414822",
+   "url": "https://x.com/KillaXBT/status/2138338384695414822",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T18:16:13Z",
+   "text": "$BTC shorts are going to get annihilated in 2027. https://t.co/vAkk2hoqdF",
+   "engagement": 384,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136967811377319981",
    "url": "https://x.com/KillaXBT/status/2136967811377319981",
    "author": "KillaXBT",
@@ -1743,6 +1769,54 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2138331171285323809",
+   "url": "https://x.com/PeterLBrandt/status/2138331171285323809",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-30T17:47:34Z",
+   "text": "It never fails.\nPeople who were most bullish Silver above $90 last January will end up puking at the lows -- and they were swear to never trading Silver again\nThis happens in every parabolic bull run $SI_F https://t.co/q1vdA52XHK",
+   "engagement": 311,
+   "mentions": [
+    {
+     "key": "SILVER",
+     "label": "Silver",
+     "group": "commodity",
+     "yahoo": "SI=F",
+     "how": "Silver"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SILVER",
+     "label": "Silver",
+     "group": "commodity",
+     "yahoo": "SI=F",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bullish"
+     ],
+     "how": [
+      "Silver"
+     ],
+     "bull_score": 2,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    }
+   ]
   },
   {
    "id": "2136941523518267841",
@@ -2229,31 +2303,6 @@
    "cues": []
   },
   {
-   "id": "2135800376158822442",
-   "url": "https://x.com/KillaXBT/status/2135800376158822442",
-   "author": "KillaXBT",
-   "name": "Killa",
-   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
-   "style": "crypto",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-23T18:11:05Z",
-   "text": "Pretty much, large institutions have been accumulating since the 60K lows, which have been tested.\n\nInevitably, once $BTC breaks out of this range, you already know exactly where we're heading next.\n\nAt the end of the day, it's a matter of wealth transfer. The patient are https://t.co/sRfsKYj9mR",
-   "engagement": 230,
-   "mentions": [
-    {
-     "key": "BTC",
-     "label": "Bitcoin",
-     "group": "crypto",
-     "yahoo": "BTC-USD",
-     "how": "$BTC"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2134699083398819865",
    "url": "https://x.com/OliverKell_/status/2134699083398819865",
    "author": "OliverKell_",
@@ -2265,6 +2314,23 @@
    "usic": true,
    "created_at": "2026-12-20T17:14:56Z",
    "text": "Focused on software and other stuff near hgihs....have PANW CRWD PLTR.  If mkt can hold it together want to increase PLTR. NET extended but on the highs if can chop a little bit. https://t.co/TypMfokm17",
+   "engagement": 224,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138341334671077673",
+   "url": "https://x.com/pdicarlotrader/status/2138341334671077673",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T18:27:57Z",
+   "text": "I can’t believe I even have to say this but…\n\nIf you are worried about being wrong DO NOT follow me \n\nI don’t know a single person who has 100% win rate long term\n\nI do not want anyone in my network who is unrealistic",
    "engagement": 224,
    "mentions": [],
    "stances": [],
@@ -2647,54 +2713,6 @@
    "cues": []
   },
   {
-   "id": "2135787561347887615",
-   "url": "https://x.com/VolSignals/status/2135787561347887615",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "style": "vol",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-23T17:20:10Z",
-   "text": "Somebody just spent about $1 MILLION on S&amp;P call spreads that pay $50 MILLION if we're above 7800 in three weeks..\n\n5,000 of the Jan 15 7700 / 7800 call spread, bought on the floor a little after 10 this morning\n\n(short thread) https://t.co/0yn72oYRYN",
-   "engagement": 171,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P"
-    }
-   ],
-   "stances": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought"
-     ],
-     "how": [
-      "S&P"
-     ],
-     "bull_score": 3,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
-  },
-  {
    "id": "2137662372915376329",
    "url": "https://x.com/pdicarlotrader/status/2137662372915376329",
    "author": "pdicarlotrader",
@@ -2883,6 +2901,59 @@
      "group": "stock",
      "yahoo": "IREN",
      "how": "$IREN"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138342574276448534",
+   "url": "https://x.com/pdicarlotrader/status/2138342574276448534",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T18:32:52Z",
+   "text": "🚨 Semiconductor Deep Dive\n\n$NVDA $MU $AMD $INTC still haven't confirmed a bottom.\n\nBut 2 names have.\n\nYou asked for an update, so here it is: why these 4 aren't there yet, and the 2 that meet all THREE of my criteria.\n\nWatch Now 👇 https://t.co/yDBEskUshW",
+   "engagement": 151,
+   "mentions": [
+    {
+     "key": "SEMIS",
+     "label": "Semiconductors",
+     "group": "sector",
+     "yahoo": "SMH",
+     "how": "Semiconductor"
+    },
+    {
+     "key": "NVDA",
+     "label": "NVIDIA",
+     "group": "stock",
+     "yahoo": "NVDA",
+     "how": "$NVDA"
+    },
+    {
+     "key": "MU",
+     "label": "MU",
+     "group": "stock",
+     "yahoo": "MU",
+     "how": "$MU"
+    },
+    {
+     "key": "AMD",
+     "label": "AMD",
+     "group": "stock",
+     "yahoo": "AMD",
+     "how": "$AMD"
+    },
+    {
+     "key": "INTC",
+     "label": "INTC",
+     "group": "stock",
+     "yahoo": "INTC",
+     "how": "$INTC"
     }
    ],
    "stances": [],
@@ -3438,6 +3509,38 @@
    "cues": []
   },
   {
+   "id": "2138337185937961464",
+   "url": "https://x.com/pdicarlotrader/status/2138337185937961464",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T18:11:28Z",
+   "text": "So far the retest is playing out as expected \n\nVideo update coming soon $QQQ $SPY https://t.co/YG9kysix7U",
+   "engagement": 107,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "$SPY"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "$QQQ"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2137375486506352662",
    "url": "https://x.com/pdicarlotrader/status/2137375486506352662",
    "author": "pdicarlotrader",
@@ -3573,6 +3676,23 @@
    "usic": false,
    "created_at": "2026-12-29T13:56:01Z",
    "text": "The OODA loop (Observe, Orient, Decide, Act) is a continuous decision-making framework developed by U.S. Air Force Colonel John Boyd to help people and organizations adapt faster than changing conditions or rivals.\nIf you're interested, look it up. https://t.co/EUrYiK0kXd",
+   "engagement": 99,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138347298169999510",
+   "url": "https://x.com/LeifSoreide/status/2138347298169999510",
+   "author": "LeifSoreide",
+   "name": "Leif Soreide",
+   "avatar": "https://pbs.twimg.com/profile_images/2087339107676463104/v_Pmwiia_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": true,
+   "created_at": "2026-12-30T18:51:39Z",
+   "text": "My resolution for 2027: trade the strongest themes, not just the best patterns.\n\nToday is a good example. If I'm not in cybersecurity and software, this is a much harder market to trade.\n\nThe pattern gets me in. The theme makes it work. Think beyond the pattern.",
    "engagement": 99,
    "mentions": [],
    "stances": [],
@@ -4455,6 +4575,38 @@
    "cues": []
   },
   {
+   "id": "2138349412204020078",
+   "url": "https://x.com/pdicarlotrader/status/2138349412204020078",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T19:00:03Z",
+   "text": "The next week is MAKE or BREAK for the market. $SPY $QQQ \n\nWe're pulling back toward Daily Smart Money Support.\n\nThat's not a bad thing.\n\n...Yet.\n\nIn this video, I break down the entire setup and EXACTLY what would cause one more sell-off. https://t.co/uKYdUJCWJE",
+   "engagement": 69,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "$SPY"
+    },
+    {
+     "key": "NDX",
+     "label": "Nasdaq 100",
+     "group": "us_index",
+     "yahoo": "^NDX",
+     "how": "$QQQ"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136822831568568441",
    "url": "https://x.com/JC_ParetsX/status/2136822831568568441",
    "author": "JC_ParetsX",
@@ -4712,6 +4864,23 @@
    "cues": []
   },
   {
+   "id": "2138330684292776440",
+   "url": "https://x.com/donnelly_brent/status/2138330684292776440",
+   "author": "donnelly_brent",
+   "name": "Brent Donnelly",
+   "avatar": "https://pbs.twimg.com/profile_images/1674499621949698050/UiRmZt4h_bigger.jpg",
+   "style": "fx",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T17:45:38Z",
+   "text": "Update on the cyber bull market narrative cycle. This is my subjective analysis based on skyrocketing media coverage and BUG+HACK volumes. Probably getting close to the Icarus print @TgMacro is looking for.\n\nChart is HACK panel 1, stories about cybersecurity panel 2, HACK + BUG https://t.co/hVeI4gbrms https://t.co/0ETSSgtYoT",
+   "engagement": 64,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2137311336312750350",
    "url": "https://x.com/VolSignals/status/2137311336312750350",
    "author": "VolSignals",
@@ -4748,6 +4917,23 @@
    "usic": false,
    "created_at": "2026-12-30T16:26:01Z",
    "text": "the big call spread book is heavily underwater and continues to add daily https://t.co/7UaeO15o29",
+   "engagement": 63,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138331028947443822",
+   "url": "https://x.com/jam_croissant/status/2138331028947443822",
+   "author": "jam_croissant",
+   "name": "Cem Karsan",
+   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T17:47:00Z",
+   "text": "On a yearly chart, 2026 looks like nothing happened.\n\n@NoelSmith, Kai Asset Management's new co-CIO, shows how much movement that flat number hides.\n\nOur full 2026 year in review on U Got Options 👇\nhttps://t.co/SorOabNs9w https://t.co/igOdQhurKb",
    "engagement": 63,
    "mentions": [],
    "stances": [],
@@ -5660,6 +5846,23 @@
    "usic": false,
    "created_at": "2026-12-28T18:18:52Z",
    "text": "GIS:  One of the top shares today with best short term relative strength. Weeklies interesting! https://t.co/BGQA696EIK",
+   "engagement": 43,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138332050851868925",
+   "url": "https://x.com/VolSignals/status/2138332050851868925",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T17:51:03Z",
+   "text": "current read on intraday price action https://t.co/We6ReiwkEV",
    "engagement": 43,
    "mentions": [],
    "stances": [],
@@ -8039,31 +8242,6 @@
    ]
   },
   {
-   "id": "2135809414997397940",
-   "url": "https://x.com/sentimentrader/status/2135809414997397940",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-23T18:47:00Z",
-   "text": "It is not just silver. In this same seasonal window for broad commodities, years with gains of 9% or more have outnumbered years with losses that large 20 to 4. The average gain ran 1.65 times the average loss. https://t.co/URYdh4sSor https://t.co/aAWMDXDQYy",
-   "engagement": 12,
-   "mentions": [
-    {
-     "key": "SILVER",
-     "label": "Silver",
-     "group": "commodity",
-     "yahoo": "SI=F",
-     "how": "silver"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2137381263141167390",
    "url": "https://x.com/trendforce/status/2137381263141167390",
    "author": "trendforce",
@@ -8102,31 +8280,6 @@
    "text": "Smart Money / Dumb Money Confidence (Dec 24)\n\n• Smart Money 0.49 | Neutral\n• Dumb Money 0.55 | Neutral\n\nSee whether investor confidence supports the latest market move: https://t.co/AWesh3uLyW https://t.co/2EMrgdQqLQ",
    "engagement": 11,
    "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2135786764212089282",
-   "url": "https://x.com/sentimentrader/status/2135786764212089282",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-23T17:17:00Z",
-   "text": "Our SentimenTrader Fear &amp; Greed Model is built on CNN's framework, but with different data. A year after past reversals from extreme fear back above 51%, the S&amp;P 500 was higher in 22 of 28 cases, averaging +8.7%. https://t.co/SV6rhnHJvv https://t.co/OHa2Cn7hjq",
-   "engagement": 11,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "S&P 500"
-    }
-   ],
    "stances": [],
    "cues": []
   },
@@ -10371,11 +10524,59 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 217,
+    "posts": 218,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2138339104982991110",
+    "url": "https://x.com/NikkeiAsia/status/2138339104982991110",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-30T18:19:05Z",
+    "text": "SMFG's acquisition of India's Yes Bank adds 'final piece' of Asia strategy\nhttps://t.co/1SYbl214gR",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138336561229967410",
+    "url": "https://x.com/NikkeiAsia/status/2138336561229967410",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-30T18:08:59Z",
+    "text": "Japan 'very well positioned' in AI data center optical tech: AWS exec\nhttps://t.co/dqaOCNpe9G",
+    "engagement": 7,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138334070325059868",
+    "url": "https://x.com/NikkeiAsia/status/2138334070325059868",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-30T17:59:05Z",
+    "text": "Japan spouse, child visa wait times stretch past 120 days as scrutiny grows\nhttps://t.co/CswSUvhyPP",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138313916941758663",
     "url": "https://x.com/NikkeiAsia/status/2138313916941758663",
@@ -16249,38 +16450,6 @@
     "original_text": ""
    },
    {
-    "id": "2135804072095633629",
-    "url": "https://x.com/NikkeiAsia/status/2135804072095633629",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-23T18:25:46Z",
-    "text": "From Trump to Takaichi, populist politics take toll on national strength\nhttps://t.co/SSG3DlAj6z",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135788972840239519",
-    "url": "https://x.com/NikkeiAsia/status/2135788972840239519",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-23T17:25:46Z",
-    "text": "Myanmar military touts halt to offensives for 2 days over Christmas\nhttps://t.co/xrQcCoYC7G",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2135199768486047852",
     "url": "https://x.com/YonhapNews/status/2135199768486047852",
     "author": "YonhapNews",
@@ -16324,7 +16493,7 @@
    "proxy_note": "priced via ^GSPC",
    "mentions": 48,
    "traders_mentioning": 11,
-   "bull": 3,
+   "bull": 2,
    "bear": 1,
    "neutral": 1,
    "bulls": [
@@ -16332,12 +16501,6 @@
      "handle": "JC_ParetsX",
      "name": "J.C. Parets",
      "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
-     "lean": "bull"
-    },
-    {
-     "handle": "VolSignals",
-     "name": "VolSignals",
-     "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
      "lean": "bull"
     },
     {
@@ -16363,8 +16526,8 @@
      "lean": "neutral"
     }
    ],
-   "score": 0.4,
-   "flag": null,
+   "score": 0.25,
+   "flag": "split",
    "price": {
     "date": "2026-12-30",
     "close": 7346.6699
@@ -16377,7 +16540,7 @@
    "always": true,
    "yahoo": "^NDX",
    "proxy_note": "priced via ^NDX",
-   "mentions": 22,
+   "mentions": 24,
    "traders_mentioning": 6,
    "bull": 2,
    "bear": 0,
@@ -16499,7 +16662,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 23,
+   "mentions": 24,
    "traders_mentioning": 7,
    "bull": 2,
    "bear": 0,
@@ -16578,7 +16741,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 15,
+   "mentions": 16,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -16711,13 +16874,20 @@
    "proxy_note": "priced via SI=F",
    "mentions": 4,
    "traders_mentioning": 4,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "neutral": 0,
-   "bulls": [],
+   "bulls": [
+    {
+     "handle": "PeterLBrandt",
+     "name": "The Factor Report",
+     "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
    "bears": [],
    "neutrals": [],
-   "score": 0.0,
+   "score": 1.0,
    "flag": null,
    "price": {
     "date": "2026-12-30",
@@ -17052,7 +17222,7 @@
    "always": false,
    "yahoo": "AMD",
    "proxy_note": null,
-   "mentions": 2,
+   "mentions": 3,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -17074,7 +17244,7 @@
    "always": false,
    "yahoo": "INTC",
    "proxy_note": null,
-   "mentions": 2,
+   "mentions": 3,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -17096,7 +17266,7 @@
    "always": false,
    "yahoo": "MU",
    "proxy_note": null,
-   "mentions": 10,
+   "mentions": 11,
    "traders_mentioning": 3,
    "bull": 0,
    "bear": 0,
@@ -18340,31 +18510,31 @@
    "traders": 2
   },
   {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 23,
-   "traders": 7
-  },
-  {
    "key": "NDX",
    "label": "Nasdaq 100",
    "group": "us_index",
-   "n": 22,
+   "n": 24,
    "traders": 6
+  },
+  {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 24,
+   "traders": 7
   },
   {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 15,
+   "n": 16,
    "traders": 4
   },
   {
    "key": "MU",
    "label": "MU",
    "group": "stock",
-   "n": 10,
+   "n": 11,
    "traders": 3
   },
   {
@@ -18501,6 +18671,13 @@
    "traders": 2
   },
   {
+   "key": "AMD",
+   "label": "AMD",
+   "group": "stock",
+   "n": 3,
+   "traders": 2
+  },
+  {
    "key": "ANF",
    "label": "ANF",
    "group": "stock",
@@ -18511,6 +18688,13 @@
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
+   "n": 3,
+   "traders": 2
+  },
+  {
+   "key": "INTC",
+   "label": "INTC",
+   "group": "stock",
    "n": 3,
    "traders": 2
   },
@@ -18543,13 +18727,6 @@
    "traders": 2
   },
   {
-   "key": "AMD",
-   "label": "AMD",
-   "group": "stock",
-   "n": 2,
-   "traders": 2
-  },
-  {
    "key": "ASTS",
    "label": "ASTS",
    "group": "stock",
@@ -18569,13 +18746,6 @@
    "group": "stock",
    "n": 2,
    "traders": 1
-  },
-  {
-   "key": "INTC",
-   "label": "INTC",
-   "group": "stock",
-   "n": 2,
-   "traders": 2
   },
   {
    "key": "IREN",
@@ -20618,7 +20788,7 @@
      },
      {
       "key": "SPX",
-      "n": 10,
+      "n": 9,
       "lean": null
      },
      {
@@ -21325,8 +21495,8 @@
      },
      {
       "key": "SPX",
-      "n": 16,
-      "lean": "bull"
+      "n": 15,
+      "lean": null
      },
      {
       "key": "BTC",
@@ -21426,7 +21596,7 @@
      },
      {
       "key": "SPX",
-      "n": 2,
+      "n": 4,
       "lean": null
      },
      {
@@ -21436,22 +21606,22 @@
      },
      {
       "key": "SEMIS",
-      "n": 1,
+      "n": 2,
       "lean": "bull"
      },
      {
       "key": "NDX",
-      "n": 1,
+      "n": 3,
       "lean": "bull"
      },
      {
       "key": "NVDA",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
       "key": "MU",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
@@ -24179,6 +24349,35 @@
    "excerpt": "Either we are going to see the quickest bottom formation in history, with $BTC essentially V shape recovering from the lows and pushing up in Q1 next year. \n\nOR we are going to range at the lows, meaning our bull market is put on hold due t"
   },
   {
+   "post_id": "2138331171285323809",
+   "url": "https://x.com/PeterLBrandt/status/2138331171285323809",
+   "author": "PeterLBrandt",
+   "name": "The Factor Report",
+   "avatar": "https://pbs.twimg.com/profile_images/1818975493909102592/qg-ZI8ES_bigger.jpg",
+   "created_at": "2026-12-30T17:47:34Z",
+   "key": "SILVER",
+   "label": "Silver",
+   "group": "commodity",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bullish"
+   ],
+   "yahoo": "SI=F",
+   "proxy_note": "priced via SI=F",
+   "price_then": {
+    "date": "2026-12-30",
+    "close": 40.88
+   },
+   "price_now": {
+    "date": "2026-12-30",
+    "close": 40.88
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "It never fails.\nPeople who were most bullish Silver above $90 last January will end up puking at the lows -- and they were swear to never trading Silver again\nThis happens in every parabolic bull run $SI_F https://t.co/q1vdA52XHK"
+  },
+  {
    "post_id": "2136941523518267841",
    "url": "https://x.com/KillaXBT/status/2136941523518267841",
    "author": "KillaXBT",
@@ -24438,35 +24637,6 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "Nasdaq futures $NQ_F has been stuck under the 🔴⚓️VWAP from the ATH since the market peaked in October\n\nHere are the bullish scenarios\n- break thru that VWAP without pullback (seems unlikely)\n- pull back to the 🟣⚓️VWAP from the Dec low, carv"
-  },
-  {
-   "post_id": "2135787561347887615",
-   "url": "https://x.com/VolSignals/status/2135787561347887615",
-   "author": "VolSignals",
-   "name": "VolSignals",
-   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
-   "created_at": "2026-12-23T17:20:10Z",
-   "key": "SPX",
-   "label": "S&P 500",
-   "group": "us_index",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought"
-   ],
-   "yahoo": "^GSPC",
-   "proxy_note": "priced via ^GSPC",
-   "price_then": {
-    "date": "2026-12-23",
-    "close": 7378.4399
-   },
-   "price_now": {
-    "date": "2026-12-30",
-    "close": 7346.6699
-   },
-   "pct": -0.43,
-   "aligned": false,
-   "excerpt": "Somebody just spent about $1 MILLION on S&amp;P call spreads that pay $50 MILLION if we're above 7800 in three weeks..\n\n5,000 of the Jan 15 7700 / 7800 call spread, bought on the floor a little after 10 this morning\n\n(short thread) https://"
   },
   {
    "post_id": "2137662372915376329",
@@ -56354,14 +56524,13 @@
    "date": "2026-12-31",
    "markets": {
     "SPX": {
-     "bull": 3,
+     "bull": 2,
      "bear": 1,
      "neutral": 1,
-     "score": 0.4,
+     "score": 0.25,
      "mentions": 48,
      "traders": {
       "JC_ParetsX": "bull",
-      "VolSignals": "bull",
       "Trader_mcaruso": "bull",
       "KillaXBT": "bear",
       "dubidubabap": "neutral"
@@ -56372,7 +56541,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.667,
-     "mentions": 22,
+     "mentions": 24,
      "traders": {
       "alphatrends": "bull",
       "pdicarlotrader": "bull",
@@ -56412,7 +56581,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 23,
+     "mentions": 24,
      "traders": {
       "pdicarlotrader": "bull",
       "dubidubabap": "bull"
@@ -56439,7 +56608,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 15,
+     "mentions": 16,
      "traders": {}
     },
     "PANW": {
@@ -56480,12 +56649,14 @@
      }
     },
     "SILVER": {
-     "bull": 0,
+     "bull": 1,
      "bear": 0,
      "neutral": 0,
-     "score": 0.0,
+     "score": 1.0,
      "mentions": 4,
-     "traders": {}
+     "traders": {
+      "PeterLBrandt": "bull"
+     }
     },
     "OIL": {
      "bull": 1,
@@ -56605,7 +56776,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 3,
      "traders": {}
     },
     "INTC": {
@@ -56613,7 +56784,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 3,
      "traders": {}
     },
     "MU": {
@@ -56621,7 +56792,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 10,
+     "mentions": 11,
      "traders": {}
     },
     "SPCX": {
@@ -57529,5 +57700,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-30T17:13:32Z"
+ "desk_updated": "2026-12-30T19:14:13Z"
 }

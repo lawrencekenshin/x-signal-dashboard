@@ -816,30 +816,6 @@
 "The METR report on AI safety at Anthropic has a central tension.\n\nOn one hand, they found no new major safety incident and rates of blatant misbehavior were falling. On the other, it is full of anxiety that detecting misalignment is becoming difficult even as models get better. https://t.co/STRKh6xCl4"
 ],
 [
-"fchollet",
-"2135569365575844226",
-"2026-12-23T02:53:08Z",
-69,
-5,
-4,
-0,
-30,
-3723,
-"The unreasonable effectiveness of discrete tokenization is one of the great mysteries of neural language models.\n\nTransformers are pretty good at learning patterns, so you'd expect them to be able to learn from raw byte sequences, right? And sure, they can, but in practice it takes 7-10x more compute to reach a given BPB from bytes than from tokens, everything else being equal.\n\nPretty crazy gap given how simple tokenization is. There is really something magical about chunking data into discrete symbols based on information theoretical rules (as opposed to learned vectors).\n\nNow what if... this magical principle could be generalized... beyond the first layer? 🤔"
-],
-[
-"emollick",
-"2135558772370059530",
-"2026-12-23T02:11:02Z",
-38,
-3,
-18,
-0,
-21,
-8466,
-"I asked Opus 5.6 for a new translation of Cavafy's 1904 poem \"Waiting for the Barbarians\" (the best poem about ASI yet obviously not written about ASI) in a video.\n\nIt developed a stunning Byzantine mosaic animation, though still has the AI weakness of showing what it is telling. https://t.co/Gg9w8BEAFR"
-],
-[
 "sama",
 "2135179055028662577",
 "2026-12-22T01:02:11.000Z",
@@ -1174,5 +1150,17 @@
 88,
 19582,
 "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predictions https://t.co/WxJGyjDfD1"
+],
+[
+"simonw",
+"2138085313545457866",
+"2026-12-30T01:30:37Z",
+485,
+15,
+97,
+11,
+68,
+15728,
+"Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had"
 ]
 ]

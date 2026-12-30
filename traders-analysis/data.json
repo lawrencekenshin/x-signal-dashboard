@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:07:22Z",
+ "generated_at": "2026-12-30T03:12:23Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 33,
  "history_start": "2026-11-28",
@@ -555,13 +555,10 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 31,
+   "posts": 30,
    "mentions": {
-    "ASTS": 3,
-    "NOK": 1,
-    "GOOGL": 3,
-    "AMZN": 1,
     "NFLX": 3,
+    "GOOGL": 2,
     "SEMIS": 1,
     "NVDA": 2,
     "AMD": 1,
@@ -577,6 +574,7 @@
     "IREN": 2,
     "SPX": 2,
     "SOFI": 2,
+    "ASTS": 2,
     "FPS": 1,
     "ZETA": 1,
     "GOOG": 1,
@@ -592,26 +590,6 @@
     "AVGO": 1
    },
    "markets": [
-    {
-     "key": "ASTS",
-     "label": "ASTS",
-     "group": "stock",
-     "bull": 2,
-     "bear": 0,
-     "neutral": 0,
-     "latest": {
-      "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-23T20:35:40.000Z",
-      "id": "2135836761062343009",
-      "url": "https://x.com/pdicarlotrader/status/2135836761062343009"
-     },
-     "reasons": [
-      "said bullish",
-      "described a bounce"
-     ],
-     "lean": "bull"
-    },
     {
      "key": "HOOD",
      "label": "HOOD",
@@ -704,6 +682,26 @@
      },
      "reasons": [
       "mentioned a breakout"
+     ],
+     "lean": "bull"
+    },
+    {
+     "key": "ASTS",
+     "label": "ASTS",
+     "group": "stock",
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "latest": {
+      "stance": "bull",
+      "confidence": "high",
+      "created_at": "2026-12-23T20:35:40.000Z",
+      "id": "2135836761062343009",
+      "url": "https://x.com/pdicarlotrader/status/2135836761062343009"
+     },
+     "reasons": [
+      "said bullish",
+      "described a bounce"
      ],
      "lean": "bull"
     },
@@ -1100,7 +1098,7 @@
    "usic": false,
    "why": "Tech equity analyst with 20 years in research and industry, posting from Hong Kong.",
    "url": "https://x.com/sssjeffpu",
-   "posts": 0,
+   "posts": 1,
    "mentions": {},
    "markets": []
   },
@@ -1150,19 +1148,20 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 34,
+   "posts": 35,
    "mentions": {
     "SEMIS": 12,
     "NVDA": 6,
     "ANT": 5,
     "SPX": 7,
     "NDX": 6,
-    "KOSPI": 9,
+    "KOSPI": 8,
     "PYPL": 1,
     "SPCX": 3,
     "TSLA": 2,
     "KRW": 5,
     "GOLD": 1,
+    "MSFT": 1,
     "DJI": 2,
     "RUT": 2,
     "VIX": 2,
@@ -1863,75 +1862,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2135546933821517857",
-   "url": "https://x.com/pdicarlotrader/status/2135546933821517857",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-23T01:24:00Z",
-   "text": "Four big names just flipped bullish on the Smart Money Bands today:\n\n$ASTS • $NOK • $GOOGL • $AMZN\n\nAll four are flashing the same early bottom signals. \n\nHere's the exact setup on each chart: https://t.co/EH5di9ihje",
-   "engagement": 277,
-   "mentions": [
-    {
-     "key": "ASTS",
-     "label": "ASTS",
-     "group": "stock",
-     "yahoo": "ASTS",
-     "how": "$ASTS"
-    },
-    {
-     "key": "NOK",
-     "label": "NOK",
-     "group": "stock",
-     "yahoo": "NOK",
-     "how": "$NOK"
-    },
-    {
-     "key": "GOOGL",
-     "label": "GOOGL",
-     "group": "stock",
-     "yahoo": "GOOGL",
-     "how": "$GOOGL"
-    },
-    {
-     "key": "AMZN",
-     "label": "AMZN",
-     "group": "stock",
-     "yahoo": "AMZN",
-     "how": "$AMZN"
-    }
-   ],
-   "stances": [
-    {
-     "key": "ASTS",
-     "label": "ASTS",
-     "group": "stock",
-     "yahoo": "ASTS",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bullish"
-     ],
-     "how": [
-      "$ASTS"
-     ],
-     "bull_score": 2,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bullish",
-     "match": "bullish"
-    }
-   ]
   },
   {
    "id": "2135865254219530574",
@@ -6347,6 +6277,23 @@
    "cues": []
   },
   {
+   "id": "2138092342498542040",
+   "url": "https://x.com/sssjeffpu/status/2138092342498542040",
+   "author": "sssjeffpu",
+   "name": "Jeff Pu",
+   "avatar": "https://pbs.twimg.com/profile_images/2048006517694316545/6EgTi-2C_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T01:58:32Z",
+   "text": "Trendforce No.1 memory research. 1Q27 DRAM +3-8% QoQ, NAND -3-8%. In line with the direction of our earlier DRAM pricing cuts while weaker for NAND \n\n#trendforce #DRAM #NAND https://t.co/M7Wjdn0pvg",
+   "engagement": 33,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136794178474672182",
    "url": "https://x.com/Chartfest1/status/2136794178474672182",
    "author": "Chartfest1",
@@ -7296,31 +7243,6 @@
      "match": "bullish"
     }
    ]
-  },
-  {
-   "id": "2135547774183829946",
-   "url": "https://x.com/dubidubabap/status/2135547774183829946",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-23T01:27:20Z",
-   "text": "Looking at Coupang, I think there is one aspect of human nature you must always keep in mind when running a business or investing in a company: people fundamentally hate hassle. These days I rarely go out shopping—most household items I just order on Coupang. Going to a supermarket means getting dressed, driving out, parking, finding items, checking out, and carrying everything back home. With Coupang, a few taps while lying down puts it at your door the next day, and many items are even cheaper than offline despite delivery. For hypermarkets, an even more fatal problem follows: previously, you went to buy detergent and ended up picking up snacks, beer, and other items, spending 100,000 won. Now ordering detergent on Coupang eliminates the reason to visit the store at all, erasing the chance to sell everything else. Coupang's rise to #1 in Korea's parcel delivery market in 2024 came from reading this human nature accurately and pouring massive capital into logistics infrastructure. Convenience also has a powerful trait: once people get used to it, they fiercely resist going back to the old inconvenience—true of smartphones, mobile payments, delivery apps, online shopping, and now AI. When evaluating any new technology or business, ask: what hassle does it remove, how much time and effort does it save, and can someone who tries it ever go back to the old way? Human aversion to hassle is a massive market that will never disappear.",
-   "engagement": 20,
-   "mentions": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "how": "Korea"
-    }
-   ],
-   "stances": [],
-   "cues": []
   },
   {
    "id": "2136140001960247607",
@@ -8373,6 +8295,31 @@
    "text": "I trade them when SA for them says they are likely to work. https://t.co/aHd3xrV99h",
    "engagement": 10,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138103855250551206",
+   "url": "https://x.com/dubidubabap/status/2138103855250551206",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T02:44:17Z",
+   "text": "Microsoft ($MSFT) AI CEO Mustafa Suleyman published 15 predictions about AI in 2027.\n\nHe expects that by the end of 2027 an AI smarter and more capable than any human on Earth will emerge.\n\nEven he, after 17 years working on AI development, said he is deeply shocked by the current pace of progress, and [the most ... in human history] (post continues at the link)",
+   "engagement": 10,
+   "mentions": [
+    {
+     "key": "MSFT",
+     "label": "MSFT",
+     "group": "stock",
+     "yahoo": "MSFT",
+     "how": "$MSFT"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -10002,6 +9949,23 @@
    "cues": []
   },
   {
+   "id": "2138090673987534898",
+   "url": "https://x.com/dubidubabap/status/2138090673987534898",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-30T01:51:55Z",
+   "text": "Watching Tibo reset GPT usage limits day after day, I think OpenAI is running its business really smartly.\n\nFor 5 days now I've been running GPT-6.3 Astra on the Pro plan set to Max at 1.5x speed, and I'm only barely using up the reset limit within a day.\n\nAt first I thought, 'How could I possibly use all this in one day...' (post continues at the link)",
+   "engagement": 2,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136234614914199993",
    "url": "https://x.com/dubidubabap/status/2136234614914199993",
    "author": "dubidubabap",
@@ -10228,7 +10192,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 44,
+    "posts": 45,
     "category": "media"
    },
    {
@@ -10250,7 +10214,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 52,
+    "posts": 53,
     "category": "media"
    },
    {
@@ -10272,11 +10236,91 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 243,
+    "posts": 241,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2138104259442794876",
+    "url": "https://x.com/NikkeiAsia/status/2138104259442794876",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-30T02:45:54Z",
+    "text": "Huawei to expand AI market share in 2027 amid geopolitical uncertainty\nhttps://t.co/SacYAPWQpX",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138089347354092018",
+    "url": "https://x.com/JoongAngDaily/status/2138089347354092018",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-30T01:46:38Z",
+    "text": "Taiwan will pay up to 5,000 Taiwan dollars ($150) for children through age 18 as it confronts a record-low birth rate and rapid aging. \n\nhttps://t.co/VEwdxu8WHH",
+    "engagement": 11,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138089135197802914",
+    "url": "https://x.com/NikkeiAsia/status/2138089135197802914",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-30T01:45:48Z",
+    "text": "Private credit manager Benefit Street sees no AI bubble contagion risk\nhttps://t.co/LlBs8yFYIY",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138087125929414838",
+    "url": "https://x.com/Focus_Taiwan/status/2138087125929414838",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-30T01:37:49Z",
+    "text": "Taiwan's military said Wednesday that two of its F-16V (Block 20) jets collided at a U.S. Air National Guard base on Tuesday, damaging both aircraft but causing no injuries.\nhttps://t.co/hYTB2rrCuR",
+    "engagement": 34,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138086508988940567",
+    "url": "https://x.com/JoongAngDaily/status/2138086508988940567",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-30T01:35:22Z",
+    "text": "The Japanese defense minister is looking to visit Seoul to meet his Korean counterpart around Jan. 12 next year, four days after the Korean president and Japanese prime minister are expected to hold a summit in Japan as part of their shuttle diplomacy.\n\nhttps://t.co/1BeaFxUN8p",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138075292136833489",
     "url": "https://x.com/TheKoreaHerald/status/2138075292136833489",
@@ -16630,86 +16674,6 @@
     "original_text": ""
    },
    {
-    "id": "2135572194537136615",
-    "url": "https://x.com/NikkeiAsia/status/2135572194537136615",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-23T03:04:22Z",
-    "text": "Chips vs. rare earths: Can the U.S.-China trade truce survive Washington's latest crackdown?\nhttps://t.co/hHk1ZjO6e5",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135570113981993420",
-    "url": "https://x.com/JoongAngDaily/status/2135570113981993420",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-23T02:56:06Z",
-    "text": "Getting to Mar-a-Lago Club was President Lee Jae Myung’s only achievement at his summit with U.S. President Donald Trump on Friday, a former senior diplomat said, adding to growing criticism over what Korea gained from the leaders’ latest meeting.\n\nhttps://t.co/LrsijId9BA",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135569817520181568",
-    "url": "https://x.com/NikkeiAsia/status/2135569817520181568",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-23T02:54:56Z",
-    "text": "Revenue at the company behind Pokemon trading cards has quadrupled in five years. Now the Japanese entertainment giant is turning to India for growth.\nhttps://t.co/UdQSeEPpYy https://t.co/hx1My6MxEO",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135567516202140072",
-    "url": "https://x.com/NikkeiAsia/status/2135567516202140072",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-23T02:45:47Z",
-    "text": "LG, SK vie to lead South Korea's sovereign AI effort\nhttps://t.co/ZgbC4eUmJg",
-    "engagement": 5,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135552413431980181",
-    "url": "https://x.com/NikkeiAsia/status/2135552413431980181",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-23T01:45:46Z",
-    "text": "London bets on Kazakh and Uzbek state giants to end IPO drought\nhttps://t.co/lVmQrVkEW0",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2135199768486047852",
     "url": "https://x.com/YonhapNews/status/2135199768486047852",
     "author": "YonhapNews",
@@ -17311,7 +17275,7 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 10,
+   "mentions": 9,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -17429,108 +17393,6 @@
    }
   },
   {
-   "key": "ASTS",
-   "label": "ASTS",
-   "group": "stock",
-   "always": false,
-   "yahoo": "ASTS",
-   "proxy_note": null,
-   "mentions": 3,
-   "traders_mentioning": 1,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-29",
-    "close": 26.66
-   }
-  },
-  {
-   "key": "NOK",
-   "label": "NOK",
-   "group": "stock",
-   "always": false,
-   "yahoo": "NOK",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-29",
-    "close": 8.228
-   }
-  },
-  {
-   "key": "GOOGL",
-   "label": "GOOGL",
-   "group": "stock",
-   "always": false,
-   "yahoo": "GOOGL",
-   "proxy_note": null,
-   "mentions": 6,
-   "traders_mentioning": 2,
-   "bull": 1,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [
-    {
-     "handle": "pdicarlotrader",
-     "name": "Peter DiCarlo",
-     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-     "lean": "bull"
-    }
-   ],
-   "bears": [],
-   "neutrals": [],
-   "score": 1.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-29",
-    "close": 286.5
-   }
-  },
-  {
-   "key": "AMZN",
-   "label": "AMZN",
-   "group": "stock",
-   "always": false,
-   "yahoo": "AMZN",
-   "proxy_note": null,
-   "mentions": 1,
-   "traders_mentioning": 1,
-   "bull": 0,
-   "bear": 0,
-   "neutral": 0,
-   "bulls": [],
-   "bears": [],
-   "neutrals": [],
-   "score": 0.0,
-   "flag": null,
-   "price": {
-    "date": "2026-12-29",
-    "close": 272.95
-   }
-  },
-  {
    "key": "NFLX",
    "label": "NFLX",
    "group": "stock",
@@ -17550,6 +17412,35 @@
    "price": {
     "date": "2026-12-29",
     "close": 63.5141
+   }
+  },
+  {
+   "key": "GOOGL",
+   "label": "GOOGL",
+   "group": "stock",
+   "always": false,
+   "yahoo": "GOOGL",
+   "proxy_note": null,
+   "mentions": 5,
+   "traders_mentioning": 2,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-29",
+    "close": 286.5
    }
   },
   {
@@ -17898,6 +17789,35 @@
    "price": {
     "date": "2026-12-29",
     "close": 12.8908
+   }
+  },
+  {
+   "key": "ASTS",
+   "label": "ASTS",
+   "group": "stock",
+   "always": false,
+   "yahoo": "ASTS",
+   "proxy_note": null,
+   "mentions": 2,
+   "traders_mentioning": 1,
+   "bull": 1,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [
+    {
+     "handle": "pdicarlotrader",
+     "name": "Peter DiCarlo",
+     "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+     "lean": "bull"
+    }
+   ],
+   "bears": [],
+   "neutrals": [],
+   "score": 1.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-29",
+    "close": 26.66
    }
   },
   {
@@ -18428,6 +18348,28 @@
    }
   },
   {
+   "key": "MSFT",
+   "label": "MSFT",
+   "group": "stock",
+   "always": false,
+   "yahoo": "MSFT",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-29",
+    "close": 461.84
+   }
+  },
+  {
    "key": "XLE",
    "label": "XLE",
    "group": "stock",
@@ -18820,7 +18762,7 @@
    "key": "KOSPI",
    "label": "KOSPI",
    "group": "korea",
-   "n": 10,
+   "n": 9,
    "traders": 2
   },
   {
@@ -18866,13 +18808,6 @@
    "traders": 2
   },
   {
-   "key": "GOOGL",
-   "label": "GOOGL",
-   "group": "stock",
-   "n": 6,
-   "traders": 2
-  },
-  {
    "key": "SAMSUNG",
    "label": "Samsung Electronics",
    "group": "korea",
@@ -18885,6 +18820,13 @@
    "group": "stock",
    "n": 5,
    "traders": 4
+  },
+  {
+   "key": "GOOGL",
+   "label": "GOOGL",
+   "group": "stock",
+   "n": 5,
+   "traders": 2
   },
   {
    "key": "HOOD",
@@ -18957,13 +18899,6 @@
    "traders": 1
   },
   {
-   "key": "ASTS",
-   "label": "ASTS",
-   "group": "stock",
-   "n": 3,
-   "traders": 1
-  },
-  {
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
@@ -18997,6 +18932,13 @@
    "group": "stock",
    "n": 2,
    "traders": 2
+  },
+  {
+   "key": "ASTS",
+   "label": "ASTS",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
   },
   {
    "key": "CBRS",
@@ -19132,13 +19074,6 @@
    "traders": 1
   },
   {
-   "key": "AMZN",
-   "label": "AMZN",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
    "key": "ASML",
    "label": "ASML",
    "group": "stock",
@@ -19216,6 +19151,13 @@
    "traders": 1
   },
   {
+   "key": "MSFT",
+   "label": "MSFT",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "NAVN",
    "label": "NAVN",
    "group": "stock",
@@ -19225,13 +19167,6 @@
   {
    "key": "NKE",
    "label": "NKE",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "NOK",
-   "label": "NOK",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -19408,11 +19343,6 @@
     "group": "commodity"
    },
    {
-    "key": "GOOGL",
-    "label": "GOOGL",
-    "group": "stock"
-   },
-   {
     "key": "ANT",
     "label": "ANT",
     "group": "stock"
@@ -19420,6 +19350,11 @@
    {
     "key": "TSLA",
     "label": "TSLA",
+    "group": "stock"
+   },
+   {
+    "key": "GOOGL",
+    "label": "GOOGL",
     "group": "stock"
    },
    {
@@ -19509,17 +19444,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -19610,17 +19545,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -19711,17 +19646,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 1,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -19812,17 +19747,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -19913,17 +19848,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20014,17 +19949,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20115,17 +20050,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20216,17 +20151,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20317,17 +20252,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20418,17 +20353,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20519,17 +20454,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20620,17 +20555,17 @@
       "lean": "bull"
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20721,17 +20656,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20822,17 +20757,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -20923,17 +20858,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21024,17 +20959,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21125,17 +21060,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21226,17 +21161,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21327,17 +21262,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21428,17 +21363,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21529,17 +21464,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21630,17 +21565,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21731,17 +21666,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21832,17 +21767,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -21933,11 +21868,6 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 3,
-      "lean": "bull"
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
@@ -21946,6 +21876,11 @@
       "key": "TSLA",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "GOOGL",
+      "n": 2,
+      "lean": "bull"
      },
      {
       "key": "SPCX",
@@ -22034,11 +21969,6 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
@@ -22046,6 +21976,11 @@
      {
       "key": "TSLA",
       "n": 3,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
+      "n": 0,
       "lean": null
      },
      {
@@ -22135,17 +22070,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22236,17 +22171,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22337,17 +22272,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22438,17 +22373,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22539,17 +22474,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22640,17 +22575,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22741,17 +22676,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22842,17 +22777,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -22943,17 +22878,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23044,17 +22979,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23145,17 +23080,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23246,17 +23181,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23347,17 +23282,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23448,17 +23383,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23549,17 +23484,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23650,17 +23585,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23751,17 +23686,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23852,17 +23787,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -23953,17 +23888,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -24054,17 +23989,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -24091,7 +24026,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 9,
+      "n": 8,
       "lean": "bull"
      },
      {
@@ -24155,11 +24090,6 @@
       "lean": "bull"
      },
      {
-      "key": "GOOGL",
-      "n": 3,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 5,
       "lean": null
@@ -24167,6 +24097,11 @@
      {
       "key": "TSLA",
       "n": 2,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
+      "n": 3,
       "lean": null
      },
      {
@@ -24256,17 +24191,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -24357,17 +24292,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -24458,17 +24393,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -24559,17 +24494,17 @@
       "lean": null
      },
      {
-      "key": "GOOGL",
-      "n": 0,
-      "lean": null
-     },
-     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "TSLA",
+      "n": 0,
+      "lean": null
+     },
+     {
+      "key": "GOOGL",
       "n": 0,
       "lean": null
      },
@@ -24669,35 +24604,6 @@
    "pct": -0.51,
    "aligned": true,
    "excerpt": "This range will chop you into oblivion until you become content longing and shorting from the exact same areas.\n\nWhen you finally become comfortable trading both sides, the market will catch you off guard when it’s finally ready to make its"
-  },
-  {
-   "post_id": "2135546933821517857",
-   "url": "https://x.com/pdicarlotrader/status/2135546933821517857",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "created_at": "2026-12-23T01:24:00Z",
-   "key": "ASTS",
-   "label": "ASTS",
-   "group": "stock",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bullish"
-   ],
-   "yahoo": "ASTS",
-   "proxy_note": "priced via ASTS",
-   "price_then": {
-    "date": "2026-12-23",
-    "close": 28.56
-   },
-   "price_now": {
-    "date": "2026-12-29",
-    "close": 26.66
-   },
-   "pct": -6.65,
-   "aligned": false,
-   "excerpt": "Four big names just flipped bullish on the Smart Money Bands today:\n\n$ASTS • $NOK • $GOOGL • $AMZN\n\nAll four are flashing the same early bottom signals. \n\nHere's the exact setup on each chart: https://t.co/EH5di9ihje"
   },
   {
    "post_id": "2135865254219530574",
@@ -56379,7 +56285,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 10,
+     "mentions": 9,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -56418,42 +56324,6 @@
      "mentions": 5,
      "traders": {}
     },
-    "ASTS": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 3,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
-    },
-    "NOK": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
-    "GOOGL": {
-     "bull": 1,
-     "bear": 0,
-     "neutral": 0,
-     "score": 1.0,
-     "mentions": 6,
-     "traders": {
-      "pdicarlotrader": "bull"
-     }
-    },
-    "AMZN": {
-     "bull": 0,
-     "bear": 0,
-     "neutral": 0,
-     "score": 0.0,
-     "mentions": 1,
-     "traders": {}
-    },
     "NFLX": {
      "bull": 0,
      "bear": 0,
@@ -56461,6 +56331,16 @@
      "score": 0.0,
      "mentions": 3,
      "traders": {}
+    },
+    "GOOGL": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 5,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
     },
     "AMD": {
      "bull": 0,
@@ -56587,6 +56467,16 @@
      "score": 0.0,
      "mentions": 2,
      "traders": {}
+    },
+    "ASTS": {
+     "bull": 1,
+     "bear": 0,
+     "neutral": 0,
+     "score": 1.0,
+     "mentions": 2,
+     "traders": {
+      "pdicarlotrader": "bull"
+     }
     },
     "FPS": {
      "bull": 0,
@@ -56771,6 +56661,14 @@
      "traders": {}
     },
     "CSCO": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "MSFT": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -57013,25 +56911,13 @@
     "date": "2026-12-29",
     "close": 385.44
    },
-   "ASTS": {
+   "NFLX": {
     "date": "2026-12-29",
-    "close": 26.66
-   },
-   "NOK": {
-    "date": "2026-12-29",
-    "close": 8.228
+    "close": 63.5141
    },
    "GOOGL": {
     "date": "2026-12-29",
     "close": 286.5
-   },
-   "AMZN": {
-    "date": "2026-12-29",
-    "close": 272.95
-   },
-   "NFLX": {
-    "date": "2026-12-29",
-    "close": 63.5141
    },
    "AMD": {
     "date": "2026-12-29",
@@ -57088,6 +56974,10 @@
    "SOFI": {
     "date": "2026-12-29",
     "close": 12.8908
+   },
+   "ASTS": {
+    "date": "2026-12-29",
+    "close": 26.66
    },
    "FPS": {
     "date": "2026-12-29",
@@ -57229,14 +57119,6 @@
     "date": "2026-12-29",
     "close": 53.505
    },
-   "META": {
-    "date": "2026-12-29",
-    "close": 724.8288
-   },
-   "2330.TW": {
-    "date": "2026-12-28",
-    "close": 2120.0
-   },
    "ALAB": {
     "date": "2026-12-28",
     "close": 208.85
@@ -57248,6 +57130,18 @@
    "IGV": {
     "date": "2026-12-28",
     "close": 104.21
+   },
+   "META": {
+    "date": "2026-12-29",
+    "close": 724.8288
+   },
+   "2330.TW": {
+    "date": "2026-12-28",
+    "close": 2120.0
+   },
+   "MSFT": {
+    "date": "2026-12-29",
+    "close": 461.84
    }
   },
   "failures": [
@@ -57279,11 +57173,8 @@
    "000660.KS",
    "KRW=X",
    "TSLA",
-   "ASTS",
-   "NOK",
-   "GOOGL",
-   "AMZN",
    "NFLX",
+   "GOOGL",
    "AMD",
    "INTC",
    "MU",
@@ -57298,6 +57189,7 @@
    "P",
    "NAVN",
    "SOFI",
+   "ASTS",
    "FPS",
    "ZETA",
    "GOOG",
@@ -57321,6 +57213,7 @@
    "S",
    "EAT",
    "CSCO",
+   "MSFT",
    "XLE",
    "XLP",
    "XLB",
@@ -57378,5 +57271,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-30T01:06:33Z"
+ "desk_updated": "2026-12-30T03:12:30Z"
 }

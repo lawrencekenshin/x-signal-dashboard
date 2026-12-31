@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:11:38Z",
+ "generated_at": "2026-12-31T09:09:29Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 34,
  "history_start": "2026-11-28",
@@ -1090,12 +1090,12 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 19,
+   "posts": 20,
    "mentions": {
     "VIX": 1,
     "KOSPI": 1,
-    "SAMSUNG": 3,
-    "SKHYNIX": 5,
+    "SAMSUNG": 4,
+    "SKHYNIX": 6,
     "NVDA": 3,
     "TSMC": 2,
     "SEMIS": 4
@@ -1131,14 +1131,14 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 34,
+   "posts": 33,
    "mentions": {
     "SEMIS": 12,
     "NVDA": 8,
     "ANT": 6,
     "SPX": 6,
     "NDX": 6,
-    "KOSPI": 8,
+    "KOSPI": 7,
     "PYPL": 1,
     "SPCX": 4,
     "TSLA": 2,
@@ -1187,26 +1187,6 @@
     "ETH": 1
    },
    "markets": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "bull": 1,
-     "bear": 1,
-     "neutral": 0,
-     "latest": {
-      "stance": "bear",
-      "confidence": "low",
-      "created_at": "2026-12-28T07:35:40Z",
-      "id": "2137452408393400658",
-      "url": "https://x.com/dubidubabap/status/2137452408393400658"
-     },
-     "reasons": [
-      "said bought",
-      "mentioned a plunge"
-     ],
-     "lean": "neutral"
-    },
     {
      "key": "SPX",
      "label": "S&P 500",
@@ -1306,6 +1286,25 @@
       "described a bounce"
      ],
      "lean": "bull"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "bull": 0,
+     "bear": 1,
+     "neutral": 0,
+     "latest": {
+      "stance": "bear",
+      "confidence": "low",
+      "created_at": "2026-12-28T07:35:40Z",
+      "id": "2137452408393400658",
+      "url": "https://x.com/dubidubabap/status/2137452408393400658"
+     },
+     "reasons": [
+      "mentioned a plunge"
+     ],
+     "lean": "bear"
     },
     {
      "key": "SAMSUNG",
@@ -7574,6 +7573,38 @@
    "cues": []
   },
   {
+   "id": "2138536058879189100",
+   "url": "https://x.com/trendforce/status/2138536058879189100",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T07:21:43Z",
+   "text": "#TrendForce believes that #Samsung and #SKhynix, with capabilities in both #DRAM and #NAND Flash, can choose whether new capacity goes to DRAM or NAND. With DRAM and #HBM taking priority and the NAND market moving toward oversupply, neither is expected to meaningfully increase https://t.co/NNApru1g4J",
+   "engagement": 19,
+   "mentions": [
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "Samsung"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "SKhynix"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136243797881507841",
    "url": "https://x.com/sentimentrader/status/2136243797881507841",
    "author": "sentimentrader",
@@ -8181,54 +8212,6 @@
    ],
    "stances": [],
    "cues": []
-  },
-  {
-   "id": "2136000326205620542",
-   "url": "https://x.com/dubidubabap/status/2136000326205620542",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T07:25:37Z",
-   "text": "[Dec 24 Korean Stock Market] Institutions net bought 1.5422 trillion won, yet KOSPI rose only 0.44%, and declining stocks jumped from 190 yesterday to 490 today. Looking at the domestic market lately, the index is rebounding, but investing is actually getting harder. In particular, institutional flows ahead of year-end dividends and foreign spot/futures...",
-   "engagement": 12,
-   "mentions": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "how": "KOSPI"
-    }
-   ],
-   "stances": [
-    {
-     "key": "KOSPI",
-     "label": "KOSPI",
-     "group": "korea",
-     "yahoo": "^KS11",
-     "stance": "bull",
-     "confidence": "high",
-     "reasons": [
-      "said bought"
-     ],
-     "how": [
-      "KOSPI"
-     ],
-     "bull_score": 3,
-     "bear_score": 0
-    }
-   ],
-   "cues": [
-    {
-     "dir": "bull",
-     "reason": "said bought",
-     "match": "bought"
-    }
-   ]
   },
   {
    "id": "2137381263141167390",
@@ -10625,7 +10608,7 @@
     "region": "TW",
     "why": "English news from Taiwan's Central News Agency (CNA).",
     "url": "https://x.com/Focus_Taiwan",
-    "posts": 48,
+    "posts": 46,
     "category": "media"
    },
    {
@@ -10636,7 +10619,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 47,
+    "posts": 41,
     "category": "media"
    },
    {
@@ -10647,7 +10630,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 58,
+    "posts": 56,
     "category": "media"
    },
    {
@@ -10669,11 +10652,43 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 206,
+    "posts": 205,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2138549327370875159",
+    "url": "https://x.com/NikkeiAsia/status/2138549327370875159",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T08:14:26Z",
+    "text": "Kora Systems bets on AI-native OS for programmers, content creators\nhttps://t.co/TViVRkGerd",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138545710740214188",
+    "url": "https://x.com/Focus_Taiwan/status/2138545710740214188",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-31T08:00:04Z",
+    "text": "A Taiwan-made remotely operated underwater vehicle (ROV) has dived to a depth of more than 1,000 meters for the first time, marking a milestone in the country's deep-sea research capabilities, its developer said Thursday.\nhttps://t.co/9PeMJ2pXqF https://t.co/PpOWPCcY4A",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138522613915791518",
     "url": "https://x.com/JoongAngDaily/status/2138522613915791518",
@@ -16227,214 +16242,6 @@
     "original_text": ""
    },
    {
-    "id": "2136024100212740164",
-    "url": "https://x.com/Focus_Taiwan/status/2136024100212740164",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-24T09:00:05Z",
-    "text": "Taiwan donated 288 metric tons of Taiwanese rice to Somaliland through its representative office on Tuesday to support residents affected by drought and food shortages, according to a statement from the representative office. https://t.co/vVp0iU34q5",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136010249039491131",
-    "url": "https://x.com/JoongAngDaily/status/2136010249039491131",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T08:05:03Z",
-    "text": "University students protesting Chief Justice Jo Hee-de’s impeachment urged politicians to stay away, underscoring deep distrust of both major parties.\n\nhttps://t.co/EmpKZkzC9D",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136008997383610592",
-    "url": "https://x.com/Focus_Taiwan/status/2136008997383610592",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-24T08:00:04Z",
-    "text": "The CGA said Thursday that China has no sovereign rights over waters east of Taiwan, describing Beijing's so-called \"special maritime law enforcement operation\" in the area as a violation of international law that \"seriously deviates from the facts.\" https://t.co/RvumzwM7aA",
-    "engagement": 14,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136007915085381858",
-    "url": "https://x.com/NikkeiAsia/status/2136007915085381858",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T07:55:46Z",
-    "text": "Japan's central bank chief flags AI as key factor in rate hike decisions\nhttps://t.co/8ZeCwcD4dc",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136004247569256468",
-    "url": "https://x.com/JoongAngDaily/status/2136004247569256468",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:41:12Z",
-    "text": "“We university students are here simply to defend the constitutional order and liberal democracy\"\n\nStudents from 24 schools nationwide gathered in Sinchon to trek over the Han River toward the National Assembly in opposition to Jo Hee-de's ouster.\n\nhttps://t.co/k4QztvOvCQ",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136003185022300648",
-    "url": "https://x.com/TheKoreaHerald/status/2136003185022300648",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:36:58Z",
-    "text": "Seoul stocks close higher for 2nd day amid eased US-China trade tensions\n#Kospi #Kosdaq #stocks #updates\nhttps://t.co/erTgLM142H https://t.co/y5qmzhqInX",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136001155440251273",
-    "url": "https://x.com/TheKoreaHerald/status/2136001155440251273",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:28:55Z",
-    "text": "Moving forward could cost the party support among young and moderate voters. Backing down could raise questions about the party leadership's judgment and anger its core supporters. \n\nhttps://t.co/AimHSunr22 https://t.co/r1fo78FMWo",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136000804163080427",
-    "url": "https://x.com/TheKoreaHerald/status/2136000804163080427",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:27:31Z",
-    "text": "Students at Chonnam National University in Jeonnam-Gwangju, an iconic institute in South Korea's pro-democratization movement, have joined thousands of other university students nationwide in condemning the impeachment motion against Supreme Court Chief Justice Jo Hee-de. https://t.co/UuQqeyjTuV",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136000109049503908",
-    "url": "https://x.com/TheKoreaHerald/status/2136000109049503908",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:24:45Z",
-    "text": "The battle over a government plan to move the Bank of Korea to Sejong has reached the National Assembly, with the central bank's labor union demanding a parliamentary investigation Thursday and bills introduced to either facilitate or prevent its relocation. https://t.co/RhQLRAobw6",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135999917122343383",
-    "url": "https://x.com/TheKoreaHerald/status/2135999917122343383",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:23:59Z",
-    "text": "The Supreme Court on Thursday upheld a ruling ordering SK Group Chairman Chey Tae-won to pay his former wife Roh Soh-yeong 944 billion won ($706 million) in cash, ending a nine-year divorce battle that raised questions about his control of South Korea’s second-largest https://t.co/qOiMErg3Jb",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135998628837703998",
-    "url": "https://x.com/TheKoreaHerald/status/2135998628837703998",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T07:18:52Z",
-    "text": "On a cold December night, thousands of university students took to the streets of Seoul, saying they had gathered not to defend a particular judge or political camp, but to stand up for democratic principles. \n\nhttps://t.co/arKHDBkech https://t.co/iSsujiuP2N",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135998328500617255",
-    "url": "https://x.com/Focus_Taiwan/status/2135998328500617255",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-24T07:17:41Z",
-    "text": "Taiwan's Ministry of Foreign Affairs (MOFA) on Thursday urged Beijing and Hong Kong authorities to immediately release Apple Daily founder Jimmy Lai (黎智英) and stop violating the basic rights and freedoms of Hong Kong residents. https://t.co/dsnmfVmqFi",
-    "engagement": 12,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135997849431154769",
-    "url": "https://x.com/NikkeiAsia/status/2135997849431154769",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T07:15:46Z",
-    "text": "Carlsberg India sparkles on debut, boosts interest in liquor IPOs\nhttps://t.co/AiC1CaY90F",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2135199768486047852",
     "url": "https://x.com/YonhapNews/status/2135199768486047852",
     "author": "YonhapNews",
@@ -17038,22 +16845,22 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 9,
+   "mentions": 8,
    "traders_mentioning": 2,
    "bull": 0,
-   "bear": 0,
-   "neutral": 1,
+   "bear": 1,
+   "neutral": 0,
    "bulls": [],
-   "bears": [],
-   "neutrals": [
+   "bears": [
     {
      "handle": "dubidubabap",
      "name": "ByungJun Ahn",
      "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
+     "lean": "bear"
     }
    ],
-   "score": 0.0,
+   "neutrals": [],
+   "score": -1.0,
    "flag": null,
    "price": {
     "date": "2026-12-29",
@@ -17067,7 +16874,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 6,
+   "mentions": 7,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -17096,7 +16903,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 9,
+   "mentions": 10,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -18610,17 +18417,10 @@
    "traders": 3
   },
   {
-   "key": "KOSPI",
-   "label": "KOSPI",
-   "group": "korea",
-   "n": 9,
-   "traders": 2
-  },
-  {
    "key": "SKHYNIX",
    "label": "SK Hynix",
    "group": "korea",
-   "n": 9,
+   "n": 10,
    "traders": 2
   },
   {
@@ -18629,6 +18429,13 @@
    "group": "commodity",
    "n": 8,
    "traders": 5
+  },
+  {
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "n": 8,
+   "traders": 2
   },
   {
    "key": "OIL",
@@ -18652,6 +18459,13 @@
    "traders": 2
   },
   {
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
+   "group": "korea",
+   "n": 7,
+   "traders": 2
+  },
+  {
    "key": "SPCX",
    "label": "SPCX",
    "group": "stock",
@@ -18671,13 +18485,6 @@
    "group": "us_index",
    "n": 6,
    "traders": 3
-  },
-  {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
-   "n": 6,
-   "traders": 2
   },
   {
    "key": "USD",
@@ -23713,12 +23520,12 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 3,
+      "n": 4,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 5,
+      "n": 6,
       "lean": null
      },
      {
@@ -23905,8 +23712,8 @@
      },
      {
       "key": "KOSPI",
-      "n": 8,
-      "lean": "neutral"
+      "n": 7,
+      "lean": "bear"
      },
      {
       "key": "TSMC",
@@ -25153,35 +24960,6 @@
    "pct": -1.97,
    "aligned": false,
    "excerpt": "$HOOD is now re-testing Daily Smart Money Band Support\n\nMake or break time for this name\n\nWeekly BX has yet to confirm but if we want a recovery, it needs to bounce right here https://t.co/gpSBu6Egya https://t.co/W4xlajpWPI"
-  },
-  {
-   "post_id": "2136000326205620542",
-   "url": "https://x.com/dubidubabap/status/2136000326205620542",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "created_at": "2026-12-24T07:25:37Z",
-   "key": "KOSPI",
-   "label": "KOSPI",
-   "group": "korea",
-   "stance": "bull",
-   "confidence": "high",
-   "reasons": [
-    "said bought"
-   ],
-   "yahoo": "^KS11",
-   "proxy_note": "priced via ^KS11",
-   "price_then": {
-    "date": "2026-12-24",
-    "close": 5246.4302
-   },
-   "price_now": {
-    "date": "2026-12-29",
-    "close": 5238.4399
-   },
-   "pct": -0.15,
-   "aligned": null,
-   "excerpt": "[Dec 24 Korean Stock Market] Institutions net bought 1.5422 trillion won, yet KOSPI rose only 0.44%, and declining stocks jumped from 190 yesterday to 490 today. Looking at the domestic market lately, the index is rebounding, but investing "
   },
   {
    "post_id": "2137343077425770900",
@@ -56820,12 +56598,12 @@
     },
     "KOSPI": {
      "bull": 0,
-     "bear": 0,
-     "neutral": 1,
-     "score": 0.0,
-     "mentions": 9,
+     "bear": 1,
+     "neutral": 0,
+     "score": -1.0,
+     "mentions": 8,
      "traders": {
-      "dubidubabap": "neutral"
+      "dubidubabap": "bear"
      }
     },
     "SAMSUNG": {
@@ -56833,7 +56611,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -56843,7 +56621,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 9,
+     "mentions": 10,
      "traders": {}
     },
     "KRW": {
@@ -57859,5 +57637,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-31T07:09:53Z"
+ "desk_updated": "2026-12-31T09:08:42Z"
 }

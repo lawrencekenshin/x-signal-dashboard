@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:10:22Z",
+ "generated_at": "2026-12-31T05:09:21Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 34,
  "history_start": "2026-11-28",
@@ -1090,13 +1090,15 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 20,
+   "posts": 19,
    "mentions": {
-    "NVDA": 4,
-    "SAMSUNG": 2,
-    "SKHYNIX": 4,
+    "VIX": 1,
+    "KOSPI": 1,
+    "SAMSUNG": 3,
+    "SKHYNIX": 5,
+    "NVDA": 3,
     "TSMC": 2,
-    "SEMIS": 5
+    "SEMIS": 4
    },
    "markets": []
   },
@@ -1110,7 +1112,7 @@
    "usic": false,
    "why": "Taiwan financial-data platform for macro, industry, and equity charts and indicators.",
    "url": "https://x.com/MacroMicroMe",
-   "posts": 5,
+   "posts": 6,
    "mentions": {
     "OIL": 2,
     "GOLD": 1,
@@ -1179,8 +1181,10 @@
     "OIL": 1,
     "TSMC": 1,
     "ALAB": 1,
-    "GOOGL": 2,
-    "META": 1
+    "GOOGL": 1,
+    "META": 1,
+    "BTC": 1,
+    "ETH": 1
    },
    "markets": [
     {
@@ -6250,6 +6254,52 @@
    ]
   },
   {
+   "id": "2138482169161121836",
+   "url": "https://x.com/trendforce/status/2138482169161121836",
+   "author": "trendforce",
+   "name": "TrendForce",
+   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T03:47:34Z",
+   "text": "#TrendForce believes that Samsung has the flexibility to allocate capacity between #DRAM and #NAND Flash, while #SKhynix has little room left to expand in South Korea. With DRAM and HBM taking priority and the NAND market moving toward oversupply, neither is expected to meaningfully increase NAND wafer input in 2027 (excluding Solidigm). Meanwhile, continued node migration to support future demand for high-performance SSDs will further boost bit supply.\n\nLooking ahead, suppliers with both DRAM and NAND businesses can leverage their DRAM operations to cushion NAND Flash market volatility, while NAND-only suppliers, such as #Kioxia and #SanDisk, are likely to face greater fluctuations in operating performance.",
+   "engagement": 36,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "volatility"
+    },
+    {
+     "key": "KOSPI",
+     "label": "KOSPI",
+     "group": "korea",
+     "yahoo": "^KS11",
+     "how": "South Korea"
+    },
+    {
+     "key": "SAMSUNG",
+     "label": "Samsung Electronics",
+     "group": "korea",
+     "yahoo": "005930.KS",
+     "how": "Samsung"
+    },
+    {
+     "key": "SKHYNIX",
+     "label": "SK Hynix",
+     "group": "korea",
+     "yahoo": "000660.KS",
+     "how": "SKhynix"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136144885002666114",
    "url": "https://x.com/jam_croissant/status/2136144885002666114",
    "author": "jam_croissant",
@@ -9195,38 +9245,6 @@
    "cues": []
   },
   {
-   "id": "2135948581454635474",
-   "url": "https://x.com/trendforce/status/2135948581454635474",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T04:00:00.000Z",
-   "text": "👀 Beyond #SpaceX, what are #NVIDIA’s biggest customers up to? From massive GPU commitments to ambitious custom silicon roadmaps, Big Tech is playing both sides of the AI chip race. https://t.co/unQ9zDxoF1",
-   "engagement": 8,
-   "mentions": [
-    {
-     "key": "SEMIS",
-     "label": "Semiconductors",
-     "group": "sector",
-     "yahoo": "SMH",
-     "how": "chip"
-    },
-    {
-     "key": "NVDA",
-     "label": "NVIDIA",
-     "group": "stock",
-     "yahoo": "NVDA",
-     "how": "NVIDIA"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2137452408393400658",
    "url": "https://x.com/dubidubabap/status/2137452408393400658",
    "author": "dubidubabap",
@@ -9585,6 +9603,23 @@
    "cues": []
   },
   {
+   "id": "2138498426400915938",
+   "url": "https://x.com/MacroMicroMe/status/2138498426400915938",
+   "author": "MacroMicroMe",
+   "name": "MacroMicro",
+   "avatar": "https://pbs.twimg.com/profile_images/1735511978914033664/PmzKpJam_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T04:52:10Z",
+   "text": "🚨 BREAKING: Global copper prices soar after the White House announces a 15% tariff on refined copper imports starting Jan 1, 2027 (rising to 30% in 2028). https://t.co/VS0kFw7wdv https://t.co/4ad4l0VaOK",
+   "engagement": 6,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136722434346955145",
    "url": "https://x.com/dubidubabap/status/2136722434346955145",
    "author": "dubidubabap",
@@ -9672,23 +9707,6 @@
      "how": "SKhynix"
     }
    ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2135963680449974566",
-   "url": "https://x.com/trendforce/status/2135963680449974566",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T05:00:00.000Z",
-   "text": "The Export Controls Modernization Act (S.6088) has cleared Congress and awaits presidential action. Trump has until Jan 1 to sign or veto the bill and has yet to announce his decision.\n\nThe bill incorporates key provisions of the MATCH Act, which would broaden restrictions on the sale and servicing of immersion DUV lithography tools. For suppliers like ASML, this could put new equipment sales and after-sales revenue at risk.\n\nOur analysis examines equipment suppliers’ exposure, how far these controls could constrain China’s fab expansion, and why tighter restrictions could ultimately accelerate domestic substitution across China’s lithography supply chain. \n\nhttps://t.co/GJjqEt8Lpk",
-   "engagement": 4,
-   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -10228,31 +10246,6 @@
    "cues": []
   },
   {
-   "id": "2135961850772848769",
-   "url": "https://x.com/dubidubabap/status/2135961850772848769",
-   "author": "dubidubabap",
-   "name": "ByungJun Ahn",
-   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-   "style": "",
-   "region": "KR",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T04:52:44.000Z",
-   "text": "I wonder if GPT will reset usage limits one more time this Christmas.\n\nLooking at how Christmas event-related code was even found in Google's ($GOOGL) Antigravity, a Gemini reset looks quite likely.\n\nGiven OpenAI's precedent of being fairly generous with resets so far, it's definitely worth hoping for.",
-   "engagement": 2,
-   "mentions": [
-    {
-     "key": "GOOGL",
-     "label": "GOOGL",
-     "group": "stock",
-     "yahoo": "GOOGL",
-     "how": "$GOOGL"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2137534191763931438",
    "url": "https://x.com/trendforce/status/2137534191763931438",
    "author": "trendforce",
@@ -10502,6 +10495,38 @@
    "cues": []
   },
   {
+   "id": "2138496738285793492",
+   "url": "https://x.com/dubidubabap/status/2138496738285793492",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T04:45:28Z",
+   "text": "A mathematical discovery by AI has delivered a fairly major blow to Bitcoin, Ethereum, Zcash and others. On December 30, five US government agencies including the NSA issued a joint statement urging replacement of the core cryptography these cryptocurrencies use. Bitcoin and Ethereum both use the same prime-field elliptic curve, secp256k1, for transaction signatures, and it is among the technologies the US government recommended replacing quickly. Ethereum's situation is even more complicated: the pairing-based BLS signatures used by the validators that run network consensus are also among the items for which the US government recommended immediate risk mitigation. Zcash also uses pairing-based cryptography in its existing Sapling pool, and a proposal to temporarily suspend withdrawals from that pool is now up for a vote. The most important point in this episode is that AI has changed the very assumption about how long existing cryptosystems will last. Until now the crypto market estimated how much time remained before existing cryptography was threatened by tracking quantum computers' qubit counts, error rates and pace of hardware progress. But even with the same hardware, a single mathematical discovery can drastically cut the computation needed to solve a specific problem. Computing power and AI's ability to solve mathematical problems are advancing at the same time. Even more telling is what OpenAI and Anthropic did. Each independently found mathematical weaknesses in existing cryptosystems and pulled forward their own cryptography migration, which had been planned years out, to the first half of 2027. I think we should take very seriously the fact that the parties who know the specifics of this discovery are moving their security migrations up by years. This is where a problem unique to crypto arises. Big tech companies can push a company-wide cryptography migration through an executive decision. Bitcoin, by contrast, needs consensus among participants worldwide, updates by wallets, exchanges and custodians, and existing holders moving their assets. There is also the question of what to do with bitcoin that hasn't moved in years or over a decade. It's quite ironic: decentralization, one of Bitcoin's greatest strengths, can become a significant weakness at a moment when it must respond quickly to technological change. Going forward, I think the most important thing to watch in the crypto market is the gap between how fast AI solves hard math problems and how fast blockchains can replace their cryptography.",
+   "engagement": 1,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "Bitcoin"
+    },
+    {
+     "key": "ETH",
+     "label": "Ethereum",
+     "group": "crypto",
+     "yahoo": "ETH-USD",
+     "how": "Ethereum"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136855861523886556",
    "url": "https://x.com/trendforce/status/2136855861523886556",
    "author": "trendforce",
@@ -10636,7 +10661,7 @@
     "region": "KR",
     "why": "English-language news from The Korea Herald in Seoul.",
     "url": "https://x.com/TheKoreaHerald",
-    "posts": 46,
+    "posts": 44,
     "category": "media"
    },
    {
@@ -10647,7 +10672,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 57,
+    "posts": 56,
     "category": "media"
    },
    {
@@ -10669,11 +10694,43 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 211,
+    "posts": 209,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2138488929674289544",
+    "url": "https://x.com/NikkeiAsia/status/2138488929674289544",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T04:14:26Z",
+    "text": "Pakistan-China economic links falter as strategic ties flourish in 2026\nhttps://t.co/ySn87OG09I",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138483896287125928",
+    "url": "https://x.com/NikkeiAsia/status/2138483896287125928",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T03:54:26Z",
+    "text": "China's factory slump persists in December as demand sags\nhttps://t.co/Nhi1HcVUk5",
+    "engagement": 1,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138470570648080685",
     "url": "https://x.com/Focus_Taiwan/status/2138470570648080685",
@@ -16371,118 +16428,6 @@
     "original_text": ""
    },
    {
-    "id": "2135965133260071394",
-    "url": "https://x.com/NikkeiAsia/status/2135965133260071394",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T05:05:46.000Z",
-    "text": "US and China extend trade truce by 6 months to July 10\nhttps://t.co/4j5pI8T7xU",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135957705353212017",
-    "url": "https://x.com/TheKoreaHerald/status/2135957705353212017",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T04:36:15.000Z",
-    "text": "Seoul National University is seeking to launch a semiconductor degree program that would guarantee graduates jobs at chipmakers, aiming to admit its first cohort in 2028 as South Korea steps up efforts to secure talent in the strategically critical industry. \n\nhttps://t.co/1DPzisbxMH",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135957588424466788",
-    "url": "https://x.com/NikkeiAsia/status/2135957588424466788",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T04:35:47.000Z",
-    "text": "Telecom giant Veon targets rural Pakistan with loss-making Apna bank buyout\nhttps://t.co/8DRGG5XKzO",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135942136134619177",
-    "url": "https://x.com/TheKoreaHerald/status/2135942136134619177",
-    "author": "TheKoreaHerald",
-    "name": "The Korea Herald 코리아헤럴드",
-    "avatar": "https://pbs.twimg.com/profile_images/1215182974301265922/5pVQX9vZ_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T03:34:23.000Z",
-    "text": "SK Group Chairman Chey Tae-won’s nine-year divorce battle is finally over. And the interest clock starts ticking Friday. \n\nhttps://t.co/VNZ0ciTlqu https://t.co/1Iu5Mjd83l",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135939968748986395",
-    "url": "https://x.com/NikkeiAsia/status/2135939968748986395",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T03:25:47.000Z",
-    "text": "Malaysia's king says resigned ministers must stay in government\nhttps://t.co/VdEsisMygu",
-    "engagement": 6,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135939967243194846",
-    "url": "https://x.com/NikkeiAsia/status/2135939967243194846",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T03:25:46.000Z",
-    "text": "Nissan shares jump 14% on report of engine tie-up talks with Toyota\nhttps://t.co/b4UmIA0lXd",
-    "engagement": 2,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135939040050311670",
-    "url": "https://x.com/JoongAngDaily/status/2135939040050311670",
-    "author": "JoongAngDaily",
-    "name": "The Korea JoongAng Daily",
-    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
-    "style": "news",
-    "region": "KR",
-    "created_at": "2026-12-24T03:22:05.000Z",
-    "text": "Korea welcomed 21.15 million foreign visitors this year through November, up 21.4 percent on year, according to the Ministry of Culture, Sports and Tourism.\n\nhttps://t.co/uMJbIGBcx2",
-    "engagement": 0,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2135199768486047852",
     "url": "https://x.com/YonhapNews/status/2135199768486047852",
     "author": "YonhapNews",
@@ -16672,8 +16617,8 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 7,
-   "traders_mentioning": 3,
+   "mentions": 8,
+   "traders_mentioning": 4,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -16701,7 +16646,7 @@
    "always": true,
    "yahoo": "SMH",
    "proxy_note": "priced via SMH",
-   "mentions": 23,
+   "mentions": 22,
    "traders_mentioning": 6,
    "bull": 2,
    "bear": 0,
@@ -16780,7 +16725,7 @@
    "always": true,
    "yahoo": "NVDA",
    "proxy_note": null,
-   "mentions": 17,
+   "mentions": 16,
    "traders_mentioning": 4,
    "bull": 0,
    "bear": 0,
@@ -16824,8 +16769,8 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 26,
-   "traders_mentioning": 2,
+   "mentions": 27,
+   "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -16853,8 +16798,8 @@
    "always": true,
    "yahoo": "ETH-USD",
    "proxy_note": null,
-   "mentions": 0,
-   "traders_mentioning": 0,
+   "mentions": 1,
+   "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
    "neutral": 0,
@@ -17086,8 +17031,8 @@
    "always": true,
    "yahoo": "^KS11",
    "proxy_note": "priced via ^KS11",
-   "mentions": 8,
-   "traders_mentioning": 1,
+   "mentions": 9,
+   "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
    "neutral": 1,
@@ -17115,7 +17060,7 @@
    "always": true,
    "yahoo": "005930.KS",
    "proxy_note": "priced via 005930.KS",
-   "mentions": 5,
+   "mentions": 6,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -17144,7 +17089,7 @@
    "always": true,
    "yahoo": "000660.KS",
    "proxy_note": "priced via 000660.KS",
-   "mentions": 8,
+   "mentions": 9,
    "traders_mentioning": 2,
    "bull": 0,
    "bear": 0,
@@ -17232,7 +17177,7 @@
    "always": false,
    "yahoo": "GOOGL",
    "proxy_note": null,
-   "mentions": 4,
+   "mentions": 3,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -18626,15 +18571,8 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 26,
-   "traders": 2
-  },
-  {
-   "key": "SEMIS",
-   "label": "Semiconductors",
-   "group": "sector",
-   "n": 23,
-   "traders": 6
+   "n": 27,
+   "traders": 3
   },
   {
    "key": "NDX",
@@ -18644,10 +18582,17 @@
    "traders": 5
   },
   {
+   "key": "SEMIS",
+   "label": "Semiconductors",
+   "group": "sector",
+   "n": 22,
+   "traders": 6
+  },
+  {
    "key": "NVDA",
    "label": "NVIDIA",
    "group": "stock",
-   "n": 17,
+   "n": 16,
    "traders": 4
   },
   {
@@ -18658,18 +18603,25 @@
    "traders": 3
   },
   {
+   "key": "KOSPI",
+   "label": "KOSPI",
+   "group": "korea",
+   "n": 9,
+   "traders": 2
+  },
+  {
+   "key": "SKHYNIX",
+   "label": "SK Hynix",
+   "group": "korea",
+   "n": 9,
+   "traders": 2
+  },
+  {
    "key": "GOLD",
    "label": "Gold",
    "group": "commodity",
    "n": 8,
    "traders": 5
-  },
-  {
-   "key": "KOSPI",
-   "label": "KOSPI",
-   "group": "korea",
-   "n": 8,
-   "traders": 1
   },
   {
    "key": "OIL",
@@ -18679,11 +18631,11 @@
    "traders": 5
   },
   {
-   "key": "SKHYNIX",
-   "label": "SK Hynix",
-   "group": "korea",
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
    "n": 8,
-   "traders": 2
+   "traders": 4
   },
   {
    "key": "ANT",
@@ -18700,13 +18652,6 @@
    "traders": 2
   },
   {
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "n": 7,
-   "traders": 3
-  },
-  {
    "key": "IONQ",
    "label": "IONQ",
    "group": "stock",
@@ -18719,6 +18664,13 @@
    "group": "us_index",
    "n": 6,
    "traders": 3
+  },
+  {
+   "key": "SAMSUNG",
+   "label": "Samsung Electronics",
+   "group": "korea",
+   "n": 6,
+   "traders": 2
   },
   {
    "key": "USD",
@@ -18756,24 +18708,10 @@
    "traders": 1
   },
   {
-   "key": "SAMSUNG",
-   "label": "Samsung Electronics",
-   "group": "korea",
-   "n": 5,
-   "traders": 2
-  },
-  {
    "key": "TSLA",
    "label": "TSLA",
    "group": "stock",
    "n": 5,
-   "traders": 2
-  },
-  {
-   "key": "GOOGL",
-   "label": "GOOGL",
-   "group": "stock",
-   "n": 4,
    "traders": 2
   },
   {
@@ -18808,6 +18746,13 @@
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
+   "n": 3,
+   "traders": 2
+  },
+  {
+   "key": "GOOGL",
+   "label": "GOOGL",
+   "group": "stock",
    "n": 3,
    "traders": 2
   },
@@ -18983,6 +18928,13 @@
    "key": "CSCO",
    "label": "CSCO",
    "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "ETH",
+   "label": "Ethereum",
+   "group": "crypto",
    "n": 1,
    "traders": 1
   },
@@ -19258,14 +19210,14 @@
     "group": "commodity"
    },
    {
-    "key": "SPCX",
-    "label": "SPCX",
-    "group": "stock"
-   },
-   {
     "key": "VIX",
     "label": "VIX / vol",
     "group": "us_index"
+   },
+   {
+    "key": "SPCX",
+    "label": "SPCX",
+    "group": "stock"
    },
    {
     "key": "ANT",
@@ -19359,12 +19311,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -19460,12 +19412,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -19561,12 +19513,12 @@
       "lean": "bear"
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -19662,12 +19614,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -19763,12 +19715,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -19864,12 +19816,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -19965,12 +19917,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20066,12 +20018,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20167,12 +20119,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20268,12 +20220,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20369,12 +20321,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20470,12 +20422,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20571,12 +20523,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20672,12 +20624,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20773,12 +20725,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20874,12 +20826,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -20975,12 +20927,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21076,12 +21028,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21177,12 +21129,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21278,12 +21230,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21379,12 +21331,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21480,12 +21432,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21581,12 +21533,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21682,13 +21634,13 @@
       "lean": null
      },
      {
-      "key": "SPCX",
-      "n": 0,
+      "key": "VIX",
+      "n": 3,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 3,
+      "key": "SPCX",
+      "n": 0,
       "lean": null
      },
      {
@@ -21783,14 +21735,14 @@
       "lean": null
      },
      {
-      "key": "SPCX",
-      "n": 3,
-      "lean": "bull"
-     },
-     {
       "key": "VIX",
       "n": 0,
       "lean": null
+     },
+     {
+      "key": "SPCX",
+      "n": 3,
+      "lean": "bull"
      },
      {
       "key": "ANT",
@@ -21884,12 +21836,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -21985,12 +21937,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22086,12 +22038,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22187,12 +22139,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22288,12 +22240,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22389,12 +22341,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22490,12 +22442,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22591,13 +22543,13 @@
       "lean": null
      },
      {
-      "key": "SPCX",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
-      "n": 1,
+      "key": "SPCX",
+      "n": 0,
       "lean": null
      },
      {
@@ -22692,12 +22644,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22793,12 +22745,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22894,12 +22846,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -22995,12 +22947,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23096,12 +23048,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23197,12 +23149,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23298,12 +23250,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23399,12 +23351,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23500,12 +23452,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23601,12 +23553,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23702,12 +23654,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23744,7 +23696,7 @@
      },
      {
       "key": "KOSPI",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -23754,12 +23706,12 @@
      },
      {
       "key": "SAMSUNG",
-      "n": 2,
+      "n": 3,
       "lean": null
      },
      {
       "key": "SKHYNIX",
-      "n": 4,
+      "n": 5,
       "lean": null
      },
      {
@@ -23774,7 +23726,7 @@
      },
      {
       "key": "SEMIS",
-      "n": 5,
+      "n": 4,
       "lean": null
      },
      {
@@ -23784,7 +23736,7 @@
      },
      {
       "key": "NVDA",
-      "n": 4,
+      "n": 3,
       "lean": null
      },
      {
@@ -23803,12 +23755,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
-      "n": 0,
+      "key": "VIX",
+      "n": 1,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23904,12 +23856,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -23971,7 +23923,7 @@
      },
      {
       "key": "BTC",
-      "n": 0,
+      "n": 1,
       "lean": null
      },
      {
@@ -24005,14 +23957,14 @@
       "lean": "bull"
      },
      {
-      "key": "SPCX",
-      "n": 4,
-      "lean": null
-     },
-     {
       "key": "VIX",
       "n": 3,
       "lean": "bull"
+     },
+     {
+      "key": "SPCX",
+      "n": 4,
+      "lean": null
      },
      {
       "key": "ANT",
@@ -24106,12 +24058,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -24207,12 +24159,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -24308,12 +24260,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -24409,12 +24361,12 @@
       "lean": null
      },
      {
-      "key": "SPCX",
+      "key": "VIX",
       "n": 0,
       "lean": null
      },
      {
-      "key": "VIX",
+      "key": "SPCX",
       "n": 0,
       "lean": null
      },
@@ -56721,7 +56673,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 7,
+     "mentions": 8,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -56731,7 +56683,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 23,
+     "mentions": 22,
      "traders": {
       "pdicarlotrader": "bull",
       "dubidubabap": "bull"
@@ -56758,7 +56710,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 17,
+     "mentions": 16,
      "traders": {}
     },
     "PANW": {
@@ -56774,7 +56726,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 26,
+     "mentions": 27,
      "traders": {
       "KillaXBT": "bull"
      }
@@ -56784,7 +56736,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 0,
+     "mentions": 1,
      "traders": {}
     },
     "GOLD": {
@@ -56864,7 +56816,7 @@
      "bear": 0,
      "neutral": 1,
      "score": 0.0,
-     "mentions": 8,
+     "mentions": 9,
      "traders": {
       "dubidubabap": "neutral"
      }
@@ -56874,7 +56826,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 5,
+     "mentions": 6,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -56884,7 +56836,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 8,
+     "mentions": 9,
      "traders": {}
     },
     "KRW": {
@@ -56916,7 +56868,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 4,
+     "mentions": 3,
      "traders": {
       "pdicarlotrader": "bull"
      }
@@ -57600,6 +57552,10 @@
     "date": "2026-12-30",
     "close": 277.81
    },
+   "OPEN": {
+    "date": "2026-12-30",
+    "close": 1.14
+   },
    "ZIM": {
     "date": "2026-12-30",
     "close": 33.77
@@ -57763,10 +57719,6 @@
    "2330.TW": {
     "date": "2026-12-29",
     "close": 2140.0
-   },
-   "OPEN": {
-    "date": "2026-12-30",
-    "close": 1.14
    }
   },
   "failures": [
@@ -57900,5 +57852,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-31T03:10:00Z"
+ "desk_updated": "2026-12-31T05:09:00Z"
 }

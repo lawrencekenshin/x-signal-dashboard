@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:11:52Z",
+ "generated_at": "2026-12-31T03:10:22Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 34,
  "history_start": "2026-11-28",
@@ -548,7 +548,7 @@
    "url": "https://x.com/pdicarlotrader",
    "posts": 35,
    "mentions": {
-    "NFLX": 2,
+    "NFLX": 1,
     "GOOGL": 2,
     "SEMIS": 2,
     "NVDA": 3,
@@ -570,6 +570,7 @@
     "FPS": 1,
     "ZETA": 1,
     "GOOG": 1,
+    "OPEN": 1,
     "SUPV": 1,
     "KTOS": 1,
     "CBRS": 1,
@@ -870,9 +871,10 @@
    "usic": false,
    "why": "Veteran options/vol PM and former SPX market maker; founder of Kai Wealth / Kai Volatility (formerly Aegea). Dealer-flow, vanna/charm, and market-structure commentary.",
    "url": "https://x.com/jam_croissant",
-   "posts": 8,
+   "posts": 9,
    "mentions": {
     "OIL": 1,
+    "VIX": 1,
     "USD": 1
    },
    "markets": [
@@ -1088,7 +1090,7 @@
    "usic": false,
    "why": "Taipei-based market-intelligence firm covering technology industries since 2000.",
    "url": "https://x.com/trendforce",
-   "posts": 21,
+   "posts": 20,
    "mentions": {
     "NVDA": 4,
     "SAMSUNG": 2,
@@ -1108,7 +1110,7 @@
    "usic": false,
    "why": "Taiwan financial-data platform for macro, industry, and equity charts and indicators.",
    "url": "https://x.com/MacroMicroMe",
-   "posts": 4,
+   "posts": 5,
    "mentions": {
     "OIL": 2,
     "GOLD": 1,
@@ -1374,9 +1376,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 29,
+   "posts": 30,
    "mentions": {
-    "BTC": 23,
+    "BTC": 24,
     "SPX": 2,
     "BNB": 1
    },
@@ -1385,20 +1387,21 @@
      "key": "BTC",
      "label": "Bitcoin",
      "group": "crypto",
-     "bull": 3,
+     "bull": 4,
      "bear": 2,
      "neutral": 0,
      "latest": {
       "stance": "bull",
       "confidence": "high",
-      "created_at": "2026-12-30T23:32:11Z",
-      "id": "2138417900008493412",
-      "url": "https://x.com/KillaXBT/status/2138417900008493412"
+      "created_at": "2026-12-31T01:13:12Z",
+      "id": "2138443321236471974",
+      "url": "https://x.com/KillaXBT/status/2138443321236471974"
      },
      "reasons": [
       "called a bear market",
       "called a bottoming indication",
-      "said bullish"
+      "said bullish",
+      "mentioned new highs"
      ],
      "lean": "bull"
     },
@@ -1687,6 +1690,77 @@
    ],
    "stances": [],
    "cues": []
+  },
+  {
+   "id": "2138443321236471974",
+   "url": "https://x.com/KillaXBT/status/2138443321236471974",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T01:13:12Z",
+   "text": "We've had some nice bullish news, but it's important to understand where $BTC currently sits.\n\nWe are still in a range until proven otherwise. It's also worth noting that BTC has historically taken months to establish a macro bottoming range, not just 3 weeks.\n\nThe POI I'm personally observing is the 52K-53K region. However, if we start seeing closures below the previous 51K high, there's a possibility we front-run that POI. For now, this is what I'm waiting to assess.\n\nWe also have numerous untapped lows within this 3-week range. As much as I'd love to see a V-shaped recovery towards new highs, structurally, it makes far more sense to continue ranging.\n\nSo unless BTC is about to form its quickest macro bottoming range in history, I expect this range to persist for a few more weeks, with the bullish news temporarily lifting sentiment and rebalancing liquidity.",
+   "engagement": 383,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bull",
+     "confidence": "high",
+     "reasons": [
+      "said bullish",
+      "mentioned new highs",
+      "called a bottoming indication"
+     ],
+     "how": [
+      "$BTC",
+      "BTC"
+     ],
+     "bull_score": 8,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bull",
+     "reason": "said bullish",
+     "match": "bullish"
+    },
+    {
+     "dir": "bull",
+     "reason": "mentioned new highs",
+     "match": "new highs"
+    },
+    {
+     "dir": "bull",
+     "reason": "called a bottoming indication",
+     "match": "bottoming"
+    },
+    {
+     "dir": "bull",
+     "reason": "called a bottoming indication",
+     "match": "bottoming"
+    }
+   ]
   },
   {
    "id": "2136967811377319981",
@@ -4205,6 +4279,31 @@
    "cues": []
   },
   {
+   "id": "2138455102012932175",
+   "url": "https://x.com/pdicarlotrader/status/2138455102012932175",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T02:00:01Z",
+   "text": "$OPEN -77% since May\n\nI will beat this into everyones head (including mine) as we head into 2027\n\nDO NOT trade when the short term trend is against you\n\nSitting out is a super power\n\nI never touched this, but just an example for anyone who did https://t.co/BUM4bqp321",
+   "engagement": 77,
+   "mentions": [
+    {
+     "key": "OPEN",
+     "label": "OPEN",
+     "group": "stock",
+     "yahoo": "OPEN",
+     "how": "$OPEN"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2134871648180621544",
    "url": "https://x.com/Clement_Ang17/status/2134871648180621544",
    "author": "Clement_Ang17",
@@ -4497,31 +4596,6 @@
      "group": "us_index",
      "yahoo": "IWM",
      "how": "Russell"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
-   "id": "2135932735407661072",
-   "url": "https://x.com/pdicarlotrader/status/2135932735407661072",
-   "author": "pdicarlotrader",
-   "name": "Peter DiCarlo",
-   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
-   "style": "technical",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T02:57:02.000Z",
-   "text": "$NFLX bottom looks in ✅\n\nDaily Band is finally green\n\nWeekly BX has confirmed two weeks in a row of buying pressure\n\nI will be looking for a re-rest of the band in the coming weeks and will go long from there https://t.co/60YAT4KTPN",
-   "engagement": 67,
-   "mentions": [
-    {
-     "key": "NFLX",
-     "label": "NFLX",
-     "group": "stock",
-     "yahoo": "NFLX",
-     "how": "$NFLX"
     }
    ],
    "stances": [],
@@ -5057,6 +5131,31 @@
    "text": "After three consecutive weeks of shortening, DRAM lead times hold at 14 weeks. Attention now turns to early pricing signals for 1Q27.\n\nAll seven component statuses and lead times are unchanged this week. (1/2) https://t.co/eADuL7ZDvZ",
    "engagement": 56,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138446791729090610",
+   "url": "https://x.com/jam_croissant/status/2138446791729090610",
+   "author": "jam_croissant",
+   "name": "Cem Karsan",
+   "avatar": "https://pbs.twimg.com/profile_images/1326578366/Cem_Bust_bigger.JPG",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T01:27:00Z",
+   "text": "July 10, 2026. Implied correlation hit 3.\n\n\"It's like saying VIX went to three,\" says @NoelSmith, co-CIO at Kai Asset Management. Stocks went crazy while the index did nothing.\n\nWatch the full U Got Options year in review 👇\nhttps://t.co/SorOabMUjY https://t.co/6Zd6WAQPWb",
+   "engagement": 56,
+   "mentions": [
+    {
+     "key": "VIX",
+     "label": "VIX / vol",
+     "group": "us_index",
+     "yahoo": "^VIX",
+     "how": "VIX"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -9503,23 +9602,6 @@
    "cues": []
   },
   {
-   "id": "2135929537913557162",
-   "url": "https://x.com/trendforce/status/2135929537913557162",
-   "author": "trendforce",
-   "name": "TrendForce",
-   "avatar": "https://pbs.twimg.com/profile_images/1939566972657676288/IZnHHQeu_bigger.png",
-   "style": "",
-   "region": "TW",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T02:44:20.000Z",
-   "text": "Ibiden expects its IC substrate capacity to double by 2030, while demand is projected to reach 3.5 times its current level. However, its four new plants are not expected to begin production until after 2030. TrendForce notes that, in the interim, Ibiden's capacity expansion will https://t.co/fK20duG9Ia",
-   "engagement": 5,
-   "mentions": [],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2137535788976071084",
    "url": "https://x.com/sentimentrader/status/2137535788976071084",
    "author": "sentimentrader",
@@ -9786,6 +9868,23 @@
      "match": "new lows"
     }
    ]
+  },
+  {
+   "id": "2138471226507227309",
+   "url": "https://x.com/MacroMicroMe/status/2138471226507227309",
+   "author": "MacroMicroMe",
+   "name": "MacroMicro",
+   "avatar": "https://pbs.twimg.com/profile_images/1735511978914033664/PmzKpJam_bigger.jpg",
+   "style": "",
+   "region": "TW",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T03:04:05Z",
+   "text": "🇺🇸 The Fed's December minutes turned October's 10 to 2 split into a unanimous 12 to 0 vote for a 25bp hike to 4.00% to 4.25%, with FedWatch already pricing over 80% odds for January and a couple of officials seeing merit in 50bp in December. A couple also flagged moves above 25bp if inflation fails to improve, and almost all expect further increases to be appropriate as most say progress toward 2% inflation has stalled.\n\nSeveral officials also raised their neutral rate estimates on strong investment demand and productivity growth, and now see a higher policy rate as necessary to be sufficiently restrictive. MacroMicro's FOMC indexes show the same shift, with the voter index remaining elevated near its highest levels since 2023 as hawkish sentiment holds even after the decision.\n\nTighter financial conditions did not restrain the hawks, with none of those who commented seeing them as restrictive overall and several brushing off November's payroll decline. Markets are pricing 50bp of hikes in total for 2027, leaving one more after January, and we see a high probability that the Fed signals a pause by the end of Q1 if MoM core inflation keeps slowing.",
+   "engagement": 4,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2136986288087802259",
@@ -10548,7 +10647,7 @@
     "region": "KR",
     "why": "English-language daily from the JoongAng Group, published in association with The New York Times.",
     "url": "https://x.com/JoongAngDaily",
-    "posts": 55,
+    "posts": 57,
     "category": "media"
    },
    {
@@ -10570,11 +10669,75 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 213,
+    "posts": 211,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2138470570648080685",
+    "url": "https://x.com/Focus_Taiwan/status/2138470570648080685",
+    "author": "Focus_Taiwan",
+    "name": "Focus Taiwan (CNA English News)",
+    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
+    "style": "news",
+    "region": "TW",
+    "created_at": "2026-12-31T03:01:29Z",
+    "text": "U.S. President Donald Trump signed the PORCUPINE Act into law Wednesday, aiming to expedite arms sales to Taiwan by shortening congressional notification periods and facilitating third-party transfers of U.S.-origin defense equipment.\nhttps://t.co/BqBvOSFrrW",
+    "engagement": 3,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138458738755281206",
+    "url": "https://x.com/NikkeiAsia/status/2138458738755281206",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T02:14:28Z",
+    "text": "Indonesia imposes new mining levies and export controls: 5 things to know\nhttps://t.co/dA9ESd9JOX",
+    "engagement": 6,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138453678084296802",
+    "url": "https://x.com/JoongAngDaily/status/2138453678084296802",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-31T01:54:22Z",
+    "text": "From the United States to China — and soon across the EU — drivers can let their Teslas do all the steering under supervision. In Korea, hopes of a hands-free drive seem out of reach unless they illegally jailbreak their cars.\nhttps://t.co/B4jBgbvemu https://t.co/WGEYUmEZpV",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138444918716592394",
+    "url": "https://x.com/JoongAngDaily/status/2138444918716592394",
+    "author": "JoongAngDaily",
+    "name": "The Korea JoongAng Daily",
+    "avatar": "https://pbs.twimg.com/profile_images/1235079507897282560/S337AnPH_bigger.jpg",
+    "style": "news",
+    "region": "KR",
+    "created_at": "2026-12-31T01:19:33Z",
+    "text": "The remarks have fueled concerns that Washington could view Full Self-Driving delays as discriminatory trade barriers, prompting backlash from Tesla owners and scrutiny under WTO rules. \n\nhttps://t.co/u0xSb0vIcz",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138433568929906749",
     "url": "https://x.com/NikkeiAsia/status/2138433568929906749",
@@ -16320,70 +16483,6 @@
     "original_text": ""
    },
    {
-    "id": "2135935472098816460",
-    "url": "https://x.com/Focus_Taiwan/status/2135935472098816460",
-    "author": "Focus_Taiwan",
-    "name": "Focus Taiwan (CNA English News)",
-    "avatar": "https://pbs.twimg.com/profile_images/1877246225793298433/50jAdTjh_bigger.jpg",
-    "style": "news",
-    "region": "TW",
-    "created_at": "2026-12-24T03:07:54.000Z",
-    "text": "U.S. President Donald Trump said Wednesday that semiconductors are made in Taiwan, appearing to walk back an earlier remark in which he described Taiwan-made chips as \"made in China.\"\nhttps://t.co/u5IQjX0kB7",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135934934317408375",
-    "url": "https://x.com/NikkeiAsia/status/2135934934317408375",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T03:05:46.000Z",
-    "text": "Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026\nhttps://t.co/TMCFp760Iq",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135919839696843076",
-    "url": "https://x.com/NikkeiAsia/status/2135919839696843076",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T02:05:47.000Z",
-    "text": "HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion\nhttps://t.co/CC8T8fAjMQ",
-    "engagement": 13,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2135914802232889465",
-    "url": "https://x.com/NikkeiAsia/status/2135914802232889465",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T01:45:46.000Z",
-    "text": "Hong Kong airport lounge operator eyes demand beyond just flights in Asia\nhttps://t.co/EerJVN91zW",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2135199768486047852",
     "url": "https://x.com/YonhapNews/status/2135199768486047852",
     "author": "YonhapNews",
@@ -16573,8 +16672,8 @@
    "always": true,
    "yahoo": "^VIX",
    "proxy_note": null,
-   "mentions": 6,
-   "traders_mentioning": 2,
+   "mentions": 7,
+   "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
    "neutral": 0,
@@ -16725,7 +16824,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 25,
+   "mentions": 26,
    "traders_mentioning": 2,
    "bull": 1,
    "bear": 0,
@@ -17111,7 +17210,7 @@
    "always": false,
    "yahoo": "NFLX",
    "proxy_note": null,
-   "mentions": 2,
+   "mentions": 1,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -17596,6 +17695,28 @@
    "price": {
     "date": "2026-12-30",
     "close": 277.81
+   }
+  },
+  {
+   "key": "OPEN",
+   "label": "OPEN",
+   "group": "stock",
+   "always": false,
+   "yahoo": "OPEN",
+   "proxy_note": null,
+   "mentions": 1,
+   "traders_mentioning": 1,
+   "bull": 0,
+   "bear": 0,
+   "neutral": 0,
+   "bulls": [],
+   "bears": [],
+   "neutrals": [],
+   "score": 0.0,
+   "flag": null,
+   "price": {
+    "date": "2026-12-30",
+    "close": 1.14
    }
   },
   {
@@ -18505,7 +18626,7 @@
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 25,
+   "n": 26,
    "traders": 2
   },
   {
@@ -18579,6 +18700,13 @@
    "traders": 2
   },
   {
+   "key": "VIX",
+   "label": "VIX / vol",
+   "group": "us_index",
+   "n": 7,
+   "traders": 3
+  },
+  {
    "key": "IONQ",
    "label": "IONQ",
    "group": "stock",
@@ -18598,13 +18726,6 @@
    "group": "fx",
    "n": 6,
    "traders": 3
-  },
-  {
-   "key": "VIX",
-   "label": "VIX / vol",
-   "group": "us_index",
-   "n": 6,
-   "traders": 2
   },
   {
    "key": "AVGO",
@@ -18768,13 +18889,6 @@
    "traders": 1
   },
   {
-   "key": "NFLX",
-   "label": "NFLX",
-   "group": "stock",
-   "n": 2,
-   "traders": 1
-  },
-  {
    "key": "RGTI",
    "label": "RGTI",
    "group": "stock",
@@ -18929,6 +19043,13 @@
    "traders": 1
   },
   {
+   "key": "NFLX",
+   "label": "NFLX",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
    "key": "NKE",
    "label": "NKE",
    "group": "stock",
@@ -18945,6 +19066,13 @@
   {
    "key": "ONDS",
    "label": "ONDS",
+   "group": "stock",
+   "n": 1,
+   "traders": 1
+  },
+  {
+   "key": "OPEN",
+   "label": "OPEN",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -19135,6 +19263,11 @@
     "group": "stock"
    },
    {
+    "key": "VIX",
+    "label": "VIX / vol",
+    "group": "us_index"
+   },
+   {
     "key": "ANT",
     "label": "ANT",
     "group": "stock"
@@ -19143,11 +19276,6 @@
     "key": "IONQ",
     "label": "IONQ",
     "group": "stock"
-   },
-   {
-    "key": "VIX",
-    "label": "VIX / vol",
-    "group": "us_index"
    },
    {
     "key": "RUT",
@@ -19236,17 +19364,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19337,17 +19465,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19438,6 +19566,11 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 1,
       "lean": null
@@ -19445,11 +19578,6 @@
      {
       "key": "IONQ",
       "n": 1,
-      "lean": null
-     },
-     {
-      "key": "VIX",
-      "n": 0,
       "lean": null
      },
      {
@@ -19539,17 +19667,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19640,17 +19768,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19741,17 +19869,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19842,17 +19970,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -19943,17 +20071,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20044,17 +20172,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20145,17 +20273,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20246,17 +20374,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20347,17 +20475,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20448,17 +20576,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20549,17 +20677,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20650,17 +20778,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20751,17 +20879,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20852,17 +20980,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -20953,17 +21081,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21054,17 +21182,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21155,17 +21283,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21256,17 +21384,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21357,17 +21485,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21458,17 +21586,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21559,6 +21687,11 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 3,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
@@ -21566,11 +21699,6 @@
      {
       "key": "IONQ",
       "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
-      "n": 3,
       "lean": null
      },
      {
@@ -21660,6 +21788,11 @@
       "lean": "bull"
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
@@ -21667,11 +21800,6 @@
      {
       "key": "IONQ",
       "n": 3,
-      "lean": null
-     },
-     {
-      "key": "VIX",
-      "n": 0,
       "lean": null
      },
      {
@@ -21761,17 +21889,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21862,17 +21990,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -21963,17 +22091,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22064,17 +22192,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22165,17 +22293,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22266,17 +22394,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22367,17 +22495,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22468,17 +22596,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 1,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22569,17 +22697,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22670,17 +22798,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22771,17 +22899,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22872,17 +23000,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -22973,17 +23101,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23074,17 +23202,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23175,17 +23303,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23276,17 +23404,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23377,17 +23505,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23478,17 +23606,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23579,17 +23707,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23680,17 +23808,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23781,17 +23909,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -23882,6 +24010,11 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 3,
+      "lean": "bull"
+     },
+     {
       "key": "ANT",
       "n": 6,
       "lean": null
@@ -23890,11 +24023,6 @@
       "key": "IONQ",
       "n": 2,
       "lean": null
-     },
-     {
-      "key": "VIX",
-      "n": 3,
-      "lean": "bull"
      },
      {
       "key": "RUT",
@@ -23983,17 +24111,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24084,17 +24212,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24185,17 +24313,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24247,7 +24375,7 @@
      },
      {
       "key": "BTC",
-      "n": 23,
+      "n": 24,
       "lean": "bull"
      },
      {
@@ -24286,17 +24414,17 @@
       "lean": null
      },
      {
+      "key": "VIX",
+      "n": 0,
+      "lean": null
+     },
+     {
       "key": "ANT",
       "n": 0,
       "lean": null
      },
      {
       "key": "IONQ",
-      "n": 0,
-      "lean": null
-     },
-     {
-      "key": "VIX",
       "n": 0,
       "lean": null
      },
@@ -24367,6 +24495,37 @@
    "pct": 0.0,
    "aligned": null,
    "excerpt": "The $BTC bottom should already be in.\n\nThat is off course, if we are following the 4 year cycles. \n\nHistorically, a major low establishes itself around the 500-day mark from the next halving. \n\nIn my eyes, that low is 40K. I find it highly "
+  },
+  {
+   "post_id": "2138443321236471974",
+   "url": "https://x.com/KillaXBT/status/2138443321236471974",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-31T01:13:12Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bull",
+   "confidence": "high",
+   "reasons": [
+    "said bullish",
+    "mentioned new highs",
+    "called a bottoming indication"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-30",
+    "close": 48650.2891
+   },
+   "price_now": {
+    "date": "2026-12-30",
+    "close": 48650.2891
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "We've had some nice bullish news, but it's important to understand where $BTC currently sits.\n\nWe are still in a range until proven otherwise. It's also worth noting that BTC has historically taken months to establish a macro bottoming rang"
   },
   {
    "post_id": "2136214238398189588",
@@ -56562,7 +56721,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 6,
+     "mentions": 7,
      "traders": {
       "dubidubabap": "bull"
      }
@@ -56615,7 +56774,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 25,
+     "mentions": 26,
      "traders": {
       "KillaXBT": "bull"
      }
@@ -56749,7 +56908,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 2,
+     "mentions": 1,
      "traders": {}
     },
     "GOOGL": {
@@ -56915,6 +57074,14 @@
      "traders": {}
     },
     "GOOG": {
+     "bull": 0,
+     "bear": 0,
+     "neutral": 0,
+     "score": 0.0,
+     "mentions": 1,
+     "traders": {}
+    },
+    "OPEN": {
      "bull": 0,
      "bear": 0,
      "neutral": 0,
@@ -57465,6 +57632,10 @@
     "date": "2026-12-30",
     "close": 176.99
    },
+   "LASR": {
+    "date": "2026-12-29",
+    "close": 41.21
+   },
    "ANT": {
     "date": "2026-12-30",
     "close": 152.4201
@@ -57593,9 +57764,9 @@
     "date": "2026-12-29",
     "close": 2140.0
    },
-   "LASR": {
-    "date": "2026-12-29",
-    "close": 41.21
+   "OPEN": {
+    "date": "2026-12-30",
+    "close": 1.14
    }
   },
   "failures": [
@@ -57647,6 +57818,7 @@
    "FPS",
    "ZETA",
    "GOOG",
+   "OPEN",
    "ZIM",
    "SUPV",
    "KTOS",
@@ -57728,5 +57900,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-31T01:11:00Z"
+ "desk_updated": "2026-12-31T03:10:00Z"
 }

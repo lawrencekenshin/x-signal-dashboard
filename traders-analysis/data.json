@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:16:05Z",
+ "generated_at": "2026-12-31T21:10:06Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 35,
  "history_start": "2026-11-28",
@@ -131,7 +131,7 @@
    "usic": false,
    "why": "Author of The Art and Science of Technical Analysis.",
    "url": "https://x.com/AdamHGrimes",
-   "posts": 1,
+   "posts": 2,
    "mentions": {},
    "markets": []
   },
@@ -377,10 +377,10 @@
    "usic": false,
    "why": "Jason Goepfert's SentimenTrader firm account; 20+ years of published sentiment research and tools.",
    "url": "https://x.com/sentimentrader",
-   "posts": 22,
+   "posts": 21,
    "mentions": {
     "NDX": 6,
-    "SPX": 9,
+    "SPX": 8,
     "OIL": 2,
     "XLF": 1,
     "XLRE": 2
@@ -510,7 +510,7 @@
    "usic": false,
    "why": "Career SPX market-maker shop (Daniel Roos). Dealer-hedging flows, VIX, and options-driven levels.",
    "url": "https://x.com/VolSignals",
-   "posts": 38,
+   "posts": 40,
    "mentions": {
     "SPX": 14,
     "SILVER": 1,
@@ -528,7 +528,7 @@
    "usic": false,
    "why": "Peter DiCarlo. Mechanical, rules-based 'smart money' system for long-term trading.",
    "url": "https://x.com/pdicarlotrader",
-   "posts": 38,
+   "posts": 39,
    "mentions": {
     "NFLX": 2,
     "GOOGL": 2,
@@ -545,7 +545,7 @@
     "NBIS": 2,
     "IREN": 2,
     "SOFI": 2,
-    "ASTS": 1,
+    "ASTS": 2,
     "HOOD": 4,
     "SPX": 4,
     "NDX": 3,
@@ -829,7 +829,7 @@
    "usic": false,
    "why": "Unknown Market Wizards interviewee; social-arbitrage / consumer-trend trader and founder of Ticker Tags ($20k to eight-figure track record).",
    "url": "https://x.com/ChrisCamillo",
-   "posts": 5,
+   "posts": 6,
    "mentions": {
     "TSLA": 4,
     "SPX": 1
@@ -1439,9 +1439,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 29,
+   "posts": 30,
    "mentions": {
-    "BTC": 24,
+    "BTC": 25,
     "SPX": 2,
     "BNB": 1
    },
@@ -1451,14 +1451,14 @@
      "label": "Bitcoin",
      "group": "crypto",
      "bull": 4,
-     "bear": 1,
+     "bear": 2,
      "neutral": 0,
      "latest": {
-      "stance": "bull",
+      "stance": "bear",
       "confidence": "high",
-      "created_at": "2026-12-31T01:13:12Z",
-      "id": "2138443321236471974",
-      "url": "https://x.com/KillaXBT/status/2138443321236471974"
+      "created_at": "2026-12-31T19:59:00Z",
+      "id": "2138726635679457442",
+      "url": "https://x.com/KillaXBT/status/2138726635679457442"
      },
      "reasons": [
       "called a bottoming indication",
@@ -1588,6 +1588,23 @@
      "how": "$TSLA"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138720043815112969",
+   "url": "https://x.com/ChrisCamillo/status/2138720043815112969",
+   "author": "ChrisCamillo",
+   "name": "Chris Camillo",
+   "avatar": "https://pbs.twimg.com/profile_images/2095729595446403072/akEWrK8H_bigger.jpg",
+   "style": "sentiment",
+   "region": "",
+   "wizard": true,
+   "usic": false,
+   "created_at": "2026-12-31T19:32:48Z",
+   "text": "most years i can talk myself into thinking i know what’s coming. ’27 is the first year i can’t even do that.",
+   "engagement": 492,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -1935,6 +1952,54 @@
    "cues": []
   },
   {
+   "id": "2138726635679457442",
+   "url": "https://x.com/KillaXBT/status/2138726635679457442",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T19:59:00Z",
+   "text": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K.\n\nApproximately 75-80% higher from here. https://t.co/GmrlIhe3aD",
+   "engagement": 333,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
+   "stances": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "stance": "bear",
+     "confidence": "high",
+     "reasons": [
+      "called a bear market"
+     ],
+     "how": [
+      "$BTC"
+     ],
+     "bull_score": 0,
+     "bear_score": 2
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bear",
+     "reason": "called a bear market",
+     "match": "bear market"
+    }
+   ]
+  },
+  {
    "id": "2138001608130625948",
    "url": "https://x.com/KillaXBT/status/2138001608130625948",
    "author": "KillaXBT",
@@ -1956,6 +2021,23 @@
      "how": "$BTC"
     }
    ],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138720319909040237",
+   "url": "https://x.com/VolSignals/status/2138720319909040237",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T19:33:54Z",
+   "text": "The new collar is in for March, Sam-I-am.\n\nWould you sell a put down low?\n5,775. There you go.\n\nWould you buy a put up near?\n6,850. Have no fear.\n\nWould you sell a call up high?\n7,580, in the sky.\n\nHow many, Sam? How many times?\n23,200 on all three lines.\n\nSame trade, new https://t.co/mg40MNpSdy",
+   "engagement": 326,
+   "mentions": [],
    "stances": [],
    "cues": []
   },
@@ -5037,6 +5119,31 @@
    "cues": []
   },
   {
+   "id": "2138735581312237772",
+   "url": "https://x.com/pdicarlotrader/status/2138735581312237772",
+   "author": "pdicarlotrader",
+   "name": "Peter DiCarlo",
+   "avatar": "https://pbs.twimg.com/profile_images/1777786263812124672/I5d82vIl_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T20:34:33Z",
+   "text": "$ASTS flipping red on the Daily Smart Money Band\n\n-10% since hitting the middle band and this would be considered a stop loss\n\nLosing sucks, but managing risk is the name of the game\n\nI closed my shares and I'm moving on https://t.co/tLcufhp8NN https://t.co/jHovX2ZMqK",
+   "engagement": 65,
+   "mentions": [
+    {
+     "key": "ASTS",
+     "label": "ASTS",
+     "group": "stock",
+     "yahoo": "ASTS",
+     "how": "$ASTS"
+    }
+   ],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2136846542216778208",
    "url": "https://x.com/LeifSoreide/status/2136846542216778208",
    "author": "LeifSoreide",
@@ -7726,6 +7833,23 @@
    "cues": []
   },
   {
+   "id": "2138740332997280214",
+   "url": "https://x.com/VolSignals/status/2138740332997280214",
+   "author": "VolSignals",
+   "name": "VolSignals",
+   "avatar": "https://pbs.twimg.com/profile_images/1926357211887927296/FhQByCai_bigger.jpg",
+   "style": "vol",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T20:53:25Z",
+   "text": "Even still we are closing there!\n\nIt’s technically the mechanical opposite of what hedging a settling short line would imply, but it’s happening nonetheless https://t.co/CeFikGlri9",
+   "engagement": 20,
+   "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
    "id": "2137788789930033491",
    "url": "https://x.com/dubidubabap/status/2137788789930033491",
    "author": "dubidubabap",
@@ -8628,31 +8752,6 @@
    "cues": []
   },
   {
-   "id": "2136199483516162447",
-   "url": "https://x.com/sentimentrader/status/2136199483516162447",
-   "author": "sentimentrader",
-   "name": "SentimenTrader",
-   "avatar": "https://pbs.twimg.com/profile_images/1726254211678212096/tpixE_ju_bigger.jpg",
-   "style": "sentiment",
-   "region": "",
-   "wizard": false,
-   "usic": false,
-   "created_at": "2026-12-24T20:37:00.000Z",
-   "text": "The first trading day after Christmas has historically been a strong one for the S&amp;P 500.\n\nFrom 2006 through 2025, $SPX finished higher 14 out of 20 times, with an average gain of 0.46%.\n\nExplore Seasonality: https://t.co/UklcAZtHFO https://t.co/yhu62T2QcP",
-   "engagement": 9,
-   "mentions": [
-    {
-     "key": "SPX",
-     "label": "S&P 500",
-     "group": "us_index",
-     "yahoo": "^GSPC",
-     "how": "$SPX"
-    }
-   ],
-   "stances": [],
-   "cues": []
-  },
-  {
    "id": "2135684999072637348",
    "url": "https://x.com/afzal_57/status/2135684999072637348",
    "author": "afzal_57",
@@ -9378,6 +9477,23 @@
      "match": "plunged"
     }
    ]
+  },
+  {
+   "id": "2138739594669494433",
+   "url": "https://x.com/AdamHGrimes/status/2138739594669494433",
+   "author": "AdamHGrimes",
+   "name": "Adam Grimes",
+   "avatar": "https://pbs.twimg.com/profile_images/1033738360848703490/Rkc4oc2b_bigger.jpg",
+   "style": "momentum",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2026-12-31T20:50:29Z",
+   "text": "I started 2026 intending to move most of my trading to systematic approaches.\n\nI spent much of the year building a research-grade quant infrastructure.\n\nSomewhat to my surprise, the work led me back to discretionary trading.\n\nMy last blog post of 2026. Link below. https://t.co/PExq2djB9y",
+   "engagement": 8,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2136646176539832763",
@@ -10760,11 +10876,91 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 191,
+    "posts": 193,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2138743104312156459",
+    "url": "https://x.com/NikkeiAsia/status/2138743104312156459",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T21:04:26Z",
+    "text": "Sara Duterte ouster revives Philippines' 'revenge politics'\nhttps://t.co/xhlkGVB07S",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138730523069436145",
+    "url": "https://x.com/NikkeiAsia/status/2138730523069436145",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T20:14:27Z",
+    "text": "Japan's top banks rethink customer data retention as AI threats grow\nhttps://t.co/XleRKL0VM8",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138728007229436356",
+    "url": "https://x.com/NikkeiAsia/status/2138728007229436356",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T20:04:27Z",
+    "text": "Global plastic waste treaty could exclude manufacturing curbs\nhttps://t.co/eM3ywabap1",
+    "engagement": 0,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138728005820203131",
+    "url": "https://x.com/NikkeiAsia/status/2138728005820203131",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T20:04:26Z",
+    "text": "At 60, a divided ASEAN is still Southeast Asia's best bet\nhttps://t.co/DZ59SIYO7R",
+    "engagement": 4,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
+   {
+    "id": "2138720460938313855",
+    "url": "https://x.com/NikkeiAsia/status/2138720460938313855",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2026-12-31T19:34:28Z",
+    "text": "Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency\nhttps://t.co/neS6IxVQLY",
+    "engagement": 2,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138700325095678356",
     "url": "https://x.com/NikkeiAsia/status/2138700325095678356",
@@ -16014,54 +16210,6 @@
     "original_text": ""
    },
    {
-    "id": "2136194153704735179",
-    "url": "https://x.com/NikkeiAsia/status/2136194153704735179",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T20:15:49.000Z",
-    "text": "Japan's oil stockpiling deals are a building block for Asia energy security\nhttps://t.co/5XBG8DVFbR",
-    "engagement": 4,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136191625470574780",
-    "url": "https://x.com/NikkeiAsia/status/2136191625470574780",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T20:05:46.000Z",
-    "text": "Japan's car part imports jump 70% in 5 years as automakers turn to China\nhttps://t.co/U78ryVkqh6",
-    "engagement": 8,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136181559719813543",
-    "url": "https://x.com/NikkeiAsia/status/2136181559719813543",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-24T19:25:46.000Z",
-    "text": "AI anxiety adds edge to South Korea's student protest against judge impeachment\nhttps://t.co/UAOx5fhho4",
-    "engagement": 3,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
     "id": "2135199768486047852",
     "url": "https://x.com/YonhapNews/status/2135199768486047852",
     "author": "YonhapNews",
@@ -16103,7 +16251,7 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 47,
+   "mentions": 46,
    "traders_mentioning": 13,
    "bull": 2,
    "bear": 1,
@@ -16403,7 +16551,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 26,
+   "mentions": 27,
    "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
@@ -17173,7 +17321,7 @@
    "always": false,
    "yahoo": "ASTS",
    "proxy_note": null,
-   "mentions": 1,
+   "mentions": 2,
    "traders_mentioning": 1,
    "bull": 0,
    "bear": 0,
@@ -18241,14 +18389,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 47,
+   "n": 46,
    "traders": 13
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 26,
+   "n": 27,
    "traders": 3
   },
   {
@@ -18462,6 +18610,13 @@
    "traders": 1
   },
   {
+   "key": "ASTS",
+   "label": "ASTS",
+   "group": "stock",
+   "n": 2,
+   "traders": 1
+  },
+  {
    "key": "BIOTECH",
    "label": "Biotech",
    "group": "sector",
@@ -18583,13 +18738,6 @@
   {
    "key": "ASML",
    "label": "ASML",
-   "group": "stock",
-   "n": 1,
-   "traders": 1
-  },
-  {
-   "key": "ASTS",
-   "label": "ASTS",
    "group": "stock",
    "n": 1,
    "traders": 1
@@ -20572,7 +20720,7 @@
      },
      {
       "key": "SPX",
-      "n": 9,
+      "n": 8,
       "lean": null
      },
      {
@@ -24011,7 +24159,7 @@
      },
      {
       "key": "BTC",
-      "n": 24,
+      "n": 25,
       "lean": "bull"
      },
      {
@@ -24162,6 +24310,35 @@
    "pct": -0.33,
    "aligned": true,
    "excerpt": "Either we are going to see the quickest bottom formation in history, with $BTC essentially V shape recovering from the lows and pushing up in Q1 next year. \n\nOR we are going to range at the lows, meaning our bull market is put on hold due t"
+  },
+  {
+   "post_id": "2138726635679457442",
+   "url": "https://x.com/KillaXBT/status/2138726635679457442",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "created_at": "2026-12-31T19:59:00Z",
+   "key": "BTC",
+   "label": "Bitcoin",
+   "group": "crypto",
+   "stance": "bear",
+   "confidence": "high",
+   "reasons": [
+    "called a bear market"
+   ],
+   "yahoo": "BTC-USD",
+   "proxy_note": "priced via BTC-USD",
+   "price_then": {
+    "date": "2026-12-31",
+    "close": 49025.9609
+   },
+   "price_now": {
+    "date": "2026-12-31",
+    "close": 49025.9609
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Next year, $BTC should revisit the bear market yearly open, which sits at 87K.\n\nApproximately 75-80% higher from here. https://t.co/GmrlIhe3aD"
   },
   {
    "post_id": "2138331171285323809",
@@ -57089,7 +57266,7 @@
      "bear": 1,
      "neutral": 2,
      "score": 0.2,
-     "mentions": 47,
+     "mentions": 46,
      "traders": {
       "pdicarlotrader": "bull",
       "Trader_mcaruso": "bull",
@@ -57186,7 +57363,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 26,
+     "mentions": 27,
      "traders": {
       "KillaXBT": "bull"
      }
@@ -57458,7 +57635,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 0.0,
-     "mentions": 1,
+     "mentions": 2,
      "traders": {}
     },
     "HOOD": {
@@ -58331,5 +58508,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2026-12-31T19:14:51Z"
+ "desk_updated": "2026-12-31T21:09:19Z"
 }

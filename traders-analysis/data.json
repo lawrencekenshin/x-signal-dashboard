@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:19:55Z",
+ "generated_at": "2027-01-01T15:22:23Z",
  "source_note": "Built from the existing Traders desk posts (no new X pull). Stance is a transparent keyword/rules classifier — not a human reading of every chart. Low-confidence and mention-only items are labelled. News and media accounts are listed in a separate section and are not included in trader stance, consensus, mentions, or call scoring. History starts today and grows with each refresh.",
  "history_days": 35,
  "history_start": "2026-11-28",
@@ -451,7 +451,7 @@
    "usic": false,
    "why": "CMT and founder of All Star Charts.",
    "url": "https://x.com/JC_ParetsX",
-   "posts": 11,
+   "posts": 12,
    "mentions": {
     "SPX": 2,
     "RUT": 1,
@@ -1198,12 +1198,12 @@
    "usic": false,
    "why": "Founder of HAVILAH Research in Seoul. AI infrastructure, semiconductors, and macro. Posts in Korean.",
    "url": "https://x.com/dubidubabap",
-   "posts": 37,
+   "posts": 38,
    "mentions": {
     "SEMIS": 12,
     "NVDA": 9,
     "ANT": 7,
-    "SPX": 6,
+    "SPX": 7,
     "NDX": 5,
     "KOSPI": 5,
     "PYPL": 1,
@@ -1261,22 +1261,23 @@
      "key": "SPX",
      "label": "S&P 500",
      "group": "us_index",
-     "bull": 1,
+     "bull": 2,
      "bear": 1,
      "neutral": 0,
      "latest": {
       "stance": "bull",
-      "confidence": "high",
-      "created_at": "2026-12-30T00:54:58Z",
-      "id": "2138076344366121387",
-      "url": "https://x.com/dubidubabap/status/2138076344366121387"
+      "confidence": "low",
+      "created_at": "2027-01-01T14:44:48Z",
+      "id": "2139009954422178064",
+      "url": "https://x.com/dubidubabap/status/2139009954422178064"
      },
      "reasons": [
+      "cited a buy signal (applied to the broader market in this post)",
       "mentioned a breakdown (applied to the broader market in this post)",
       "described a bounce",
       "said bought (applied to the broader market in this post)"
      ],
-     "lean": "neutral"
+     "lean": "bull"
     },
     {
      "key": "NDX",
@@ -1449,9 +1450,9 @@
    "usic": false,
    "why": "Quantitative crypto trader (7 years); posts active Bitcoin cycle, range, and level calls. Runs KillaLabs and a YouTube channel under the same name.",
    "url": "https://x.com/KillaXBT",
-   "posts": 30,
+   "posts": 31,
    "mentions": {
-    "BTC": 25,
+    "BTC": 26,
     "SPX": 2,
     "BNB": 1
    },
@@ -1615,6 +1616,31 @@
    "text": "most years i can talk myself into thinking i know what’s coming. ’27 is the first year i can’t even do that.",
    "engagement": 492,
    "mentions": [],
+   "stances": [],
+   "cues": []
+  },
+  {
+   "id": "2138997420239323231",
+   "url": "https://x.com/KillaXBT/status/2138997420239323231",
+   "author": "KillaXBT",
+   "name": "Killa",
+   "avatar": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_bigger.jpg",
+   "style": "crypto",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2027-01-01T13:55:00Z",
+   "text": "This slow grind up on $BTC is very similar to the structure we saw in 2022.\n\nLast cycle's bottom took just over 2 months to form. If we follow a similar timeline, we could see BTC start pushing higher in February. https://t.co/Crcpcv9Ss3",
+   "engagement": 482,
+   "mentions": [
+    {
+     "key": "BTC",
+     "label": "Bitcoin",
+     "group": "crypto",
+     "yahoo": "BTC-USD",
+     "how": "$BTC"
+    }
+   ],
    "stances": [],
    "cues": []
   },
@@ -4292,6 +4318,23 @@
      "match": "bullish"
     }
    ]
+  },
+  {
+   "id": "2139003427581489416",
+   "url": "https://x.com/JC_ParetsX/status/2139003427581489416",
+   "author": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "avatar": "https://pbs.twimg.com/profile_images/1972408473477369856/F0OTO62o_bigger.jpg",
+   "style": "technical",
+   "region": "",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2027-01-01T14:18:52Z",
+   "text": "Checking in on sentiment. https://t.co/pSgbPygW0O",
+   "engagement": 90,
+   "mentions": [],
+   "stances": [],
+   "cues": []
   },
   {
    "id": "2136529328326562240",
@@ -8524,6 +8567,54 @@
    "cues": []
   },
   {
+   "id": "2139009954422178064",
+   "url": "https://x.com/dubidubabap/status/2139009954422178064",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "style": "",
+   "region": "KR",
+   "wizard": false,
+   "usic": false,
+   "created_at": "2027-01-01T14:44:48Z",
+   "text": "Thoughts on trend following.\n\nWith trend following, a whole year's harvest is sometimes made in just a few weeks. The problem is that nobody knows when those few weeks will come.\n\nI finished developing TQQQK and checked its results for the past year, and I'm quite satisfied. Because of the relevant regulations I'm careful about disclosing specific returns, but it produced good results even in a market as difficult as last year's.\n\nThe principle of trend following is actually very simple: make a lot when you're making money, and raise your cash weighting during declines to preserve as much of the accumulated profit as possible. But when you actually write the logic yourself, it's much harder than you'd think. If it reacts too sensitively to the trend, it keeps buying and selling in a sideways market and the account slowly melts away. If it reacts too sluggishly, you hand a large part of your hard-earned profit back to the market. For example, even if you've made 25%, just a 10% drop from the peak wipes out half of those gains. In the end, it's how precisely you catch the trend and when and how much capital you deploy and pull back. That's practically the whole logic.\n\nThere's one more part I personally think matters most in trend following: the ability to endure boredom. For much of the year returns go sideways, or small losses even accumulate. Then in one particular surge you recover all of those losses and earn most of the year's return. The problem is human psychology. After buying on every signal and getting stopped out several times in a row, when the next buy signal comes you tend to think, 'I'll be fooled again. Let's skip just this once.' But that one time can be the start of the major uptrend that decides the whole year, because big trends also start out looking like the small rebounds that fooled you so many times. So you have to keep watching the market and mechanically stick to your rules even in periods with no profit. If you endure months of boredom and then miss the few weeks that actually bring the profit, all the losses and opportunity costs you bore become meaningless.\n\nIn the end, I think trend following's success depends on three things:\n1. How much you can make when a big trend happens.\n2. How much capital you can preserve when the trend breaks.\n3. How consistently you can stick to your rules until the next trend comes.\n\nThe first two are the system's domain; the third is ultimately the human domain. Personally, I think the third is the hardest.",
+   "engagement": 14,
+   "mentions": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "how": "the market (implied)"
+    }
+   ],
+   "stances": [
+    {
+     "key": "SPX",
+     "label": "S&P 500",
+     "group": "us_index",
+     "yahoo": "^GSPC",
+     "stance": "bull",
+     "confidence": "low",
+     "reasons": [
+      "cited a buy signal (applied to the broader market in this post)"
+     ],
+     "how": [
+      "the market (implied)"
+     ],
+     "bull_score": 1,
+     "bear_score": 0
+    }
+   ],
+   "cues": [
+    {
+     "dir": "bull",
+     "reason": "cited a buy signal",
+     "match": "buy signal"
+    }
+   ]
+  },
+  {
    "id": "2137379252387627434",
    "url": "https://x.com/dubidubabap/status/2137379252387627434",
    "author": "dubidubabap",
@@ -11085,11 +11176,27 @@
     "region": "ASIA",
     "why": "Nikkei Asia headlines covering the region, including Taiwan and Korea.",
     "url": "https://x.com/NikkeiAsia",
-    "posts": 167,
+    "posts": 165,
     "category": "media"
    }
   ],
   "posts": [
+   {
+    "id": "2139017412104036359",
+    "url": "https://x.com/NikkeiAsia/status/2139017412104036359",
+    "author": "NikkeiAsia",
+    "name": "Nikkei Asia",
+    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
+    "style": "news",
+    "region": "ASIA",
+    "created_at": "2027-01-01T15:14:26Z",
+    "text": "Sony, Hitachi, others join to nurture Japanese chip design engineers\nhttps://t.co/ocIkwzIkPx",
+    "engagement": 5,
+    "category": "media",
+    "translated": false,
+    "lang": "",
+    "original_text": ""
+   },
    {
     "id": "2138955346257276993",
     "url": "https://x.com/JoongAngDaily/status/2138955346257276993",
@@ -16065,54 +16172,6 @@
     "translated": false,
     "lang": "",
     "original_text": ""
-   },
-   {
-    "id": "2136477007361847748",
-    "url": "https://x.com/NikkeiAsia/status/2136477007361847748",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-25T14:59:47.000Z",
-    "text": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up\n\nToyota reluctant to inject capital in longtime rival, but wants engine partnership\nhttps://t.co/YXcEsifWlp",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136469961753100433",
-    "url": "https://x.com/NikkeiAsia/status/2136469961753100433",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-25T14:31:47.000Z",
-    "text": "Visual investigation: How location data is siphoned in Japan\n\nYour whereabouts are for sale overseas\nhttps://t.co/2B1alXCiA7",
-    "engagement": 1,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
-   },
-   {
-    "id": "2136454864368509110",
-    "url": "https://x.com/NikkeiAsia/status/2136454864368509110",
-    "author": "NikkeiAsia",
-    "name": "Nikkei Asia",
-    "avatar": "https://pbs.twimg.com/profile_images/1310858880876830731/gEshHYUu_bigger.jpg",
-    "style": "news",
-    "region": "ASIA",
-    "created_at": "2026-12-25T13:31:47.000Z",
-    "text": "Southeast Asia bucks global downtrend in test scores as AI challenges rise\n\nPhilippine, Cambodian and Thai PISA results improve, but graduate unemployment spreads\nhttps://t.co/6DfCKUL0pl https://t.co/ZVLO5lSNLR",
-    "engagement": 9,
-    "category": "media",
-    "translated": false,
-    "lang": "",
-    "original_text": ""
    }
   ]
  },
@@ -16124,11 +16183,11 @@
    "always": true,
    "yahoo": "^GSPC",
    "proxy_note": "priced via ^GSPC",
-   "mentions": 48,
+   "mentions": 49,
    "traders_mentioning": 14,
-   "bull": 2,
+   "bull": 3,
    "bear": 1,
-   "neutral": 2,
+   "neutral": 1,
    "bulls": [
     {
      "handle": "pdicarlotrader",
@@ -16140,6 +16199,12 @@
      "handle": "Trader_mcaruso",
      "name": "Matt Caruso, CFA, CMT",
      "avatar": "https://pbs.twimg.com/profile_images/1433237863072772102/XN58PHuo_bigger.jpg",
+     "lean": "bull"
+    },
+    {
+     "handle": "dubidubabap",
+     "name": "ByungJun Ahn",
+     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
      "lean": "bull"
     }
    ],
@@ -16157,16 +16222,10 @@
      "name": "Willie Delwiche, CMT, CFA",
      "avatar": "https://pbs.twimg.com/profile_images/1359611506233606148/JNcfiIv7_bigger.jpg",
      "lean": "neutral"
-    },
-    {
-     "handle": "dubidubabap",
-     "name": "ByungJun Ahn",
-     "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
-     "lean": "neutral"
     }
    ],
-   "score": 0.2,
-   "flag": "split",
+   "score": 0.4,
+   "flag": null,
    "price": {
     "date": "2026-12-31",
     "close": 7238.1299
@@ -16424,7 +16483,7 @@
    "always": true,
    "yahoo": "BTC-USD",
    "proxy_note": null,
-   "mentions": 27,
+   "mentions": 28,
    "traders_mentioning": 3,
    "bull": 1,
    "bear": 0,
@@ -18391,14 +18450,14 @@
    "key": "SPX",
    "label": "S&P 500",
    "group": "us_index",
-   "n": 48,
+   "n": 49,
    "traders": 14
   },
   {
    "key": "BTC",
    "label": "Bitcoin",
    "group": "crypto",
-   "n": 27,
+   "n": 28,
    "traders": 3
   },
   {
@@ -23794,8 +23853,8 @@
      },
      {
       "key": "SPX",
-      "n": 6,
-      "lean": "neutral"
+      "n": 7,
+      "lean": "bull"
      },
      {
       "key": "BTC",
@@ -24203,7 +24262,7 @@
      },
      {
       "key": "BTC",
-      "n": 25,
+      "n": 26,
       "lean": "bull"
      },
      {
@@ -25111,6 +25170,35 @@
    "pct": -3.03,
    "aligned": false,
    "excerpt": "$HOOD is now re-testing Daily Smart Money Band Support\n\nMake or break time for this name\n\nWeekly BX has yet to confirm but if we want a recovery, it needs to bounce right here https://t.co/gpSBu6Egya https://t.co/W4xlajpWPI"
+  },
+  {
+   "post_id": "2139009954422178064",
+   "url": "https://x.com/dubidubabap/status/2139009954422178064",
+   "author": "dubidubabap",
+   "name": "ByungJun Ahn",
+   "avatar": "https://pbs.twimg.com/profile_images/2049635373924675584/eCIwrv5v_bigger.jpg",
+   "created_at": "2027-01-01T14:44:48Z",
+   "key": "SPX",
+   "label": "S&P 500",
+   "group": "us_index",
+   "stance": "bull",
+   "confidence": "low",
+   "reasons": [
+    "cited a buy signal (applied to the broader market in this post)"
+   ],
+   "yahoo": "^GSPC",
+   "proxy_note": "priced via ^GSPC",
+   "price_then": {
+    "date": "2026-12-31",
+    "close": 7238.1299
+   },
+   "price_now": {
+    "date": "2026-12-31",
+    "close": 7238.1299
+   },
+   "pct": 0.0,
+   "aligned": null,
+   "excerpt": "Thoughts on trend following.\n\nWith trend following, a whole year's harvest is sometimes made in just a few weeks. The problem is that nobody knows when those few weeks will come.\n\nI finished developing TQQQK and checked its results for the "
   },
   {
    "post_id": "2137343077425770900",
@@ -57306,17 +57394,17 @@
    "date": "2027-01-01",
    "markets": {
     "SPX": {
-     "bull": 2,
+     "bull": 3,
      "bear": 1,
-     "neutral": 2,
-     "score": 0.2,
-     "mentions": 48,
+     "neutral": 1,
+     "score": 0.4,
+     "mentions": 49,
      "traders": {
       "pdicarlotrader": "bull",
       "Trader_mcaruso": "bull",
+      "dubidubabap": "bull",
       "KillaXBT": "bear",
-      "WillieDelwiche": "neutral",
-      "dubidubabap": "neutral"
+      "WillieDelwiche": "neutral"
      }
     },
     "NDX": {
@@ -57407,7 +57495,7 @@
      "bear": 0,
      "neutral": 0,
      "score": 1.0,
-     "mentions": 27,
+     "mentions": 28,
      "traders": {
       "KillaXBT": "bull"
      }
@@ -58626,5 +58714,5 @@
    "label": "USD / FX"
   }
  ],
- "desk_updated": "2027-01-01T13:18:08Z"
+ "desk_updated": "2027-01-01T15:19:00Z"
 }
